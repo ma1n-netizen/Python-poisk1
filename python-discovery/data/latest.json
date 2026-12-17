@@ -12,444 +12,806 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:petlium",
+      "id": "pypi:fastink",
       "metadata": {
-        "package_name": "petlium"
+        "package_name": "fastink"
       },
-      "published_at": "Thu, 17 Dec 2026 12:41:02 GMT",
+      "published_at": "Thu, 17 Dec 2026 21:55:10 GMT",
       "raw": {
-        "description": "Official Python client for Petlium",
-        "guid": "https://pypi.org/project/petlium/",
-        "link": "https://pypi.org/project/petlium/",
-        "pubDate": "Thu, 17 Dec 2026 12:41:02 GMT",
-        "title": "petlium added to PyPI"
+        "description": "Research inference engine for Apple Silicon: Qwen4-35B-A3B on one 32 GB Mac with up to 524,288 tokens of context, behind an OpenAI- and Anthropic-compatible server.",
+        "guid": "https://pypi.org/project/fastink/",
+        "link": "https://pypi.org/project/fastink/",
+        "pubDate": "Thu, 17 Dec 2026 21:55:10 GMT",
+        "title": "fastink added to PyPI"
       },
       "source": "pypi",
-      "summary": "Official Python client for Petlium",
-      "title": "petlium",
-      "url": "https://pypi.org/project/petlium/"
+      "summary": "Research inference engine for Apple Silicon: Qwen4-35B-A3B on one 32 GB Mac with up to 524,288 tokens of context, behind an OpenAI- and Anthropic-compatible server.",
+      "title": "fastink",
+      "url": "https://pypi.org/project/fastink/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:skytale",
+      "id": "pypi:kalbio",
       "metadata": {
-        "package_name": "skytale"
+        "package_name": "kalbio"
       },
-      "published_at": "Thu, 17 Dec 2026 12:40:51 GMT",
+      "published_at": "Thu, 17 Dec 2026 21:53:30 GMT",
       "raw": {
-        "description": "Checks lockfiles, SBOMs and vendored source against OSV. Every search is FHE-encrypted locally.",
-        "guid": "https://pypi.org/project/skytale/",
-        "link": "https://pypi.org/project/skytale/",
-        "pubDate": "Thu, 17 Dec 2026 12:40:51 GMT",
-        "title": "skytale added to PyPI"
+        "description": "This project is discontinued.",
+        "guid": "https://pypi.org/project/kalbio/",
+        "link": "https://pypi.org/project/kalbio/",
+        "pubDate": "Thu, 17 Dec 2026 21:53:30 GMT",
+        "title": "kalbio added to PyPI"
       },
       "source": "pypi",
-      "summary": "Checks lockfiles, SBOMs and vendored source against OSV. Every search is FHE-encrypted locally.",
-      "title": "skytale",
-      "url": "https://pypi.org/project/skytale/"
+      "summary": "This project is discontinued.",
+      "title": "kalbio",
+      "url": "https://pypi.org/project/kalbio/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:seaf-receipt",
+      "id": "pypi:langchain-pinheat",
       "metadata": {
-        "package_name": "seaf-receipt"
+        "package_name": "langchain-pinheat"
       },
-      "published_at": "Thu, 17 Dec 2026 12:38:35 GMT",
+      "published_at": "Thu, 17 Dec 2026 21:53:12 GMT",
       "raw": {
-        "description": "Квиток телеметрии запуска инструментов SEAF (seaf.archgov.receipt.v1)",
-        "guid": "https://pypi.org/project/seaf-receipt/",
-        "link": "https://pypi.org/project/seaf-receipt/",
-        "pubDate": "Thu, 17 Dec 2026 12:38:35 GMT",
-        "title": "seaf-receipt added to PyPI"
+        "author": "support@pinheat.com",
+        "description": "LangChain tools that check where a business ranks on Google Maps from a grid of points around it, with PinHeat.",
+        "guid": "https://pypi.org/project/langchain-pinheat/",
+        "link": "https://pypi.org/project/langchain-pinheat/",
+        "pubDate": "Thu, 17 Dec 2026 21:53:12 GMT",
+        "title": "langchain-pinheat added to PyPI"
       },
       "source": "pypi",
-      "summary": "Квиток телеметрии запуска инструментов SEAF (seaf.archgov.receipt.v1)",
-      "title": "seaf-receipt",
-      "url": "https://pypi.org/project/seaf-receipt/"
+      "summary": "LangChain tools that check where a business ranks on Google Maps from a grid of points around it, with PinHeat.",
+      "title": "langchain-pinheat",
+      "url": "https://pypi.org/project/langchain-pinheat/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:kubescryer",
+      "id": "pypi:anna-p2p",
       "metadata": {
-        "package_name": "kubescryer"
+        "package_name": "anna-p2p"
       },
-      "published_at": "Thu, 17 Dec 2026 12:38:26 GMT",
+      "published_at": "Thu, 17 Dec 2026 21:52:58 GMT",
       "raw": {
-        "description": "Local, read-only Kubernetes explorer: ask a question, get an interactive visual answer.",
-        "guid": "https://pypi.org/project/kubescryer/",
-        "link": "https://pypi.org/project/kubescryer/",
-        "pubDate": "Thu, 17 Dec 2026 12:38:26 GMT",
-        "title": "kubescryer added to PyPI"
+        "description": "anna: anti-censorship null-trust network archiving CLI",
+        "guid": "https://pypi.org/project/anna-p2p/",
+        "link": "https://pypi.org/project/anna-p2p/",
+        "pubDate": "Thu, 17 Dec 2026 21:52:58 GMT",
+        "title": "anna-p2p added to PyPI"
       },
       "source": "pypi",
-      "summary": "Local, read-only Kubernetes explorer: ask a question, get an interactive visual answer.",
-      "title": "kubescryer",
-      "url": "https://pypi.org/project/kubescryer/"
+      "summary": "anna: anti-censorship null-trust network archiving CLI",
+      "title": "anna-p2p",
+      "url": "https://pypi.org/project/anna-p2p/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:research-skills-tools",
+      "id": "pypi:occam-lint",
       "metadata": {
-        "package_name": "research-skills-tools"
+        "package_name": "occam-lint"
       },
-      "published_at": "Thu, 17 Dec 2026 12:35:37 GMT",
+      "published_at": "Thu, 17 Dec 2026 21:52:30 GMT",
       "raw": {
-        "description": "Command-line tools for reproducible research: paper consistency checks, numbers registry, revision diffs, and evidence integrity.",
-        "guid": "https://pypi.org/project/research-skills-tools/",
-        "link": "https://pypi.org/project/research-skills-tools/",
-        "pubDate": "Thu, 17 Dec 2026 12:35:37 GMT",
-        "title": "research-skills-tools added to PyPI"
+        "description": "Syntax-tree linter for prose, Typst papers, and UI microcopy. Shave off needless words.",
+        "guid": "https://pypi.org/project/occam-lint/",
+        "link": "https://pypi.org/project/occam-lint/",
+        "pubDate": "Thu, 17 Dec 2026 21:52:30 GMT",
+        "title": "occam-lint added to PyPI"
       },
       "source": "pypi",
-      "summary": "Command-line tools for reproducible research: paper consistency checks, numbers registry, revision diffs, and evidence integrity.",
-      "title": "research-skills-tools",
-      "url": "https://pypi.org/project/research-skills-tools/"
+      "summary": "Syntax-tree linter for prose, Typst papers, and UI microcopy. Shave off needless words.",
+      "title": "occam-lint",
+      "url": "https://pypi.org/project/occam-lint/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:circuitpython-adafruit-dht",
+      "id": "pypi:mcparr",
       "metadata": {
-        "package_name": "circuitpython-adafruit-dht"
+        "package_name": "mcparr"
       },
-      "published_at": "Thu, 17 Dec 2026 12:35:31 GMT",
+      "published_at": "Thu, 17 Dec 2026 21:52:28 GMT",
       "raw": {
-        "description": "Minimal DHT11/DHT21/DHT22 temperature and humidity driver; a simplified fork of adafruit-circuitpython-dht.",
-        "guid": "https://pypi.org/project/circuitpython-adafruit-dht/",
-        "link": "https://pypi.org/project/circuitpython-adafruit-dht/",
-        "pubDate": "Thu, 17 Dec 2026 12:35:31 GMT",
-        "title": "circuitpython-adafruit-dht added to PyPI"
+        "description": "A read-only MCP server for a self-hosted media stack: it reads only state the apps have stored.",
+        "guid": "https://pypi.org/project/mcparr/",
+        "link": "https://pypi.org/project/mcparr/",
+        "pubDate": "Thu, 17 Dec 2026 21:52:28 GMT",
+        "title": "mcparr added to PyPI"
       },
       "source": "pypi",
-      "summary": "Minimal DHT11/DHT21/DHT22 temperature and humidity driver; a simplified fork of adafruit-circuitpython-dht.",
-      "title": "circuitpython-adafruit-dht",
-      "url": "https://pypi.org/project/circuitpython-adafruit-dht/"
+      "summary": "A read-only MCP server for a self-hosted media stack: it reads only state the apps have stored.",
+      "title": "mcparr",
+      "url": "https://pypi.org/project/mcparr/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:linkml-incremental-validator",
+      "id": "pypi:fast-pytest",
       "metadata": {
-        "package_name": "linkml-incremental-validator"
+        "package_name": "fast-pytest"
       },
-      "published_at": "Thu, 17 Dec 2026 12:32:10 GMT",
+      "published_at": "Thu, 17 Dec 2026 21:52:10 GMT",
       "raw": {
-        "description": "Relational constraints and dependency-aware incremental checks for LinkML",
-        "guid": "https://pypi.org/project/linkml-incremental-validator/",
-        "link": "https://pypi.org/project/linkml-incremental-validator/",
-        "pubDate": "Thu, 17 Dec 2026 12:32:10 GMT",
-        "title": "linkml-incremental-validator added to PyPI"
+        "description": "Smart parallel pytest runner with import-affinity bucketing, duration balancing, and changed-test selection",
+        "guid": "https://pypi.org/project/fast-pytest/",
+        "link": "https://pypi.org/project/fast-pytest/",
+        "pubDate": "Thu, 17 Dec 2026 21:52:10 GMT",
+        "title": "fast-pytest added to PyPI"
       },
       "source": "pypi",
-      "summary": "Relational constraints and dependency-aware incremental checks for LinkML",
-      "title": "linkml-incremental-validator",
-      "url": "https://pypi.org/project/linkml-incremental-validator/"
+      "summary": "Smart parallel pytest runner with import-affinity bucketing, duration balancing, and changed-test selection",
+      "title": "fast-pytest",
+      "url": "https://pypi.org/project/fast-pytest/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:faultline-mcp",
+      "id": "pypi:niah-benchmark",
       "metadata": {
-        "package_name": "faultline-mcp"
+        "package_name": "niah-benchmark"
       },
-      "published_at": "Thu, 17 Dec 2026 12:30:56 GMT",
+      "published_at": "Thu, 17 Dec 2026 21:48:23 GMT",
       "raw": {
-        "description": "Strictly read-only, provider-agnostic MCP server for automated incident triage and root-cause analysis",
-        "guid": "https://pypi.org/project/faultline-mcp/",
-        "link": "https://pypi.org/project/faultline-mcp/",
-        "pubDate": "Thu, 17 Dec 2026 12:30:56 GMT",
-        "title": "faultline-mcp added to PyPI"
+        "author": "oversider.kosma@gmail.com",
+        "description": "Lightweight CLI/GUI tool for running Multi-Needle-In-A-Haystack (NIAH) retrieval benchmarks against local OpenAI-compatible LLM servers",
+        "guid": "https://pypi.org/project/niah-benchmark/",
+        "link": "https://pypi.org/project/niah-benchmark/",
+        "pubDate": "Thu, 17 Dec 2026 21:48:23 GMT",
+        "title": "niah-benchmark added to PyPI"
       },
       "source": "pypi",
-      "summary": "Strictly read-only, provider-agnostic MCP server for automated incident triage and root-cause analysis",
-      "title": "faultline-mcp",
-      "url": "https://pypi.org/project/faultline-mcp/"
+      "summary": "Lightweight CLI/GUI tool for running Multi-Needle-In-A-Haystack (NIAH) retrieval benchmarks against local OpenAI-compatible LLM servers",
+      "title": "niah-benchmark",
+      "url": "https://pypi.org/project/niah-benchmark/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:kinetiq",
+      "id": "pypi:payloadfox",
       "metadata": {
-        "package_name": "kinetiq"
+        "package_name": "payloadfox"
       },
-      "published_at": "Thu, 17 Dec 2026 12:28:27 GMT",
+      "published_at": "Thu, 17 Dec 2026 21:48:00 GMT",
       "raw": {
-        "description": "Reproducible enzyme kinetics and dose-response analysis with uncertainty and model comparison",
-        "guid": "https://pypi.org/project/kinetiq/",
-        "link": "https://pypi.org/project/kinetiq/",
-        "pubDate": "Thu, 17 Dec 2026 12:28:27 GMT",
-        "title": "kinetiq added to PyPI"
+        "description": "PayloadFox Python SDK - publish events and read them back with bounded retries.",
+        "guid": "https://pypi.org/project/payloadfox/",
+        "link": "https://pypi.org/project/payloadfox/",
+        "pubDate": "Thu, 17 Dec 2026 21:48:00 GMT",
+        "title": "payloadfox added to PyPI"
       },
       "source": "pypi",
-      "summary": "Reproducible enzyme kinetics and dose-response analysis with uncertainty and model comparison",
-      "title": "kinetiq",
-      "url": "https://pypi.org/project/kinetiq/"
+      "summary": "PayloadFox Python SDK - publish events and read them back with bounded retries.",
+      "title": "payloadfox",
+      "url": "https://pypi.org/project/payloadfox/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:zvenoai",
+      "id": "pypi:rusticai-router",
       "metadata": {
-        "package_name": "zvenoai"
+        "package_name": "rusticai-router"
       },
-      "published_at": "Thu, 17 Dec 2026 12:26:13 GMT",
+      "published_at": "Thu, 17 Dec 2026 21:46:31 GMT",
       "raw": {
-        "author": "support@zveno.ai",
-        "description": "Official Python SDK for ZvenoAI: hundreds of AI models behind one API key, billed in rubles",
-        "guid": "https://pypi.org/project/zvenoai/",
-        "link": "https://pypi.org/project/zvenoai/",
-        "pubDate": "Thu, 17 Dec 2026 12:26:13 GMT",
-        "title": "zvenoai added to PyPI"
+        "author": "dev@dragonscale.ai",
+        "description": "Rustic AI scope agent: decides how an app handles each request, with pluggable routers",
+        "guid": "https://pypi.org/project/rusticai-router/",
+        "link": "https://pypi.org/project/rusticai-router/",
+        "pubDate": "Thu, 17 Dec 2026 21:46:31 GMT",
+        "title": "rusticai-router added to PyPI"
       },
       "source": "pypi",
-      "summary": "Official Python SDK for ZvenoAI: hundreds of AI models behind one API key, billed in rubles",
-      "title": "zvenoai",
-      "url": "https://pypi.org/project/zvenoai/"
+      "summary": "Rustic AI scope agent: decides how an app handles each request, with pluggable routers",
+      "title": "rusticai-router",
+      "url": "https://pypi.org/project/rusticai-router/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:phylogyver",
+      "id": "pypi:kliques-mcp",
       "metadata": {
-        "package_name": "phylogyver"
+        "package_name": "kliques-mcp"
       },
-      "published_at": "Thu, 17 Dec 2026 12:25:22 GMT",
+      "published_at": "Thu, 17 Dec 2026 21:43:25 GMT",
       "raw": {
-        "description": "Prepare genome-evolution datasets (genomes, species trees, gene families) for reconciliation software",
-        "guid": "https://pypi.org/project/phylogyver/",
-        "link": "https://pypi.org/project/phylogyver/",
-        "pubDate": "Thu, 17 Dec 2026 12:25:22 GMT",
-        "title": "phylogyver added to PyPI"
+        "description": "Customer-operated stdio MCP adapter for Kliques",
+        "guid": "https://pypi.org/project/kliques-mcp/",
+        "link": "https://pypi.org/project/kliques-mcp/",
+        "pubDate": "Thu, 17 Dec 2026 21:43:25 GMT",
+        "title": "kliques-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Prepare genome-evolution datasets (genomes, species trees, gene families) for reconciliation software",
-      "title": "phylogyver",
-      "url": "https://pypi.org/project/phylogyver/"
+      "summary": "Customer-operated stdio MCP adapter for Kliques",
+      "title": "kliques-mcp",
+      "url": "https://pypi.org/project/kliques-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:triagehawk-pro",
+      "id": "pypi:kliques-protected-store",
       "metadata": {
-        "package_name": "triagehawk-pro"
+        "package_name": "kliques-protected-store"
       },
-      "published_at": "Thu, 17 Dec 2026 12:23:41 GMT",
+      "published_at": "Thu, 17 Dec 2026 21:43:24 GMT",
       "raw": {
-        "description": "Name held for TriageHawk Pro. This package contains no code. The free tool is: pip install triagehawk",
-        "guid": "https://pypi.org/project/triagehawk-pro/",
-        "link": "https://pypi.org/project/triagehawk-pro/",
-        "pubDate": "Thu, 17 Dec 2026 12:23:41 GMT",
-        "title": "triagehawk-pro added to PyPI"
+        "description": "Encrypted protected store for Kliques Python callers",
+        "guid": "https://pypi.org/project/kliques-protected-store/",
+        "link": "https://pypi.org/project/kliques-protected-store/",
+        "pubDate": "Thu, 17 Dec 2026 21:43:24 GMT",
+        "title": "kliques-protected-store added to PyPI"
       },
       "source": "pypi",
-      "summary": "Name held for TriageHawk Pro. This package contains no code. The free tool is: pip install triagehawk",
-      "title": "triagehawk-pro",
-      "url": "https://pypi.org/project/triagehawk-pro/"
+      "summary": "Encrypted protected store for Kliques Python callers",
+      "title": "kliques-protected-store",
+      "url": "https://pypi.org/project/kliques-protected-store/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:hongwang",
+      "id": "pypi:kliques-crypto",
       "metadata": {
-        "package_name": "hongwang"
+        "package_name": "kliques-crypto"
       },
-      "published_at": "Thu, 17 Dec 2026 12:22:21 GMT",
+      "published_at": "Thu, 17 Dec 2026 21:43:23 GMT",
       "raw": {
-        "description": "hongwang",
-        "guid": "https://pypi.org/project/hongwang/",
-        "link": "https://pypi.org/project/hongwang/",
-        "pubDate": "Thu, 17 Dec 2026 12:22:21 GMT",
-        "title": "hongwang added to PyPI"
+        "description": "Schema-4 cryptography for Kliques Python callers",
+        "guid": "https://pypi.org/project/kliques-crypto/",
+        "link": "https://pypi.org/project/kliques-crypto/",
+        "pubDate": "Thu, 17 Dec 2026 21:43:23 GMT",
+        "title": "kliques-crypto added to PyPI"
       },
       "source": "pypi",
-      "summary": "hongwang",
-      "title": "hongwang",
-      "url": "https://pypi.org/project/hongwang/"
+      "summary": "Schema-4 cryptography for Kliques Python callers",
+      "title": "kliques-crypto",
+      "url": "https://pypi.org/project/kliques-crypto/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:toben",
+      "id": "pypi:kliques-client",
       "metadata": {
-        "package_name": "toben"
+        "package_name": "kliques-client"
       },
-      "published_at": "Thu, 17 Dec 2026 12:20:58 GMT",
+      "published_at": "Thu, 17 Dec 2026 21:43:22 GMT",
       "raw": {
-        "description": "Pick the cheapest Claude model that can do the job. Runs locally.",
-        "guid": "https://pypi.org/project/toben/",
-        "link": "https://pypi.org/project/toben/",
-        "pubDate": "Thu, 17 Dec 2026 12:20:58 GMT",
-        "title": "toben added to PyPI"
+        "description": "Async Python client for the encrypted Kliques external Caller API",
+        "guid": "https://pypi.org/project/kliques-client/",
+        "link": "https://pypi.org/project/kliques-client/",
+        "pubDate": "Thu, 17 Dec 2026 21:43:22 GMT",
+        "title": "kliques-client added to PyPI"
       },
       "source": "pypi",
-      "summary": "Pick the cheapest Claude model that can do the job. Runs locally.",
-      "title": "toben",
-      "url": "https://pypi.org/project/toben/"
+      "summary": "Async Python client for the encrypted Kliques external Caller API",
+      "title": "kliques-client",
+      "url": "https://pypi.org/project/kliques-client/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:edjo",
+      "id": "pypi:pyscratch-engine",
       "metadata": {
-        "package_name": "edjo"
+        "package_name": "pyscratch-engine"
       },
-      "published_at": "Thu, 17 Dec 2026 12:20:34 GMT",
+      "published_at": "Thu, 17 Dec 2026 21:39:00 GMT",
       "raw": {
-        "author": "jacobperez544@gmail.com",
-        "description": "Eddy-Driven Jet Object (EDJO) identification and 2-D moment diagnostics of the eddy-driven jet",
-        "guid": "https://pypi.org/project/edjo/",
-        "link": "https://pypi.org/project/edjo/",
-        "pubDate": "Thu, 17 Dec 2026 12:20:34 GMT",
-        "title": "edjo added to PyPI"
+        "description": "A Scratch-inspired simplification of Pygame for learning and building 2D games in Python.",
+        "guid": "https://pypi.org/project/pyscratch-engine/",
+        "link": "https://pypi.org/project/pyscratch-engine/",
+        "pubDate": "Thu, 17 Dec 2026 21:39:00 GMT",
+        "title": "pyscratch-engine added to PyPI"
       },
       "source": "pypi",
-      "summary": "Eddy-Driven Jet Object (EDJO) identification and 2-D moment diagnostics of the eddy-driven jet",
-      "title": "edjo",
-      "url": "https://pypi.org/project/edjo/"
+      "summary": "A Scratch-inspired simplification of Pygame for learning and building 2D games in Python.",
+      "title": "pyscratch-engine",
+      "url": "https://pypi.org/project/pyscratch-engine/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:alalvera",
+      "id": "pypi:opennic",
       "metadata": {
-        "package_name": "alalvera"
+        "package_name": "opennic"
       },
-      "published_at": "Thu, 17 Dec 2026 12:16:35 GMT",
+      "published_at": "Thu, 17 Dec 2026 21:38:09 GMT",
       "raw": {
-        "author": "info@alalvera.net",
-        "description": "Send finished chatbot conversations to Alalvera for an independent audit. Standard library only, never blocks or breaks the bot.",
-        "guid": "https://pypi.org/project/alalvera/",
-        "link": "https://pypi.org/project/alalvera/",
-        "pubDate": "Thu, 17 Dec 2026 12:16:35 GMT",
-        "title": "alalvera added to PyPI"
+        "description": "A Python toolkit for DNS and the OpenNIC alternative DNS ecosystem.",
+        "guid": "https://pypi.org/project/opennic/",
+        "link": "https://pypi.org/project/opennic/",
+        "pubDate": "Thu, 17 Dec 2026 21:38:09 GMT",
+        "title": "opennic added to PyPI"
       },
       "source": "pypi",
-      "summary": "Send finished chatbot conversations to Alalvera for an independent audit. Standard library only, never blocks or breaks the bot.",
-      "title": "alalvera",
-      "url": "https://pypi.org/project/alalvera/"
+      "summary": "A Python toolkit for DNS and the OpenNIC alternative DNS ecosystem.",
+      "title": "opennic",
+      "url": "https://pypi.org/project/opennic/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:nanokumo",
+      "id": "pypi:audiobook-to-m4b",
       "metadata": {
-        "package_name": "nanokumo"
+        "package_name": "audiobook-to-m4b"
       },
-      "published_at": "Thu, 17 Dec 2026 12:14:34 GMT",
+      "published_at": "Thu, 17 Dec 2026 21:37:14 GMT",
       "raw": {
-        "description": "A small PyTorch implementation of Kumo Tabular for in-context classification",
-        "guid": "https://pypi.org/project/nanokumo/",
-        "link": "https://pypi.org/project/nanokumo/",
-        "pubDate": "Thu, 17 Dec 2026 12:14:34 GMT",
-        "title": "nanokumo added to PyPI"
+        "author": "mark@markrichman.com",
+        "description": "Merge a folder of audiobook files into one chapterized .m4b, and audit and fix an Audiobookshelf library.",
+        "guid": "https://pypi.org/project/audiobook-to-m4b/",
+        "link": "https://pypi.org/project/audiobook-to-m4b/",
+        "pubDate": "Thu, 17 Dec 2026 21:37:14 GMT",
+        "title": "audiobook-to-m4b added to PyPI"
       },
       "source": "pypi",
-      "summary": "A small PyTorch implementation of Kumo Tabular for in-context classification",
-      "title": "nanokumo",
-      "url": "https://pypi.org/project/nanokumo/"
+      "summary": "Merge a folder of audiobook files into one chapterized .m4b, and audit and fix an Audiobookshelf library.",
+      "title": "audiobook-to-m4b",
+      "url": "https://pypi.org/project/audiobook-to-m4b/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:trfparse",
+      "id": "pypi:hibr",
       "metadata": {
-        "package_name": "trfparse"
+        "package_name": "hibr"
       },
-      "published_at": "Thu, 17 Dec 2026 12:13:19 GMT",
+      "published_at": "Thu, 17 Dec 2026 21:35:51 GMT",
       "raw": {
-        "author": "MoritzEckert@web.de",
-        "description": "Parser and writer for TRF(x) and TRF26 files",
-        "guid": "https://pypi.org/project/trfparse/",
-        "link": "https://pypi.org/project/trfparse/",
-        "pubDate": "Thu, 17 Dec 2026 12:13:19 GMT",
-        "title": "trfparse added to PyPI"
+        "description": "Hibr (حبر): pull, run and compare OCR models locally, in every language.",
+        "guid": "https://pypi.org/project/hibr/",
+        "link": "https://pypi.org/project/hibr/",
+        "pubDate": "Thu, 17 Dec 2026 21:35:51 GMT",
+        "title": "hibr added to PyPI"
       },
       "source": "pypi",
-      "summary": "Parser and writer for TRF(x) and TRF26 files",
-      "title": "trfparse",
-      "url": "https://pypi.org/project/trfparse/"
+      "summary": "Hibr (حبر): pull, run and compare OCR models locally, in every language.",
+      "title": "hibr",
+      "url": "https://pypi.org/project/hibr/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:due-reminders",
+      "id": "pypi:qcs-cli",
       "metadata": {
-        "package_name": "due-reminders"
+        "package_name": "qcs-cli"
       },
-      "published_at": "Thu, 17 Dec 2026 12:09:20 GMT",
+      "published_at": "Thu, 17 Dec 2026 21:35:38 GMT",
       "raw": {
-        "description": "Paquete reservado con fines educativos. No contiene funcionalidad.",
-        "guid": "https://pypi.org/project/due-reminders/",
-        "link": "https://pypi.org/project/due-reminders/",
-        "pubDate": "Thu, 17 Dec 2026 12:09:20 GMT",
-        "title": "due-reminders added to PyPI"
+        "author": "qpu-software@rigetti.com",
+        "description": "Command-line interface to Rigetti QCS",
+        "guid": "https://pypi.org/project/qcs-cli/",
+        "link": "https://pypi.org/project/qcs-cli/",
+        "pubDate": "Thu, 17 Dec 2026 21:35:38 GMT",
+        "title": "qcs-cli added to PyPI"
       },
       "source": "pypi",
-      "summary": "Paquete reservado con fines educativos. No contiene funcionalidad.",
-      "title": "due-reminders",
-      "url": "https://pypi.org/project/due-reminders/"
+      "summary": "Command-line interface to Rigetti QCS",
+      "title": "qcs-cli",
+      "url": "https://pypi.org/project/qcs-cli/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:sqlite-csv-export",
+      "id": "pypi:demand-radar-mcp",
       "metadata": {
-        "package_name": "sqlite-csv-export"
+        "package_name": "demand-radar-mcp"
       },
-      "published_at": "Thu, 17 Dec 2026 12:09:12 GMT",
+      "published_at": "Thu, 17 Dec 2026 21:35:17 GMT",
       "raw": {
-        "description": "Paquete reservado con fines educativos. No contiene funcionalidad.",
-        "guid": "https://pypi.org/project/sqlite-csv-export/",
-        "link": "https://pypi.org/project/sqlite-csv-export/",
-        "pubDate": "Thu, 17 Dec 2026 12:09:12 GMT",
-        "title": "sqlite-csv-export added to PyPI"
+        "author": "support@ironpebblelabs.com",
+        "description": "Zero-dependency local micro-app demand pipeline, SQLite opportunity scorer, and STDIO MCP server for AI coding agents.",
+        "guid": "https://pypi.org/project/demand-radar-mcp/",
+        "link": "https://pypi.org/project/demand-radar-mcp/",
+        "pubDate": "Thu, 17 Dec 2026 21:35:17 GMT",
+        "title": "demand-radar-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Paquete reservado con fines educativos. No contiene funcionalidad.",
-      "title": "sqlite-csv-export",
-      "url": "https://pypi.org/project/sqlite-csv-export/"
+      "summary": "Zero-dependency local micro-app demand pipeline, SQLite opportunity scorer, and STDIO MCP server for AI coding agents.",
+      "title": "demand-radar-mcp",
+      "url": "https://pypi.org/project/demand-radar-mcp/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50942974",
+      "metadata": {
+        "author": "jaekwon",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50942974",
+        "points": 2
+      },
+      "published_at": "2026-12-17T21:24:35Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "jaekwon"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Rust isn't overtaking Go, it is overtaking Java. Go is still growing strong.<p>Go is used in the Cosmos ecosystem, has spawned more blockchains since Tendermint 2013. Binance forked from the Cosmos SDK, so it still uses Go. Thousands of blockchains run on Go and are connected by IBC thanks to the original Cosmos Hub. http://Atom.One is just getting started as a fork of the Cosmos Hub. Major banks like Wells Fargo are working on Cosmos based implementations.<p>http://Gno.land is the next Ethereum, but instead of Solidity you can script in Gno. For anyone to be able to program their money it's much easier to learn Go than Rust. For the same reason why Javascript dominated client side, Gno will dominate in smart contract programming.<p>That's not to say that Rust doesn't have a future. In the future even http://Gno.land may implement its blockchain in Rust for speed, but the standard implementation would remain in Go. Both Rust and Go will coexist (along with <em>Python</em> and TypeScript/JS) as dominant languages for decades to come. In general Go for rapid development, Rust for optimizations.<p>Client side programming in TypeScript/Javascript will ride its momentum and persist for the next decade even if AI does most of the programming, until the modern browser is toppled with a new standard not just based on HTML but a hybrid w/ Markdown (and http://Gno.land will be there). PortableMarkdown (https://portablemarkdown.com) will replace PDF.<p><em>Python</em> will remain the tinkerer's language for decades. It is easier to learn <em>Python</em> than most other languages, and it glues together tools like NumPy for scientific programming. But even <em>Python</em> will be replaced with a subset of English for prompt style programming assisted and syntax/type checked by AI or AI coded linters/compilers.<p>Ultimately programming will be performed by AI, and the best language that superintelligent AI can use for safe efficient general programming will be neither TypeScript, Rust, nor Go but Gno3 after a yet unreleased Gno2. Gno3 will be like TypeScript bringing in features from Rust a la carte. Gno3 will last a millenia.<p>https://guenhter.github.io/githubstats/\nhttps://x.com/jaekwon/status/2133671475752448155"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Rust isn't overtaking Go, it is overtaking Java"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_jaekwon",
+          "story_50942974",
+          "ask_hn"
+        ],
+        "author": "jaekwon",
+        "children": [
+          50943281
+        ],
+        "created_at": "2026-12-17T21:24:35Z",
+        "created_at_i": 1797542675,
+        "num_comments": 0,
+        "objectID": "50942974",
+        "points": 2,
+        "story_id": 50942974,
+        "story_text": "Rust isn&#x27;t overtaking Go, it is overtaking Java. Go is still growing strong.<p>Go is used in the Cosmos ecosystem, has spawned more blockchains since Tendermint 2013. Binance forked from the Cosmos SDK, so it still uses Go. Thousands of blockchains run on Go and are connected by IBC thanks to the original Cosmos Hub. http:&#x2F;&#x2F;Atom.One is just getting started as a fork of the Cosmos Hub. Major banks like Wells Fargo are working on Cosmos based implementations.<p>http:&#x2F;&#x2F;Gno.land is the next Ethereum, but instead of Solidity you can script in Gno. For anyone to be able to program their money it&#x27;s much easier to learn Go than Rust. For the same reason why Javascript dominated client side, Gno will dominate in smart contract programming.<p>That&#x27;s not to say that Rust doesn&#x27;t have a future. In the future even http:&#x2F;&#x2F;Gno.land may implement its blockchain in Rust for speed, but the standard implementation would remain in Go. Both Rust and Go will coexist (along with Python and TypeScript&#x2F;JS) as dominant languages for decades to come. In general Go for rapid development, Rust for optimizations.<p>Client side programming in TypeScript&#x2F;Javascript will ride its momentum and persist for the next decade even if AI does most of the programming, until the modern browser is toppled with a new standard not just based on HTML but a hybrid w&#x2F; Markdown (and http:&#x2F;&#x2F;Gno.land will be there). PortableMarkdown (https:&#x2F;&#x2F;portablemarkdown.com) will replace PDF.<p>Python will remain the tinkerer&#x27;s language for decades. It is easier to learn Python than most other languages, and it glues together tools like NumPy for scientific programming. But even Python will be replaced with a subset of English for prompt style programming assisted and syntax&#x2F;type checked by AI or AI coded linters&#x2F;compilers.<p>Ultimately programming will be performed by AI, and the best language that superintelligent AI can use for safe efficient general programming will be neither TypeScript, Rust, nor Go but Gno3 after a yet unreleased Gno2. Gno3 will be like TypeScript bringing in features from Rust a la carte. Gno3 will last a millenia.<p>https:&#x2F;&#x2F;guenhter.github.io&#x2F;githubstats&#x2F;\nhttps:&#x2F;&#x2F;x.com&#x2F;jaekwon&#x2F;status&#x2F;2133671475752448155",
+        "title": "Rust isn't overtaking Go, it is overtaking Java",
+        "updated_at": "2026-12-17T21:49:46Z"
+      },
+      "source": "hackernews",
+      "summary": "Rust isn&#x27;t overtaking Go, it is overtaking Java. Go is still growing strong.<p>Go is used in the Cosmos ecosystem, has spawned more blockchains since Tendermint 2013. Binance forked from the Cosmos SDK, so it still uses Go. Thousands of blockchains run on Go and are connected by IBC thanks to the original Cosmos Hub. http:&#x2F;&#x2F;Atom.One is just getting started as a fork of the Cosmos Hub. Major banks like Wells Fargo are working on Cosmos based implementations.<p>http:&#x2F;&#x2F;Gno.land is the next Ethereum, but instead of Solidity you can script in Gno. For anyone to be able to program their money it&#x27;s much easier to learn Go than Rust. For the same reason why Javascript dominated client side, Gno will dominate in smart contract programming.<p>That&#x27;s not to say that Rust doesn&#x27;t have a future. In the future even http:&#x2F;&#x2F;Gno.land may implement its blockchain in Rust for speed, but the standard implementation would remain in Go. Both Rust and Go will coexist (along with Python and TypeScript&#x2F;JS) as dominant languages for decades to come. In general Go for rapid development, Rust for optimizations.<p>Client side programming in TypeScript&#x2F;Javascript will ride its momentum and persist for the next decade even if AI does most of the programming, until the modern browser is toppled with a new standard not just based on HTML but a hybrid w&#x2F; Markdown (and http:&#x2F;&#x2F;Gno.land will be there). PortableMarkdown (https:&#x2F;&#x2F;portablemarkdown.com) will replace PDF.<p>Python will remain the tinkerer&#x27;s language for decades. It is easier to learn Python than most other languages, and it glues together tools like NumPy for scientific programming. But even Python will be replaced with a subset of English for prompt style programming assisted and syntax&#x2F;type checked by AI or AI coded linters&#x2F;compilers.<p>Ultimately programming will be performed by AI, and the best language that superintelligent AI can use for safe efficient general programming will be neither TypeScript, Rust, nor Go but Gno3 after a yet unreleased Gno2. Gno3 will be like TypeScript bringing in features from Rust a la carte. Gno3 will last a millenia.<p>https:&#x2F;&#x2F;guenhter.github.io&#x2F;githubstats&#x2F;\nhttps:&#x2F;&#x2F;x.com&#x2F;jaekwon&#x2F;status&#x2F;2133671475752448155",
+      "title": "Rust isn't overtaking Go, it is overtaking Java",
+      "url": "https://news.ycombinator.com/item?id=50942974"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50942129",
+      "metadata": {
+        "author": "jonbaer",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50942129",
+        "points": 1
+      },
+      "published_at": "2026-12-17T20:28:09Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "jonbaer"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "<em>Python</em> Developers Survey 2026"
+          },
+          "url": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "https://www.jetbrains.com/lp/<em>python</em>-developers-survey-2026/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_jonbaer",
+          "story_50942129"
+        ],
+        "author": "jonbaer",
+        "created_at": "2026-12-17T20:28:09Z",
+        "created_at_i": 1797539289,
+        "num_comments": 0,
+        "objectID": "50942129",
+        "points": 1,
+        "story_id": 50942129,
+        "title": "Python Developers Survey 2026",
+        "updated_at": "2026-12-17T20:30:03Z",
+        "url": "https://www.jetbrains.com/lp/python-developers-survey-2026/"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Python Developers Survey 2026",
+      "url": "https://www.jetbrains.com/lp/python-developers-survey-2026/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50940824",
+      "metadata": {
+        "author": "todsacerdoti",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50940824",
+        "points": 1
+      },
+      "published_at": "2026-12-17T19:05:09Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "todsacerdoti"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Stable ABI for Free-Threaded Builds"
+          },
+          "url": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "https://blog.<em>python</em>.org/2026/12/abi3t/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_todsacerdoti",
+          "story_50940824"
+        ],
+        "author": "todsacerdoti",
+        "created_at": "2026-12-17T19:05:09Z",
+        "created_at_i": 1797534309,
+        "num_comments": 0,
+        "objectID": "50940824",
+        "points": 1,
+        "story_id": 50940824,
+        "title": "Stable ABI for Free-Threaded Builds",
+        "updated_at": "2026-12-17T19:05:45Z",
+        "url": "https://blog.python.org/2026/12/abi3t/"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Stable ABI for Free-Threaded Builds",
+      "url": "https://blog.python.org/2026/12/abi3t/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50939922",
+      "metadata": {
+        "author": "rizapy",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50939922",
+        "points": 3
+      },
+      "published_at": "2026-12-17T18:11:01Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "rizapy"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "I was going through the India's declassified Netaji files and used OpenCV (SIFT and RANSAC) with astra to compare 679 scanned pages across two government files.<p>14 pages matched consecutively and then one file skipped two letters before another four pages matched so then i also found both letters in a third government file.<p>But these letters were already public but I could not find anyone documenting this particular discrepancy before<p>I have also included the original scans and interactive comparisons and also the <em>Python</em> code on the site<p>I have got pretty much curious after seeing Thijs Simonian's work on reconstructing shredded Epstein documents with astra and Im lowkey interested in exploring whether this approach could be useful for larger historical archives"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Finding a gap in the Netaji files with computer vision"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://rizamohamed.com/posts/two-letters-in-the-netaji-files"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_rizapy",
+          "story_50939922",
+          "show_hn"
+        ],
+        "author": "rizapy",
+        "children": [
+          50940298,
+          50941041,
+          50940168
+        ],
+        "created_at": "2026-12-17T18:11:01Z",
+        "created_at_i": 1797531061,
+        "num_comments": 1,
+        "objectID": "50939922",
+        "points": 3,
+        "story_id": 50939922,
+        "story_text": "I was going through the India&#x27;s declassified Netaji files and used OpenCV (SIFT and RANSAC) with astra to compare 679 scanned pages across two government files.<p>14 pages matched consecutively and then one file skipped two letters before another four pages matched so then i also found both letters in a third government file.<p>But these letters were already public but I could not find anyone documenting this particular discrepancy before<p>I have also included the original scans and interactive comparisons and also the Python code on the site<p>I have got pretty much curious after seeing Thijs Simonian&#x27;s work on reconstructing shredded Epstein documents with astra and Im lowkey interested in exploring whether this approach could be useful for larger historical archives",
+        "title": "Show HN: Finding a gap in the Netaji files with computer vision",
+        "updated_at": "2026-12-17T19:19:01Z",
+        "url": "https://rizamohamed.com/posts/two-letters-in-the-netaji-files"
+      },
+      "source": "hackernews",
+      "summary": "I was going through the India&#x27;s declassified Netaji files and used OpenCV (SIFT and RANSAC) with astra to compare 679 scanned pages across two government files.<p>14 pages matched consecutively and then one file skipped two letters before another four pages matched so then i also found both letters in a third government file.<p>But these letters were already public but I could not find anyone documenting this particular discrepancy before<p>I have also included the original scans and interactive comparisons and also the Python code on the site<p>I have got pretty much curious after seeing Thijs Simonian&#x27;s work on reconstructing shredded Epstein documents with astra and Im lowkey interested in exploring whether this approach could be useful for larger historical archives",
+      "title": "Show HN: Finding a gap in the Netaji files with computer vision",
+      "url": "https://rizamohamed.com/posts/two-letters-in-the-netaji-files"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50938933",
+      "metadata": {
+        "author": "vilos1611",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50938933",
+        "points": 1
+      },
+      "published_at": "2026-12-17T17:10:32Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "vilos1611"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "I've been working on Typerion because I wanted an easy way to share analysis with other people, without having to re-invent the same primitives repeatedly (like when using tools like Claude artifacts).<p>I wanted this tool to be usable with different languages, either on their own or via mixing and matching. Cells can import from prior cells regardless of their language, and there is support for find references/rename/go-to-definition across cells and languages. The editor also types values that cross the language barrier, such as a list of dicts being exported from <em>Python</em> and then imported in a TypeScript cell.<p>Typerion comes with a number of interactive primitives such as sliders and buttons that are mapped to signals which can be shared across cells. For example, you can define a <em>Python</em> cell with inputs to manipulate the data, and then export it to a SQL cell which selects from that data, and then render it in a TypeScript cell.<p>There is also a built-in chart function in each language, which works with the libraries you'd already use: Vega-Lite in TypeScript, Matplotlib/Altair/Plotly in <em>Python</em>, and ggplot2/plotly in R.<p>Everything in Typerion runs in the browser using various WASM runtimes. <em>Python</em> uses Pyodide, R uses webR, SQL uses DuckDB-WASM, etc. The benefit of this is that you can publish your notebooks and share them with readers, and all the code runs in their browser.<p>The editor is open-sourced at: <a href=\"https://github.com/typerionlabs/typerion\" rel=\"nofollow\">https://github.com/typerionlabs/typerion</a><p>You can also run it locally (Node 22+) without any of the cloud or publishing capabilities with:<p>npx @typerionlabs/typerion ~/notebooks<p>Lastly, the hosted version has an MCP server. You can connect an agent, have it read the instructions, and have it create/edit/publish notebooks on your behalf. For more on this, check out: <a href=\"https://typerion.ai\" rel=\"nofollow\">https://typerion.ai</a><p>Thanks for checking it out! I've poured a lot of effort into this, and while it's useful for me I'm interested in whether it solves any problems for other people."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Typerion, an open-source polyglot notebook that runs in the browser"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://typerion.dev"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_vilos1611",
+          "story_50938933",
+          "show_hn"
+        ],
+        "author": "vilos1611",
+        "created_at": "2026-12-17T17:10:32Z",
+        "created_at_i": 1797527432,
+        "num_comments": 0,
+        "objectID": "50938933",
+        "points": 1,
+        "story_id": 50938933,
+        "story_text": "I&#x27;ve been working on Typerion because I wanted an easy way to share analysis with other people, without having to re-invent the same primitives repeatedly (like when using tools like Claude artifacts).<p>I wanted this tool to be usable with different languages, either on their own or via mixing and matching. Cells can import from prior cells regardless of their language, and there is support for find references&#x2F;rename&#x2F;go-to-definition across cells and languages. The editor also types values that cross the language barrier, such as a list of dicts being exported from Python and then imported in a TypeScript cell.<p>Typerion comes with a number of interactive primitives such as sliders and buttons that are mapped to signals which can be shared across cells. For example, you can define a Python cell with inputs to manipulate the data, and then export it to a SQL cell which selects from that data, and then render it in a TypeScript cell.<p>There is also a built-in chart function in each language, which works with the libraries you&#x27;d already use: Vega-Lite in TypeScript, Matplotlib&#x2F;Altair&#x2F;Plotly in Python, and ggplot2&#x2F;plotly in R.<p>Everything in Typerion runs in the browser using various WASM runtimes. Python uses Pyodide, R uses webR, SQL uses DuckDB-WASM, etc. The benefit of this is that you can publish your notebooks and share them with readers, and all the code runs in their browser.<p>The editor is open-sourced at: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;typerionlabs&#x2F;typerion\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;typerionlabs&#x2F;typerion</a><p>You can also run it locally (Node 22+) without any of the cloud or publishing capabilities with:<p>npx @typerionlabs&#x2F;typerion ~&#x2F;notebooks<p>Lastly, the hosted version has an MCP server. You can connect an agent, have it read the instructions, and have it create&#x2F;edit&#x2F;publish notebooks on your behalf. For more on this, check out: <a href=\"https:&#x2F;&#x2F;typerion.ai\" rel=\"nofollow\">https:&#x2F;&#x2F;typerion.ai</a><p>Thanks for checking it out! I&#x27;ve poured a lot of effort into this, and while it&#x27;s useful for me I&#x27;m interested in whether it solves any problems for other people.",
+        "title": "Show HN: Typerion, an open-source polyglot notebook that runs in the browser",
+        "updated_at": "2026-12-17T17:14:47Z",
+        "url": "https://typerion.dev"
+      },
+      "source": "hackernews",
+      "summary": "I&#x27;ve been working on Typerion because I wanted an easy way to share analysis with other people, without having to re-invent the same primitives repeatedly (like when using tools like Claude artifacts).<p>I wanted this tool to be usable with different languages, either on their own or via mixing and matching. Cells can import from prior cells regardless of their language, and there is support for find references&#x2F;rename&#x2F;go-to-definition across cells and languages. The editor also types values that cross the language barrier, such as a list of dicts being exported from Python and then imported in a TypeScript cell.<p>Typerion comes with a number of interactive primitives such as sliders and buttons that are mapped to signals which can be shared across cells. For example, you can define a Python cell with inputs to manipulate the data, and then export it to a SQL cell which selects from that data, and then render it in a TypeScript cell.<p>There is also a built-in chart function in each language, which works with the libraries you&#x27;d already use: Vega-Lite in TypeScript, Matplotlib&#x2F;Altair&#x2F;Plotly in Python, and ggplot2&#x2F;plotly in R.<p>Everything in Typerion runs in the browser using various WASM runtimes. Python uses Pyodide, R uses webR, SQL uses DuckDB-WASM, etc. The benefit of this is that you can publish your notebooks and share them with readers, and all the code runs in their browser.<p>The editor is open-sourced at: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;typerionlabs&#x2F;typerion\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;typerionlabs&#x2F;typerion</a><p>You can also run it locally (Node 22+) without any of the cloud or publishing capabilities with:<p>npx @typerionlabs&#x2F;typerion ~&#x2F;notebooks<p>Lastly, the hosted version has an MCP server. You can connect an agent, have it read the instructions, and have it create&#x2F;edit&#x2F;publish notebooks on your behalf. For more on this, check out: <a href=\"https:&#x2F;&#x2F;typerion.ai\" rel=\"nofollow\">https:&#x2F;&#x2F;typerion.ai</a><p>Thanks for checking it out! I&#x27;ve poured a lot of effort into this, and while it&#x27;s useful for me I&#x27;m interested in whether it solves any problems for other people.",
+      "title": "Show HN: Typerion, an open-source polyglot notebook that runs in the browser",
+      "url": "https://typerion.dev"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50937774",
+      "metadata": {
+        "author": "macrox",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50937774",
+        "points": 1
+      },
+      "published_at": "2026-12-17T15:55:57Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "macrox"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Show HN: Write pure-<em>Python</em> AI agents, B+ trees, and TCP windows in the browser"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://wovi.world/courses"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_macrox",
+          "story_50937774",
+          "show_hn"
+        ],
+        "author": "macrox",
+        "children": [
+          50937785
+        ],
+        "created_at": "2026-12-17T15:55:57Z",
+        "created_at_i": 1797522957,
+        "num_comments": 0,
+        "objectID": "50937774",
+        "points": 1,
+        "story_id": 50937774,
+        "title": "Show HN: Write pure-Python AI agents, B+ trees, and TCP windows in the browser",
+        "updated_at": "2026-12-17T16:01:17Z",
+        "url": "https://wovi.world/courses"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Show HN: Write pure-Python AI agents, B+ trees, and TCP windows in the browser",
+      "url": "https://wovi.world/courses"
     },
     {
       "analysis": {
@@ -459,9 +821,9 @@
       "id": "hackernews:50934382",
       "metadata": {
         "author": "MrHanoixan",
-        "comments": 0,
+        "comments": 5,
         "hn_url": "https://news.ycombinator.com/item?id=50934382",
-        "points": 4
+        "points": 5
       },
       "published_at": "2026-12-17T11:48:51Z",
       "raw": {
@@ -498,18 +860,20 @@
         ],
         "author": "MrHanoixan",
         "children": [
+          50939478,
+          50936530,
           50934833,
           50934761
         ],
         "created_at": "2026-12-17T11:48:51Z",
         "created_at_i": 1797508131,
-        "num_comments": 0,
+        "num_comments": 5,
         "objectID": "50934382",
-        "points": 4,
+        "points": 5,
         "story_id": 50934382,
         "story_text": "Termpaper is a terminal emulator for Windows, macOS and Linux. After decades of using bash with terminal standards from the 1970s, I felt it was time to do some iteration. It solves two problems for me at once:\n1. It&#x27;s a configurable and ergonomic terminal app that lets me create a shell window layout and restore it with folders and last-run executables after a reboot, reliably, across multiple platforms and shell types.\n2. It lets me bring dynamic browser content into any shell.<p>Quick video, code, and releases for Windows, Linux, and macOS: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;hanoixan&#x2F;termpaper\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;hanoixan&#x2F;termpaper</a><p>Besides being a fast, easy to use, and customizable terminal, it allows a command-line program to show injected HTML content inline, either as a band of rows, or bind live pixels from a hidden page to ordinary text cells. Everything travels over the PTY as OSC 1533 escape sequences (see my draft of the standard), so it works over SSH and through ConPTY. A terminal that doesn&#x27;t know the protocol just shows the program&#x27;s plain text. You can also create applications that show a text representation as a fallback to the graphical content.<p>The parts I care about as a user: tabs and splits (you can pull a split out of a pane&#x27;s edge), sessions that come back with each pane&#x27;s last command typed but not run, the kitty keyboard protocol (Shift+Enter works in Claude Code), and themes that follow the system.<p>The parts that are new: sandboxed pages with no network access that only show if you allow them; pages that freeze to a still when their program exits; and webpage backgrounds behind the text (which the video on the github page shows off quite a bit).<p>There&#x27;s a Python client and a single-header C client. The OSC 1533 protocol has its own spec and conformance vectors.<p>Termpaper is written in Rust and Typescript, using Tauri and xterm.js, and is currently in alpha. I&#x27;d like to hear where you think the design is wrong, what features you think are missing, and maybe what you think I got right.",
         "title": "Show HN: Termpaper, a modern terminal emulator with browser content in the CLI",
-        "updated_at": "2026-12-17T12:35:30Z",
+        "updated_at": "2026-12-17T19:39:19Z",
         "url": "https://github.com/hanoixan/termpaper"
       },
       "source": "hackernews",
@@ -1280,379 +1644,6 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "hackernews:50907838",
-      "metadata": {
-        "author": "unicaps",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50907838",
-        "points": 2
-      },
-      "published_at": "2026-12-15T17:30:47Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "unicaps"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Show HN: Proxy-string – Type-safe WHATWG proxy parser for <em>Python</em> 3.12"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/sergey-scat/proxy-string"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_unicaps",
-          "story_50907838",
-          "show_hn"
-        ],
-        "author": "unicaps",
-        "children": [
-          50907860
-        ],
-        "created_at": "2026-12-15T17:30:47Z",
-        "created_at_i": 1797355847,
-        "num_comments": 0,
-        "objectID": "50907838",
-        "points": 2,
-        "story_id": 50907838,
-        "title": "Show HN: Proxy-string – Type-safe WHATWG proxy parser for Python 3.12",
-        "updated_at": "2026-12-15T17:44:26Z",
-        "url": "https://github.com/sergey-scat/proxy-string"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: Proxy-string – Type-safe WHATWG proxy parser for Python 3.12",
-      "url": "https://github.com/sergey-scat/proxy-string"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50907484",
-      "metadata": {
-        "author": "pstomi",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50907484",
-        "points": 4
-      },
-      "published_at": "2026-12-15T17:05:56Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "pstomi"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Hi HN, I'm Pascal, the author.<p>Mandelbench computes one Mandelbrot picture seven ways, all from <em>Python</em> in your browser: plain <em>Python</em>, NumPy, JavaScript, C++ compiled to WebAssembly (on one core, on all cores, and tuned with SIMD), and a GPU shader.<p>It runs on Pyodide and Dear ImGui Bundle, a library I wrote and maintain. An AI wrote most of the code, under my direction.<p>If you feel like it, open the &quot;Your turn&quot; tab and try to make it faster with your own code. The page checks that every pixel still matches.<p>For those interested, I wrote a short article about what I discovered along the way:<p><a href=\"https://codeballads.studio/how-fast-can-python-and-your-computer-be/\" rel=\"nofollow\">https://codeballads.studio/how-fast-can-<em>python</em>-and-your-comp...</a><p>And if you have a minute or two, I'd love to see your results, especially from machines I don't have (AMD GPUs, Android phones): the Compare tab lets you share your run. Nothing is sent until you click."
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Show HN: <em>Python</em>, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://codeballads.studio/mandelbench/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_pstomi",
-          "story_50907484",
-          "show_hn"
-        ],
-        "author": "pstomi",
-        "children": [
-          50917042
-        ],
-        "created_at": "2026-12-15T17:05:56Z",
-        "created_at_i": 1797354356,
-        "num_comments": 0,
-        "objectID": "50907484",
-        "points": 4,
-        "story_id": 50907484,
-        "story_text": "Hi HN, I&#x27;m Pascal, the author.<p>Mandelbench computes one Mandelbrot picture seven ways, all from Python in your browser: plain Python, NumPy, JavaScript, C++ compiled to WebAssembly (on one core, on all cores, and tuned with SIMD), and a GPU shader.<p>It runs on Pyodide and Dear ImGui Bundle, a library I wrote and maintain. An AI wrote most of the code, under my direction.<p>If you feel like it, open the &quot;Your turn&quot; tab and try to make it faster with your own code. The page checks that every pixel still matches.<p>For those interested, I wrote a short article about what I discovered along the way:<p><a href=\"https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-computer-be&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-comp...</a><p>And if you have a minute or two, I&#x27;d love to see your results, especially from machines I don&#x27;t have (AMD GPUs, Android phones): the Compare tab lets you share your run. Nothing is sent until you click.",
-        "title": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
-        "updated_at": "2026-12-16T16:45:27Z",
-        "url": "https://codeballads.studio/mandelbench/"
-      },
-      "source": "hackernews",
-      "summary": "Hi HN, I&#x27;m Pascal, the author.<p>Mandelbench computes one Mandelbrot picture seven ways, all from Python in your browser: plain Python, NumPy, JavaScript, C++ compiled to WebAssembly (on one core, on all cores, and tuned with SIMD), and a GPU shader.<p>It runs on Pyodide and Dear ImGui Bundle, a library I wrote and maintain. An AI wrote most of the code, under my direction.<p>If you feel like it, open the &quot;Your turn&quot; tab and try to make it faster with your own code. The page checks that every pixel still matches.<p>For those interested, I wrote a short article about what I discovered along the way:<p><a href=\"https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-computer-be&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-comp...</a><p>And if you have a minute or two, I&#x27;d love to see your results, especially from machines I don&#x27;t have (AMD GPUs, Android phones): the Compare tab lets you share your run. Nothing is sent until you click.",
-      "title": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
-      "url": "https://codeballads.studio/mandelbench/"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50906837",
-      "metadata": {
-        "author": "rajarajak99",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50906837",
-        "points": 3
-      },
-      "published_at": "2026-12-15T16:23:46Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "rajarajak99"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Hey HN,<p>I built Kavach AI (Apache-2.0, <a href=\"https://github.com/rajrajak99/kavach-ai\" rel=\"nofollow\">https://github.com/rajrajak99/kavach-ai</a>) because most SAST tools I tried in CI either took 30-60+ seconds per run, uploaded source code to external clouds, or spammed pull requests with style/false-positive noise so devs muted the bot.<p>What Kavach AI does differently:<p>* Local-first deterministic AST + cross-file taint analysis across <em>Python</em>, JS/TS, Go, C/C++, and Terraform — no source code leaves your terminal or CI runner (`pip install --upgrade kavach-ai &amp;&amp; kavach .`).<p>* Context-preserving .patch diffs and GitHub inline suggestion fixes (`git apply autopatch.patch`, or `--heal --test-cmd &quot;pytest&quot;` with automatic rollback if tests fail).<p>* Low-noise guardrails: On the BenchProctor 2026.12.01 out-of-sample holdout (2,160 unseen <em>Python</em> cases, frozen rules), it scored 0.83% flat FPR and 1.000 CWE naming precision (CWE-78, CWE-89, CWE-502). Scanning its own `core/` (23 files, 9,011 LOC) takes ~2.1s pure AST with 0 findings (`<em>python</em> scripts/benchmark_local.py`).<p>* Zero-install tryout or self-hosted GitHub App: Paste any public repo into <a href=\"https://kavach-security.vercel.app\" rel=\"nofollow\">https://kavach-security.vercel.app</a> (e.g. `?repo=rajrajak99/kavach-ai`), or deploy the Docker/Railway/Render/Fly webhook daemon (`core/github_app.py`) for org-wide PR Check Runs.<p>Honest tradeoffs: Static AST + regex rules can still miss complex cross-service dataflows or produce edge-case false positives on unusual wrappers — generated patches are reviewable suggestions, not blind auto-merges.<p>Would love feedback on any false positives you hit on your own repos or which language/framework taint sinks we should add next!"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Kavach AI – Local AST security scanner with 0.83% FPR and Git patches"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/rajrajak99/kavach-ai"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_rajarajak99",
-          "story_50906837",
-          "show_hn"
-        ],
-        "author": "rajarajak99",
-        "children": [
-          50919882
-        ],
-        "created_at": "2026-12-15T16:23:46Z",
-        "created_at_i": 1797351826,
-        "num_comments": 0,
-        "objectID": "50906837",
-        "points": 3,
-        "story_id": 50906837,
-        "story_text": "Hey HN,<p>I built Kavach AI (Apache-2.0, <a href=\"https:&#x2F;&#x2F;github.com&#x2F;rajrajak99&#x2F;kavach-ai\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;rajrajak99&#x2F;kavach-ai</a>) because most SAST tools I tried in CI either took 30-60+ seconds per run, uploaded source code to external clouds, or spammed pull requests with style&#x2F;false-positive noise so devs muted the bot.<p>What Kavach AI does differently:<p>* Local-first deterministic AST + cross-file taint analysis across Python, JS&#x2F;TS, Go, C&#x2F;C++, and Terraform — no source code leaves your terminal or CI runner (`pip install --upgrade kavach-ai &amp;&amp; kavach .`).<p>* Context-preserving .patch diffs and GitHub inline suggestion fixes (`git apply autopatch.patch`, or `--heal --test-cmd &quot;pytest&quot;` with automatic rollback if tests fail).<p>* Low-noise guardrails: On the BenchProctor 2026.12.01 out-of-sample holdout (2,160 unseen Python cases, frozen rules), it scored 0.83% flat FPR and 1.000 CWE naming precision (CWE-78, CWE-89, CWE-502). Scanning its own `core&#x2F;` (23 files, 9,011 LOC) takes ~2.1s pure AST with 0 findings (`python scripts&#x2F;benchmark_local.py`).<p>* Zero-install tryout or self-hosted GitHub App: Paste any public repo into <a href=\"https:&#x2F;&#x2F;kavach-security.vercel.app\" rel=\"nofollow\">https:&#x2F;&#x2F;kavach-security.vercel.app</a> (e.g. `?repo=rajrajak99&#x2F;kavach-ai`), or deploy the Docker&#x2F;Railway&#x2F;Render&#x2F;Fly webhook daemon (`core&#x2F;github_app.py`) for org-wide PR Check Runs.<p>Honest tradeoffs: Static AST + regex rules can still miss complex cross-service dataflows or produce edge-case false positives on unusual wrappers — generated patches are reviewable suggestions, not blind auto-merges.<p>Would love feedback on any false positives you hit on your own repos or which language&#x2F;framework taint sinks we should add next!",
-        "title": "Show HN: Kavach AI – Local AST security scanner with 0.83% FPR and Git patches",
-        "updated_at": "2026-12-16T14:09:11Z",
-        "url": "https://github.com/rajrajak99/kavach-ai"
-      },
-      "source": "hackernews",
-      "summary": "Hey HN,<p>I built Kavach AI (Apache-2.0, <a href=\"https:&#x2F;&#x2F;github.com&#x2F;rajrajak99&#x2F;kavach-ai\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;rajrajak99&#x2F;kavach-ai</a>) because most SAST tools I tried in CI either took 30-60+ seconds per run, uploaded source code to external clouds, or spammed pull requests with style&#x2F;false-positive noise so devs muted the bot.<p>What Kavach AI does differently:<p>* Local-first deterministic AST + cross-file taint analysis across Python, JS&#x2F;TS, Go, C&#x2F;C++, and Terraform — no source code leaves your terminal or CI runner (`pip install --upgrade kavach-ai &amp;&amp; kavach .`).<p>* Context-preserving .patch diffs and GitHub inline suggestion fixes (`git apply autopatch.patch`, or `--heal --test-cmd &quot;pytest&quot;` with automatic rollback if tests fail).<p>* Low-noise guardrails: On the BenchProctor 2026.12.01 out-of-sample holdout (2,160 unseen Python cases, frozen rules), it scored 0.83% flat FPR and 1.000 CWE naming precision (CWE-78, CWE-89, CWE-502). Scanning its own `core&#x2F;` (23 files, 9,011 LOC) takes ~2.1s pure AST with 0 findings (`python scripts&#x2F;benchmark_local.py`).<p>* Zero-install tryout or self-hosted GitHub App: Paste any public repo into <a href=\"https:&#x2F;&#x2F;kavach-security.vercel.app\" rel=\"nofollow\">https:&#x2F;&#x2F;kavach-security.vercel.app</a> (e.g. `?repo=rajrajak99&#x2F;kavach-ai`), or deploy the Docker&#x2F;Railway&#x2F;Render&#x2F;Fly webhook daemon (`core&#x2F;github_app.py`) for org-wide PR Check Runs.<p>Honest tradeoffs: Static AST + regex rules can still miss complex cross-service dataflows or produce edge-case false positives on unusual wrappers — generated patches are reviewable suggestions, not blind auto-merges.<p>Would love feedback on any false positives you hit on your own repos or which language&#x2F;framework taint sinks we should add next!",
-      "title": "Show HN: Kavach AI – Local AST security scanner with 0.83% FPR and Git patches",
-      "url": "https://github.com/rajrajak99/kavach-ai"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50905569",
-      "metadata": {
-        "author": "Aboriginer",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50905569",
-        "points": 2
-      },
-      "published_at": "2026-12-15T14:45:44Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Aboriginer"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Spatial Harness – Grounding VLM Spatial Reasoning in MuJoCo via <em>Python</em> and MCP"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/tmlr-group/Spatial-Harness"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_Aboriginer",
-          "story_50905569"
-        ],
-        "author": "Aboriginer",
-        "children": [
-          50905574
-        ],
-        "created_at": "2026-12-15T14:45:44Z",
-        "created_at_i": 1797345944,
-        "num_comments": 0,
-        "objectID": "50905569",
-        "points": 2,
-        "story_id": 50905569,
-        "title": "Spatial Harness – Grounding VLM Spatial Reasoning in MuJoCo via Python and MCP",
-        "updated_at": "2026-12-15T14:55:10Z",
-        "url": "https://github.com/tmlr-group/Spatial-Harness"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Spatial Harness – Grounding VLM Spatial Reasoning in MuJoCo via Python and MCP",
-      "url": "https://github.com/tmlr-group/Spatial-Harness"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50905187",
-      "metadata": {
-        "author": "markvdlee",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50905187",
-        "points": 3
-      },
-      "published_at": "2026-12-15T14:17:31Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "markvdlee"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Hi HN, I'm Mark. NEXT HMI is an HMI: the touchscreen next to a machine that an operator uses to run it, showing what the PLC is doing.<p>I built it because the HMI software I know makes the job harder than it needs to be. Licences per seat, per tag or per runtime. Editors that get slow as soon as a screen does something non-trivial. Lock-in to one vendor's hardware. Project files you can't meaningfully put in Git.<p>How it works: one server (<em>Python</em>, FastAPI, asyncua) subscribes to the PLC over OPC-UA and pushes values to the browser over a WebSocket. You build the screens in a browser editor (React) while the live values keep updating, and they run on anything with a browser: a panel PC, a laptop, a tablet. A project is a folder of JSON and CSV files, so a moved button or a changed alarm shows up as a normal diff.<p>It also does alarms, a historian, recipes, users and groups, translations (one CSV with a column per language) and custom widgets through an SDK. There's an MCP server built in, so an AI assistant can read and edit a project; writing is off per project until you turn it on.<p>A demo project ships with it, so you don't need a PLC to try it:<p><pre><code>  docker run -d --name nexthmi -p 8000:8000 -p 8443:8443 \\\n    -v nexthmi-data:/data ghcr.io/mpnvdlee/next-hmi:latest\n</code></pre>\nThen open http://localhost:8000. There's also a portable zip for Windows and Apple-silicon macOS.<p>The licence is AGPL-3.0. The open-source build is the whole product; there's a separate proprietary build with an audit trail for regulated plants.<p>Limits: OPC-UA is the only PLC protocol so far, I'm the only developer, and it's young (1.3.0).<p>I'd especially like to hear from people who build or run machines: what would stop you from putting this on one?"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: NEXT HMI – Open-Source, Browser-Based HMI for PLCs over OPC-UA"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/mpnvdlee/next-hmi"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_markvdlee",
-          "story_50905187",
-          "show_hn"
-        ],
-        "author": "markvdlee",
-        "children": [
-          50919967
-        ],
-        "created_at": "2026-12-15T14:17:31Z",
-        "created_at_i": 1797344251,
-        "num_comments": 0,
-        "objectID": "50905187",
-        "points": 3,
-        "story_id": 50905187,
-        "story_text": "Hi HN, I&#x27;m Mark. NEXT HMI is an HMI: the touchscreen next to a machine that an operator uses to run it, showing what the PLC is doing.<p>I built it because the HMI software I know makes the job harder than it needs to be. Licences per seat, per tag or per runtime. Editors that get slow as soon as a screen does something non-trivial. Lock-in to one vendor&#x27;s hardware. Project files you can&#x27;t meaningfully put in Git.<p>How it works: one server (Python, FastAPI, asyncua) subscribes to the PLC over OPC-UA and pushes values to the browser over a WebSocket. You build the screens in a browser editor (React) while the live values keep updating, and they run on anything with a browser: a panel PC, a laptop, a tablet. A project is a folder of JSON and CSV files, so a moved button or a changed alarm shows up as a normal diff.<p>It also does alarms, a historian, recipes, users and groups, translations (one CSV with a column per language) and custom widgets through an SDK. There&#x27;s an MCP server built in, so an AI assistant can read and edit a project; writing is off per project until you turn it on.<p>A demo project ships with it, so you don&#x27;t need a PLC to try it:<p><pre><code>  docker run -d --name nexthmi -p 8000:8000 -p 8443:8443 \\\n    -v nexthmi-data:&#x2F;data ghcr.io&#x2F;mpnvdlee&#x2F;next-hmi:latest\n</code></pre>\nThen open http:&#x2F;&#x2F;localhost:8000. There&#x27;s also a portable zip for Windows and Apple-silicon macOS.<p>The licence is AGPL-3.0. The open-source build is the whole product; there&#x27;s a separate proprietary build with an audit trail for regulated plants.<p>Limits: OPC-UA is the only PLC protocol so far, I&#x27;m the only developer, and it&#x27;s young (1.3.0).<p>I&#x27;d especially like to hear from people who build or run machines: what would stop you from putting this on one?",
-        "title": "Show HN: NEXT HMI – Open-Source, Browser-Based HMI for PLCs over OPC-UA",
-        "updated_at": "2026-12-16T14:15:26Z",
-        "url": "https://github.com/mpnvdlee/next-hmi"
-      },
-      "source": "hackernews",
-      "summary": "Hi HN, I&#x27;m Mark. NEXT HMI is an HMI: the touchscreen next to a machine that an operator uses to run it, showing what the PLC is doing.<p>I built it because the HMI software I know makes the job harder than it needs to be. Licences per seat, per tag or per runtime. Editors that get slow as soon as a screen does something non-trivial. Lock-in to one vendor&#x27;s hardware. Project files you can&#x27;t meaningfully put in Git.<p>How it works: one server (Python, FastAPI, asyncua) subscribes to the PLC over OPC-UA and pushes values to the browser over a WebSocket. You build the screens in a browser editor (React) while the live values keep updating, and they run on anything with a browser: a panel PC, a laptop, a tablet. A project is a folder of JSON and CSV files, so a moved button or a changed alarm shows up as a normal diff.<p>It also does alarms, a historian, recipes, users and groups, translations (one CSV with a column per language) and custom widgets through an SDK. There&#x27;s an MCP server built in, so an AI assistant can read and edit a project; writing is off per project until you turn it on.<p>A demo project ships with it, so you don&#x27;t need a PLC to try it:<p><pre><code>  docker run -d --name nexthmi -p 8000:8000 -p 8443:8443 \\\n    -v nexthmi-data:&#x2F;data ghcr.io&#x2F;mpnvdlee&#x2F;next-hmi:latest\n</code></pre>\nThen open http:&#x2F;&#x2F;localhost:8000. There&#x27;s also a portable zip for Windows and Apple-silicon macOS.<p>The licence is AGPL-3.0. The open-source build is the whole product; there&#x27;s a separate proprietary build with an audit trail for regulated plants.<p>Limits: OPC-UA is the only PLC protocol so far, I&#x27;m the only developer, and it&#x27;s young (1.3.0).<p>I&#x27;d especially like to hear from people who build or run machines: what would stop you from putting this on one?",
-      "title": "Show HN: NEXT HMI – Open-Source, Browser-Based HMI for PLCs over OPC-UA",
-      "url": "https://github.com/mpnvdlee/next-hmi"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50903973",
-      "metadata": {
-        "author": "codemind",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50903973",
-        "points": 1
-      },
-      "published_at": "2026-12-15T12:31:29Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "codemind"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "<em>Python</em> Job Ads Mention Claude Code More Often Than Django"
-          },
-          "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "https://jobs.codemind.site/reports/<em>python</em>-jobs-2026-12"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_codemind",
-          "story_50903973"
-        ],
-        "author": "codemind",
-        "created_at": "2026-12-15T12:31:29Z",
-        "created_at_i": 1797337889,
-        "num_comments": 0,
-        "objectID": "50903973",
-        "points": 1,
-        "story_id": 50903973,
-        "title": "Python Job Ads Mention Claude Code More Often Than Django",
-        "updated_at": "2026-12-15T12:35:08Z",
-        "url": "https://jobs.codemind.site/reports/python-jobs-2026-12"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Python Job Ads Mention Claude Code More Often Than Django",
-      "url": "https://jobs.codemind.site/reports/python-jobs-2026-12"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
       "id": "github-marketplace:/marketplace/actions/datamodel-code-generator",
       "metadata": {
         "listing_type": "actions"
@@ -2159,7 +2150,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-17T12:45:12.268613+00:00",
+  "generated_at": "2026-12-17T22:00:11.970083+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
