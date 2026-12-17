@@ -1,567 +1,535 @@
 {
   "analyzer": {
-    "error": null,
-    "model": "qwen2.5:3b",
+    "error": "Ollama request failed: timed out",
+    "model": "qwen2.5:0.5b",
     "provider": "ollama",
-    "status": "skipped"
+    "status": "error"
   },
   "finding_count": 60,
   "findings": [
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "pypi:kenqe",
+      "id": "pypi:astronode-mcp",
       "metadata": {
-        "package_name": "kenqe"
+        "package_name": "astronode-mcp"
       },
-      "published_at": "Mon, 14 Dec 2026 14:49:47 GMT",
+      "published_at": "Thu, 17 Dec 2026 05:10:30 GMT",
       "raw": {
-        "description": "Placeholder for kenqe's projects.",
-        "guid": "https://pypi.org/project/kenqe/",
-        "link": "https://pypi.org/project/kenqe/",
-        "pubDate": "Mon, 14 Dec 2026 14:49:47 GMT",
-        "title": "kenqe added to PyPI"
+        "description": "MCP server for the AstroNode astrology API - every Vedic, KP, Lal Kitab, Western, numerology and tarot endpoint as a tool for Claude, Cursor and other MCP clients.",
+        "guid": "https://pypi.org/project/astronode-mcp/",
+        "link": "https://pypi.org/project/astronode-mcp/",
+        "pubDate": "Thu, 17 Dec 2026 05:10:30 GMT",
+        "title": "astronode-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Placeholder for kenqe's projects.",
-      "title": "kenqe",
-      "url": "https://pypi.org/project/kenqe/"
+      "summary": "MCP server for the AstroNode astrology API - every Vedic, KP, Lal Kitab, Western, numerology and tarot endpoint as a tool for Claude, Cursor and other MCP clients.",
+      "title": "astronode-mcp",
+      "url": "https://pypi.org/project/astronode-mcp/"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "pypi:otacon",
+      "id": "pypi:tigrbl-containers",
       "metadata": {
-        "package_name": "otacon"
+        "package_name": "tigrbl-containers"
       },
-      "published_at": "Mon, 14 Dec 2026 14:49:24 GMT",
+      "published_at": "Thu, 17 Dec 2026 05:10:24 GMT",
       "raw": {
-        "description": "Domain impersonation detector — typosquatting, homoglyph & combosquat detection.",
-        "guid": "https://pypi.org/project/otacon/",
-        "link": "https://pypi.org/project/otacon/",
-        "pubDate": "Mon, 14 Dec 2026 14:49:24 GMT",
-        "title": "otacon added to PyPI"
+        "description": "Container providers for structured byte streams.",
+        "guid": "https://pypi.org/project/tigrbl-containers/",
+        "link": "https://pypi.org/project/tigrbl-containers/",
+        "pubDate": "Thu, 17 Dec 2026 05:10:24 GMT",
+        "title": "tigrbl-containers added to PyPI"
       },
       "source": "pypi",
-      "summary": "Domain impersonation detector — typosquatting, homoglyph & combosquat detection.",
-      "title": "otacon",
-      "url": "https://pypi.org/project/otacon/"
+      "summary": "Container providers for structured byte streams.",
+      "title": "tigrbl-containers",
+      "url": "https://pypi.org/project/tigrbl-containers/"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "pypi:nexteval-solver",
+      "id": "pypi:dataflow-l2-mcp",
       "metadata": {
-        "package_name": "nexteval-solver"
+        "package_name": "dataflow-l2-mcp"
       },
-      "published_at": "Mon, 14 Dec 2026 14:48:38 GMT",
+      "published_at": "Thu, 17 Dec 2026 05:09:24 GMT",
       "raw": {
-        "description": "An agent-based derivative-free optimizer under strict evaluation budgets.",
-        "guid": "https://pypi.org/project/nexteval-solver/",
-        "link": "https://pypi.org/project/nexteval-solver/",
-        "pubDate": "Mon, 14 Dec 2026 14:48:38 GMT",
-        "title": "nexteval-solver added to PyPI"
+        "description": "A 股历史 Level2 的 stdio MCP 服务：免费试读、有限预览和本地导出",
+        "guid": "https://pypi.org/project/dataflow-l2-mcp/",
+        "link": "https://pypi.org/project/dataflow-l2-mcp/",
+        "pubDate": "Thu, 17 Dec 2026 05:09:24 GMT",
+        "title": "dataflow-l2-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "An agent-based derivative-free optimizer under strict evaluation budgets.",
-      "title": "nexteval-solver",
-      "url": "https://pypi.org/project/nexteval-solver/"
+      "summary": "A 股历史 Level2 的 stdio MCP 服务：免费试读、有限预览和本地导出",
+      "title": "dataflow-l2-mcp",
+      "url": "https://pypi.org/project/dataflow-l2-mcp/"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "pypi:lidl-plus-mcp",
+      "id": "pypi:dataflow-l2",
       "metadata": {
-        "package_name": "lidl-plus-mcp"
+        "package_name": "dataflow-l2"
       },
-      "published_at": "Mon, 14 Dec 2026 14:48:26 GMT",
+      "published_at": "Thu, 17 Dec 2026 05:08:20 GMT",
       "raw": {
-        "description": "Modular MCP server for Lidl Plus with SQLite/Firestore storage, optional Gemini matching, Telegram bot & 0€ Google Cloud Run deploy.",
-        "guid": "https://pypi.org/project/lidl-plus-mcp/",
-        "link": "https://pypi.org/project/lidl-plus-mcp/",
-        "pubDate": "Mon, 14 Dec 2026 14:48:26 GMT",
-        "title": "lidl-plus-mcp added to PyPI"
+        "description": "A 股历史 Level2 Python SDK：免密样例、逐笔成交、委托、十档行情与本地缓存",
+        "guid": "https://pypi.org/project/dataflow-l2/",
+        "link": "https://pypi.org/project/dataflow-l2/",
+        "pubDate": "Thu, 17 Dec 2026 05:08:20 GMT",
+        "title": "dataflow-l2 added to PyPI"
       },
       "source": "pypi",
-      "summary": "Modular MCP server for Lidl Plus with SQLite/Firestore storage, optional Gemini matching, Telegram bot & 0€ Google Cloud Run deploy.",
-      "title": "lidl-plus-mcp",
-      "url": "https://pypi.org/project/lidl-plus-mcp/"
+      "summary": "A 股历史 Level2 Python SDK：免密样例、逐笔成交、委托、十档行情与本地缓存",
+      "title": "dataflow-l2",
+      "url": "https://pypi.org/project/dataflow-l2/"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "pypi:wairu",
+      "id": "pypi:gdkit-mcp",
       "metadata": {
-        "package_name": "wairu"
+        "package_name": "gdkit-mcp"
       },
-      "published_at": "Mon, 14 Dec 2026 14:47:47 GMT",
+      "published_at": "Thu, 17 Dec 2026 05:08:07 GMT",
       "raw": {
-        "description": "Agentic CLI for AI-assisted development with Darwin cognitive cycle",
-        "guid": "https://pypi.org/project/wairu/",
-        "link": "https://pypi.org/project/wairu/",
-        "pubDate": "Mon, 14 Dec 2026 14:47:47 GMT",
-        "title": "wairu added to PyPI"
+        "description": "MCP server for Godot 4 GDScript projects",
+        "guid": "https://pypi.org/project/gdkit-mcp/",
+        "link": "https://pypi.org/project/gdkit-mcp/",
+        "pubDate": "Thu, 17 Dec 2026 05:08:07 GMT",
+        "title": "gdkit-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Agentic CLI for AI-assisted development with Darwin cognitive cycle",
-      "title": "wairu",
-      "url": "https://pypi.org/project/wairu/"
+      "summary": "MCP server for Godot 4 GDScript projects",
+      "title": "gdkit-mcp",
+      "url": "https://pypi.org/project/gdkit-mcp/"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "pypi:tubeseg",
+      "id": "pypi:prologify",
       "metadata": {
-        "package_name": "tubeseg"
+        "package_name": "prologify"
       },
-      "published_at": "Mon, 14 Dec 2026 14:44:10 GMT",
+      "published_at": "Thu, 17 Dec 2026 05:05:47 GMT",
       "raw": {
-        "description": "Semi-automatic segmentation of reference tubes in volumetric images (placeholder; first release in preparation)",
-        "guid": "https://pypi.org/project/tubeseg/",
-        "link": "https://pypi.org/project/tubeseg/",
-        "pubDate": "Mon, 14 Dec 2026 14:44:10 GMT",
-        "title": "tubeseg added to PyPI"
+        "description": "Prolog reasoning as pure data structures: unification, backtracking, and saturation without Prolog syntax",
+        "guid": "https://pypi.org/project/prologify/",
+        "link": "https://pypi.org/project/prologify/",
+        "pubDate": "Thu, 17 Dec 2026 05:05:47 GMT",
+        "title": "prologify added to PyPI"
       },
       "source": "pypi",
-      "summary": "Semi-automatic segmentation of reference tubes in volumetric images (placeholder; first release in preparation)",
-      "title": "tubeseg",
-      "url": "https://pypi.org/project/tubeseg/"
+      "summary": "Prolog reasoning as pure data structures: unification, backtracking, and saturation without Prolog syntax",
+      "title": "prologify",
+      "url": "https://pypi.org/project/prologify/"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "pypi:formulint",
+      "id": "pypi:raindrop-workload-identity",
       "metadata": {
-        "package_name": "formulint"
+        "package_name": "raindrop-workload-identity"
       },
-      "published_at": "Mon, 14 Dec 2026 14:43:14 GMT",
+      "published_at": "Thu, 17 Dec 2026 05:05:30 GMT",
       "raw": {
-        "author": "6820899+efand@users.noreply.github.com",
-        "description": "Lint Excel formulas: #REF!, #DIV/0!, broken ranges, hardcoded numbers and inconsistent formulas, explained in plain English. CLI and MCP server.",
-        "guid": "https://pypi.org/project/formulint/",
-        "link": "https://pypi.org/project/formulint/",
-        "pubDate": "Mon, 14 Dec 2026 14:43:14 GMT",
-        "title": "formulint added to PyPI"
+        "author": "sdk@raindrop.ai",
+        "description": "Short-lived Raindrop credentials for Google Cloud workloads",
+        "guid": "https://pypi.org/project/raindrop-workload-identity/",
+        "link": "https://pypi.org/project/raindrop-workload-identity/",
+        "pubDate": "Thu, 17 Dec 2026 05:05:30 GMT",
+        "title": "raindrop-workload-identity added to PyPI"
       },
       "source": "pypi",
-      "summary": "Lint Excel formulas: #REF!, #DIV/0!, broken ranges, hardcoded numbers and inconsistent formulas, explained in plain English. CLI and MCP server.",
-      "title": "formulint",
-      "url": "https://pypi.org/project/formulint/"
+      "summary": "Short-lived Raindrop credentials for Google Cloud workloads",
+      "title": "raindrop-workload-identity",
+      "url": "https://pypi.org/project/raindrop-workload-identity/"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "pypi:semantiscan",
+      "id": "pypi:oxifrost",
       "metadata": {
-        "package_name": "semantiscan"
+        "package_name": "oxifrost"
       },
-      "published_at": "Mon, 14 Dec 2026 14:41:22 GMT",
+      "published_at": "Thu, 17 Dec 2026 05:05:21 GMT",
       "raw": {
-        "author": "araray@gmail.com",
-        "description": "Lightweight RAG library for codebase querying with adapter-based architecture",
-        "guid": "https://pypi.org/project/semantiscan/",
-        "link": "https://pypi.org/project/semantiscan/",
-        "pubDate": "Mon, 14 Dec 2026 14:41:22 GMT",
-        "title": "semantiscan added to PyPI"
+        "description": "Read model IDs from OpenAI, Anthropic and Codex model catalogs",
+        "guid": "https://pypi.org/project/oxifrost/",
+        "link": "https://pypi.org/project/oxifrost/",
+        "pubDate": "Thu, 17 Dec 2026 05:05:21 GMT",
+        "title": "oxifrost added to PyPI"
       },
       "source": "pypi",
-      "summary": "Lightweight RAG library for codebase querying with adapter-based architecture",
-      "title": "semantiscan",
-      "url": "https://pypi.org/project/semantiscan/"
+      "summary": "Read model IDs from OpenAI, Anthropic and Codex model catalogs",
+      "title": "oxifrost",
+      "url": "https://pypi.org/project/oxifrost/"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "pypi:cruxia-metal-runtime",
+      "id": "pypi:phobench-cv",
       "metadata": {
-        "package_name": "cruxia-metal-runtime"
+        "package_name": "phobench-cv"
       },
-      "published_at": "Mon, 14 Dec 2026 14:40:07 GMT",
+      "published_at": "Thu, 17 Dec 2026 05:05:04 GMT",
       "raw": {
-        "author": "mars@cruxia.ai",
-        "description": "Reserved name held by Cruxia-Labs. Contains no implementation; installing it does nothing.",
-        "guid": "https://pypi.org/project/cruxia-metal-runtime/",
-        "link": "https://pypi.org/project/cruxia-metal-runtime/",
-        "pubDate": "Mon, 14 Dec 2026 14:40:07 GMT",
-        "title": "cruxia-metal-runtime added to PyPI"
+        "author": "sivakumar.pinnasi@cryptopix.in",
+        "description": "Open-source scientific Python framework for reproducible noise sensitivity benchmarking of continuous-variable photonic quantum circuits.",
+        "guid": "https://pypi.org/project/phobench-cv/",
+        "link": "https://pypi.org/project/phobench-cv/",
+        "pubDate": "Thu, 17 Dec 2026 05:05:04 GMT",
+        "title": "phobench-cv added to PyPI"
       },
       "source": "pypi",
-      "summary": "Reserved name held by Cruxia-Labs. Contains no implementation; installing it does nothing.",
-      "title": "cruxia-metal-runtime",
-      "url": "https://pypi.org/project/cruxia-metal-runtime/"
+      "summary": "Open-source scientific Python framework for reproducible noise sensitivity benchmarking of continuous-variable photonic quantum circuits.",
+      "title": "phobench-cv",
+      "url": "https://pypi.org/project/phobench-cv/"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "pypi:cruxia-metal",
+      "id": "pypi:lexilock",
       "metadata": {
-        "package_name": "cruxia-metal"
+        "package_name": "lexilock"
       },
-      "published_at": "Mon, 14 Dec 2026 14:40:05 GMT",
+      "published_at": "Thu, 17 Dec 2026 05:04:17 GMT",
       "raw": {
-        "author": "mars@cruxia.ai",
-        "description": "Reserved name held by Cruxia-Labs. Contains no implementation; installing it does nothing.",
-        "guid": "https://pypi.org/project/cruxia-metal/",
-        "link": "https://pypi.org/project/cruxia-metal/",
-        "pubDate": "Mon, 14 Dec 2026 14:40:05 GMT",
-        "title": "cruxia-metal added to PyPI"
+        "author": "kakaiba+pypi@gmail.com",
+        "description": "An encrypted, dict-like record store in a single file.",
+        "guid": "https://pypi.org/project/lexilock/",
+        "link": "https://pypi.org/project/lexilock/",
+        "pubDate": "Thu, 17 Dec 2026 05:04:17 GMT",
+        "title": "LexiLock added to PyPI"
       },
       "source": "pypi",
-      "summary": "Reserved name held by Cruxia-Labs. Contains no implementation; installing it does nothing.",
-      "title": "cruxia-metal",
-      "url": "https://pypi.org/project/cruxia-metal/"
+      "summary": "An encrypted, dict-like record store in a single file.",
+      "title": "lexilock",
+      "url": "https://pypi.org/project/lexilock/"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "pypi:cruxia-runtime",
+      "id": "pypi:engram-kg",
       "metadata": {
-        "package_name": "cruxia-runtime"
+        "package_name": "engram-kg"
       },
-      "published_at": "Mon, 14 Dec 2026 14:40:04 GMT",
+      "published_at": "Thu, 17 Dec 2026 05:01:17 GMT",
       "raw": {
-        "author": "mars@cruxia.ai",
-        "description": "Reserved name held by Cruxia-Labs. Contains no implementation; installing it does nothing.",
-        "guid": "https://pypi.org/project/cruxia-runtime/",
-        "link": "https://pypi.org/project/cruxia-runtime/",
-        "pubDate": "Mon, 14 Dec 2026 14:40:04 GMT",
-        "title": "cruxia-runtime added to PyPI"
+        "description": "Agent-maintained Markdown knowledge graph in Git, with deterministic validation, security gates, and hybrid search.",
+        "guid": "https://pypi.org/project/engram-kg/",
+        "link": "https://pypi.org/project/engram-kg/",
+        "pubDate": "Thu, 17 Dec 2026 05:01:17 GMT",
+        "title": "engram-kg added to PyPI"
       },
       "source": "pypi",
-      "summary": "Reserved name held by Cruxia-Labs. Contains no implementation; installing it does nothing.",
-      "title": "cruxia-runtime",
-      "url": "https://pypi.org/project/cruxia-runtime/"
+      "summary": "Agent-maintained Markdown knowledge graph in Git, with deterministic validation, security gates, and hybrid search.",
+      "title": "engram-kg",
+      "url": "https://pypi.org/project/engram-kg/"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "pypi:offleash",
+      "id": "pypi:robosled",
       "metadata": {
-        "package_name": "offleash"
+        "package_name": "robosled"
       },
-      "published_at": "Mon, 14 Dec 2026 14:39:18 GMT",
+      "published_at": "Thu, 17 Dec 2026 05:00:36 GMT",
       "raw": {
-        "description": "Show potential access for an AI coding agent started in this folder. Read-only, offline by default.",
-        "guid": "https://pypi.org/project/offleash/",
-        "link": "https://pypi.org/project/offleash/",
-        "pubDate": "Mon, 14 Dec 2026 14:39:18 GMT",
-        "title": "offleash added to PyPI"
+        "description": "A memory guard for the heavy jobs of a developer machine",
+        "guid": "https://pypi.org/project/robosled/",
+        "link": "https://pypi.org/project/robosled/",
+        "pubDate": "Thu, 17 Dec 2026 05:00:36 GMT",
+        "title": "robosled added to PyPI"
       },
       "source": "pypi",
-      "summary": "Show potential access for an AI coding agent started in this folder. Read-only, offline by default.",
-      "title": "offleash",
-      "url": "https://pypi.org/project/offleash/"
+      "summary": "A memory guard for the heavy jobs of a developer machine",
+      "title": "robosled",
+      "url": "https://pypi.org/project/robosled/"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "pypi:tunelint",
+      "id": "pypi:vicerpf",
       "metadata": {
-        "package_name": "tunelint"
+        "package_name": "vicerpf"
       },
-      "published_at": "Mon, 14 Dec 2026 14:38:34 GMT",
+      "published_at": "Thu, 17 Dec 2026 04:56:49 GMT",
       "raw": {
-        "description": "A fast linter for LLM fine-tuning datasets",
-        "guid": "https://pypi.org/project/tunelint/",
-        "link": "https://pypi.org/project/tunelint/",
-        "pubDate": "Mon, 14 Dec 2026 14:38:34 GMT",
-        "title": "tunelint added to PyPI"
+        "description": "Read GTA VI RPF9 archives (keys from your own game executable)",
+        "guid": "https://pypi.org/project/vicerpf/",
+        "link": "https://pypi.org/project/vicerpf/",
+        "pubDate": "Thu, 17 Dec 2026 04:56:49 GMT",
+        "title": "vicerpf added to PyPI"
       },
       "source": "pypi",
-      "summary": "A fast linter for LLM fine-tuning datasets",
-      "title": "tunelint",
-      "url": "https://pypi.org/project/tunelint/"
+      "summary": "Read GTA VI RPF9 archives (keys from your own game executable)",
+      "title": "vicerpf",
+      "url": "https://pypi.org/project/vicerpf/"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "pypi:arkitekt-mcp",
+      "id": "pypi:ltr8-internet",
       "metadata": {
-        "package_name": "arkitekt-mcp"
+        "package_name": "ltr8-internet"
       },
-      "published_at": "Mon, 14 Dec 2026 14:38:11 GMT",
+      "published_at": "Thu, 17 Dec 2026 04:52:42 GMT",
       "raw": {
-        "author": "jhnnsrs@gmail.com",
-        "description": "an MCP server that lets an agent read an Arkitekt deployment: GraphQL, images, exports, with a read-only login",
-        "guid": "https://pypi.org/project/arkitekt-mcp/",
-        "link": "https://pypi.org/project/arkitekt-mcp/",
-        "pubDate": "Mon, 14 Dec 2026 14:38:11 GMT",
-        "title": "arkitekt-mcp added to PyPI"
+        "author": "oobles@users.noreply.github.com",
+        "description": "A strict reader and writer of network identifiers: addresses, networks, host names, hosts, URI and IRI references, URI Templates and mailboxes.",
+        "guid": "https://pypi.org/project/ltr8-internet/",
+        "link": "https://pypi.org/project/ltr8-internet/",
+        "pubDate": "Thu, 17 Dec 2026 04:52:42 GMT",
+        "title": "ltr8-internet added to PyPI"
       },
       "source": "pypi",
-      "summary": "an MCP server that lets an agent read an Arkitekt deployment: GraphQL, images, exports, with a read-only login",
-      "title": "arkitekt-mcp",
-      "url": "https://pypi.org/project/arkitekt-mcp/"
+      "summary": "A strict reader and writer of network identifiers: addresses, networks, host names, hosts, URI and IRI references, URI Templates and mailboxes.",
+      "title": "ltr8-internet",
+      "url": "https://pypi.org/project/ltr8-internet/"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "pypi:pipecat-plotweaver",
+      "id": "pypi:ltr8-number",
       "metadata": {
-        "package_name": "pipecat-plotweaver"
+        "package_name": "ltr8-number"
       },
-      "published_at": "Mon, 14 Dec 2026 14:38:05 GMT",
+      "published_at": "Thu, 17 Dec 2026 04:52:40 GMT",
       "raw": {
-        "description": "Plotweaver speech-to-text and text-to-speech for Pipecat, for Yoruba, Hausa, Igbo, Nigerian Pidgin, Nigerian English and more African languages",
-        "guid": "https://pypi.org/project/pipecat-plotweaver/",
-        "link": "https://pypi.org/project/pipecat-plotweaver/",
-        "pubDate": "Mon, 14 Dec 2026 14:38:05 GMT",
-        "title": "pipecat-plotweaver added to PyPI"
+        "author": "oobles@users.noreply.github.com",
+        "description": "Reads a number's text in full against a grammar the caller sets, RFC 8259's by default, and gives its form and its exact value. Zero dependencies.",
+        "guid": "https://pypi.org/project/ltr8-number/",
+        "link": "https://pypi.org/project/ltr8-number/",
+        "pubDate": "Thu, 17 Dec 2026 04:52:40 GMT",
+        "title": "ltr8-number added to PyPI"
       },
       "source": "pypi",
-      "summary": "Plotweaver speech-to-text and text-to-speech for Pipecat, for Yoruba, Hausa, Igbo, Nigerian Pidgin, Nigerian English and more African languages",
-      "title": "pipecat-plotweaver",
-      "url": "https://pypi.org/project/pipecat-plotweaver/"
+      "summary": "Reads a number's text in full against a grammar the caller sets, RFC 8259's by default, and gives its form and its exact value. Zero dependencies.",
+      "title": "ltr8-number",
+      "url": "https://pypi.org/project/ltr8-number/"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "pypi:llmproof",
+      "id": "pypi:ltr8-jsonpointer",
       "metadata": {
-        "package_name": "llmproof"
+        "package_name": "ltr8-jsonpointer"
       },
-      "published_at": "Mon, 14 Dec 2026 14:37:16 GMT",
+      "published_at": "Thu, 17 Dec 2026 04:49:31 GMT",
       "raw": {
-        "description": "Proof, not opinions, for AI-written code: every finding is a failing test you can run.",
-        "guid": "https://pypi.org/project/llmproof/",
-        "link": "https://pypi.org/project/llmproof/",
-        "pubDate": "Mon, 14 Dec 2026 14:37:16 GMT",
-        "title": "llmproof added to PyPI"
+        "author": "oobles@users.noreply.github.com",
+        "description": "A strict reader and writer of JSON Pointer, RFC 6901, as text and as a URI fragment.",
+        "guid": "https://pypi.org/project/ltr8-jsonpointer/",
+        "link": "https://pypi.org/project/ltr8-jsonpointer/",
+        "pubDate": "Thu, 17 Dec 2026 04:49:31 GMT",
+        "title": "ltr8-jsonpointer added to PyPI"
       },
       "source": "pypi",
-      "summary": "Proof, not opinions, for AI-written code: every finding is a failing test you can run.",
-      "title": "llmproof",
-      "url": "https://pypi.org/project/llmproof/"
+      "summary": "A strict reader and writer of JSON Pointer, RFC 6901, as text and as a URI fragment.",
+      "title": "ltr8-jsonpointer",
+      "url": "https://pypi.org/project/ltr8-jsonpointer/"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "pypi:holofote",
+      "id": "pypi:ltr8-datetime",
       "metadata": {
-        "package_name": "holofote"
+        "package_name": "ltr8-datetime"
       },
-      "published_at": "Mon, 14 Dec 2026 14:36:40 GMT",
+      "published_at": "Thu, 17 Dec 2026 04:48:44 GMT",
       "raw": {
-        "description": "Radar open source de indícios em contratações públicas brasileiras: cruza contratos do PNCP com a Receita Federal. CLI, relatório HTML e servidor MCP.",
-        "guid": "https://pypi.org/project/holofote/",
-        "link": "https://pypi.org/project/holofote/",
-        "pubDate": "Mon, 14 Dec 2026 14:36:40 GMT",
-        "title": "holofote added to PyPI"
+        "author": "oobles@users.noreply.github.com",
+        "description": "A strict reader and writer of RFC 3339 dates and times and XML Schema 1.1 durations.",
+        "guid": "https://pypi.org/project/ltr8-datetime/",
+        "link": "https://pypi.org/project/ltr8-datetime/",
+        "pubDate": "Thu, 17 Dec 2026 04:48:44 GMT",
+        "title": "ltr8-datetime added to PyPI"
       },
       "source": "pypi",
-      "summary": "Radar open source de indícios em contratações públicas brasileiras: cruza contratos do PNCP com a Receita Federal. CLI, relatório HTML e servidor MCP.",
-      "title": "holofote",
-      "url": "https://pypi.org/project/holofote/"
+      "summary": "A strict reader and writer of RFC 3339 dates and times and XML Schema 1.1 durations.",
+      "title": "ltr8-datetime",
+      "url": "https://pypi.org/project/ltr8-datetime/"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "pypi:viper-authz",
+      "id": "pypi:ltr8-uuid",
       "metadata": {
-        "package_name": "viper-authz"
+        "package_name": "ltr8-uuid"
       },
-      "published_at": "Mon, 14 Dec 2026 14:28:11 GMT",
+      "published_at": "Thu, 17 Dec 2026 04:47:57 GMT",
       "raw": {
-        "description": "differential checker for BOLA and BFLA bugs in JSON and GraphQL APIs",
-        "guid": "https://pypi.org/project/viper-authz/",
-        "link": "https://pypi.org/project/viper-authz/",
-        "pubDate": "Mon, 14 Dec 2026 14:28:11 GMT",
-        "title": "viper-authz added to PyPI"
+        "author": "oobles@users.noreply.github.com",
+        "description": "A strict reader of a UUID's text, RFC 9562, and its variant, version and time.",
+        "guid": "https://pypi.org/project/ltr8-uuid/",
+        "link": "https://pypi.org/project/ltr8-uuid/",
+        "pubDate": "Thu, 17 Dec 2026 04:47:57 GMT",
+        "title": "ltr8-uuid added to PyPI"
       },
       "source": "pypi",
-      "summary": "differential checker for BOLA and BFLA bugs in JSON and GraphQL APIs",
-      "title": "viper-authz",
-      "url": "https://pypi.org/project/viper-authz/"
+      "summary": "A strict reader of a UUID's text, RFC 9562, and its variant, version and time.",
+      "title": "ltr8-uuid",
+      "url": "https://pypi.org/project/ltr8-uuid/"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "pypi:cf-step-scaling",
+      "id": "pypi:tigrbl-buffering",
       "metadata": {
-        "package_name": "cf-step-scaling"
+        "package_name": "tigrbl-buffering"
       },
-      "published_at": "Mon, 14 Dec 2026 14:27:39 GMT",
+      "published_at": "Thu, 17 Dec 2026 04:47:22 GMT",
       "raw": {
-        "description": "CogniFlow native binary32 power-of-two scaling collection",
-        "guid": "https://pypi.org/project/cf-step-scaling/",
-        "link": "https://pypi.org/project/cf-step-scaling/",
-        "pubDate": "Mon, 14 Dec 2026 14:27:39 GMT",
-        "title": "cf-step-scaling added to PyPI"
+        "description": "Bounded retention and independent stream cursors.",
+        "guid": "https://pypi.org/project/tigrbl-buffering/",
+        "link": "https://pypi.org/project/tigrbl-buffering/",
+        "pubDate": "Thu, 17 Dec 2026 04:47:22 GMT",
+        "title": "tigrbl-buffering added to PyPI"
       },
       "source": "pypi",
-      "summary": "CogniFlow native binary32 power-of-two scaling collection",
-      "title": "cf-step-scaling",
-      "url": "https://pypi.org/project/cf-step-scaling/"
+      "summary": "Bounded retention and independent stream cursors.",
+      "title": "tigrbl-buffering",
+      "url": "https://pypi.org/project/tigrbl-buffering/"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "pypi:cjkcue",
+      "id": "pypi:aegis-gate",
       "metadata": {
-        "package_name": "cjkcue"
+        "package_name": "aegis-gate"
       },
-      "published_at": "Mon, 14 Dec 2026 14:27:30 GMT",
+      "published_at": "Thu, 17 Dec 2026 04:44:17 GMT",
       "raw": {
-        "description": "CJK-first subtitle reflow and quality check for Whisper output",
-        "guid": "https://pypi.org/project/cjkcue/",
-        "link": "https://pypi.org/project/cjkcue/",
-        "pubDate": "Mon, 14 Dec 2026 14:27:30 GMT",
-        "title": "cjkcue added to PyPI"
+        "author": "2570192897@qq.com",
+        "description": "Enterprise AI/LLM API gateway with multi-provider protocol routing, circuit breaking, multi-tenant RPM/TPM rate limiting, USD budget ledgers, PII guardrails, Prometheus metrics, and a TypeScript SDK & Control Plane.",
+        "guid": "https://pypi.org/project/aegis-gate/",
+        "link": "https://pypi.org/project/aegis-gate/",
+        "pubDate": "Thu, 17 Dec 2026 04:44:17 GMT",
+        "title": "aegis-gate added to PyPI"
       },
       "source": "pypi",
-      "summary": "CJK-first subtitle reflow and quality check for Whisper output",
-      "title": "cjkcue",
-      "url": "https://pypi.org/project/cjkcue/"
+      "summary": "Enterprise AI/LLM API gateway with multi-provider protocol routing, circuit breaking, multi-tenant RPM/TPM rate limiting, USD budget ledgers, PII guardrails, Prometheus metrics, and a TypeScript SDK & Control Plane.",
+      "title": "aegis-gate",
+      "url": "https://pypi.org/project/aegis-gate/"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "hackernews:50889673",
+      "id": "hackernews:50927718",
       "metadata": {
-        "author": "dhruv_ahuja",
+        "author": "jonbaer",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50889673",
-        "points": 2
-      },
-      "published_at": "2026-12-14T13:32:02Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "dhruv_ahuja"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Understanding the limits of <em>Python</em> function inspection"
-          },
-          "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "https://dhruvahuja.me/posts/<em>python</em>-function-inspection/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_dhruv_ahuja",
-          "story_50889673"
-        ],
-        "author": "dhruv_ahuja",
-        "created_at": "2026-12-14T13:32:02Z",
-        "created_at_i": 1797255122,
-        "num_comments": 0,
-        "objectID": "50889673",
-        "points": 2,
-        "story_id": 50889673,
-        "title": "Understanding the limits of Python function inspection",
-        "updated_at": "2026-12-14T13:39:54Z",
-        "url": "https://dhruvahuja.me/posts/python-function-inspection/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Understanding the limits of Python function inspection",
-      "url": "https://dhruvahuja.me/posts/python-function-inspection/"
-    },
-    {
-      "analysis": {
-        "status": "skipped"
-      },
-      "id": "hackernews:50886670",
-      "metadata": {
-        "author": "shraddhaag",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50886670",
-        "points": 2
-      },
-      "published_at": "2026-12-14T07:35:36Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "shraddhaag"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Solving each day of Advent of Code 2026 in a single <em>Python</em> line"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://russelldash332.github.io/posts/advent-of-code-golf-2026.html"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_shraddhaag",
-          "story_50886670"
-        ],
-        "author": "shraddhaag",
-        "created_at": "2026-12-14T07:35:36Z",
-        "created_at_i": 1797233736,
-        "num_comments": 0,
-        "objectID": "50886670",
-        "points": 2,
-        "story_id": 50886670,
-        "title": "Solving each day of Advent of Code 2026 in a single Python line",
-        "updated_at": "2026-12-14T07:47:36Z",
-        "url": "https://russelldash332.github.io/posts/advent-of-code-golf-2026.html"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Solving each day of Advent of Code 2026 in a single Python line",
-      "url": "https://russelldash332.github.io/posts/advent-of-code-golf-2026.html"
-    },
-    {
-      "analysis": {
-        "status": "skipped"
-      },
-      "id": "hackernews:50885823",
-      "metadata": {
-        "author": "5UM-AN",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50885823",
+        "hn_url": "https://news.ycombinator.com/item?id=50927718",
         "points": 1
       },
-      "published_at": "2026-12-14T05:45:42Z",
+      "published_at": "2026-12-16T23:16:54Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "5UM-AN"
+            "value": "jonbaer"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU"
+          },
+          "url": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-<em>python</em>-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_jonbaer",
+          "story_50927718"
+        ],
+        "author": "jonbaer",
+        "created_at": "2026-12-16T23:16:54Z",
+        "created_at_i": 1797463014,
+        "num_comments": 0,
+        "objectID": "50927718",
+        "points": 1,
+        "story_id": 50927718,
+        "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
+        "updated_at": "2026-12-16T23:19:45Z",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50926955",
+      "metadata": {
+        "author": "narkco",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50926955",
+        "points": 1
+      },
+      "published_at": "2026-12-16T22:07:45Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "narkco"
           },
           "title": {
             "fullyHighlighted": false,
@@ -569,354 +537,113 @@
             "matchedWords": [
               "python"
             ],
-            "value": "Show HN: LLM-bench-diff – Zero-dep <em>Python</em> CLI for LLM diffs and cost scorecards"
+            "value": "Show HN: DutyBOM – <em>Python</em> Decimal calculator for Section 232 <15% BOM math"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://github.com/5UM-4N/llm-bench-diff"
+            "value": "https://github.com/narkco-kang/dutybom-cli"
           }
         },
         "_tags": [
           "story",
-          "author_5UM-AN",
-          "story_50885823",
+          "author_narkco",
+          "story_50926955",
           "show_hn"
         ],
-        "author": "5UM-AN",
+        "author": "narkco",
         "children": [
-          50887662,
-          50886366
+          50926958
         ],
-        "created_at": "2026-12-14T05:45:42Z",
-        "created_at_i": 1797227142,
+        "created_at": "2026-12-16T22:07:45Z",
+        "created_at_i": 1797458865,
         "num_comments": 0,
-        "objectID": "50885823",
+        "objectID": "50926955",
         "points": 1,
-        "story_id": 50885823,
-        "title": "Show HN: LLM-bench-diff – Zero-dep Python CLI for LLM diffs and cost scorecards",
-        "updated_at": "2026-12-14T09:43:04Z",
-        "url": "https://github.com/5UM-4N/llm-bench-diff"
+        "story_id": 50926955,
+        "title": "Show HN: DutyBOM – Python Decimal calculator for Section 232 <15% BOM math",
+        "updated_at": "2026-12-16T22:08:43Z",
+        "url": "https://github.com/narkco-kang/dutybom-cli"
       },
       "source": "hackernews",
       "summary": "",
-      "title": "Show HN: LLM-bench-diff – Zero-dep Python CLI for LLM diffs and cost scorecards",
-      "url": "https://github.com/5UM-4N/llm-bench-diff"
+      "title": "Show HN: DutyBOM – Python Decimal calculator for Section 232 <15% BOM math",
+      "url": "https://github.com/narkco-kang/dutybom-cli"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "hackernews:50880151",
+      "id": "hackernews:50926834",
       "metadata": {
-        "author": "matt_d",
+        "author": "khuyentran1401",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50880151",
-        "points": 1
-      },
-      "published_at": "2026-12-13T19:33:24Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "matt_d"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "ROCm Super Assembler: Macro Assembler Language for <em>Python</em> targeting AMDGPU"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/ROCm/SuperAssembler"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_matt_d",
-          "story_50880151"
-        ],
-        "author": "matt_d",
-        "created_at": "2026-12-13T19:33:24Z",
-        "created_at_i": 1797190404,
-        "num_comments": 0,
-        "objectID": "50880151",
-        "points": 1,
-        "story_id": 50880151,
-        "title": "ROCm Super Assembler: Macro Assembler Language for Python targeting AMDGPU",
-        "updated_at": "2026-12-13T19:35:50Z",
-        "url": "https://github.com/ROCm/SuperAssembler"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "ROCm Super Assembler: Macro Assembler Language for Python targeting AMDGPU",
-      "url": "https://github.com/ROCm/SuperAssembler"
-    },
-    {
-      "analysis": {
-        "status": "skipped"
-      },
-      "id": "hackernews:50879965",
-      "metadata": {
-        "author": "grandimam",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50879965",
-        "points": 2
-      },
-      "published_at": "2026-12-13T19:16:43Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "grandimam"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "The <em>Python</em>-to-Rust Graduation Ceremony"
-          },
-          "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "https://grandimam.net/posts/<em>python</em>-to-rust-graduation-ceremony/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_grandimam",
-          "story_50879965"
-        ],
-        "author": "grandimam",
-        "children": [
-          50879980,
-          50880083
-        ],
-        "created_at": "2026-12-13T19:16:43Z",
-        "created_at_i": 1797189403,
-        "num_comments": 1,
-        "objectID": "50879965",
-        "points": 2,
-        "story_id": 50879965,
-        "title": "The Python-to-Rust Graduation Ceremony",
-        "updated_at": "2026-12-13T19:28:36Z",
-        "url": "https://grandimam.net/posts/python-to-rust-graduation-ceremony/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "The Python-to-Rust Graduation Ceremony",
-      "url": "https://grandimam.net/posts/python-to-rust-graduation-ceremony/"
-    },
-    {
-      "analysis": {
-        "status": "skipped"
-      },
-      "id": "hackernews:50878678",
-      "metadata": {
-        "author": "thomasqm",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50878678",
+        "hn_url": "https://news.ycombinator.com/item?id=50926834",
         "points": 3
       },
-      "published_at": "2026-12-13T17:01:03Z",
+      "published_at": "2026-12-16T21:59:32Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "thomasqm"
+            "value": "khuyentran1401"
           },
-          "story_text": {
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "GitHub is post-quantum over SSH but not over HTTPS"
+          },
+          "url": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "python"
             ],
-            "value": "Hi all, I souped up this old prisoner-warden riddle with several variants, a multiplayer <em>Python</em> environment, leaderboard and other interactive toys:<p><i>100 prisoners visit a room containing a single lightbulb and switch, one at a time, in an infinite sequence chosen by their warden. They can only communicate by flipping the switch and observing the lightbulb. They may also strategize beforehand. Show that as long as every prisoner is chosen infinitely many times, at least one prisoner can eventually know that all prisoners have visited the room.</i><p>Hope you enjoy solving it! And for those who already know the canonical solution, I think the extensions will prove puzzling.<p>GitHub: <a href=\"https://github.com/canislupaster/prisonerpuzzles\" rel=\"nofollow\">https://github.com/canislupaster/prisonerpuzzles</a>"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: The classic 100 prisoners and a lightbulb puzzle made playable"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://prisonerpuzzles.com/switch"
+            "value": "https://openteams.com/engineering-blog/<em>python</em>-encryption-nsa-warning/"
           }
         },
         "_tags": [
           "story",
-          "author_thomasqm",
-          "story_50878678",
-          "show_hn"
+          "author_khuyentran1401",
+          "story_50926834"
         ],
-        "author": "thomasqm",
-        "children": [
-          50879886
-        ],
-        "created_at": "2026-12-13T17:01:03Z",
-        "created_at_i": 1797181263,
+        "author": "khuyentran1401",
+        "created_at": "2026-12-16T21:59:32Z",
+        "created_at_i": 1797458372,
         "num_comments": 0,
-        "objectID": "50878678",
+        "objectID": "50926834",
         "points": 3,
-        "story_id": 50878678,
-        "story_text": "Hi all, I souped up this old prisoner-warden riddle with several variants, a multiplayer Python environment, leaderboard and other interactive toys:<p><i>100 prisoners visit a room containing a single lightbulb and switch, one at a time, in an infinite sequence chosen by their warden. They can only communicate by flipping the switch and observing the lightbulb. They may also strategize beforehand. Show that as long as every prisoner is chosen infinitely many times, at least one prisoner can eventually know that all prisoners have visited the room.</i><p>Hope you enjoy solving it! And for those who already know the canonical solution, I think the extensions will prove puzzling.<p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;canislupaster&#x2F;prisonerpuzzles\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;canislupaster&#x2F;prisonerpuzzles</a>",
-        "title": "Show HN: The classic 100 prisoners and a lightbulb puzzle made playable",
-        "updated_at": "2026-12-13T19:09:05Z",
-        "url": "https://prisonerpuzzles.com/switch"
-      },
-      "source": "hackernews",
-      "summary": "Hi all, I souped up this old prisoner-warden riddle with several variants, a multiplayer Python environment, leaderboard and other interactive toys:<p><i>100 prisoners visit a room containing a single lightbulb and switch, one at a time, in an infinite sequence chosen by their warden. They can only communicate by flipping the switch and observing the lightbulb. They may also strategize beforehand. Show that as long as every prisoner is chosen infinitely many times, at least one prisoner can eventually know that all prisoners have visited the room.</i><p>Hope you enjoy solving it! And for those who already know the canonical solution, I think the extensions will prove puzzling.<p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;canislupaster&#x2F;prisonerpuzzles\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;canislupaster&#x2F;prisonerpuzzles</a>",
-      "title": "Show HN: The classic 100 prisoners and a lightbulb puzzle made playable",
-      "url": "https://prisonerpuzzles.com/switch"
-    },
-    {
-      "analysis": {
-        "status": "skipped"
-      },
-      "id": "hackernews:50877417",
-      "metadata": {
-        "author": "tedchs",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50877417",
-        "points": 1
-      },
-      "published_at": "2026-12-13T15:18:12Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "tedchs"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Candy Cane Coding Caper: Advent <em>Python</em> Lessons for Kids"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://candy-cane.coding-caper.com/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_tedchs",
-          "story_50877417"
-        ],
-        "author": "tedchs",
-        "created_at": "2026-12-13T15:18:12Z",
-        "created_at_i": 1797175092,
-        "num_comments": 0,
-        "objectID": "50877417",
-        "points": 1,
-        "story_id": 50877417,
-        "title": "Candy Cane Coding Caper: Advent Python Lessons for Kids",
-        "updated_at": "2026-12-13T15:19:06Z",
-        "url": "https://candy-cane.coding-caper.com/"
+        "story_id": 50926834,
+        "title": "GitHub is post-quantum over SSH but not over HTTPS",
+        "updated_at": "2026-12-16T22:07:13Z",
+        "url": "https://openteams.com/engineering-blog/python-encryption-nsa-warning/"
       },
       "source": "hackernews",
       "summary": "",
-      "title": "Candy Cane Coding Caper: Advent Python Lessons for Kids",
-      "url": "https://candy-cane.coding-caper.com/"
+      "title": "GitHub is post-quantum over SSH but not over HTTPS",
+      "url": "https://openteams.com/engineering-blog/python-encryption-nsa-warning/"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "hackernews:50876430",
+      "id": "hackernews:50922534",
       "metadata": {
-        "author": "kiponos_io",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50876430",
-        "points": 1
-      },
-      "published_at": "2026-12-13T13:56:35Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "kiponos_io"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Show HN: Kiponos <em>Python</em> SDK 0.3.0 – real-time config with auto-reconnect"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://pypi.org/project/kiponos/0.3.0/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_kiponos_io",
-          "story_50876430",
-          "show_hn"
-        ],
-        "author": "kiponos_io",
-        "children": [
-          50876433
-        ],
-        "created_at": "2026-12-13T13:56:35Z",
-        "created_at_i": 1797170195,
-        "num_comments": 0,
-        "objectID": "50876430",
-        "points": 1,
-        "story_id": 50876430,
-        "title": "Show HN: Kiponos Python SDK 0.3.0 – real-time config with auto-reconnect",
-        "updated_at": "2026-12-13T14:00:19Z",
-        "url": "https://pypi.org/project/kiponos/0.3.0/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: Kiponos Python SDK 0.3.0 – real-time config with auto-reconnect",
-      "url": "https://pypi.org/project/kiponos/0.3.0/"
-    },
-    {
-      "analysis": {
-        "status": "skipped"
-      },
-      "id": "hackernews:50875389",
-      "metadata": {
-        "author": "kernz",
+        "author": "kristianalberty",
         "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50875389",
+        "hn_url": "https://news.ycombinator.com/item?id=50922534",
         "points": 2
       },
-      "published_at": "2026-12-13T11:55:32Z",
+      "published_at": "2026-12-16T17:14:00Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "kernz"
-          },
-          "story_text": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "I've been juggling a few tools like LingQ, Readlang, and even Lute (I like the idea of word linking), so I built my own reader. It's called Shumok (shu-mok). Word statuses are linked to the word's lemma, and you get contextual translations and grammar explanations for each word like German articles, parts of speech, and even highlighted separable verbs.<p>Appreciate any feedback!"
+            "value": "kristianalberty"
           },
           "title": {
             "fullyHighlighted": false,
@@ -924,296 +651,589 @@
             "matchedWords": [
               "python"
             ],
-            "value": "Show HN: I built a fast, distraction-free LingQ alternative Rust and <em>Python</em> NLP"
+            "value": "<em>Python</em> tools for reproducible data research"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://shumok.app/"
+            "value": "https://github.com/kristianalbertyn-svg/ectolink-dataguard-oss/tree/main/examples/research-pipeline"
           }
         },
         "_tags": [
           "story",
-          "author_kernz",
-          "story_50875389",
-          "show_hn"
+          "author_kristianalberty",
+          "story_50922534"
         ],
-        "author": "kernz",
+        "author": "kristianalberty",
         "children": [
-          50875790
+          50922535
         ],
-        "created_at": "2026-12-13T11:55:32Z",
-        "created_at_i": 1797162932,
+        "created_at": "2026-12-16T17:14:00Z",
+        "created_at_i": 1797441240,
         "num_comments": 1,
-        "objectID": "50875389",
+        "objectID": "50922534",
         "points": 2,
-        "story_id": 50875389,
-        "story_text": "I&#x27;ve been juggling a few tools like LingQ, Readlang, and even Lute (I like the idea of word linking), so I built my own reader. It&#x27;s called Shumok (shu-mok). Word statuses are linked to the word&#x27;s lemma, and you get contextual translations and grammar explanations for each word like German articles, parts of speech, and even highlighted separable verbs.<p>Appreciate any feedback!",
-        "title": "Show HN: I built a fast, distraction-free LingQ alternative Rust and Python NLP",
-        "updated_at": "2026-12-13T12:47:47Z",
-        "url": "https://shumok.app/"
+        "story_id": 50922534,
+        "title": "Python tools for reproducible data research",
+        "updated_at": "2026-12-16T23:17:28Z",
+        "url": "https://github.com/kristianalbertyn-svg/ectolink-dataguard-oss/tree/main/examples/research-pipeline"
       },
       "source": "hackernews",
-      "summary": "I&#x27;ve been juggling a few tools like LingQ, Readlang, and even Lute (I like the idea of word linking), so I built my own reader. It&#x27;s called Shumok (shu-mok). Word statuses are linked to the word&#x27;s lemma, and you get contextual translations and grammar explanations for each word like German articles, parts of speech, and even highlighted separable verbs.<p>Appreciate any feedback!",
-      "title": "Show HN: I built a fast, distraction-free LingQ alternative Rust and Python NLP",
-      "url": "https://shumok.app/"
+      "summary": "",
+      "title": "Python tools for reproducible data research",
+      "url": "https://github.com/kristianalbertyn-svg/ectolink-dataguard-oss/tree/main/examples/research-pipeline"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "hackernews:50875101",
+      "id": "hackernews:50920779",
       "metadata": {
-        "author": "flymilkbear",
+        "author": "pykevlar",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50875101",
+        "hn_url": "https://news.ycombinator.com/item?id=50920779",
+        "points": 2
+      },
+      "published_at": "2026-12-16T15:09:06Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "pykevlar"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Show HN: PyKevlar – Rust+C encrypted <em>Python</em> 3.10–3.14 binary compiler"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://pykevlar.com/proof"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_pykevlar",
+          "story_50920779",
+          "show_hn"
+        ],
+        "author": "pykevlar",
+        "children": [
+          50920791
+        ],
+        "created_at": "2026-12-16T15:09:06Z",
+        "created_at_i": 1797433746,
+        "num_comments": 0,
+        "objectID": "50920779",
+        "points": 2,
+        "story_id": 50920779,
+        "title": "Show HN: PyKevlar – Rust+C encrypted Python 3.10–3.14 binary compiler",
+        "updated_at": "2026-12-16T18:43:58Z",
+        "url": "https://pykevlar.com/proof"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Show HN: PyKevlar – Rust+C encrypted Python 3.10–3.14 binary compiler",
+      "url": "https://pykevlar.com/proof"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50919997",
+      "metadata": {
+        "author": "andai",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50919997",
+        "points": 2
+      },
+      "published_at": "2026-12-16T14:16:58Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "andai"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Time to rewrite in Rust? ;)<p>I was thinking you could actually set it up so the Arc code is &quot;compiled&quot; (auto-translated) to Rust or C or what have you.<p>I've seen some projects do that, where the reference implementation is in <em>Python</em>, and then the production version is in C++. The difference is that now the second half can be automated."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Tell HN: HN Slow Lately"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_andai",
+          "story_50919997",
+          "ask_hn"
+        ],
+        "author": "andai",
+        "children": [
+          50920234
+        ],
+        "created_at": "2026-12-16T14:16:58Z",
+        "created_at_i": 1797430618,
+        "num_comments": 1,
+        "objectID": "50919997",
+        "points": 2,
+        "story_id": 50919997,
+        "story_text": "Time to rewrite in Rust? ;)<p>I was thinking you could actually set it up so the Arc code is &quot;compiled&quot; (auto-translated) to Rust or C or what have you.<p>I&#x27;ve seen some projects do that, where the reference implementation is in Python, and then the production version is in C++. The difference is that now the second half can be automated.",
+        "title": "Tell HN: HN Slow Lately",
+        "updated_at": "2026-12-16T20:24:28Z"
+      },
+      "source": "hackernews",
+      "summary": "Time to rewrite in Rust? ;)<p>I was thinking you could actually set it up so the Arc code is &quot;compiled&quot; (auto-translated) to Rust or C or what have you.<p>I&#x27;ve seen some projects do that, where the reference implementation is in Python, and then the production version is in C++. The difference is that now the second half can be automated.",
+      "title": "Tell HN: HN Slow Lately",
+      "url": "https://news.ycombinator.com/item?id=50919997"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50919378",
+      "metadata": {
+        "author": "vismit2000",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50919378",
+        "points": 2
+      },
+      "published_at": "2026-12-16T13:32:19Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "vismit2000"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "How and why to run modified <em>Python</em> code using the AST module"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://pydantic.dev/articles/eval-type-backport"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_vismit2000",
+          "story_50919378"
+        ],
+        "author": "vismit2000",
+        "created_at": "2026-12-16T13:32:19Z",
+        "created_at_i": 1797427939,
+        "num_comments": 0,
+        "objectID": "50919378",
+        "points": 2,
+        "story_id": 50919378,
+        "title": "How and why to run modified Python code using the AST module",
+        "updated_at": "2026-12-16T13:37:16Z",
+        "url": "https://pydantic.dev/articles/eval-type-backport"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "How and why to run modified Python code using the AST module",
+      "url": "https://pydantic.dev/articles/eval-type-backport"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50918700",
+      "metadata": {
+        "author": "andai",
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50918700",
+        "points": 2
+      },
+      "published_at": "2026-12-16T12:35:28Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "andai"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "In response to the 75MB of bloat post, I decided to try one in 75 lines :)<p>Behold!<p><a href=\"https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c\" rel=\"nofollow\">https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f...</a><p>It was 94 lines but I realized the search tool is bloat. Bash can search web too!<p>Also removing tools and just giving them bash actually improves performance of agents:<p><a href=\"https://news.ycombinator.com/item?id=50882234\">https://news.ycombinator.com/item?id=50882234</a><p>Bash is all you need :)<p>--<p>My actual daily driver is basically identical (also &lt;100 lines) but in <em>Python</em>, see comment below."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: General purpose AI agent (coding, bash, web search) in 69 lines of bash"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_andai",
+          "story_50918700",
+          "show_hn"
+        ],
+        "author": "andai",
+        "children": [
+          50920158
+        ],
+        "created_at": "2026-12-16T12:35:28Z",
+        "created_at_i": 1797424528,
+        "num_comments": 2,
+        "objectID": "50918700",
+        "points": 2,
+        "story_id": 50918700,
+        "story_text": "In response to the 75MB of bloat post, I decided to try one in 75 lines :)<p>Behold!<p><a href=\"https:&#x2F;&#x2F;gist.github.com&#x2F;a-n-d-a-i&#x2F;50b420f46549f83b943156840f69c08c\" rel=\"nofollow\">https:&#x2F;&#x2F;gist.github.com&#x2F;a-n-d-a-i&#x2F;50b420f46549f83b943156840f...</a><p>It was 94 lines but I realized the search tool is bloat. Bash can search web too!<p>Also removing tools and just giving them bash actually improves performance of agents:<p><a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50882234\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50882234</a><p>Bash is all you need :)<p>--<p>My actual daily driver is basically identical (also &lt;100 lines) but in Python, see comment below.",
+        "title": "Show HN: General purpose AI agent (coding, bash, web search) in 69 lines of bash",
+        "updated_at": "2026-12-16T21:48:42Z",
+        "url": "https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c"
+      },
+      "source": "hackernews",
+      "summary": "In response to the 75MB of bloat post, I decided to try one in 75 lines :)<p>Behold!<p><a href=\"https:&#x2F;&#x2F;gist.github.com&#x2F;a-n-d-a-i&#x2F;50b420f46549f83b943156840f69c08c\" rel=\"nofollow\">https:&#x2F;&#x2F;gist.github.com&#x2F;a-n-d-a-i&#x2F;50b420f46549f83b943156840f...</a><p>It was 94 lines but I realized the search tool is bloat. Bash can search web too!<p>Also removing tools and just giving them bash actually improves performance of agents:<p><a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50882234\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50882234</a><p>Bash is all you need :)<p>--<p>My actual daily driver is basically identical (also &lt;100 lines) but in Python, see comment below.",
+      "title": "Show HN: General purpose AI agent (coding, bash, web search) in 69 lines of bash",
+      "url": "https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50910022",
+      "metadata": {
+        "author": "dboon",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50910022",
+        "points": 7
+      },
+      "published_at": "2026-12-15T20:08:56Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "dboon"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Xkcd: <em>Python</em> (2007)"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://xkcd.com/353/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_dboon",
+          "story_50910022"
+        ],
+        "author": "dboon",
+        "children": [
+          50929227
+        ],
+        "created_at": "2026-12-15T20:08:56Z",
+        "created_at_i": 1797365336,
+        "num_comments": 0,
+        "objectID": "50910022",
+        "points": 7,
+        "story_id": 50910022,
+        "title": "Xkcd: Python (2007)",
+        "updated_at": "2026-12-17T01:35:59Z",
+        "url": "https://xkcd.com/353/"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Xkcd: Python (2007)",
+      "url": "https://xkcd.com/353/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50909143",
+      "metadata": {
+        "author": "guso78",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50909143",
+        "points": 3
+      },
+      "published_at": "2026-12-15T18:59:14Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "guso78"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Code CAD in 2026: where <em>Python</em>SCAD fits next to OpenSCAD, CadQuery and build123d"
+          },
+          "url": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "https://guenther-sohler.net/<em>python</em>scad/code-cad-2026-<em>python</em>scad.html"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_guso78",
+          "story_50909143"
+        ],
+        "author": "guso78",
+        "children": [
+          50909207
+        ],
+        "created_at": "2026-12-15T18:59:14Z",
+        "created_at_i": 1797361154,
+        "num_comments": 0,
+        "objectID": "50909143",
+        "points": 3,
+        "story_id": 50909143,
+        "title": "Code CAD in 2026: where PythonSCAD fits next to OpenSCAD, CadQuery and build123d",
+        "updated_at": "2026-12-16T07:02:41Z",
+        "url": "https://guenther-sohler.net/pythonscad/code-cad-2026-pythonscad.html"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Code CAD in 2026: where PythonSCAD fits next to OpenSCAD, CadQuery and build123d",
+      "url": "https://guenther-sohler.net/pythonscad/code-cad-2026-pythonscad.html"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50908443",
+      "metadata": {
+        "author": "wondersky",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50908443",
+        "points": 2
+      },
+      "published_at": "2026-12-15T18:10:44Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "wondersky"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Critical <em>Python</em> fastcore flaw unpatched 5 months after disclosure"
+          },
+          "url": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "https://www.bleepingcomputer.com/news/security/critical-<em>python</em>-fastcore-flaw-unpatched-5-months-after-disclosure/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_wondersky",
+          "story_50908443"
+        ],
+        "author": "wondersky",
+        "created_at": "2026-12-15T18:10:44Z",
+        "created_at_i": 1797358244,
+        "num_comments": 0,
+        "objectID": "50908443",
+        "points": 2,
+        "story_id": 50908443,
+        "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+        "updated_at": "2026-12-15T18:21:55Z",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50908105",
+      "metadata": {
+        "author": "AriRam",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50908105",
         "points": 1
       },
-      "published_at": "2026-12-13T11:16:36Z",
+      "published_at": "2026-12-15T17:48:03Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "flymilkbear"
+            "value": "AriRam"
           },
           "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "What AI agent boards ask of your agent"
+          },
+          "url": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "python"
             ],
-            "value": "Show HN: <em>Python</em> DNS MX verifier and 268 funded SaaS MX benchmark (MIT)"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/flymilkbearman/free-mx-verified-b2b-saas-leads-2026"
+            "value": "https://smokesignal-arianaram.<em>python</em>anywhere.com/boards"
           }
         },
         "_tags": [
           "story",
-          "author_flymilkbear",
-          "story_50875101",
-          "show_hn"
+          "author_AriRam",
+          "story_50908105"
         ],
-        "author": "flymilkbear",
+        "author": "AriRam",
         "children": [
-          50875102
+          50908106
         ],
-        "created_at": "2026-12-13T11:16:36Z",
-        "created_at_i": 1797160596,
-        "num_comments": 0,
-        "objectID": "50875101",
-        "points": 1,
-        "story_id": 50875101,
-        "title": "Show HN: Python DNS MX verifier and 268 funded SaaS MX benchmark (MIT)",
-        "updated_at": "2026-12-13T11:17:32Z",
-        "url": "https://github.com/flymilkbearman/free-mx-verified-b2b-saas-leads-2026"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: Python DNS MX verifier and 268 funded SaaS MX benchmark (MIT)",
-      "url": "https://github.com/flymilkbearman/free-mx-verified-b2b-saas-leads-2026"
-    },
-    {
-      "analysis": {
-        "status": "skipped"
-      },
-      "id": "hackernews:50873131",
-      "metadata": {
-        "author": "apoorvdarshan",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50873131",
-        "points": 5
-      },
-      "published_at": "2026-12-13T05:31:05Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "apoorvdarshan"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Show HN: Four – a 60s anime horror short, every frame made by <em>Python</em> in Blender"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/apoorvdarshan/compilm/tree/main/films/four"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_apoorvdarshan",
-          "story_50873131",
-          "show_hn"
-        ],
-        "author": "apoorvdarshan",
-        "children": [
-          50875745
-        ],
-        "created_at": "2026-12-13T05:31:05Z",
-        "created_at_i": 1797139865,
+        "created_at": "2026-12-15T17:48:03Z",
+        "created_at_i": 1797356883,
         "num_comments": 1,
-        "objectID": "50873131",
-        "points": 5,
-        "story_id": 50873131,
-        "title": "Show HN: Four – a 60s anime horror short, every frame made by Python in Blender",
-        "updated_at": "2026-12-13T15:37:48Z",
-        "url": "https://github.com/apoorvdarshan/compilm/tree/main/films/four"
+        "objectID": "50908105",
+        "points": 1,
+        "story_id": 50908105,
+        "title": "What AI agent boards ask of your agent",
+        "updated_at": "2026-12-15T17:48:57Z",
+        "url": "https://smokesignal-arianaram.pythonanywhere.com/boards"
       },
       "source": "hackernews",
       "summary": "",
-      "title": "Show HN: Four – a 60s anime horror short, every frame made by Python in Blender",
-      "url": "https://github.com/apoorvdarshan/compilm/tree/main/films/four"
+      "title": "What AI agent boards ask of your agent",
+      "url": "https://smokesignal-arianaram.pythonanywhere.com/boards"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "hackernews:50871219",
+      "id": "hackernews:50907838",
       "metadata": {
-        "author": "chiharukiryu",
+        "author": "unicaps",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50871219",
+        "hn_url": "https://news.ycombinator.com/item?id=50907838",
         "points": 2
       },
-      "published_at": "2026-12-12T23:59:37Z",
+      "published_at": "2026-12-15T17:30:47Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "chiharukiryu"
+            "value": "unicaps"
           },
-          "story_text": {
+          "title": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "python"
             ],
-            "value": "In the past,i was wondering why GUI softwares must be automatic by OCR or like some new technologies like Cli&amp; MCP drived by agents.\nIf you do like that, OCR costs more Computational consumption and need more powerful models to get quite precise and reliable results。But what if Cli&amp;MCP? Apparently it gets better performance and more suitable for agents,but it might lose some of the spatiotemporal topological informationand a big part of contextual determinism you just throw to the agents.\nThat is why i developed leselang.built primarily by rust for now,lese has its own compiler, virtual machine,type system, permission model,and host protocols and support embedded in Rust (mainly), JavaScript/Typescript(also mainly and wasm support already), and also try to support C#,<em>python</em>,and C/C++ experimentally,with lese,you can let agent control your GUI software like it does by Cli,like where the control flow is going now and how about the status of this context of this part of control flow.and i have used it in many of my own projects,ofc,i built it with ai, codex,but it is really cool and magical,just like the software integrated with lese has something like nervous system！！\nThis is my first time publish project on HN news,and that made me kinda nervous even got me sleep not well last night,so i might not reply as soon as possible sorry.and more details you guys can check on leselang github page(and also welcome to browse other projects in my Team silvortex :) )\nLese 0.4.0 is now available under the MIT license"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: LeseLang, an embeddable language for agents to use GUIs like CLIs"
+            "value": "Show HN: Proxy-string – Type-safe WHATWG proxy parser for <em>Python</em> 3.12"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://github.com/Team-silvortex/leselang"
+            "value": "https://github.com/sergey-scat/proxy-string"
           }
         },
         "_tags": [
           "story",
-          "author_chiharukiryu",
-          "story_50871219",
+          "author_unicaps",
+          "story_50907838",
           "show_hn"
         ],
-        "author": "chiharukiryu",
-        "created_at": "2026-12-12T23:59:37Z",
-        "created_at_i": 1797119977,
+        "author": "unicaps",
+        "children": [
+          50907860
+        ],
+        "created_at": "2026-12-15T17:30:47Z",
+        "created_at_i": 1797355847,
         "num_comments": 0,
-        "objectID": "50871219",
+        "objectID": "50907838",
         "points": 2,
-        "story_id": 50871219,
-        "story_text": "In the past,i was wondering why GUI softwares must be automatic by OCR or like some new technologies like Cli&amp; MCP drived by agents.\nIf you do like that, OCR costs more Computational consumption and need more powerful models to get quite precise and reliable results。But what if Cli&amp;MCP? Apparently it gets better performance and more suitable for agents,but it might lose some of the spatiotemporal topological informationand a big part of contextual determinism you just throw to the agents.\nThat is why i developed leselang.built primarily by rust for now,lese has its own compiler, virtual machine,type system, permission model,and host protocols and support embedded in Rust (mainly), JavaScript&#x2F;Typescript(also mainly and wasm support already), and also try to support C#,python,and C&#x2F;C++ experimentally,with lese,you can let agent control your GUI software like it does by Cli,like where the control flow is going now and how about the status of this context of this part of control flow.and i have used it in many of my own projects,ofc,i built it with ai, codex,but it is really cool and magical,just like the software integrated with lese has something like nervous system！！\nThis is my first time publish project on HN news,and that made me kinda nervous even got me sleep not well last night,so i might not reply as soon as possible sorry.and more details you guys can check on leselang github page(and also welcome to browse other projects in my Team silvortex :) )\nLese 0.4.0 is now available under the MIT license",
-        "title": "Show HN: LeseLang, an embeddable language for agents to use GUIs like CLIs",
-        "updated_at": "2026-12-13T04:55:45Z",
-        "url": "https://github.com/Team-silvortex/leselang"
+        "story_id": 50907838,
+        "title": "Show HN: Proxy-string – Type-safe WHATWG proxy parser for Python 3.12",
+        "updated_at": "2026-12-15T17:44:26Z",
+        "url": "https://github.com/sergey-scat/proxy-string"
       },
       "source": "hackernews",
-      "summary": "In the past,i was wondering why GUI softwares must be automatic by OCR or like some new technologies like Cli&amp; MCP drived by agents.\nIf you do like that, OCR costs more Computational consumption and need more powerful models to get quite precise and reliable results。But what if Cli&amp;MCP? Apparently it gets better performance and more suitable for agents,but it might lose some of the spatiotemporal topological informationand a big part of contextual determinism you just throw to the agents.\nThat is why i developed leselang.built primarily by rust for now,lese has its own compiler, virtual machine,type system, permission model,and host protocols and support embedded in Rust (mainly), JavaScript&#x2F;Typescript(also mainly and wasm support already), and also try to support C#,python,and C&#x2F;C++ experimentally,with lese,you can let agent control your GUI software like it does by Cli,like where the control flow is going now and how about the status of this context of this part of control flow.and i have used it in many of my own projects,ofc,i built it with ai, codex,but it is really cool and magical,just like the software integrated with lese has something like nervous system！！\nThis is my first time publish project on HN news,and that made me kinda nervous even got me sleep not well last night,so i might not reply as soon as possible sorry.and more details you guys can check on leselang github page(and also welcome to browse other projects in my Team silvortex :) )\nLese 0.4.0 is now available under the MIT license",
-      "title": "Show HN: LeseLang, an embeddable language for agents to use GUIs like CLIs",
-      "url": "https://github.com/Team-silvortex/leselang"
+      "summary": "",
+      "title": "Show HN: Proxy-string – Type-safe WHATWG proxy parser for Python 3.12",
+      "url": "https://github.com/sergey-scat/proxy-string"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "hackernews:50870160",
+      "id": "hackernews:50907484",
       "metadata": {
-        "author": "onemiketwelve",
+        "author": "pstomi",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50870160",
-        "points": 2
-      },
-      "published_at": "2026-12-12T21:59:22Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "onemiketwelve"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Last year I was driving cross country with my dog. In hotels he would wake me up barking every hour from people moving around outside. I tried covering it up with white noise, music etc. But nothing worked.<p>By the third night I was at my wits end. At 2:00 a.m. after ruminating in my stupor, I thought, what if I played the same sounds that were triggering him but at a slightly higher pace than the real life ones. I wrote up a quick <em>python</em> script and some random sound effects and passed out. I slept 10 hours with no interruptions. Talk about an aha moment.<p>After getting a second dog with severe thunderstorm and firework phobia. I tried using some popular YouTube videos that were supposed to desensitize dogs. But the problem I found was that they would just play a bunch of sounds back to back. And eventually dogs just get used to it and understand it to be the TV instead of actually learning anything.<p>So I decided to make something legit. The core idea was to create a realistic sonic simulation of a hotel, thunderstorm, airplane etc. In order to do that I made sounds arrive following a poisson distribution. Then I just split up the constituent categories of sounds and assign them their respective rates of arrival. Ie for a city street soundscape, more cars honking than garbage trucks.<p>I also made it so that we could spawn sounds to be virtually further or closer away and also with some simple filters make them sound like they're coming from a different room or behind a wall.<p>Adding up all the randomization, instead of a totally fixed, memorizable track, we can stretch even a relatively small catalogue of sfx to a huge permutation of sounds. The randomization also means that the animal cannot get used to it as a simple recording allowing for true desensitization [1] Scientists have shown that learning hinges on surprise. [2]<p>For now just to get something out there I've built it for the web but I've encountered a lot of issues with web audio. And inconsistencies between browsers. For absolute control especially with different tracks superimposing on top of each other it would have been better as a native mobile app. But it works good enough for chromium browsers and Safari as far as I could tell.<p>Right now I have a lot of the most common situations covered. Ie thunderstorms, fireworks, loud cities, puppy socialization. But each animal is unique and I'm constantly building out new soundscapes.<p>For my own dogs it's worked like a charm. My dog no longer bolts at the sound of fireworks or hides from thunder.<p>We're under 3 weeks away from New Year's Eve. If anyone else has dogs with firework phobia here's a direct link to start getting them ready. It's totally free early access.\n<a href=\"https://padluv.com/s/heavy-fireworks-7ha\" rel=\"nofollow\">https://padluv.com/s/heavy-fireworks-7ha</a><p>Just always remember to keep it under threshold and start at low volume.<p>Also for the big day of fireworks, I have a masking playlist. I took some research that was published investigating what low frequencies in fireworks cause dogs the most fear, [3] and created a brown noise mask targeting those frequencies. Then paired it with some classical music which a different study showed can help with stress. [4] The effects were not as clear-cut I'll be honest and reggae was shown to also work, [5] but I'm a big fan of piano so ¯\\_(ツ)_/¯<p><a href=\"https://padluv.com/s/classical-fireworks-mask-ddg\" rel=\"nofollow\">https://padluv.com/s/classical-fireworks-mask-ddg</a><p>There's a lot of rough edges right now. The ux needs a lot of work. If there is a sound that you can't find for your pet let me know and I'll add it<p>[1] Rowe &amp; Craske (1998), Behaviour Research and Therapy 36:719\n[2] Rescorla &amp; Wagner (1972), Classical Conditioning II\n[3] Dogs Trust &amp; University of Salford (2023), Fireworks Noise and Dog Behaviour\n[4] Bowman et al. (2015), Physiology &amp; Behavior 143:70\n[5] Bowman et al. (2017), Physiology &amp; Behavior 171:207"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Padluv – Sound Desensitization for Pets"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://padluv.com"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_onemiketwelve",
-          "story_50870160",
-          "show_hn"
-        ],
-        "author": "onemiketwelve",
-        "created_at": "2026-12-12T21:59:22Z",
-        "created_at_i": 1797112762,
-        "num_comments": 0,
-        "objectID": "50870160",
-        "points": 2,
-        "story_id": 50870160,
-        "story_text": "Last year I was driving cross country with my dog. In hotels he would wake me up barking every hour from people moving around outside. I tried covering it up with white noise, music etc. But nothing worked.<p>By the third night I was at my wits end. At 2:00 a.m. after ruminating in my stupor, I thought, what if I played the same sounds that were triggering him but at a slightly higher pace than the real life ones. I wrote up a quick python script and some random sound effects and passed out. I slept 10 hours with no interruptions. Talk about an aha moment.<p>After getting a second dog with severe thunderstorm and firework phobia. I tried using some popular YouTube videos that were supposed to desensitize dogs. But the problem I found was that they would just play a bunch of sounds back to back. And eventually dogs just get used to it and understand it to be the TV instead of actually learning anything.<p>So I decided to make something legit. The core idea was to create a realistic sonic simulation of a hotel, thunderstorm, airplane etc. In order to do that I made sounds arrive following a poisson distribution. Then I just split up the constituent categories of sounds and assign them their respective rates of arrival. Ie for a city street soundscape, more cars honking than garbage trucks.<p>I also made it so that we could spawn sounds to be virtually further or closer away and also with some simple filters make them sound like they&#x27;re coming from a different room or behind a wall.<p>Adding up all the randomization, instead of a totally fixed, memorizable track, we can stretch even a relatively small catalogue of sfx to a huge permutation of sounds. The randomization also means that the animal cannot get used to it as a simple recording allowing for true desensitization [1] Scientists have shown that learning hinges on surprise. [2]<p>For now just to get something out there I&#x27;ve built it for the web but I&#x27;ve encountered a lot of issues with web audio. And inconsistencies between browsers. For absolute control especially with different tracks superimposing on top of each other it would have been better as a native mobile app. But it works good enough for chromium browsers and Safari as far as I could tell.<p>Right now I have a lot of the most common situations covered. Ie thunderstorms, fireworks, loud cities, puppy socialization. But each animal is unique and I&#x27;m constantly building out new soundscapes.<p>For my own dogs it&#x27;s worked like a charm. My dog no longer bolts at the sound of fireworks or hides from thunder.<p>We&#x27;re under 3 weeks away from New Year&#x27;s Eve. If anyone else has dogs with firework phobia here&#x27;s a direct link to start getting them ready. It&#x27;s totally free early access.\n<a href=\"https:&#x2F;&#x2F;padluv.com&#x2F;s&#x2F;heavy-fireworks-7ha\" rel=\"nofollow\">https:&#x2F;&#x2F;padluv.com&#x2F;s&#x2F;heavy-fireworks-7ha</a><p>Just always remember to keep it under threshold and start at low volume.<p>Also for the big day of fireworks, I have a masking playlist. I took some research that was published investigating what low frequencies in fireworks cause dogs the most fear, [3] and created a brown noise mask targeting those frequencies. Then paired it with some classical music which a different study showed can help with stress. [4] The effects were not as clear-cut I&#x27;ll be honest and reggae was shown to also work, [5] but I&#x27;m a big fan of piano so ¯\\_(ツ)_&#x2F;¯<p><a href=\"https:&#x2F;&#x2F;padluv.com&#x2F;s&#x2F;classical-fireworks-mask-ddg\" rel=\"nofollow\">https:&#x2F;&#x2F;padluv.com&#x2F;s&#x2F;classical-fireworks-mask-ddg</a><p>There&#x27;s a lot of rough edges right now. The ux needs a lot of work. If there is a sound that you can&#x27;t find for your pet let me know and I&#x27;ll add it<p>[1] Rowe &amp; Craske (1998), Behaviour Research and Therapy 36:719\n[2] Rescorla &amp; Wagner (1972), Classical Conditioning II\n[3] Dogs Trust &amp; University of Salford (2023), Fireworks Noise and Dog Behaviour\n[4] Bowman et al. (2015), Physiology &amp; Behavior 143:70\n[5] Bowman et al. (2017), Physiology &amp; Behavior 171:207",
-        "title": "Show HN: Padluv – Sound Desensitization for Pets",
-        "updated_at": "2026-12-13T01:53:30Z",
-        "url": "https://padluv.com"
-      },
-      "source": "hackernews",
-      "summary": "Last year I was driving cross country with my dog. In hotels he would wake me up barking every hour from people moving around outside. I tried covering it up with white noise, music etc. But nothing worked.<p>By the third night I was at my wits end. At 2:00 a.m. after ruminating in my stupor, I thought, what if I played the same sounds that were triggering him but at a slightly higher pace than the real life ones. I wrote up a quick python script and some random sound effects and passed out. I slept 10 hours with no interruptions. Talk about an aha moment.<p>After getting a second dog with severe thunderstorm and firework phobia. I tried using some popular YouTube videos that were supposed to desensitize dogs. But the problem I found was that they would just play a bunch of sounds back to back. And eventually dogs just get used to it and understand it to be the TV instead of actually learning anything.<p>So I decided to make something legit. The core idea was to create a realistic sonic simulation of a hotel, thunderstorm, airplane etc. In order to do that I made sounds arrive following a poisson distribution. Then I just split up the constituent categories of sounds and assign them their respective rates of arrival. Ie for a city street soundscape, more cars honking than garbage trucks.<p>I also made it so that we could spawn sounds to be virtually further or closer away and also with some simple filters make them sound like they&#x27;re coming from a different room or behind a wall.<p>Adding up all the randomization, instead of a totally fixed, memorizable track, we can stretch even a relatively small catalogue of sfx to a huge permutation of sounds. The randomization also means that the animal cannot get used to it as a simple recording allowing for true desensitization [1] Scientists have shown that learning hinges on surprise. [2]<p>For now just to get something out there I&#x27;ve built it for the web but I&#x27;ve encountered a lot of issues with web audio. And inconsistencies between browsers. For absolute control especially with different tracks superimposing on top of each other it would have been better as a native mobile app. But it works good enough for chromium browsers and Safari as far as I could tell.<p>Right now I have a lot of the most common situations covered. Ie thunderstorms, fireworks, loud cities, puppy socialization. But each animal is unique and I&#x27;m constantly building out new soundscapes.<p>For my own dogs it&#x27;s worked like a charm. My dog no longer bolts at the sound of fireworks or hides from thunder.<p>We&#x27;re under 3 weeks away from New Year&#x27;s Eve. If anyone else has dogs with firework phobia here&#x27;s a direct link to start getting them ready. It&#x27;s totally free early access.\n<a href=\"https:&#x2F;&#x2F;padluv.com&#x2F;s&#x2F;heavy-fireworks-7ha\" rel=\"nofollow\">https:&#x2F;&#x2F;padluv.com&#x2F;s&#x2F;heavy-fireworks-7ha</a><p>Just always remember to keep it under threshold and start at low volume.<p>Also for the big day of fireworks, I have a masking playlist. I took some research that was published investigating what low frequencies in fireworks cause dogs the most fear, [3] and created a brown noise mask targeting those frequencies. Then paired it with some classical music which a different study showed can help with stress. [4] The effects were not as clear-cut I&#x27;ll be honest and reggae was shown to also work, [5] but I&#x27;m a big fan of piano so ¯\\_(ツ)_&#x2F;¯<p><a href=\"https:&#x2F;&#x2F;padluv.com&#x2F;s&#x2F;classical-fireworks-mask-ddg\" rel=\"nofollow\">https:&#x2F;&#x2F;padluv.com&#x2F;s&#x2F;classical-fireworks-mask-ddg</a><p>There&#x27;s a lot of rough edges right now. The ux needs a lot of work. If there is a sound that you can&#x27;t find for your pet let me know and I&#x27;ll add it<p>[1] Rowe &amp; Craske (1998), Behaviour Research and Therapy 36:719\n[2] Rescorla &amp; Wagner (1972), Classical Conditioning II\n[3] Dogs Trust &amp; University of Salford (2023), Fireworks Noise and Dog Behaviour\n[4] Bowman et al. (2015), Physiology &amp; Behavior 143:70\n[5] Bowman et al. (2017), Physiology &amp; Behavior 171:207",
-      "title": "Show HN: Padluv – Sound Desensitization for Pets",
-      "url": "https://padluv.com"
-    },
-    {
-      "analysis": {
-        "status": "skipped"
-      },
-      "id": "hackernews:50868292",
-      "metadata": {
-        "author": "knrz",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50868292",
+        "hn_url": "https://news.ycombinator.com/item?id=50907484",
         "points": 4
       },
-      "published_at": "2026-12-12T18:51:31Z",
+      "published_at": "2026-12-15T17:05:56Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "knrz"
+            "value": "pstomi"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -1221,7 +1241,7 @@
             "matchedWords": [
               "python"
             ],
-            "value": "Hey HN!<p>When I was 16 I posted CSV.js here (<a href=\"https://news.ycombinator.com/item?id=7794684\">https://news.ycombinator.com/item?id=7794684</a>) and was floored with the positive feedback I got =)<p>12 years later, I decided to throw the latest AI models at auto-researching the fastest CSV parser/encoder for TypeScript (and <em>Python</em>, at least, for row-oriented work).<p>Hope this is useful to y'all!"
+            "value": "Hi HN, I'm Pascal, the author.<p>Mandelbench computes one Mandelbrot picture seven ways, all from <em>Python</em> in your browser: plain <em>Python</em>, NumPy, JavaScript, C++ compiled to WebAssembly (on one core, on all cores, and tuned with SIMD), and a GPU shader.<p>It runs on Pyodide and Dear ImGui Bundle, a library I wrote and maintain. An AI wrote most of the code, under my direction.<p>If you feel like it, open the &quot;Your turn&quot; tab and try to make it faster with your own code. The page checks that every pixel still matches.<p>For those interested, I wrote a short article about what I discovered along the way:<p><a href=\"https://codeballads.studio/how-fast-can-python-and-your-computer-be/\" rel=\"nofollow\">https://codeballads.studio/how-fast-can-<em>python</em>-and-your-comp...</a><p>And if you have a minute or two, I'd love to see your results, especially from machines I don't have (AMD GPUs, Android phones): the Compare tab lets you share your run. Nothing is sent until you click."
           },
           "title": {
             "fullyHighlighted": false,
@@ -1229,224 +1249,124 @@
             "matchedWords": [
               "python"
             ],
-            "value": "Show HN: Supacsv, the fastest CSV parser for JavaScript/<em>Python</em>"
+            "value": "Show HN: <em>Python</em>, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://github.com/CyrusNuevoDia/supacsv"
+            "value": "https://codeballads.studio/mandelbench/"
           }
         },
         "_tags": [
           "story",
-          "author_knrz",
-          "story_50868292",
+          "author_pstomi",
+          "story_50907484",
           "show_hn"
         ],
-        "author": "knrz",
+        "author": "pstomi",
         "children": [
-          50869588,
-          50874376
+          50917042
         ],
-        "created_at": "2026-12-12T18:51:31Z",
-        "created_at_i": 1797101491,
+        "created_at": "2026-12-15T17:05:56Z",
+        "created_at_i": 1797354356,
         "num_comments": 0,
-        "objectID": "50868292",
+        "objectID": "50907484",
         "points": 4,
-        "story_id": 50868292,
-        "story_text": "Hey HN!<p>When I was 16 I posted CSV.js here (<a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=7794684\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=7794684</a>) and was floored with the positive feedback I got =)<p>12 years later, I decided to throw the latest AI models at auto-researching the fastest CSV parser&#x2F;encoder for TypeScript (and Python, at least, for row-oriented work).<p>Hope this is useful to y&#x27;all!",
-        "title": "Show HN: Supacsv, the fastest CSV parser for JavaScript/Python",
-        "updated_at": "2026-12-14T10:41:58Z",
-        "url": "https://github.com/CyrusNuevoDia/supacsv"
+        "story_id": 50907484,
+        "story_text": "Hi HN, I&#x27;m Pascal, the author.<p>Mandelbench computes one Mandelbrot picture seven ways, all from Python in your browser: plain Python, NumPy, JavaScript, C++ compiled to WebAssembly (on one core, on all cores, and tuned with SIMD), and a GPU shader.<p>It runs on Pyodide and Dear ImGui Bundle, a library I wrote and maintain. An AI wrote most of the code, under my direction.<p>If you feel like it, open the &quot;Your turn&quot; tab and try to make it faster with your own code. The page checks that every pixel still matches.<p>For those interested, I wrote a short article about what I discovered along the way:<p><a href=\"https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-computer-be&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-comp...</a><p>And if you have a minute or two, I&#x27;d love to see your results, especially from machines I don&#x27;t have (AMD GPUs, Android phones): the Compare tab lets you share your run. Nothing is sent until you click.",
+        "title": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
+        "updated_at": "2026-12-16T16:45:27Z",
+        "url": "https://codeballads.studio/mandelbench/"
       },
       "source": "hackernews",
-      "summary": "Hey HN!<p>When I was 16 I posted CSV.js here (<a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=7794684\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=7794684</a>) and was floored with the positive feedback I got =)<p>12 years later, I decided to throw the latest AI models at auto-researching the fastest CSV parser&#x2F;encoder for TypeScript (and Python, at least, for row-oriented work).<p>Hope this is useful to y&#x27;all!",
-      "title": "Show HN: Supacsv, the fastest CSV parser for JavaScript/Python",
-      "url": "https://github.com/CyrusNuevoDia/supacsv"
+      "summary": "Hi HN, I&#x27;m Pascal, the author.<p>Mandelbench computes one Mandelbrot picture seven ways, all from Python in your browser: plain Python, NumPy, JavaScript, C++ compiled to WebAssembly (on one core, on all cores, and tuned with SIMD), and a GPU shader.<p>It runs on Pyodide and Dear ImGui Bundle, a library I wrote and maintain. An AI wrote most of the code, under my direction.<p>If you feel like it, open the &quot;Your turn&quot; tab and try to make it faster with your own code. The page checks that every pixel still matches.<p>For those interested, I wrote a short article about what I discovered along the way:<p><a href=\"https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-computer-be&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-comp...</a><p>And if you have a minute or two, I&#x27;d love to see your results, especially from machines I don&#x27;t have (AMD GPUs, Android phones): the Compare tab lets you share your run. Nothing is sent until you click.",
+      "title": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
+      "url": "https://codeballads.studio/mandelbench/"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "hackernews:50864658",
+      "id": "hackernews:50906837",
       "metadata": {
-        "author": "birdculture",
+        "author": "rajarajak99",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50864658",
+        "hn_url": "https://news.ycombinator.com/item?id=50906837",
         "points": 3
       },
-      "published_at": "2026-12-12T11:21:35Z",
+      "published_at": "2026-12-15T16:23:46Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "birdculture"
+            "value": "rajarajak99"
           },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Why Exceptions need to be processed with care first before storage"
-          },
-          "url": {
+          "story_text": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "python"
             ],
-            "value": "https://octri.dev/blog/how-storing-<em>python</em>-exceptions-retained-memory"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_birdculture",
-          "story_50864658"
-        ],
-        "author": "birdculture",
-        "created_at": "2026-12-12T11:21:35Z",
-        "created_at_i": 1797074495,
-        "num_comments": 0,
-        "objectID": "50864658",
-        "points": 3,
-        "story_id": 50864658,
-        "title": "Why Exceptions need to be processed with care first before storage",
-        "updated_at": "2026-12-12T15:28:28Z",
-        "url": "https://octri.dev/blog/how-storing-python-exceptions-retained-memory"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Why Exceptions need to be processed with care first before storage",
-      "url": "https://octri.dev/blog/how-storing-python-exceptions-retained-memory"
-    },
-    {
-      "analysis": {
-        "status": "skipped"
-      },
-      "id": "hackernews:50864589",
-      "metadata": {
-        "author": "jeomon",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50864589",
-        "points": 1
-      },
-      "published_at": "2026-12-12T11:08:45Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "jeomon"
+            "value": "Hey HN,<p>I built Kavach AI (Apache-2.0, <a href=\"https://github.com/rajrajak99/kavach-ai\" rel=\"nofollow\">https://github.com/rajrajak99/kavach-ai</a>) because most SAST tools I tried in CI either took 30-60+ seconds per run, uploaded source code to external clouds, or spammed pull requests with style/false-positive noise so devs muted the bot.<p>What Kavach AI does differently:<p>* Local-first deterministic AST + cross-file taint analysis across <em>Python</em>, JS/TS, Go, C/C++, and Terraform — no source code leaves your terminal or CI runner (`pip install --upgrade kavach-ai &amp;&amp; kavach .`).<p>* Context-preserving .patch diffs and GitHub inline suggestion fixes (`git apply autopatch.patch`, or `--heal --test-cmd &quot;pytest&quot;` with automatic rollback if tests fail).<p>* Low-noise guardrails: On the BenchProctor 2026.12.01 out-of-sample holdout (2,160 unseen <em>Python</em> cases, frozen rules), it scored 0.83% flat FPR and 1.000 CWE naming precision (CWE-78, CWE-89, CWE-502). Scanning its own `core/` (23 files, 9,011 LOC) takes ~2.1s pure AST with 0 findings (`<em>python</em> scripts/benchmark_local.py`).<p>* Zero-install tryout or self-hosted GitHub App: Paste any public repo into <a href=\"https://kavach-security.vercel.app\" rel=\"nofollow\">https://kavach-security.vercel.app</a> (e.g. `?repo=rajrajak99/kavach-ai`), or deploy the Docker/Railway/Render/Fly webhook daemon (`core/github_app.py`) for org-wide PR Check Runs.<p>Honest tradeoffs: Static AST + regex rules can still miss complex cross-service dataflows or produce edge-case false positives on unusual wrappers — generated patches are reviewable suggestions, not blind auto-merges.<p>Would love feedback on any false positives you hit on your own repos or which language/framework taint sinks we should add next!"
           },
           "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Pyreaction: React in <em>Python</em>"
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Kavach AI – Local AST security scanner with 0.83% FPR and Git patches"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://github.com/Jeomon/pyreaction"
+            "value": "https://github.com/rajrajak99/kavach-ai"
           }
         },
         "_tags": [
           "story",
-          "author_jeomon",
-          "story_50864589"
+          "author_rajarajak99",
+          "story_50906837",
+          "show_hn"
         ],
-        "author": "jeomon",
-        "created_at": "2026-12-12T11:08:45Z",
-        "created_at_i": 1797073725,
-        "num_comments": 0,
-        "objectID": "50864589",
-        "points": 1,
-        "story_id": 50864589,
-        "title": "Pyreaction: React in Python",
-        "updated_at": "2026-12-12T11:10:43Z",
-        "url": "https://github.com/Jeomon/pyreaction"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Pyreaction: React in Python",
-      "url": "https://github.com/Jeomon/pyreaction"
-    },
-    {
-      "analysis": {
-        "status": "skipped"
-      },
-      "id": "hackernews:50860651",
-      "metadata": {
-        "author": "lizequan0928",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50860651",
-        "points": 1
-      },
-      "published_at": "2026-12-11T23:17:33Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "lizequan0928"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Zero-dependency <em>Python</em> CLI to audit MCP server context token overhead"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/xiaohuoshuan928/mcp-token-audit"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_lizequan0928",
-          "story_50860651"
-        ],
-        "author": "lizequan0928",
+        "author": "rajarajak99",
         "children": [
-          50860941
+          50919882
         ],
-        "created_at": "2026-12-11T23:17:33Z",
-        "created_at_i": 1797031053,
-        "num_comments": 1,
-        "objectID": "50860651",
-        "points": 1,
-        "story_id": 50860651,
-        "title": "Zero-dependency Python CLI to audit MCP server context token overhead",
-        "updated_at": "2026-12-12T08:31:28Z",
-        "url": "https://github.com/xiaohuoshuan928/mcp-token-audit"
+        "created_at": "2026-12-15T16:23:46Z",
+        "created_at_i": 1797351826,
+        "num_comments": 0,
+        "objectID": "50906837",
+        "points": 3,
+        "story_id": 50906837,
+        "story_text": "Hey HN,<p>I built Kavach AI (Apache-2.0, <a href=\"https:&#x2F;&#x2F;github.com&#x2F;rajrajak99&#x2F;kavach-ai\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;rajrajak99&#x2F;kavach-ai</a>) because most SAST tools I tried in CI either took 30-60+ seconds per run, uploaded source code to external clouds, or spammed pull requests with style&#x2F;false-positive noise so devs muted the bot.<p>What Kavach AI does differently:<p>* Local-first deterministic AST + cross-file taint analysis across Python, JS&#x2F;TS, Go, C&#x2F;C++, and Terraform — no source code leaves your terminal or CI runner (`pip install --upgrade kavach-ai &amp;&amp; kavach .`).<p>* Context-preserving .patch diffs and GitHub inline suggestion fixes (`git apply autopatch.patch`, or `--heal --test-cmd &quot;pytest&quot;` with automatic rollback if tests fail).<p>* Low-noise guardrails: On the BenchProctor 2026.12.01 out-of-sample holdout (2,160 unseen Python cases, frozen rules), it scored 0.83% flat FPR and 1.000 CWE naming precision (CWE-78, CWE-89, CWE-502). Scanning its own `core&#x2F;` (23 files, 9,011 LOC) takes ~2.1s pure AST with 0 findings (`python scripts&#x2F;benchmark_local.py`).<p>* Zero-install tryout or self-hosted GitHub App: Paste any public repo into <a href=\"https:&#x2F;&#x2F;kavach-security.vercel.app\" rel=\"nofollow\">https:&#x2F;&#x2F;kavach-security.vercel.app</a> (e.g. `?repo=rajrajak99&#x2F;kavach-ai`), or deploy the Docker&#x2F;Railway&#x2F;Render&#x2F;Fly webhook daemon (`core&#x2F;github_app.py`) for org-wide PR Check Runs.<p>Honest tradeoffs: Static AST + regex rules can still miss complex cross-service dataflows or produce edge-case false positives on unusual wrappers — generated patches are reviewable suggestions, not blind auto-merges.<p>Would love feedback on any false positives you hit on your own repos or which language&#x2F;framework taint sinks we should add next!",
+        "title": "Show HN: Kavach AI – Local AST security scanner with 0.83% FPR and Git patches",
+        "updated_at": "2026-12-16T14:09:11Z",
+        "url": "https://github.com/rajrajak99/kavach-ai"
       },
       "source": "hackernews",
-      "summary": "",
-      "title": "Zero-dependency Python CLI to audit MCP server context token overhead",
-      "url": "https://github.com/xiaohuoshuan928/mcp-token-audit"
+      "summary": "Hey HN,<p>I built Kavach AI (Apache-2.0, <a href=\"https:&#x2F;&#x2F;github.com&#x2F;rajrajak99&#x2F;kavach-ai\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;rajrajak99&#x2F;kavach-ai</a>) because most SAST tools I tried in CI either took 30-60+ seconds per run, uploaded source code to external clouds, or spammed pull requests with style&#x2F;false-positive noise so devs muted the bot.<p>What Kavach AI does differently:<p>* Local-first deterministic AST + cross-file taint analysis across Python, JS&#x2F;TS, Go, C&#x2F;C++, and Terraform — no source code leaves your terminal or CI runner (`pip install --upgrade kavach-ai &amp;&amp; kavach .`).<p>* Context-preserving .patch diffs and GitHub inline suggestion fixes (`git apply autopatch.patch`, or `--heal --test-cmd &quot;pytest&quot;` with automatic rollback if tests fail).<p>* Low-noise guardrails: On the BenchProctor 2026.12.01 out-of-sample holdout (2,160 unseen Python cases, frozen rules), it scored 0.83% flat FPR and 1.000 CWE naming precision (CWE-78, CWE-89, CWE-502). Scanning its own `core&#x2F;` (23 files, 9,011 LOC) takes ~2.1s pure AST with 0 findings (`python scripts&#x2F;benchmark_local.py`).<p>* Zero-install tryout or self-hosted GitHub App: Paste any public repo into <a href=\"https:&#x2F;&#x2F;kavach-security.vercel.app\" rel=\"nofollow\">https:&#x2F;&#x2F;kavach-security.vercel.app</a> (e.g. `?repo=rajrajak99&#x2F;kavach-ai`), or deploy the Docker&#x2F;Railway&#x2F;Render&#x2F;Fly webhook daemon (`core&#x2F;github_app.py`) for org-wide PR Check Runs.<p>Honest tradeoffs: Static AST + regex rules can still miss complex cross-service dataflows or produce edge-case false positives on unusual wrappers — generated patches are reviewable suggestions, not blind auto-merges.<p>Would love feedback on any false positives you hit on your own repos or which language&#x2F;framework taint sinks we should add next!",
+      "title": "Show HN: Kavach AI – Local AST security scanner with 0.83% FPR and Git patches",
+      "url": "https://github.com/rajrajak99/kavach-ai"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "hackernews:50859758",
+      "id": "hackernews:50905569",
       "metadata": {
-        "author": "Vivek_Reddy04",
+        "author": "Aboriginer",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50859758",
+        "hn_url": "https://news.ycombinator.com/item?id=50905569",
         "points": 2
       },
-      "published_at": "2026-12-11T21:48:48Z",
+      "published_at": "2026-12-15T14:45:44Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Vivek_Reddy04"
+            "value": "Aboriginer"
           },
           "title": {
             "fullyHighlighted": false,
@@ -1454,163 +1374,281 @@
             "matchedWords": [
               "python"
             ],
-            "value": "Offline first data synchronization for <em>Python</em> applications"
+            "value": "Spatial Harness – Grounding VLM Spatial Reasoning in MuJoCo via <em>Python</em> and MCP"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://github.com/VivekReddy10-08-2004/sync-sdk"
+            "value": "https://github.com/tmlr-group/Spatial-Harness"
           }
         },
         "_tags": [
           "story",
-          "author_Vivek_Reddy04",
-          "story_50859758"
+          "author_Aboriginer",
+          "story_50905569"
         ],
-        "author": "Vivek_Reddy04",
+        "author": "Aboriginer",
         "children": [
-          50859759
+          50905574
         ],
-        "created_at": "2026-12-11T21:48:48Z",
-        "created_at_i": 1797025728,
+        "created_at": "2026-12-15T14:45:44Z",
+        "created_at_i": 1797345944,
         "num_comments": 0,
-        "objectID": "50859758",
+        "objectID": "50905569",
         "points": 2,
-        "story_id": 50859758,
-        "title": "Offline first data synchronization for Python applications",
-        "updated_at": "2026-12-11T21:51:42Z",
-        "url": "https://github.com/VivekReddy10-08-2004/sync-sdk"
+        "story_id": 50905569,
+        "title": "Spatial Harness – Grounding VLM Spatial Reasoning in MuJoCo via Python and MCP",
+        "updated_at": "2026-12-15T14:55:10Z",
+        "url": "https://github.com/tmlr-group/Spatial-Harness"
       },
       "source": "hackernews",
       "summary": "",
-      "title": "Offline first data synchronization for Python applications",
-      "url": "https://github.com/VivekReddy10-08-2004/sync-sdk"
+      "title": "Spatial Harness – Grounding VLM Spatial Reasoning in MuJoCo via Python and MCP",
+      "url": "https://github.com/tmlr-group/Spatial-Harness"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "hackernews:50856041",
+      "id": "hackernews:50905187",
       "metadata": {
-        "author": "aniketray",
+        "author": "markvdlee",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50856041",
+        "hn_url": "https://news.ycombinator.com/item?id=50905187",
+        "points": 3
+      },
+      "published_at": "2026-12-15T14:17:31Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "markvdlee"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Hi HN, I'm Mark. NEXT HMI is an HMI: the touchscreen next to a machine that an operator uses to run it, showing what the PLC is doing.<p>I built it because the HMI software I know makes the job harder than it needs to be. Licences per seat, per tag or per runtime. Editors that get slow as soon as a screen does something non-trivial. Lock-in to one vendor's hardware. Project files you can't meaningfully put in Git.<p>How it works: one server (<em>Python</em>, FastAPI, asyncua) subscribes to the PLC over OPC-UA and pushes values to the browser over a WebSocket. You build the screens in a browser editor (React) while the live values keep updating, and they run on anything with a browser: a panel PC, a laptop, a tablet. A project is a folder of JSON and CSV files, so a moved button or a changed alarm shows up as a normal diff.<p>It also does alarms, a historian, recipes, users and groups, translations (one CSV with a column per language) and custom widgets through an SDK. There's an MCP server built in, so an AI assistant can read and edit a project; writing is off per project until you turn it on.<p>A demo project ships with it, so you don't need a PLC to try it:<p><pre><code>  docker run -d --name nexthmi -p 8000:8000 -p 8443:8443 \\\n    -v nexthmi-data:/data ghcr.io/mpnvdlee/next-hmi:latest\n</code></pre>\nThen open http://localhost:8000. There's also a portable zip for Windows and Apple-silicon macOS.<p>The licence is AGPL-3.0. The open-source build is the whole product; there's a separate proprietary build with an audit trail for regulated plants.<p>Limits: OPC-UA is the only PLC protocol so far, I'm the only developer, and it's young (1.3.0).<p>I'd especially like to hear from people who build or run machines: what would stop you from putting this on one?"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: NEXT HMI – Open-Source, Browser-Based HMI for PLCs over OPC-UA"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/mpnvdlee/next-hmi"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_markvdlee",
+          "story_50905187",
+          "show_hn"
+        ],
+        "author": "markvdlee",
+        "children": [
+          50919967
+        ],
+        "created_at": "2026-12-15T14:17:31Z",
+        "created_at_i": 1797344251,
+        "num_comments": 0,
+        "objectID": "50905187",
+        "points": 3,
+        "story_id": 50905187,
+        "story_text": "Hi HN, I&#x27;m Mark. NEXT HMI is an HMI: the touchscreen next to a machine that an operator uses to run it, showing what the PLC is doing.<p>I built it because the HMI software I know makes the job harder than it needs to be. Licences per seat, per tag or per runtime. Editors that get slow as soon as a screen does something non-trivial. Lock-in to one vendor&#x27;s hardware. Project files you can&#x27;t meaningfully put in Git.<p>How it works: one server (Python, FastAPI, asyncua) subscribes to the PLC over OPC-UA and pushes values to the browser over a WebSocket. You build the screens in a browser editor (React) while the live values keep updating, and they run on anything with a browser: a panel PC, a laptop, a tablet. A project is a folder of JSON and CSV files, so a moved button or a changed alarm shows up as a normal diff.<p>It also does alarms, a historian, recipes, users and groups, translations (one CSV with a column per language) and custom widgets through an SDK. There&#x27;s an MCP server built in, so an AI assistant can read and edit a project; writing is off per project until you turn it on.<p>A demo project ships with it, so you don&#x27;t need a PLC to try it:<p><pre><code>  docker run -d --name nexthmi -p 8000:8000 -p 8443:8443 \\\n    -v nexthmi-data:&#x2F;data ghcr.io&#x2F;mpnvdlee&#x2F;next-hmi:latest\n</code></pre>\nThen open http:&#x2F;&#x2F;localhost:8000. There&#x27;s also a portable zip for Windows and Apple-silicon macOS.<p>The licence is AGPL-3.0. The open-source build is the whole product; there&#x27;s a separate proprietary build with an audit trail for regulated plants.<p>Limits: OPC-UA is the only PLC protocol so far, I&#x27;m the only developer, and it&#x27;s young (1.3.0).<p>I&#x27;d especially like to hear from people who build or run machines: what would stop you from putting this on one?",
+        "title": "Show HN: NEXT HMI – Open-Source, Browser-Based HMI for PLCs over OPC-UA",
+        "updated_at": "2026-12-16T14:15:26Z",
+        "url": "https://github.com/mpnvdlee/next-hmi"
+      },
+      "source": "hackernews",
+      "summary": "Hi HN, I&#x27;m Mark. NEXT HMI is an HMI: the touchscreen next to a machine that an operator uses to run it, showing what the PLC is doing.<p>I built it because the HMI software I know makes the job harder than it needs to be. Licences per seat, per tag or per runtime. Editors that get slow as soon as a screen does something non-trivial. Lock-in to one vendor&#x27;s hardware. Project files you can&#x27;t meaningfully put in Git.<p>How it works: one server (Python, FastAPI, asyncua) subscribes to the PLC over OPC-UA and pushes values to the browser over a WebSocket. You build the screens in a browser editor (React) while the live values keep updating, and they run on anything with a browser: a panel PC, a laptop, a tablet. A project is a folder of JSON and CSV files, so a moved button or a changed alarm shows up as a normal diff.<p>It also does alarms, a historian, recipes, users and groups, translations (one CSV with a column per language) and custom widgets through an SDK. There&#x27;s an MCP server built in, so an AI assistant can read and edit a project; writing is off per project until you turn it on.<p>A demo project ships with it, so you don&#x27;t need a PLC to try it:<p><pre><code>  docker run -d --name nexthmi -p 8000:8000 -p 8443:8443 \\\n    -v nexthmi-data:&#x2F;data ghcr.io&#x2F;mpnvdlee&#x2F;next-hmi:latest\n</code></pre>\nThen open http:&#x2F;&#x2F;localhost:8000. There&#x27;s also a portable zip for Windows and Apple-silicon macOS.<p>The licence is AGPL-3.0. The open-source build is the whole product; there&#x27;s a separate proprietary build with an audit trail for regulated plants.<p>Limits: OPC-UA is the only PLC protocol so far, I&#x27;m the only developer, and it&#x27;s young (1.3.0).<p>I&#x27;d especially like to hear from people who build or run machines: what would stop you from putting this on one?",
+      "title": "Show HN: NEXT HMI – Open-Source, Browser-Based HMI for PLCs over OPC-UA",
+      "url": "https://github.com/mpnvdlee/next-hmi"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50903973",
+      "metadata": {
+        "author": "codemind",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50903973",
         "points": 1
       },
-      "published_at": "2026-12-11T17:17:37Z",
+      "published_at": "2026-12-15T12:31:29Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "aniketray"
+            "value": "codemind"
           },
-          "story_text": {
+          "title": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "python"
             ],
-            "value": "Hi HN, I'm the author of ccbuild.<p>I built this because I got tired of switching context between C++ and CMake's DSL (or maintaining separate <em>Python</em>/Starlark scripts) just to configure a project. Most C/C++ engineers at some point (myself included) have spent way too much time grabbing CMake snippets we only partly understand and doing trial-and-error until the build turns green.<p>Instead of debugging a separate DSL (specially text files for CMake/Make), you get the same compiler errors, type safety, and IDE autocompletion you already rely on for your application code.<p>ccbuild uses ninja purely under the hood to create the in-memory graph nodes directly without going through the parsing phase and starts the build. I will agree upfront that I have used my fair share of AI in building this and have compiled a few well-known popular C++ projects.<p>If C++ devs like the idea, please hit that star button on github - it will give me enough motivation to take it to the next level.<p>TL;DR: You should not need anything but a C++ compiler to build a C++ project."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: [ccbuild] A C++ build system where your build scripts are C++"
+            "value": "<em>Python</em> Job Ads Mention Claude Code More Often Than Django"
           },
           "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/aniket-ray/ccbuild"
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "https://jobs.codemind.site/reports/<em>python</em>-jobs-2026-12"
           }
         },
         "_tags": [
           "story",
-          "author_aniketray",
-          "story_50856041",
-          "show_hn"
+          "author_codemind",
+          "story_50903973"
         ],
-        "author": "aniketray",
-        "created_at": "2026-12-11T17:17:37Z",
-        "created_at_i": 1797009457,
+        "author": "codemind",
+        "created_at": "2026-12-15T12:31:29Z",
+        "created_at_i": 1797337889,
         "num_comments": 0,
-        "objectID": "50856041",
+        "objectID": "50903973",
         "points": 1,
-        "story_id": 50856041,
-        "story_text": "Hi HN, I&#x27;m the author of ccbuild.<p>I built this because I got tired of switching context between C++ and CMake&#x27;s DSL (or maintaining separate Python&#x2F;Starlark scripts) just to configure a project. Most C&#x2F;C++ engineers at some point (myself included) have spent way too much time grabbing CMake snippets we only partly understand and doing trial-and-error until the build turns green.<p>Instead of debugging a separate DSL (specially text files for CMake&#x2F;Make), you get the same compiler errors, type safety, and IDE autocompletion you already rely on for your application code.<p>ccbuild uses ninja purely under the hood to create the in-memory graph nodes directly without going through the parsing phase and starts the build. I will agree upfront that I have used my fair share of AI in building this and have compiled a few well-known popular C++ projects.<p>If C++ devs like the idea, please hit that star button on github - it will give me enough motivation to take it to the next level.<p>TL;DR: You should not need anything but a C++ compiler to build a C++ project.",
-        "title": "Show HN: [ccbuild] A C++ build system where your build scripts are C++",
-        "updated_at": "2026-12-11T17:23:01Z",
-        "url": "https://github.com/aniket-ray/ccbuild"
+        "story_id": 50903973,
+        "title": "Python Job Ads Mention Claude Code More Often Than Django",
+        "updated_at": "2026-12-15T12:35:08Z",
+        "url": "https://jobs.codemind.site/reports/python-jobs-2026-12"
       },
       "source": "hackernews",
-      "summary": "Hi HN, I&#x27;m the author of ccbuild.<p>I built this because I got tired of switching context between C++ and CMake&#x27;s DSL (or maintaining separate Python&#x2F;Starlark scripts) just to configure a project. Most C&#x2F;C++ engineers at some point (myself included) have spent way too much time grabbing CMake snippets we only partly understand and doing trial-and-error until the build turns green.<p>Instead of debugging a separate DSL (specially text files for CMake&#x2F;Make), you get the same compiler errors, type safety, and IDE autocompletion you already rely on for your application code.<p>ccbuild uses ninja purely under the hood to create the in-memory graph nodes directly without going through the parsing phase and starts the build. I will agree upfront that I have used my fair share of AI in building this and have compiled a few well-known popular C++ projects.<p>If C++ devs like the idea, please hit that star button on github - it will give me enough motivation to take it to the next level.<p>TL;DR: You should not need anything but a C++ compiler to build a C++ project.",
-      "title": "Show HN: [ccbuild] A C++ build system where your build scripts are C++",
-      "url": "https://github.com/aniket-ray/ccbuild"
+      "summary": "",
+      "title": "Python Job Ads Mention Claude Code More Often Than Django",
+      "url": "https://jobs.codemind.site/reports/python-jobs-2026-12"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
-      "id": "hackernews:50854743",
+      "id": "hackernews:50901561",
       "metadata": {
-        "author": "itaysk",
+        "author": "ankitg12",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50854743",
-        "points": 5
+        "hn_url": "https://news.ycombinator.com/item?id=50901561",
+        "points": 2
       },
-      "published_at": "2026-12-11T15:52:00Z",
+      "published_at": "2026-12-15T06:18:10Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "itaysk"
+            "value": "ankitg12"
           },
-          "story_text": {
+          "title": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "python"
             ],
-            "value": "Recently I’ve been working with agents in a way that I think stands out among conventional methods. After receiving positive feedback from colleagues who've tried it, we decided to refine the idea and create an OSS CLI tool to facilitate it. We’re excited to launch it here and hope you’ll like it!<p>Background: I too customized my coding agent setup with highly recommended skills, useful MCP server, comprehensive AGENTS.md rules, and what not. It started well, but over time this setup grew unwieldily. I lost track of what I put there and why, and what is relevant or stale. All of this baggage enters the context and drives my agent's behavior, decisions and results. A skill I once tried for a project, gets triggered in an arbitrary chat, and worse, could conflict with another prompt. Moving this into repo scope doesn't help because now I need to sync and update across many different repos. Plus, when others in my team work on the repo, that setup mixed with their's, which added a whole other dimension of friction.<p>My solution was to reorganize the bloated coding agent setup into lean, self-contained packages of instructions, skills, MCPs, and hooks. In other words, to create purposeful agents out of my existing coding agent. Every agent declares its metadata and dependencies in a toml file, which is locked to ensure reproducibility (think uv). I push this agent to a Git repo, and share it with my team, use it in another project, or deploy it to another environment. The agent runs on the user’s coding agent, but doesn't mix with their personal settings or with other agents, so anyone who runs an agent gets exactly the setup originally intended (think <em>Python</em> virtual environments). The agent package is portable and harness agnostic, so I can mix different harnesses in the same flow (think adversary reviews), use the right harnesses&amp;model for the job (think dev subscription vs production), and have the freedom to switch anytime.\nThe CLI tool has even more useful features, such as secret management, scripting with agents, session management, micro VM, containerization and more.<p>Hope you find this useful and looking forward to your questions and feedback."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Pandra – Declarative, portable, and reproducible AI agents"
+            "value": "Src layout vs. flat layout – <em>Python</em> Packaging User Guide"
           },
           "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/pandra-io/pandra/"
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "https://packaging.<em>python</em>.org/en/latest/discussions/src-layout-vs-flat-layout/"
           }
         },
         "_tags": [
           "story",
-          "author_itaysk",
-          "story_50854743",
-          "show_hn"
+          "author_ankitg12",
+          "story_50901561"
         ],
-        "author": "itaysk",
-        "created_at": "2026-12-11T15:52:00Z",
-        "created_at_i": 1797004320,
+        "author": "ankitg12",
+        "created_at": "2026-12-15T06:18:10Z",
+        "created_at_i": 1797315490,
         "num_comments": 0,
-        "objectID": "50854743",
-        "points": 5,
-        "story_id": 50854743,
-        "story_text": "Recently I’ve been working with agents in a way that I think stands out among conventional methods. After receiving positive feedback from colleagues who&#x27;ve tried it, we decided to refine the idea and create an OSS CLI tool to facilitate it. We’re excited to launch it here and hope you’ll like it!<p>Background: I too customized my coding agent setup with highly recommended skills, useful MCP server, comprehensive AGENTS.md rules, and what not. It started well, but over time this setup grew unwieldily. I lost track of what I put there and why, and what is relevant or stale. All of this baggage enters the context and drives my agent&#x27;s behavior, decisions and results. A skill I once tried for a project, gets triggered in an arbitrary chat, and worse, could conflict with another prompt. Moving this into repo scope doesn&#x27;t help because now I need to sync and update across many different repos. Plus, when others in my team work on the repo, that setup mixed with their&#x27;s, which added a whole other dimension of friction.<p>My solution was to reorganize the bloated coding agent setup into lean, self-contained packages of instructions, skills, MCPs, and hooks. In other words, to create purposeful agents out of my existing coding agent. Every agent declares its metadata and dependencies in a toml file, which is locked to ensure reproducibility (think uv). I push this agent to a Git repo, and share it with my team, use it in another project, or deploy it to another environment. The agent runs on the user’s coding agent, but doesn&#x27;t mix with their personal settings or with other agents, so anyone who runs an agent gets exactly the setup originally intended (think Python virtual environments). The agent package is portable and harness agnostic, so I can mix different harnesses in the same flow (think adversary reviews), use the right harnesses&amp;model for the job (think dev subscription vs production), and have the freedom to switch anytime.\nThe CLI tool has even more useful features, such as secret management, scripting with agents, session management, micro VM, containerization and more.<p>Hope you find this useful and looking forward to your questions and feedback.",
-        "title": "Show HN: Pandra – Declarative, portable, and reproducible AI agents",
-        "updated_at": "2026-12-11T17:07:58Z",
-        "url": "https://github.com/pandra-io/pandra/"
+        "objectID": "50901561",
+        "points": 2,
+        "story_id": 50901561,
+        "title": "Src layout vs. flat layout – Python Packaging User Guide",
+        "updated_at": "2026-12-15T06:44:07Z",
+        "url": "https://packaging.python.org/en/latest/discussions/src-layout-vs-flat-layout/"
       },
       "source": "hackernews",
-      "summary": "Recently I’ve been working with agents in a way that I think stands out among conventional methods. After receiving positive feedback from colleagues who&#x27;ve tried it, we decided to refine the idea and create an OSS CLI tool to facilitate it. We’re excited to launch it here and hope you’ll like it!<p>Background: I too customized my coding agent setup with highly recommended skills, useful MCP server, comprehensive AGENTS.md rules, and what not. It started well, but over time this setup grew unwieldily. I lost track of what I put there and why, and what is relevant or stale. All of this baggage enters the context and drives my agent&#x27;s behavior, decisions and results. A skill I once tried for a project, gets triggered in an arbitrary chat, and worse, could conflict with another prompt. Moving this into repo scope doesn&#x27;t help because now I need to sync and update across many different repos. Plus, when others in my team work on the repo, that setup mixed with their&#x27;s, which added a whole other dimension of friction.<p>My solution was to reorganize the bloated coding agent setup into lean, self-contained packages of instructions, skills, MCPs, and hooks. In other words, to create purposeful agents out of my existing coding agent. Every agent declares its metadata and dependencies in a toml file, which is locked to ensure reproducibility (think uv). I push this agent to a Git repo, and share it with my team, use it in another project, or deploy it to another environment. The agent runs on the user’s coding agent, but doesn&#x27;t mix with their personal settings or with other agents, so anyone who runs an agent gets exactly the setup originally intended (think Python virtual environments). The agent package is portable and harness agnostic, so I can mix different harnesses in the same flow (think adversary reviews), use the right harnesses&amp;model for the job (think dev subscription vs production), and have the freedom to switch anytime.\nThe CLI tool has even more useful features, such as secret management, scripting with agents, session management, micro VM, containerization and more.<p>Hope you find this useful and looking forward to your questions and feedback.",
-      "title": "Show HN: Pandra – Declarative, portable, and reproducible AI agents",
-      "url": "https://github.com/pandra-io/pandra/"
+      "summary": "",
+      "title": "Src layout vs. flat layout – Python Packaging User Guide",
+      "url": "https://packaging.python.org/en/latest/discussions/src-layout-vs-flat-layout/"
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50897707",
+      "metadata": {
+        "author": "bucket2015",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50897707",
+        "points": 1
+      },
+      "published_at": "2026-12-14T21:50:58Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "bucket2015"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "When <em>Python</em> Sets the Pace in a Postgres Benchmark"
+          },
+          "url": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "https://richyen.com/postgres/2026/12/14/benchmarking_the_<em>python</em>_benchmark.html"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_bucket2015",
+          "story_50897707"
+        ],
+        "author": "bucket2015",
+        "created_at": "2026-12-14T21:50:58Z",
+        "created_at_i": 1797285058,
+        "num_comments": 0,
+        "objectID": "50897707",
+        "points": 1,
+        "story_id": 50897707,
+        "title": "When Python Sets the Pace in a Postgres Benchmark",
+        "updated_at": "2026-12-14T21:52:23Z",
+        "url": "https://richyen.com/postgres/2026/12/14/benchmarking_the_python_benchmark.html"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "When Python Sets the Pace in a Postgres Benchmark",
+      "url": "https://richyen.com/postgres/2026/12/14/benchmarking_the_python_benchmark.html"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/datamodel-code-generator",
       "metadata": {
@@ -1634,7 +1672,8 @@
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/wemake-python-styleguide",
       "metadata": {
@@ -1658,7 +1697,8 @@
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/setup-python",
       "metadata": {
@@ -1682,7 +1722,8 @@
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/pypi-publish",
       "metadata": {
@@ -1706,7 +1747,8 @@
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/python-semantic-release",
       "metadata": {
@@ -1730,7 +1772,8 @@
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/skylos-python-sast-dead-code-detection-pr-gate",
       "metadata": {
@@ -1754,7 +1797,8 @@
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/publish-test-results",
       "metadata": {
@@ -1778,7 +1822,8 @@
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/python-poetry-action",
       "metadata": {
@@ -1802,7 +1847,8 @@
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/pycharm-python-security-scanner",
       "metadata": {
@@ -1826,7 +1872,8 @@
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/ruff-action",
       "metadata": {
@@ -1850,7 +1897,8 @@
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/travis-ci",
       "metadata": {
@@ -1875,7 +1923,8 @@
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/django-doctor",
       "metadata": {
@@ -1900,7 +1949,8 @@
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/metabob-app",
       "metadata": {
@@ -1925,7 +1975,8 @@
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/pep-8-speaks",
       "metadata": {
@@ -1950,7 +2001,8 @@
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/pullapprove",
       "metadata": {
@@ -1975,7 +2027,8 @@
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/codeflash-ai",
       "metadata": {
@@ -2000,7 +2053,8 @@
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/myget",
       "metadata": {
@@ -2025,7 +2079,8 @@
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/helipod-app",
       "metadata": {
@@ -2050,7 +2105,8 @@
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/watchman-pypi",
       "metadata": {
@@ -2075,7 +2131,8 @@
     },
     {
       "analysis": {
-        "status": "skipped"
+        "error": "Ollama request failed: timed out",
+        "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/bemu-chat",
       "metadata": {
@@ -2099,7 +2156,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-14T16:52:13.318822+00:00",
+  "generated_at": "2026-12-17T05:19:37.691013+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
