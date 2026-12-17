@@ -12,449 +12,568 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:astronode-mcp",
+      "id": "pypi:petlium",
       "metadata": {
-        "package_name": "astronode-mcp"
+        "package_name": "petlium"
       },
-      "published_at": "Thu, 17 Dec 2026 05:10:30 GMT",
+      "published_at": "Thu, 17 Dec 2026 12:41:02 GMT",
       "raw": {
-        "description": "MCP server for the AstroNode astrology API - every Vedic, KP, Lal Kitab, Western, numerology and tarot endpoint as a tool for Claude, Cursor and other MCP clients.",
-        "guid": "https://pypi.org/project/astronode-mcp/",
-        "link": "https://pypi.org/project/astronode-mcp/",
-        "pubDate": "Thu, 17 Dec 2026 05:10:30 GMT",
-        "title": "astronode-mcp added to PyPI"
+        "description": "Official Python client for Petlium",
+        "guid": "https://pypi.org/project/petlium/",
+        "link": "https://pypi.org/project/petlium/",
+        "pubDate": "Thu, 17 Dec 2026 12:41:02 GMT",
+        "title": "petlium added to PyPI"
       },
       "source": "pypi",
-      "summary": "MCP server for the AstroNode astrology API - every Vedic, KP, Lal Kitab, Western, numerology and tarot endpoint as a tool for Claude, Cursor and other MCP clients.",
-      "title": "astronode-mcp",
-      "url": "https://pypi.org/project/astronode-mcp/"
+      "summary": "Official Python client for Petlium",
+      "title": "petlium",
+      "url": "https://pypi.org/project/petlium/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:tigrbl-containers",
+      "id": "pypi:skytale",
       "metadata": {
-        "package_name": "tigrbl-containers"
+        "package_name": "skytale"
       },
-      "published_at": "Thu, 17 Dec 2026 05:10:24 GMT",
+      "published_at": "Thu, 17 Dec 2026 12:40:51 GMT",
       "raw": {
-        "description": "Container providers for structured byte streams.",
-        "guid": "https://pypi.org/project/tigrbl-containers/",
-        "link": "https://pypi.org/project/tigrbl-containers/",
-        "pubDate": "Thu, 17 Dec 2026 05:10:24 GMT",
-        "title": "tigrbl-containers added to PyPI"
+        "description": "Checks lockfiles, SBOMs and vendored source against OSV. Every search is FHE-encrypted locally.",
+        "guid": "https://pypi.org/project/skytale/",
+        "link": "https://pypi.org/project/skytale/",
+        "pubDate": "Thu, 17 Dec 2026 12:40:51 GMT",
+        "title": "skytale added to PyPI"
       },
       "source": "pypi",
-      "summary": "Container providers for structured byte streams.",
-      "title": "tigrbl-containers",
-      "url": "https://pypi.org/project/tigrbl-containers/"
+      "summary": "Checks lockfiles, SBOMs and vendored source against OSV. Every search is FHE-encrypted locally.",
+      "title": "skytale",
+      "url": "https://pypi.org/project/skytale/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:dataflow-l2-mcp",
+      "id": "pypi:seaf-receipt",
       "metadata": {
-        "package_name": "dataflow-l2-mcp"
+        "package_name": "seaf-receipt"
       },
-      "published_at": "Thu, 17 Dec 2026 05:09:24 GMT",
+      "published_at": "Thu, 17 Dec 2026 12:38:35 GMT",
       "raw": {
-        "description": "A 股历史 Level2 的 stdio MCP 服务：免费试读、有限预览和本地导出",
-        "guid": "https://pypi.org/project/dataflow-l2-mcp/",
-        "link": "https://pypi.org/project/dataflow-l2-mcp/",
-        "pubDate": "Thu, 17 Dec 2026 05:09:24 GMT",
-        "title": "dataflow-l2-mcp added to PyPI"
+        "description": "Квиток телеметрии запуска инструментов SEAF (seaf.archgov.receipt.v1)",
+        "guid": "https://pypi.org/project/seaf-receipt/",
+        "link": "https://pypi.org/project/seaf-receipt/",
+        "pubDate": "Thu, 17 Dec 2026 12:38:35 GMT",
+        "title": "seaf-receipt added to PyPI"
       },
       "source": "pypi",
-      "summary": "A 股历史 Level2 的 stdio MCP 服务：免费试读、有限预览和本地导出",
-      "title": "dataflow-l2-mcp",
-      "url": "https://pypi.org/project/dataflow-l2-mcp/"
+      "summary": "Квиток телеметрии запуска инструментов SEAF (seaf.archgov.receipt.v1)",
+      "title": "seaf-receipt",
+      "url": "https://pypi.org/project/seaf-receipt/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:dataflow-l2",
+      "id": "pypi:kubescryer",
       "metadata": {
-        "package_name": "dataflow-l2"
+        "package_name": "kubescryer"
       },
-      "published_at": "Thu, 17 Dec 2026 05:08:20 GMT",
+      "published_at": "Thu, 17 Dec 2026 12:38:26 GMT",
       "raw": {
-        "description": "A 股历史 Level2 Python SDK：免密样例、逐笔成交、委托、十档行情与本地缓存",
-        "guid": "https://pypi.org/project/dataflow-l2/",
-        "link": "https://pypi.org/project/dataflow-l2/",
-        "pubDate": "Thu, 17 Dec 2026 05:08:20 GMT",
-        "title": "dataflow-l2 added to PyPI"
+        "description": "Local, read-only Kubernetes explorer: ask a question, get an interactive visual answer.",
+        "guid": "https://pypi.org/project/kubescryer/",
+        "link": "https://pypi.org/project/kubescryer/",
+        "pubDate": "Thu, 17 Dec 2026 12:38:26 GMT",
+        "title": "kubescryer added to PyPI"
       },
       "source": "pypi",
-      "summary": "A 股历史 Level2 Python SDK：免密样例、逐笔成交、委托、十档行情与本地缓存",
-      "title": "dataflow-l2",
-      "url": "https://pypi.org/project/dataflow-l2/"
+      "summary": "Local, read-only Kubernetes explorer: ask a question, get an interactive visual answer.",
+      "title": "kubescryer",
+      "url": "https://pypi.org/project/kubescryer/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:gdkit-mcp",
+      "id": "pypi:research-skills-tools",
       "metadata": {
-        "package_name": "gdkit-mcp"
+        "package_name": "research-skills-tools"
       },
-      "published_at": "Thu, 17 Dec 2026 05:08:07 GMT",
+      "published_at": "Thu, 17 Dec 2026 12:35:37 GMT",
       "raw": {
-        "description": "MCP server for Godot 4 GDScript projects",
-        "guid": "https://pypi.org/project/gdkit-mcp/",
-        "link": "https://pypi.org/project/gdkit-mcp/",
-        "pubDate": "Thu, 17 Dec 2026 05:08:07 GMT",
-        "title": "gdkit-mcp added to PyPI"
+        "description": "Command-line tools for reproducible research: paper consistency checks, numbers registry, revision diffs, and evidence integrity.",
+        "guid": "https://pypi.org/project/research-skills-tools/",
+        "link": "https://pypi.org/project/research-skills-tools/",
+        "pubDate": "Thu, 17 Dec 2026 12:35:37 GMT",
+        "title": "research-skills-tools added to PyPI"
       },
       "source": "pypi",
-      "summary": "MCP server for Godot 4 GDScript projects",
-      "title": "gdkit-mcp",
-      "url": "https://pypi.org/project/gdkit-mcp/"
+      "summary": "Command-line tools for reproducible research: paper consistency checks, numbers registry, revision diffs, and evidence integrity.",
+      "title": "research-skills-tools",
+      "url": "https://pypi.org/project/research-skills-tools/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:prologify",
+      "id": "pypi:circuitpython-adafruit-dht",
       "metadata": {
-        "package_name": "prologify"
+        "package_name": "circuitpython-adafruit-dht"
       },
-      "published_at": "Thu, 17 Dec 2026 05:05:47 GMT",
+      "published_at": "Thu, 17 Dec 2026 12:35:31 GMT",
       "raw": {
-        "description": "Prolog reasoning as pure data structures: unification, backtracking, and saturation without Prolog syntax",
-        "guid": "https://pypi.org/project/prologify/",
-        "link": "https://pypi.org/project/prologify/",
-        "pubDate": "Thu, 17 Dec 2026 05:05:47 GMT",
-        "title": "prologify added to PyPI"
+        "description": "Minimal DHT11/DHT21/DHT22 temperature and humidity driver; a simplified fork of adafruit-circuitpython-dht.",
+        "guid": "https://pypi.org/project/circuitpython-adafruit-dht/",
+        "link": "https://pypi.org/project/circuitpython-adafruit-dht/",
+        "pubDate": "Thu, 17 Dec 2026 12:35:31 GMT",
+        "title": "circuitpython-adafruit-dht added to PyPI"
       },
       "source": "pypi",
-      "summary": "Prolog reasoning as pure data structures: unification, backtracking, and saturation without Prolog syntax",
-      "title": "prologify",
-      "url": "https://pypi.org/project/prologify/"
+      "summary": "Minimal DHT11/DHT21/DHT22 temperature and humidity driver; a simplified fork of adafruit-circuitpython-dht.",
+      "title": "circuitpython-adafruit-dht",
+      "url": "https://pypi.org/project/circuitpython-adafruit-dht/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:raindrop-workload-identity",
+      "id": "pypi:linkml-incremental-validator",
       "metadata": {
-        "package_name": "raindrop-workload-identity"
+        "package_name": "linkml-incremental-validator"
       },
-      "published_at": "Thu, 17 Dec 2026 05:05:30 GMT",
+      "published_at": "Thu, 17 Dec 2026 12:32:10 GMT",
       "raw": {
-        "author": "sdk@raindrop.ai",
-        "description": "Short-lived Raindrop credentials for Google Cloud workloads",
-        "guid": "https://pypi.org/project/raindrop-workload-identity/",
-        "link": "https://pypi.org/project/raindrop-workload-identity/",
-        "pubDate": "Thu, 17 Dec 2026 05:05:30 GMT",
-        "title": "raindrop-workload-identity added to PyPI"
+        "description": "Relational constraints and dependency-aware incremental checks for LinkML",
+        "guid": "https://pypi.org/project/linkml-incremental-validator/",
+        "link": "https://pypi.org/project/linkml-incremental-validator/",
+        "pubDate": "Thu, 17 Dec 2026 12:32:10 GMT",
+        "title": "linkml-incremental-validator added to PyPI"
       },
       "source": "pypi",
-      "summary": "Short-lived Raindrop credentials for Google Cloud workloads",
-      "title": "raindrop-workload-identity",
-      "url": "https://pypi.org/project/raindrop-workload-identity/"
+      "summary": "Relational constraints and dependency-aware incremental checks for LinkML",
+      "title": "linkml-incremental-validator",
+      "url": "https://pypi.org/project/linkml-incremental-validator/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:oxifrost",
+      "id": "pypi:faultline-mcp",
       "metadata": {
-        "package_name": "oxifrost"
+        "package_name": "faultline-mcp"
       },
-      "published_at": "Thu, 17 Dec 2026 05:05:21 GMT",
+      "published_at": "Thu, 17 Dec 2026 12:30:56 GMT",
       "raw": {
-        "description": "Read model IDs from OpenAI, Anthropic and Codex model catalogs",
-        "guid": "https://pypi.org/project/oxifrost/",
-        "link": "https://pypi.org/project/oxifrost/",
-        "pubDate": "Thu, 17 Dec 2026 05:05:21 GMT",
-        "title": "oxifrost added to PyPI"
+        "description": "Strictly read-only, provider-agnostic MCP server for automated incident triage and root-cause analysis",
+        "guid": "https://pypi.org/project/faultline-mcp/",
+        "link": "https://pypi.org/project/faultline-mcp/",
+        "pubDate": "Thu, 17 Dec 2026 12:30:56 GMT",
+        "title": "faultline-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Read model IDs from OpenAI, Anthropic and Codex model catalogs",
-      "title": "oxifrost",
-      "url": "https://pypi.org/project/oxifrost/"
+      "summary": "Strictly read-only, provider-agnostic MCP server for automated incident triage and root-cause analysis",
+      "title": "faultline-mcp",
+      "url": "https://pypi.org/project/faultline-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:phobench-cv",
+      "id": "pypi:kinetiq",
       "metadata": {
-        "package_name": "phobench-cv"
+        "package_name": "kinetiq"
       },
-      "published_at": "Thu, 17 Dec 2026 05:05:04 GMT",
+      "published_at": "Thu, 17 Dec 2026 12:28:27 GMT",
       "raw": {
-        "author": "sivakumar.pinnasi@cryptopix.in",
-        "description": "Open-source scientific Python framework for reproducible noise sensitivity benchmarking of continuous-variable photonic quantum circuits.",
-        "guid": "https://pypi.org/project/phobench-cv/",
-        "link": "https://pypi.org/project/phobench-cv/",
-        "pubDate": "Thu, 17 Dec 2026 05:05:04 GMT",
-        "title": "phobench-cv added to PyPI"
+        "description": "Reproducible enzyme kinetics and dose-response analysis with uncertainty and model comparison",
+        "guid": "https://pypi.org/project/kinetiq/",
+        "link": "https://pypi.org/project/kinetiq/",
+        "pubDate": "Thu, 17 Dec 2026 12:28:27 GMT",
+        "title": "kinetiq added to PyPI"
       },
       "source": "pypi",
-      "summary": "Open-source scientific Python framework for reproducible noise sensitivity benchmarking of continuous-variable photonic quantum circuits.",
-      "title": "phobench-cv",
-      "url": "https://pypi.org/project/phobench-cv/"
+      "summary": "Reproducible enzyme kinetics and dose-response analysis with uncertainty and model comparison",
+      "title": "kinetiq",
+      "url": "https://pypi.org/project/kinetiq/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:lexilock",
+      "id": "pypi:zvenoai",
       "metadata": {
-        "package_name": "lexilock"
+        "package_name": "zvenoai"
       },
-      "published_at": "Thu, 17 Dec 2026 05:04:17 GMT",
+      "published_at": "Thu, 17 Dec 2026 12:26:13 GMT",
       "raw": {
-        "author": "kakaiba+pypi@gmail.com",
-        "description": "An encrypted, dict-like record store in a single file.",
-        "guid": "https://pypi.org/project/lexilock/",
-        "link": "https://pypi.org/project/lexilock/",
-        "pubDate": "Thu, 17 Dec 2026 05:04:17 GMT",
-        "title": "LexiLock added to PyPI"
+        "author": "support@zveno.ai",
+        "description": "Official Python SDK for ZvenoAI: hundreds of AI models behind one API key, billed in rubles",
+        "guid": "https://pypi.org/project/zvenoai/",
+        "link": "https://pypi.org/project/zvenoai/",
+        "pubDate": "Thu, 17 Dec 2026 12:26:13 GMT",
+        "title": "zvenoai added to PyPI"
       },
       "source": "pypi",
-      "summary": "An encrypted, dict-like record store in a single file.",
-      "title": "lexilock",
-      "url": "https://pypi.org/project/lexilock/"
+      "summary": "Official Python SDK for ZvenoAI: hundreds of AI models behind one API key, billed in rubles",
+      "title": "zvenoai",
+      "url": "https://pypi.org/project/zvenoai/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:engram-kg",
+      "id": "pypi:phylogyver",
       "metadata": {
-        "package_name": "engram-kg"
+        "package_name": "phylogyver"
       },
-      "published_at": "Thu, 17 Dec 2026 05:01:17 GMT",
+      "published_at": "Thu, 17 Dec 2026 12:25:22 GMT",
       "raw": {
-        "description": "Agent-maintained Markdown knowledge graph in Git, with deterministic validation, security gates, and hybrid search.",
-        "guid": "https://pypi.org/project/engram-kg/",
-        "link": "https://pypi.org/project/engram-kg/",
-        "pubDate": "Thu, 17 Dec 2026 05:01:17 GMT",
-        "title": "engram-kg added to PyPI"
+        "description": "Prepare genome-evolution datasets (genomes, species trees, gene families) for reconciliation software",
+        "guid": "https://pypi.org/project/phylogyver/",
+        "link": "https://pypi.org/project/phylogyver/",
+        "pubDate": "Thu, 17 Dec 2026 12:25:22 GMT",
+        "title": "phylogyver added to PyPI"
       },
       "source": "pypi",
-      "summary": "Agent-maintained Markdown knowledge graph in Git, with deterministic validation, security gates, and hybrid search.",
-      "title": "engram-kg",
-      "url": "https://pypi.org/project/engram-kg/"
+      "summary": "Prepare genome-evolution datasets (genomes, species trees, gene families) for reconciliation software",
+      "title": "phylogyver",
+      "url": "https://pypi.org/project/phylogyver/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:robosled",
+      "id": "pypi:triagehawk-pro",
       "metadata": {
-        "package_name": "robosled"
+        "package_name": "triagehawk-pro"
       },
-      "published_at": "Thu, 17 Dec 2026 05:00:36 GMT",
+      "published_at": "Thu, 17 Dec 2026 12:23:41 GMT",
       "raw": {
-        "description": "A memory guard for the heavy jobs of a developer machine",
-        "guid": "https://pypi.org/project/robosled/",
-        "link": "https://pypi.org/project/robosled/",
-        "pubDate": "Thu, 17 Dec 2026 05:00:36 GMT",
-        "title": "robosled added to PyPI"
+        "description": "Name held for TriageHawk Pro. This package contains no code. The free tool is: pip install triagehawk",
+        "guid": "https://pypi.org/project/triagehawk-pro/",
+        "link": "https://pypi.org/project/triagehawk-pro/",
+        "pubDate": "Thu, 17 Dec 2026 12:23:41 GMT",
+        "title": "triagehawk-pro added to PyPI"
       },
       "source": "pypi",
-      "summary": "A memory guard for the heavy jobs of a developer machine",
-      "title": "robosled",
-      "url": "https://pypi.org/project/robosled/"
+      "summary": "Name held for TriageHawk Pro. This package contains no code. The free tool is: pip install triagehawk",
+      "title": "triagehawk-pro",
+      "url": "https://pypi.org/project/triagehawk-pro/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:vicerpf",
+      "id": "pypi:hongwang",
       "metadata": {
-        "package_name": "vicerpf"
+        "package_name": "hongwang"
       },
-      "published_at": "Thu, 17 Dec 2026 04:56:49 GMT",
+      "published_at": "Thu, 17 Dec 2026 12:22:21 GMT",
       "raw": {
-        "description": "Read GTA VI RPF9 archives (keys from your own game executable)",
-        "guid": "https://pypi.org/project/vicerpf/",
-        "link": "https://pypi.org/project/vicerpf/",
-        "pubDate": "Thu, 17 Dec 2026 04:56:49 GMT",
-        "title": "vicerpf added to PyPI"
+        "description": "hongwang",
+        "guid": "https://pypi.org/project/hongwang/",
+        "link": "https://pypi.org/project/hongwang/",
+        "pubDate": "Thu, 17 Dec 2026 12:22:21 GMT",
+        "title": "hongwang added to PyPI"
       },
       "source": "pypi",
-      "summary": "Read GTA VI RPF9 archives (keys from your own game executable)",
-      "title": "vicerpf",
-      "url": "https://pypi.org/project/vicerpf/"
+      "summary": "hongwang",
+      "title": "hongwang",
+      "url": "https://pypi.org/project/hongwang/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:ltr8-internet",
+      "id": "pypi:toben",
       "metadata": {
-        "package_name": "ltr8-internet"
+        "package_name": "toben"
       },
-      "published_at": "Thu, 17 Dec 2026 04:52:42 GMT",
+      "published_at": "Thu, 17 Dec 2026 12:20:58 GMT",
       "raw": {
-        "author": "oobles@users.noreply.github.com",
-        "description": "A strict reader and writer of network identifiers: addresses, networks, host names, hosts, URI and IRI references, URI Templates and mailboxes.",
-        "guid": "https://pypi.org/project/ltr8-internet/",
-        "link": "https://pypi.org/project/ltr8-internet/",
-        "pubDate": "Thu, 17 Dec 2026 04:52:42 GMT",
-        "title": "ltr8-internet added to PyPI"
+        "description": "Pick the cheapest Claude model that can do the job. Runs locally.",
+        "guid": "https://pypi.org/project/toben/",
+        "link": "https://pypi.org/project/toben/",
+        "pubDate": "Thu, 17 Dec 2026 12:20:58 GMT",
+        "title": "toben added to PyPI"
       },
       "source": "pypi",
-      "summary": "A strict reader and writer of network identifiers: addresses, networks, host names, hosts, URI and IRI references, URI Templates and mailboxes.",
-      "title": "ltr8-internet",
-      "url": "https://pypi.org/project/ltr8-internet/"
+      "summary": "Pick the cheapest Claude model that can do the job. Runs locally.",
+      "title": "toben",
+      "url": "https://pypi.org/project/toben/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:ltr8-number",
+      "id": "pypi:edjo",
       "metadata": {
-        "package_name": "ltr8-number"
+        "package_name": "edjo"
       },
-      "published_at": "Thu, 17 Dec 2026 04:52:40 GMT",
+      "published_at": "Thu, 17 Dec 2026 12:20:34 GMT",
       "raw": {
-        "author": "oobles@users.noreply.github.com",
-        "description": "Reads a number's text in full against a grammar the caller sets, RFC 8259's by default, and gives its form and its exact value. Zero dependencies.",
-        "guid": "https://pypi.org/project/ltr8-number/",
-        "link": "https://pypi.org/project/ltr8-number/",
-        "pubDate": "Thu, 17 Dec 2026 04:52:40 GMT",
-        "title": "ltr8-number added to PyPI"
+        "author": "jacobperez544@gmail.com",
+        "description": "Eddy-Driven Jet Object (EDJO) identification and 2-D moment diagnostics of the eddy-driven jet",
+        "guid": "https://pypi.org/project/edjo/",
+        "link": "https://pypi.org/project/edjo/",
+        "pubDate": "Thu, 17 Dec 2026 12:20:34 GMT",
+        "title": "edjo added to PyPI"
       },
       "source": "pypi",
-      "summary": "Reads a number's text in full against a grammar the caller sets, RFC 8259's by default, and gives its form and its exact value. Zero dependencies.",
-      "title": "ltr8-number",
-      "url": "https://pypi.org/project/ltr8-number/"
+      "summary": "Eddy-Driven Jet Object (EDJO) identification and 2-D moment diagnostics of the eddy-driven jet",
+      "title": "edjo",
+      "url": "https://pypi.org/project/edjo/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:ltr8-jsonpointer",
+      "id": "pypi:alalvera",
       "metadata": {
-        "package_name": "ltr8-jsonpointer"
+        "package_name": "alalvera"
       },
-      "published_at": "Thu, 17 Dec 2026 04:49:31 GMT",
+      "published_at": "Thu, 17 Dec 2026 12:16:35 GMT",
       "raw": {
-        "author": "oobles@users.noreply.github.com",
-        "description": "A strict reader and writer of JSON Pointer, RFC 6901, as text and as a URI fragment.",
-        "guid": "https://pypi.org/project/ltr8-jsonpointer/",
-        "link": "https://pypi.org/project/ltr8-jsonpointer/",
-        "pubDate": "Thu, 17 Dec 2026 04:49:31 GMT",
-        "title": "ltr8-jsonpointer added to PyPI"
+        "author": "info@alalvera.net",
+        "description": "Send finished chatbot conversations to Alalvera for an independent audit. Standard library only, never blocks or breaks the bot.",
+        "guid": "https://pypi.org/project/alalvera/",
+        "link": "https://pypi.org/project/alalvera/",
+        "pubDate": "Thu, 17 Dec 2026 12:16:35 GMT",
+        "title": "alalvera added to PyPI"
       },
       "source": "pypi",
-      "summary": "A strict reader and writer of JSON Pointer, RFC 6901, as text and as a URI fragment.",
-      "title": "ltr8-jsonpointer",
-      "url": "https://pypi.org/project/ltr8-jsonpointer/"
+      "summary": "Send finished chatbot conversations to Alalvera for an independent audit. Standard library only, never blocks or breaks the bot.",
+      "title": "alalvera",
+      "url": "https://pypi.org/project/alalvera/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:ltr8-datetime",
+      "id": "pypi:nanokumo",
       "metadata": {
-        "package_name": "ltr8-datetime"
+        "package_name": "nanokumo"
       },
-      "published_at": "Thu, 17 Dec 2026 04:48:44 GMT",
+      "published_at": "Thu, 17 Dec 2026 12:14:34 GMT",
       "raw": {
-        "author": "oobles@users.noreply.github.com",
-        "description": "A strict reader and writer of RFC 3339 dates and times and XML Schema 1.1 durations.",
-        "guid": "https://pypi.org/project/ltr8-datetime/",
-        "link": "https://pypi.org/project/ltr8-datetime/",
-        "pubDate": "Thu, 17 Dec 2026 04:48:44 GMT",
-        "title": "ltr8-datetime added to PyPI"
+        "description": "A small PyTorch implementation of Kumo Tabular for in-context classification",
+        "guid": "https://pypi.org/project/nanokumo/",
+        "link": "https://pypi.org/project/nanokumo/",
+        "pubDate": "Thu, 17 Dec 2026 12:14:34 GMT",
+        "title": "nanokumo added to PyPI"
       },
       "source": "pypi",
-      "summary": "A strict reader and writer of RFC 3339 dates and times and XML Schema 1.1 durations.",
-      "title": "ltr8-datetime",
-      "url": "https://pypi.org/project/ltr8-datetime/"
+      "summary": "A small PyTorch implementation of Kumo Tabular for in-context classification",
+      "title": "nanokumo",
+      "url": "https://pypi.org/project/nanokumo/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:ltr8-uuid",
+      "id": "pypi:trfparse",
       "metadata": {
-        "package_name": "ltr8-uuid"
+        "package_name": "trfparse"
       },
-      "published_at": "Thu, 17 Dec 2026 04:47:57 GMT",
+      "published_at": "Thu, 17 Dec 2026 12:13:19 GMT",
       "raw": {
-        "author": "oobles@users.noreply.github.com",
-        "description": "A strict reader of a UUID's text, RFC 9562, and its variant, version and time.",
-        "guid": "https://pypi.org/project/ltr8-uuid/",
-        "link": "https://pypi.org/project/ltr8-uuid/",
-        "pubDate": "Thu, 17 Dec 2026 04:47:57 GMT",
-        "title": "ltr8-uuid added to PyPI"
+        "author": "MoritzEckert@web.de",
+        "description": "Parser and writer for TRF(x) and TRF26 files",
+        "guid": "https://pypi.org/project/trfparse/",
+        "link": "https://pypi.org/project/trfparse/",
+        "pubDate": "Thu, 17 Dec 2026 12:13:19 GMT",
+        "title": "trfparse added to PyPI"
       },
       "source": "pypi",
-      "summary": "A strict reader of a UUID's text, RFC 9562, and its variant, version and time.",
-      "title": "ltr8-uuid",
-      "url": "https://pypi.org/project/ltr8-uuid/"
+      "summary": "Parser and writer for TRF(x) and TRF26 files",
+      "title": "trfparse",
+      "url": "https://pypi.org/project/trfparse/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:tigrbl-buffering",
+      "id": "pypi:due-reminders",
       "metadata": {
-        "package_name": "tigrbl-buffering"
+        "package_name": "due-reminders"
       },
-      "published_at": "Thu, 17 Dec 2026 04:47:22 GMT",
+      "published_at": "Thu, 17 Dec 2026 12:09:20 GMT",
       "raw": {
-        "description": "Bounded retention and independent stream cursors.",
-        "guid": "https://pypi.org/project/tigrbl-buffering/",
-        "link": "https://pypi.org/project/tigrbl-buffering/",
-        "pubDate": "Thu, 17 Dec 2026 04:47:22 GMT",
-        "title": "tigrbl-buffering added to PyPI"
+        "description": "Paquete reservado con fines educativos. No contiene funcionalidad.",
+        "guid": "https://pypi.org/project/due-reminders/",
+        "link": "https://pypi.org/project/due-reminders/",
+        "pubDate": "Thu, 17 Dec 2026 12:09:20 GMT",
+        "title": "due-reminders added to PyPI"
       },
       "source": "pypi",
-      "summary": "Bounded retention and independent stream cursors.",
-      "title": "tigrbl-buffering",
-      "url": "https://pypi.org/project/tigrbl-buffering/"
+      "summary": "Paquete reservado con fines educativos. No contiene funcionalidad.",
+      "title": "due-reminders",
+      "url": "https://pypi.org/project/due-reminders/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:aegis-gate",
+      "id": "pypi:sqlite-csv-export",
       "metadata": {
-        "package_name": "aegis-gate"
+        "package_name": "sqlite-csv-export"
       },
-      "published_at": "Thu, 17 Dec 2026 04:44:17 GMT",
+      "published_at": "Thu, 17 Dec 2026 12:09:12 GMT",
       "raw": {
-        "author": "2570192897@qq.com",
-        "description": "Enterprise AI/LLM API gateway with multi-provider protocol routing, circuit breaking, multi-tenant RPM/TPM rate limiting, USD budget ledgers, PII guardrails, Prometheus metrics, and a TypeScript SDK & Control Plane.",
-        "guid": "https://pypi.org/project/aegis-gate/",
-        "link": "https://pypi.org/project/aegis-gate/",
-        "pubDate": "Thu, 17 Dec 2026 04:44:17 GMT",
-        "title": "aegis-gate added to PyPI"
+        "description": "Paquete reservado con fines educativos. No contiene funcionalidad.",
+        "guid": "https://pypi.org/project/sqlite-csv-export/",
+        "link": "https://pypi.org/project/sqlite-csv-export/",
+        "pubDate": "Thu, 17 Dec 2026 12:09:12 GMT",
+        "title": "sqlite-csv-export added to PyPI"
       },
       "source": "pypi",
-      "summary": "Enterprise AI/LLM API gateway with multi-provider protocol routing, circuit breaking, multi-tenant RPM/TPM rate limiting, USD budget ledgers, PII guardrails, Prometheus metrics, and a TypeScript SDK & Control Plane.",
-      "title": "aegis-gate",
-      "url": "https://pypi.org/project/aegis-gate/"
+      "summary": "Paquete reservado con fines educativos. No contiene funcionalidad.",
+      "title": "sqlite-csv-export",
+      "url": "https://pypi.org/project/sqlite-csv-export/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50934382",
+      "metadata": {
+        "author": "MrHanoixan",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50934382",
+        "points": 4
+      },
+      "published_at": "2026-12-17T11:48:51Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "MrHanoixan"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Termpaper is a terminal emulator for Windows, macOS and Linux. After decades of using bash with terminal standards from the 1970s, I felt it was time to do some iteration. It solves two problems for me at once:\n1. It's a configurable and ergonomic terminal app that lets me create a shell window layout and restore it with folders and last-run executables after a reboot, reliably, across multiple platforms and shell types.\n2. It lets me bring dynamic browser content into any shell.<p>Quick video, code, and releases for Windows, Linux, and macOS: <a href=\"https://github.com/hanoixan/termpaper\" rel=\"nofollow\">https://github.com/hanoixan/termpaper</a><p>Besides being a fast, easy to use, and customizable terminal, it allows a command-line program to show injected HTML content inline, either as a band of rows, or bind live pixels from a hidden page to ordinary text cells. Everything travels over the PTY as OSC 1533 escape sequences (see my draft of the standard), so it works over SSH and through ConPTY. A terminal that doesn't know the protocol just shows the program's plain text. You can also create applications that show a text representation as a fallback to the graphical content.<p>The parts I care about as a user: tabs and splits (you can pull a split out of a pane's edge), sessions that come back with each pane's last command typed but not run, the kitty keyboard protocol (Shift+Enter works in Claude Code), and themes that follow the system.<p>The parts that are new: sandboxed pages with no network access that only show if you allow them; pages that freeze to a still when their program exits; and webpage backgrounds behind the text (which the video on the github page shows off quite a bit).<p>There's a <em>Python</em> client and a single-header C client. The OSC 1533 protocol has its own spec and conformance vectors.<p>Termpaper is written in Rust and Typescript, using Tauri and xterm.js, and is currently in alpha. I'd like to hear where you think the design is wrong, what features you think are missing, and maybe what you think I got right."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Termpaper, a modern terminal emulator with browser content in the CLI"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/hanoixan/termpaper"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_MrHanoixan",
+          "story_50934382",
+          "show_hn"
+        ],
+        "author": "MrHanoixan",
+        "children": [
+          50934833,
+          50934761
+        ],
+        "created_at": "2026-12-17T11:48:51Z",
+        "created_at_i": 1797508131,
+        "num_comments": 0,
+        "objectID": "50934382",
+        "points": 4,
+        "story_id": 50934382,
+        "story_text": "Termpaper is a terminal emulator for Windows, macOS and Linux. After decades of using bash with terminal standards from the 1970s, I felt it was time to do some iteration. It solves two problems for me at once:\n1. It&#x27;s a configurable and ergonomic terminal app that lets me create a shell window layout and restore it with folders and last-run executables after a reboot, reliably, across multiple platforms and shell types.\n2. It lets me bring dynamic browser content into any shell.<p>Quick video, code, and releases for Windows, Linux, and macOS: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;hanoixan&#x2F;termpaper\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;hanoixan&#x2F;termpaper</a><p>Besides being a fast, easy to use, and customizable terminal, it allows a command-line program to show injected HTML content inline, either as a band of rows, or bind live pixels from a hidden page to ordinary text cells. Everything travels over the PTY as OSC 1533 escape sequences (see my draft of the standard), so it works over SSH and through ConPTY. A terminal that doesn&#x27;t know the protocol just shows the program&#x27;s plain text. You can also create applications that show a text representation as a fallback to the graphical content.<p>The parts I care about as a user: tabs and splits (you can pull a split out of a pane&#x27;s edge), sessions that come back with each pane&#x27;s last command typed but not run, the kitty keyboard protocol (Shift+Enter works in Claude Code), and themes that follow the system.<p>The parts that are new: sandboxed pages with no network access that only show if you allow them; pages that freeze to a still when their program exits; and webpage backgrounds behind the text (which the video on the github page shows off quite a bit).<p>There&#x27;s a Python client and a single-header C client. The OSC 1533 protocol has its own spec and conformance vectors.<p>Termpaper is written in Rust and Typescript, using Tauri and xterm.js, and is currently in alpha. I&#x27;d like to hear where you think the design is wrong, what features you think are missing, and maybe what you think I got right.",
+        "title": "Show HN: Termpaper, a modern terminal emulator with browser content in the CLI",
+        "updated_at": "2026-12-17T12:35:30Z",
+        "url": "https://github.com/hanoixan/termpaper"
+      },
+      "source": "hackernews",
+      "summary": "Termpaper is a terminal emulator for Windows, macOS and Linux. After decades of using bash with terminal standards from the 1970s, I felt it was time to do some iteration. It solves two problems for me at once:\n1. It&#x27;s a configurable and ergonomic terminal app that lets me create a shell window layout and restore it with folders and last-run executables after a reboot, reliably, across multiple platforms and shell types.\n2. It lets me bring dynamic browser content into any shell.<p>Quick video, code, and releases for Windows, Linux, and macOS: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;hanoixan&#x2F;termpaper\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;hanoixan&#x2F;termpaper</a><p>Besides being a fast, easy to use, and customizable terminal, it allows a command-line program to show injected HTML content inline, either as a band of rows, or bind live pixels from a hidden page to ordinary text cells. Everything travels over the PTY as OSC 1533 escape sequences (see my draft of the standard), so it works over SSH and through ConPTY. A terminal that doesn&#x27;t know the protocol just shows the program&#x27;s plain text. You can also create applications that show a text representation as a fallback to the graphical content.<p>The parts I care about as a user: tabs and splits (you can pull a split out of a pane&#x27;s edge), sessions that come back with each pane&#x27;s last command typed but not run, the kitty keyboard protocol (Shift+Enter works in Claude Code), and themes that follow the system.<p>The parts that are new: sandboxed pages with no network access that only show if you allow them; pages that freeze to a still when their program exits; and webpage backgrounds behind the text (which the video on the github page shows off quite a bit).<p>There&#x27;s a Python client and a single-header C client. The OSC 1533 protocol has its own spec and conformance vectors.<p>Termpaper is written in Rust and Typescript, using Tauri and xterm.js, and is currently in alpha. I&#x27;d like to hear where you think the design is wrong, what features you think are missing, and maybe what you think I got right.",
+      "title": "Show HN: Termpaper, a modern terminal emulator with browser content in the CLI",
+      "url": "https://github.com/hanoixan/termpaper"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50934300",
+      "metadata": {
+        "author": "caspel",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50934300",
+        "points": 1
+      },
+      "published_at": "2026-12-17T11:39:58Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "caspel"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Hinoki 0.1.0rc1: a typed <em>Python</em> API framework with a Rust core (feedback wanted)"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/caspel26/hinoki"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_caspel",
+          "story_50934300"
+        ],
+        "author": "caspel",
+        "children": [
+          50934301
+        ],
+        "created_at": "2026-12-17T11:39:58Z",
+        "created_at_i": 1797507598,
+        "num_comments": 0,
+        "objectID": "50934300",
+        "points": 1,
+        "story_id": 50934300,
+        "title": "Hinoki 0.1.0rc1: a typed Python API framework with a Rust core (feedback wanted)",
+        "updated_at": "2026-12-17T11:44:45Z",
+        "url": "https://github.com/caspel26/hinoki"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Hinoki 0.1.0rc1: a typed Python API framework with a Rust core (feedback wanted)",
+      "url": "https://github.com/caspel26/hinoki"
     },
     {
       "analysis": {
@@ -794,7 +913,7 @@
         "story_id": 50919997,
         "story_text": "Time to rewrite in Rust? ;)<p>I was thinking you could actually set it up so the Arc code is &quot;compiled&quot; (auto-translated) to Rust or C or what have you.<p>I&#x27;ve seen some projects do that, where the reference implementation is in Python, and then the production version is in C++. The difference is that now the second half can be automated.",
         "title": "Tell HN: HN Slow Lately",
-        "updated_at": "2026-12-16T20:24:28Z"
+        "updated_at": "2026-12-17T09:02:00Z"
       },
       "source": "hackernews",
       "summary": "Time to rewrite in Rust? ;)<p>I was thinking you could actually set it up so the Arc code is &quot;compiled&quot; (auto-translated) to Rust or C or what have you.<p>I&#x27;ve seen some projects do that, where the reference implementation is in Python, and then the production version is in C++. The difference is that now the second half can be automated.",
@@ -864,7 +983,7 @@
       "id": "hackernews:50918700",
       "metadata": {
         "author": "andai",
-        "comments": 2,
+        "comments": 3,
         "hn_url": "https://news.ycombinator.com/item?id=50918700",
         "points": 2
       },
@@ -907,13 +1026,13 @@
         ],
         "created_at": "2026-12-16T12:35:28Z",
         "created_at_i": 1797424528,
-        "num_comments": 2,
+        "num_comments": 3,
         "objectID": "50918700",
         "points": 2,
         "story_id": 50918700,
         "story_text": "In response to the 75MB of bloat post, I decided to try one in 75 lines :)<p>Behold!<p><a href=\"https:&#x2F;&#x2F;gist.github.com&#x2F;a-n-d-a-i&#x2F;50b420f46549f83b943156840f69c08c\" rel=\"nofollow\">https:&#x2F;&#x2F;gist.github.com&#x2F;a-n-d-a-i&#x2F;50b420f46549f83b943156840f...</a><p>It was 94 lines but I realized the search tool is bloat. Bash can search web too!<p>Also removing tools and just giving them bash actually improves performance of agents:<p><a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50882234\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50882234</a><p>Bash is all you need :)<p>--<p>My actual daily driver is basically identical (also &lt;100 lines) but in Python, see comment below.",
         "title": "Show HN: General purpose AI agent (coding, bash, web search) in 69 lines of bash",
-        "updated_at": "2026-12-16T21:48:42Z",
+        "updated_at": "2026-12-17T05:49:13Z",
         "url": "https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c"
       },
       "source": "hackernews",
@@ -1534,122 +1653,6 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "hackernews:50901561",
-      "metadata": {
-        "author": "ankitg12",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50901561",
-        "points": 2
-      },
-      "published_at": "2026-12-15T06:18:10Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "ankitg12"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Src layout vs. flat layout – <em>Python</em> Packaging User Guide"
-          },
-          "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "https://packaging.<em>python</em>.org/en/latest/discussions/src-layout-vs-flat-layout/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_ankitg12",
-          "story_50901561"
-        ],
-        "author": "ankitg12",
-        "created_at": "2026-12-15T06:18:10Z",
-        "created_at_i": 1797315490,
-        "num_comments": 0,
-        "objectID": "50901561",
-        "points": 2,
-        "story_id": 50901561,
-        "title": "Src layout vs. flat layout – Python Packaging User Guide",
-        "updated_at": "2026-12-15T06:44:07Z",
-        "url": "https://packaging.python.org/en/latest/discussions/src-layout-vs-flat-layout/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Src layout vs. flat layout – Python Packaging User Guide",
-      "url": "https://packaging.python.org/en/latest/discussions/src-layout-vs-flat-layout/"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50897707",
-      "metadata": {
-        "author": "bucket2015",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50897707",
-        "points": 1
-      },
-      "published_at": "2026-12-14T21:50:58Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "bucket2015"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "When <em>Python</em> Sets the Pace in a Postgres Benchmark"
-          },
-          "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "https://richyen.com/postgres/2026/12/14/benchmarking_the_<em>python</em>_benchmark.html"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_bucket2015",
-          "story_50897707"
-        ],
-        "author": "bucket2015",
-        "created_at": "2026-12-14T21:50:58Z",
-        "created_at_i": 1797285058,
-        "num_comments": 0,
-        "objectID": "50897707",
-        "points": 1,
-        "story_id": 50897707,
-        "title": "When Python Sets the Pace in a Postgres Benchmark",
-        "updated_at": "2026-12-14T21:52:23Z",
-        "url": "https://richyen.com/postgres/2026/12/14/benchmarking_the_python_benchmark.html"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "When Python Sets the Pace in a Postgres Benchmark",
-      "url": "https://richyen.com/postgres/2026/12/14/benchmarking_the_python_benchmark.html"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
       "id": "github-marketplace:/marketplace/actions/datamodel-code-generator",
       "metadata": {
         "listing_type": "actions"
@@ -2156,7 +2159,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-17T05:19:37.691013+00:00",
+  "generated_at": "2026-12-17T12:45:12.268613+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
