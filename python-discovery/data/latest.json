@@ -12,446 +12,503 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:fastink",
+      "id": "pypi:ubuntudisk",
       "metadata": {
-        "package_name": "fastink"
+        "package_name": "ubuntudisk"
       },
-      "published_at": "Thu, 17 Dec 2026 21:55:10 GMT",
+      "published_at": "Fri, 18 Dec 2026 03:51:06 GMT",
       "raw": {
-        "description": "Research inference engine for Apple Silicon: Qwen4-35B-A3B on one 32 GB Mac with up to 524,288 tokens of context, behind an OpenAI- and Anthropic-compatible server.",
-        "guid": "https://pypi.org/project/fastink/",
-        "link": "https://pypi.org/project/fastink/",
-        "pubDate": "Thu, 17 Dec 2026 21:55:10 GMT",
-        "title": "fastink added to PyPI"
+        "description": "Windows-like disk management for Ubuntu: list, shrink, expand, and create partitions from the terminal (online where supported).",
+        "guid": "https://pypi.org/project/ubuntudisk/",
+        "link": "https://pypi.org/project/ubuntudisk/",
+        "pubDate": "Fri, 18 Dec 2026 03:51:06 GMT",
+        "title": "ubuntudisk added to PyPI"
       },
       "source": "pypi",
-      "summary": "Research inference engine for Apple Silicon: Qwen4-35B-A3B on one 32 GB Mac with up to 524,288 tokens of context, behind an OpenAI- and Anthropic-compatible server.",
-      "title": "fastink",
-      "url": "https://pypi.org/project/fastink/"
+      "summary": "Windows-like disk management for Ubuntu: list, shrink, expand, and create partitions from the terminal (online where supported).",
+      "title": "ubuntudisk",
+      "url": "https://pypi.org/project/ubuntudisk/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:kalbio",
+      "id": "pypi:ferric-ppl",
       "metadata": {
-        "package_name": "kalbio"
+        "package_name": "ferric-ppl"
       },
-      "published_at": "Thu, 17 Dec 2026 21:53:30 GMT",
+      "published_at": "Fri, 18 Dec 2026 03:51:05 GMT",
       "raw": {
-        "description": "This project is discontinued.",
-        "guid": "https://pypi.org/project/kalbio/",
-        "link": "https://pypi.org/project/kalbio/",
-        "pubDate": "Thu, 17 Dec 2026 21:53:30 GMT",
-        "title": "kalbio added to PyPI"
+        "description": "Ferric probabilistic models from Python: write a model in Rust, sample from it into pandas.",
+        "guid": "https://pypi.org/project/ferric-ppl/",
+        "link": "https://pypi.org/project/ferric-ppl/",
+        "pubDate": "Fri, 18 Dec 2026 03:51:05 GMT",
+        "title": "ferric-ppl added to PyPI"
       },
       "source": "pypi",
-      "summary": "This project is discontinued.",
-      "title": "kalbio",
-      "url": "https://pypi.org/project/kalbio/"
+      "summary": "Ferric probabilistic models from Python: write a model in Rust, sample from it into pandas.",
+      "title": "ferric-ppl",
+      "url": "https://pypi.org/project/ferric-ppl/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:langchain-pinheat",
+      "id": "pypi:ferric-ppl-offline",
       "metadata": {
-        "package_name": "langchain-pinheat"
+        "package_name": "ferric-ppl-offline"
       },
-      "published_at": "Thu, 17 Dec 2026 21:53:12 GMT",
+      "published_at": "Fri, 18 Dec 2026 03:50:56 GMT",
       "raw": {
-        "author": "support@pinheat.com",
-        "description": "LangChain tools that check where a business ranks on Google Maps from a grid of points around it, with PinHeat.",
-        "guid": "https://pypi.org/project/langchain-pinheat/",
-        "link": "https://pypi.org/project/langchain-pinheat/",
-        "pubDate": "Thu, 17 Dec 2026 21:53:12 GMT",
-        "title": "langchain-pinheat added to PyPI"
+        "description": "The Rust crates ferric-ppl compiles models with, so that it needs no network access.",
+        "guid": "https://pypi.org/project/ferric-ppl-offline/",
+        "link": "https://pypi.org/project/ferric-ppl-offline/",
+        "pubDate": "Fri, 18 Dec 2026 03:50:56 GMT",
+        "title": "ferric-ppl-offline added to PyPI"
       },
       "source": "pypi",
-      "summary": "LangChain tools that check where a business ranks on Google Maps from a grid of points around it, with PinHeat.",
-      "title": "langchain-pinheat",
-      "url": "https://pypi.org/project/langchain-pinheat/"
+      "summary": "The Rust crates ferric-ppl compiles models with, so that it needs no network access.",
+      "title": "ferric-ppl-offline",
+      "url": "https://pypi.org/project/ferric-ppl-offline/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:anna-p2p",
+      "id": "pypi:sec-form4-insider",
       "metadata": {
-        "package_name": "anna-p2p"
+        "package_name": "sec-form4-insider"
       },
-      "published_at": "Thu, 17 Dec 2026 21:52:58 GMT",
+      "published_at": "Fri, 18 Dec 2026 03:46:13 GMT",
       "raw": {
-        "description": "anna: anti-censorship null-trust network archiving CLI",
-        "guid": "https://pypi.org/project/anna-p2p/",
-        "link": "https://pypi.org/project/anna-p2p/",
-        "pubDate": "Thu, 17 Dec 2026 21:52:58 GMT",
-        "title": "anna-p2p added to PyPI"
+        "description": "Zero-dependency offline SEC EDGAR Form 4 XML parser, 10b5-1 & C-suite behavioral signal classifier, ticker sentiment rollup, and cluster-buy detector for Python.",
+        "guid": "https://pypi.org/project/sec-form4-insider/",
+        "link": "https://pypi.org/project/sec-form4-insider/",
+        "pubDate": "Fri, 18 Dec 2026 03:46:13 GMT",
+        "title": "sec-form4-insider added to PyPI"
       },
       "source": "pypi",
-      "summary": "anna: anti-censorship null-trust network archiving CLI",
-      "title": "anna-p2p",
-      "url": "https://pypi.org/project/anna-p2p/"
+      "summary": "Zero-dependency offline SEC EDGAR Form 4 XML parser, 10b5-1 & C-suite behavioral signal classifier, ticker sentiment rollup, and cluster-buy detector for Python.",
+      "title": "sec-form4-insider",
+      "url": "https://pypi.org/project/sec-form4-insider/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:occam-lint",
+      "id": "pypi:midiscope",
       "metadata": {
-        "package_name": "occam-lint"
+        "package_name": "midiscope"
       },
-      "published_at": "Thu, 17 Dec 2026 21:52:30 GMT",
+      "published_at": "Fri, 18 Dec 2026 03:44:50 GMT",
       "raw": {
-        "description": "Syntax-tree linter for prose, Typst papers, and UI microcopy. Shave off needless words.",
-        "guid": "https://pypi.org/project/occam-lint/",
-        "link": "https://pypi.org/project/occam-lint/",
-        "pubDate": "Thu, 17 Dec 2026 21:52:30 GMT",
-        "title": "occam-lint added to PyPI"
+        "description": "Read and reshape MIDI files from the terminal: summary, diff, mute/solo, loop, transpose, search, score",
+        "guid": "https://pypi.org/project/midiscope/",
+        "link": "https://pypi.org/project/midiscope/",
+        "pubDate": "Fri, 18 Dec 2026 03:44:50 GMT",
+        "title": "midiscope added to PyPI"
       },
       "source": "pypi",
-      "summary": "Syntax-tree linter for prose, Typst papers, and UI microcopy. Shave off needless words.",
-      "title": "occam-lint",
-      "url": "https://pypi.org/project/occam-lint/"
+      "summary": "Read and reshape MIDI files from the terminal: summary, diff, mute/solo, loop, transpose, search, score",
+      "title": "midiscope",
+      "url": "https://pypi.org/project/midiscope/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:mcparr",
+      "id": "pypi:tmd-grammers",
       "metadata": {
-        "package_name": "mcparr"
+        "package_name": "tmd-grammers"
       },
-      "published_at": "Thu, 17 Dec 2026 21:52:28 GMT",
+      "published_at": "Fri, 18 Dec 2026 03:40:59 GMT",
       "raw": {
-        "description": "A read-only MCP server for a self-hosted media stack: it reads only state the apps have stored.",
-        "guid": "https://pypi.org/project/mcparr/",
-        "link": "https://pypi.org/project/mcparr/",
-        "pubDate": "Thu, 17 Dec 2026 21:52:28 GMT",
-        "title": "mcparr added to PyPI"
+        "description": "Async Python client and a local Grammers user-session worker for Windows, Linux and macOS",
+        "guid": "https://pypi.org/project/tmd-grammers/",
+        "link": "https://pypi.org/project/tmd-grammers/",
+        "pubDate": "Fri, 18 Dec 2026 03:40:59 GMT",
+        "title": "tmd-grammers added to PyPI"
       },
       "source": "pypi",
-      "summary": "A read-only MCP server for a self-hosted media stack: it reads only state the apps have stored.",
-      "title": "mcparr",
-      "url": "https://pypi.org/project/mcparr/"
+      "summary": "Async Python client and a local Grammers user-session worker for Windows, Linux and macOS",
+      "title": "tmd-grammers",
+      "url": "https://pypi.org/project/tmd-grammers/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:fast-pytest",
+      "id": "pypi:second-brain-app",
       "metadata": {
-        "package_name": "fast-pytest"
+        "package_name": "second-brain-app"
       },
-      "published_at": "Thu, 17 Dec 2026 21:52:10 GMT",
+      "published_at": "Fri, 18 Dec 2026 03:39:09 GMT",
       "raw": {
-        "description": "Smart parallel pytest runner with import-affinity bucketing, duration balancing, and changed-test selection",
-        "guid": "https://pypi.org/project/fast-pytest/",
-        "link": "https://pypi.org/project/fast-pytest/",
-        "pubDate": "Thu, 17 Dec 2026 21:52:10 GMT",
-        "title": "fast-pytest added to PyPI"
+        "author": "programmer@usa.com",
+        "description": "Local app for your second brain: Markdown memory, voice calls, agent workers, and connectors.",
+        "guid": "https://pypi.org/project/second-brain-app/",
+        "link": "https://pypi.org/project/second-brain-app/",
+        "pubDate": "Fri, 18 Dec 2026 03:39:09 GMT",
+        "title": "second-brain-app added to PyPI"
       },
       "source": "pypi",
-      "summary": "Smart parallel pytest runner with import-affinity bucketing, duration balancing, and changed-test selection",
-      "title": "fast-pytest",
-      "url": "https://pypi.org/project/fast-pytest/"
+      "summary": "Local app for your second brain: Markdown memory, voice calls, agent workers, and connectors.",
+      "title": "second-brain-app",
+      "url": "https://pypi.org/project/second-brain-app/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:niah-benchmark",
+      "id": "pypi:findatrix",
       "metadata": {
-        "package_name": "niah-benchmark"
+        "package_name": "findatrix"
       },
-      "published_at": "Thu, 17 Dec 2026 21:48:23 GMT",
+      "published_at": "Fri, 18 Dec 2026 03:38:59 GMT",
       "raw": {
-        "author": "oversider.kosma@gmail.com",
-        "description": "Lightweight CLI/GUI tool for running Multi-Needle-In-A-Haystack (NIAH) retrieval benchmarks against local OpenAI-compatible LLM servers",
-        "guid": "https://pypi.org/project/niah-benchmark/",
-        "link": "https://pypi.org/project/niah-benchmark/",
-        "pubDate": "Thu, 17 Dec 2026 21:48:23 GMT",
-        "title": "niah-benchmark added to PyPI"
+        "description": "Financial and economic data from Alpaca, Alpha Vantage, SEC EDGAR, FRED, Excel, and Yahoo Finance for xlwings Lite and Python",
+        "guid": "https://pypi.org/project/findatrix/",
+        "link": "https://pypi.org/project/findatrix/",
+        "pubDate": "Fri, 18 Dec 2026 03:38:59 GMT",
+        "title": "findatrix added to PyPI"
       },
       "source": "pypi",
-      "summary": "Lightweight CLI/GUI tool for running Multi-Needle-In-A-Haystack (NIAH) retrieval benchmarks against local OpenAI-compatible LLM servers",
-      "title": "niah-benchmark",
-      "url": "https://pypi.org/project/niah-benchmark/"
+      "summary": "Financial and economic data from Alpaca, Alpha Vantage, SEC EDGAR, FRED, Excel, and Yahoo Finance for xlwings Lite and Python",
+      "title": "findatrix",
+      "url": "https://pypi.org/project/findatrix/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:payloadfox",
+      "id": "pypi:pqaudit",
       "metadata": {
-        "package_name": "payloadfox"
+        "package_name": "pqaudit"
       },
-      "published_at": "Thu, 17 Dec 2026 21:48:00 GMT",
+      "published_at": "Fri, 18 Dec 2026 03:38:05 GMT",
       "raw": {
-        "description": "PayloadFox Python SDK - publish events and read them back with bounded retries.",
-        "guid": "https://pypi.org/project/payloadfox/",
-        "link": "https://pypi.org/project/payloadfox/",
-        "pubDate": "Thu, 17 Dec 2026 21:48:00 GMT",
-        "title": "payloadfox added to PyPI"
+        "description": "Zero-dependency post-quantum readiness auditing for code, configs, live TLS/STARTTLS, and SSHv2 (PostQuantum Commons).",
+        "guid": "https://pypi.org/project/pqaudit/",
+        "link": "https://pypi.org/project/pqaudit/",
+        "pubDate": "Fri, 18 Dec 2026 03:38:05 GMT",
+        "title": "pqaudit added to PyPI"
       },
       "source": "pypi",
-      "summary": "PayloadFox Python SDK - publish events and read them back with bounded retries.",
-      "title": "payloadfox",
-      "url": "https://pypi.org/project/payloadfox/"
+      "summary": "Zero-dependency post-quantum readiness auditing for code, configs, live TLS/STARTTLS, and SSHv2 (PostQuantum Commons).",
+      "title": "pqaudit",
+      "url": "https://pypi.org/project/pqaudit/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:rusticai-router",
+      "id": "pypi:twdiw-verify",
       "metadata": {
-        "package_name": "rusticai-router"
+        "package_name": "twdiw-verify"
       },
-      "published_at": "Thu, 17 Dec 2026 21:46:31 GMT",
+      "published_at": "Fri, 18 Dec 2026 03:36:19 GMT",
       "raw": {
-        "author": "dev@dragonscale.ai",
-        "description": "Rustic AI scope agent: decides how an app handles each request, with pluggable routers",
-        "guid": "https://pypi.org/project/rusticai-router/",
-        "link": "https://pypi.org/project/rusticai-router/",
-        "pubDate": "Thu, 17 Dec 2026 21:46:31 GMT",
-        "title": "rusticai-router added to PyPI"
+        "description": "Offline verifier for Taiwan Digital Identity Wallet credentials, presentations and status lists. Unofficial.",
+        "guid": "https://pypi.org/project/twdiw-verify/",
+        "link": "https://pypi.org/project/twdiw-verify/",
+        "pubDate": "Fri, 18 Dec 2026 03:36:19 GMT",
+        "title": "twdiw-verify added to PyPI"
       },
       "source": "pypi",
-      "summary": "Rustic AI scope agent: decides how an app handles each request, with pluggable routers",
-      "title": "rusticai-router",
-      "url": "https://pypi.org/project/rusticai-router/"
+      "summary": "Offline verifier for Taiwan Digital Identity Wallet credentials, presentations and status lists. Unofficial.",
+      "title": "twdiw-verify",
+      "url": "https://pypi.org/project/twdiw-verify/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:kliques-mcp",
+      "id": "pypi:predict-then-compile-mcp",
       "metadata": {
-        "package_name": "kliques-mcp"
+        "package_name": "predict-then-compile-mcp"
       },
-      "published_at": "Thu, 17 Dec 2026 21:43:25 GMT",
+      "published_at": "Fri, 18 Dec 2026 03:35:09 GMT",
       "raw": {
-        "description": "Customer-operated stdio MCP adapter for Kliques",
-        "guid": "https://pypi.org/project/kliques-mcp/",
-        "link": "https://pypi.org/project/kliques-mcp/",
-        "pubDate": "Thu, 17 Dec 2026 21:43:25 GMT",
-        "title": "kliques-mcp added to PyPI"
+        "author": "vallandassudheer@gmail.com",
+        "description": "MCP server for Predict-then-Compile: check an agent action against a YAML policy over stdio.",
+        "guid": "https://pypi.org/project/predict-then-compile-mcp/",
+        "link": "https://pypi.org/project/predict-then-compile-mcp/",
+        "pubDate": "Fri, 18 Dec 2026 03:35:09 GMT",
+        "title": "predict-then-compile-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Customer-operated stdio MCP adapter for Kliques",
-      "title": "kliques-mcp",
-      "url": "https://pypi.org/project/kliques-mcp/"
+      "summary": "MCP server for Predict-then-Compile: check an agent action against a YAML policy over stdio.",
+      "title": "predict-then-compile-mcp",
+      "url": "https://pypi.org/project/predict-then-compile-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:kliques-protected-store",
+      "id": "pypi:cakra-cli",
       "metadata": {
-        "package_name": "kliques-protected-store"
+        "package_name": "cakra-cli"
       },
-      "published_at": "Thu, 17 Dec 2026 21:43:24 GMT",
+      "published_at": "Fri, 18 Dec 2026 03:31:09 GMT",
       "raw": {
-        "description": "Encrypted protected store for Kliques Python callers",
-        "guid": "https://pypi.org/project/kliques-protected-store/",
-        "link": "https://pypi.org/project/kliques-protected-store/",
-        "pubDate": "Thu, 17 Dec 2026 21:43:24 GMT",
-        "title": "kliques-protected-store added to PyPI"
+        "description": "Cakra: AI coding agent for the terminal (Rust TUI + Python agent)",
+        "guid": "https://pypi.org/project/cakra-cli/",
+        "link": "https://pypi.org/project/cakra-cli/",
+        "pubDate": "Fri, 18 Dec 2026 03:31:09 GMT",
+        "title": "cakra-cli added to PyPI"
       },
       "source": "pypi",
-      "summary": "Encrypted protected store for Kliques Python callers",
-      "title": "kliques-protected-store",
-      "url": "https://pypi.org/project/kliques-protected-store/"
+      "summary": "Cakra: AI coding agent for the terminal (Rust TUI + Python agent)",
+      "title": "cakra-cli",
+      "url": "https://pypi.org/project/cakra-cli/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:kliques-crypto",
+      "id": "pypi:wonderland-coldmail-lite",
       "metadata": {
-        "package_name": "kliques-crypto"
+        "package_name": "wonderland-coldmail-lite"
       },
-      "published_at": "Thu, 17 Dec 2026 21:43:23 GMT",
+      "published_at": "Fri, 18 Dec 2026 03:28:25 GMT",
       "raw": {
-        "description": "Schema-4 cryptography for Kliques Python callers",
-        "guid": "https://pypi.org/project/kliques-crypto/",
-        "link": "https://pypi.org/project/kliques-crypto/",
-        "pubDate": "Thu, 17 Dec 2026 21:43:23 GMT",
-        "title": "kliques-crypto added to PyPI"
+        "author": "wonderlandai.support@gmail.com",
+        "description": "Dependency-free cold email guardrails for Python: SPF/DKIM/DMARC check, one-click unsubscribe headers, compliance footer and a SQLite suppression list.",
+        "guid": "https://pypi.org/project/wonderland-coldmail-lite/",
+        "link": "https://pypi.org/project/wonderland-coldmail-lite/",
+        "pubDate": "Fri, 18 Dec 2026 03:28:25 GMT",
+        "title": "wonderland-coldmail-lite added to PyPI"
       },
       "source": "pypi",
-      "summary": "Schema-4 cryptography for Kliques Python callers",
-      "title": "kliques-crypto",
-      "url": "https://pypi.org/project/kliques-crypto/"
+      "summary": "Dependency-free cold email guardrails for Python: SPF/DKIM/DMARC check, one-click unsubscribe headers, compliance footer and a SQLite suppression list.",
+      "title": "wonderland-coldmail-lite",
+      "url": "https://pypi.org/project/wonderland-coldmail-lite/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:kliques-client",
+      "id": "pypi:amr-cockpit",
       "metadata": {
-        "package_name": "kliques-client"
+        "package_name": "amr-cockpit"
       },
-      "published_at": "Thu, 17 Dec 2026 21:43:22 GMT",
+      "published_at": "Fri, 18 Dec 2026 03:25:27 GMT",
       "raw": {
-        "description": "Async Python client for the encrypted Kliques external Caller API",
-        "guid": "https://pypi.org/project/kliques-client/",
-        "link": "https://pypi.org/project/kliques-client/",
-        "pubDate": "Thu, 17 Dec 2026 21:43:22 GMT",
-        "title": "kliques-client added to PyPI"
+        "description": "Drive an autonomous mobile robot from the browser: cameras, keep-out zones, navigation, safety limits.",
+        "guid": "https://pypi.org/project/amr-cockpit/",
+        "link": "https://pypi.org/project/amr-cockpit/",
+        "pubDate": "Fri, 18 Dec 2026 03:25:27 GMT",
+        "title": "amr-cockpit added to PyPI"
       },
       "source": "pypi",
-      "summary": "Async Python client for the encrypted Kliques external Caller API",
-      "title": "kliques-client",
-      "url": "https://pypi.org/project/kliques-client/"
+      "summary": "Drive an autonomous mobile robot from the browser: cameras, keep-out zones, navigation, safety limits.",
+      "title": "amr-cockpit",
+      "url": "https://pypi.org/project/amr-cockpit/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pyscratch-engine",
+      "id": "pypi:harnesstat",
       "metadata": {
-        "package_name": "pyscratch-engine"
+        "package_name": "harnesstat"
       },
-      "published_at": "Thu, 17 Dec 2026 21:39:00 GMT",
+      "published_at": "Fri, 18 Dec 2026 03:23:14 GMT",
       "raw": {
-        "description": "A Scratch-inspired simplification of Pygame for learning and building 2D games in Python.",
-        "guid": "https://pypi.org/project/pyscratch-engine/",
-        "link": "https://pypi.org/project/pyscratch-engine/",
-        "pubDate": "Thu, 17 Dec 2026 21:39:00 GMT",
-        "title": "pyscratch-engine added to PyPI"
+        "description": "Your AI coding stats as a character sheet: level, XP, badges and a story card for Claude Code, Codex, opencode and Antigravity CLI",
+        "guid": "https://pypi.org/project/harnesstat/",
+        "link": "https://pypi.org/project/harnesstat/",
+        "pubDate": "Fri, 18 Dec 2026 03:23:14 GMT",
+        "title": "harnesstat added to PyPI"
       },
       "source": "pypi",
-      "summary": "A Scratch-inspired simplification of Pygame for learning and building 2D games in Python.",
-      "title": "pyscratch-engine",
-      "url": "https://pypi.org/project/pyscratch-engine/"
+      "summary": "Your AI coding stats as a character sheet: level, XP, badges and a story card for Claude Code, Codex, opencode and Antigravity CLI",
+      "title": "harnesstat",
+      "url": "https://pypi.org/project/harnesstat/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:opennic",
+      "id": "pypi:licanius-arrow",
       "metadata": {
-        "package_name": "opennic"
+        "package_name": "licanius-arrow"
       },
-      "published_at": "Thu, 17 Dec 2026 21:38:09 GMT",
+      "published_at": "Fri, 18 Dec 2026 03:22:33 GMT",
       "raw": {
-        "description": "A Python toolkit for DNS and the OpenNIC alternative DNS ecosystem.",
-        "guid": "https://pypi.org/project/opennic/",
-        "link": "https://pypi.org/project/opennic/",
-        "pubDate": "Thu, 17 Dec 2026 21:38:09 GMT",
-        "title": "opennic added to PyPI"
+        "description": "Native validation of CPU Arrow data for Licanius",
+        "guid": "https://pypi.org/project/licanius-arrow/",
+        "link": "https://pypi.org/project/licanius-arrow/",
+        "pubDate": "Fri, 18 Dec 2026 03:22:33 GMT",
+        "title": "licanius-arrow added to PyPI"
       },
       "source": "pypi",
-      "summary": "A Python toolkit for DNS and the OpenNIC alternative DNS ecosystem.",
-      "title": "opennic",
-      "url": "https://pypi.org/project/opennic/"
+      "summary": "Native validation of CPU Arrow data for Licanius",
+      "title": "licanius-arrow",
+      "url": "https://pypi.org/project/licanius-arrow/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:audiobook-to-m4b",
+      "id": "pypi:licanius-json",
       "metadata": {
-        "package_name": "audiobook-to-m4b"
+        "package_name": "licanius-json"
       },
-      "published_at": "Thu, 17 Dec 2026 21:37:14 GMT",
+      "published_at": "Fri, 18 Dec 2026 03:21:09 GMT",
       "raw": {
-        "author": "mark@markrichman.com",
-        "description": "Merge a folder of audiobook files into one chapterized .m4b, and audit and fix an Audiobookshelf library.",
-        "guid": "https://pypi.org/project/audiobook-to-m4b/",
-        "link": "https://pypi.org/project/audiobook-to-m4b/",
-        "pubDate": "Thu, 17 Dec 2026 21:37:14 GMT",
-        "title": "audiobook-to-m4b added to PyPI"
+        "description": "Native validation of UTF-8 JSON documents for Licanius",
+        "guid": "https://pypi.org/project/licanius-json/",
+        "link": "https://pypi.org/project/licanius-json/",
+        "pubDate": "Fri, 18 Dec 2026 03:21:09 GMT",
+        "title": "licanius-json added to PyPI"
       },
       "source": "pypi",
-      "summary": "Merge a folder of audiobook files into one chapterized .m4b, and audit and fix an Audiobookshelf library.",
-      "title": "audiobook-to-m4b",
-      "url": "https://pypi.org/project/audiobook-to-m4b/"
+      "summary": "Native validation of UTF-8 JSON documents for Licanius",
+      "title": "licanius-json",
+      "url": "https://pypi.org/project/licanius-json/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:hibr",
+      "id": "pypi:henstruct",
       "metadata": {
-        "package_name": "hibr"
+        "package_name": "henstruct"
       },
-      "published_at": "Thu, 17 Dec 2026 21:35:51 GMT",
+      "published_at": "Fri, 18 Dec 2026 03:20:45 GMT",
       "raw": {
-        "description": "Hibr (حبر): pull, run and compare OCR models locally, in every language.",
-        "guid": "https://pypi.org/project/hibr/",
-        "link": "https://pypi.org/project/hibr/",
-        "pubDate": "Thu, 17 Dec 2026 21:35:51 GMT",
-        "title": "hibr added to PyPI"
+        "author": "support@hendoi.com",
+        "description": "Official HENSTRUCT Python SDK (HST-SDK-001) — core linear static FEA: capabilities, setup, solve, results.",
+        "guid": "https://pypi.org/project/henstruct/",
+        "link": "https://pypi.org/project/henstruct/",
+        "pubDate": "Fri, 18 Dec 2026 03:20:45 GMT",
+        "title": "henstruct added to PyPI"
       },
       "source": "pypi",
-      "summary": "Hibr (حبر): pull, run and compare OCR models locally, in every language.",
-      "title": "hibr",
-      "url": "https://pypi.org/project/hibr/"
+      "summary": "Official HENSTRUCT Python SDK (HST-SDK-001) — core linear static FEA: capabilities, setup, solve, results.",
+      "title": "henstruct",
+      "url": "https://pypi.org/project/henstruct/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:qcs-cli",
+      "id": "pypi:django-saferecover",
       "metadata": {
-        "package_name": "qcs-cli"
+        "package_name": "django-saferecover"
       },
-      "published_at": "Thu, 17 Dec 2026 21:35:38 GMT",
+      "published_at": "Fri, 18 Dec 2026 03:20:10 GMT",
       "raw": {
-        "author": "qpu-software@rigetti.com",
-        "description": "Command-line interface to Rigetti QCS",
-        "guid": "https://pypi.org/project/qcs-cli/",
-        "link": "https://pypi.org/project/qcs-cli/",
-        "pubDate": "Thu, 17 Dec 2026 21:35:38 GMT",
-        "title": "qcs-cli added to PyPI"
+        "description": "Account recovery that is safe by default, for Django (race-safe codes, waiting period, this-wasn't-me, post-reset freeze).",
+        "guid": "https://pypi.org/project/django-saferecover/",
+        "link": "https://pypi.org/project/django-saferecover/",
+        "pubDate": "Fri, 18 Dec 2026 03:20:10 GMT",
+        "title": "django-saferecover added to PyPI"
       },
       "source": "pypi",
-      "summary": "Command-line interface to Rigetti QCS",
-      "title": "qcs-cli",
-      "url": "https://pypi.org/project/qcs-cli/"
+      "summary": "Account recovery that is safe by default, for Django (race-safe codes, waiting period, this-wasn't-me, post-reset freeze).",
+      "title": "django-saferecover",
+      "url": "https://pypi.org/project/django-saferecover/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:demand-radar-mcp",
+      "id": "pypi:song16",
       "metadata": {
-        "package_name": "demand-radar-mcp"
+        "package_name": "song16"
       },
-      "published_at": "Thu, 17 Dec 2026 21:35:17 GMT",
+      "published_at": "Fri, 18 Dec 2026 03:17:36 GMT",
       "raw": {
-        "author": "support@ironpebblelabs.com",
-        "description": "Zero-dependency local micro-app demand pipeline, SQLite opportunity scorer, and STDIO MCP server for AI coding agents.",
-        "guid": "https://pypi.org/project/demand-radar-mcp/",
-        "link": "https://pypi.org/project/demand-radar-mcp/",
-        "pubDate": "Thu, 17 Dec 2026 21:35:17 GMT",
-        "title": "demand-radar-mcp added to PyPI"
+        "description": "Verifiable score notation: parser, lint validator, MIDI/MusicXML export",
+        "guid": "https://pypi.org/project/song16/",
+        "link": "https://pypi.org/project/song16/",
+        "pubDate": "Fri, 18 Dec 2026 03:17:36 GMT",
+        "title": "song16 added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency local micro-app demand pipeline, SQLite opportunity scorer, and STDIO MCP server for AI coding agents.",
-      "title": "demand-radar-mcp",
-      "url": "https://pypi.org/project/demand-radar-mcp/"
+      "summary": "Verifiable score notation: parser, lint validator, MIDI/MusicXML export",
+      "title": "song16",
+      "url": "https://pypi.org/project/song16/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50946460",
+      "metadata": {
+        "author": "barisser",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50946460",
+        "points": 1
+      },
+      "published_at": "2026-12-18T03:14:48Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "barisser"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Show HN: Pyblitz – Compile plain <em>Python</em> loops to multi-core C with safe fallback"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/barisser/pyblitz"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_barisser",
+          "story_50946460",
+          "show_hn"
+        ],
+        "author": "barisser",
+        "children": [
+          50946463
+        ],
+        "created_at": "2026-12-18T03:14:48Z",
+        "created_at_i": 1797563688,
+        "num_comments": 0,
+        "objectID": "50946460",
+        "points": 1,
+        "story_id": 50946460,
+        "title": "Show HN: Pyblitz – Compile plain Python loops to multi-core C with safe fallback",
+        "updated_at": "2026-12-18T03:18:46Z",
+        "url": "https://github.com/barisser/pyblitz"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Show HN: Pyblitz – Compile plain Python loops to multi-core C with safe fallback",
+      "url": "https://github.com/barisser/pyblitz"
     },
     {
       "analysis": {
@@ -461,9 +518,9 @@
       "id": "hackernews:50942974",
       "metadata": {
         "author": "jaekwon",
-        "comments": 0,
+        "comments": 2,
         "hn_url": "https://news.ycombinator.com/item?id=50942974",
-        "points": 2
+        "points": 3
       },
       "published_at": "2026-12-17T21:24:35Z",
       "raw": {
@@ -499,13 +556,13 @@
         ],
         "created_at": "2026-12-17T21:24:35Z",
         "created_at_i": 1797542675,
-        "num_comments": 0,
+        "num_comments": 2,
         "objectID": "50942974",
-        "points": 2,
+        "points": 3,
         "story_id": 50942974,
         "story_text": "Rust isn&#x27;t overtaking Go, it is overtaking Java. Go is still growing strong.<p>Go is used in the Cosmos ecosystem, has spawned more blockchains since Tendermint 2013. Binance forked from the Cosmos SDK, so it still uses Go. Thousands of blockchains run on Go and are connected by IBC thanks to the original Cosmos Hub. http:&#x2F;&#x2F;Atom.One is just getting started as a fork of the Cosmos Hub. Major banks like Wells Fargo are working on Cosmos based implementations.<p>http:&#x2F;&#x2F;Gno.land is the next Ethereum, but instead of Solidity you can script in Gno. For anyone to be able to program their money it&#x27;s much easier to learn Go than Rust. For the same reason why Javascript dominated client side, Gno will dominate in smart contract programming.<p>That&#x27;s not to say that Rust doesn&#x27;t have a future. In the future even http:&#x2F;&#x2F;Gno.land may implement its blockchain in Rust for speed, but the standard implementation would remain in Go. Both Rust and Go will coexist (along with Python and TypeScript&#x2F;JS) as dominant languages for decades to come. In general Go for rapid development, Rust for optimizations.<p>Client side programming in TypeScript&#x2F;Javascript will ride its momentum and persist for the next decade even if AI does most of the programming, until the modern browser is toppled with a new standard not just based on HTML but a hybrid w&#x2F; Markdown (and http:&#x2F;&#x2F;Gno.land will be there). PortableMarkdown (https:&#x2F;&#x2F;portablemarkdown.com) will replace PDF.<p>Python will remain the tinkerer&#x27;s language for decades. It is easier to learn Python than most other languages, and it glues together tools like NumPy for scientific programming. But even Python will be replaced with a subset of English for prompt style programming assisted and syntax&#x2F;type checked by AI or AI coded linters&#x2F;compilers.<p>Ultimately programming will be performed by AI, and the best language that superintelligent AI can use for safe efficient general programming will be neither TypeScript, Rust, nor Go but Gno3 after a yet unreleased Gno2. Gno3 will be like TypeScript bringing in features from Rust a la carte. Gno3 will last a millenia.<p>https:&#x2F;&#x2F;guenhter.github.io&#x2F;githubstats&#x2F;\nhttps:&#x2F;&#x2F;x.com&#x2F;jaekwon&#x2F;status&#x2F;2133671475752448155",
         "title": "Rust isn't overtaking Go, it is overtaking Java",
-        "updated_at": "2026-12-17T21:49:46Z"
+        "updated_at": "2026-12-18T00:31:31Z"
       },
       "source": "hackernews",
       "summary": "Rust isn&#x27;t overtaking Go, it is overtaking Java. Go is still growing strong.<p>Go is used in the Cosmos ecosystem, has spawned more blockchains since Tendermint 2013. Binance forked from the Cosmos SDK, so it still uses Go. Thousands of blockchains run on Go and are connected by IBC thanks to the original Cosmos Hub. http:&#x2F;&#x2F;Atom.One is just getting started as a fork of the Cosmos Hub. Major banks like Wells Fargo are working on Cosmos based implementations.<p>http:&#x2F;&#x2F;Gno.land is the next Ethereum, but instead of Solidity you can script in Gno. For anyone to be able to program their money it&#x27;s much easier to learn Go than Rust. For the same reason why Javascript dominated client side, Gno will dominate in smart contract programming.<p>That&#x27;s not to say that Rust doesn&#x27;t have a future. In the future even http:&#x2F;&#x2F;Gno.land may implement its blockchain in Rust for speed, but the standard implementation would remain in Go. Both Rust and Go will coexist (along with Python and TypeScript&#x2F;JS) as dominant languages for decades to come. In general Go for rapid development, Rust for optimizations.<p>Client side programming in TypeScript&#x2F;Javascript will ride its momentum and persist for the next decade even if AI does most of the programming, until the modern browser is toppled with a new standard not just based on HTML but a hybrid w&#x2F; Markdown (and http:&#x2F;&#x2F;Gno.land will be there). PortableMarkdown (https:&#x2F;&#x2F;portablemarkdown.com) will replace PDF.<p>Python will remain the tinkerer&#x27;s language for decades. It is easier to learn Python than most other languages, and it glues together tools like NumPy for scientific programming. But even Python will be replaced with a subset of English for prompt style programming assisted and syntax&#x2F;type checked by AI or AI coded linters&#x2F;compilers.<p>Ultimately programming will be performed by AI, and the best language that superintelligent AI can use for safe efficient general programming will be neither TypeScript, Rust, nor Go but Gno3 after a yet unreleased Gno2. Gno3 will be like TypeScript bringing in features from Rust a la carte. Gno3 will last a millenia.<p>https:&#x2F;&#x2F;guenhter.github.io&#x2F;githubstats&#x2F;\nhttps:&#x2F;&#x2F;x.com&#x2F;jaekwon&#x2F;status&#x2F;2133671475752448155",
@@ -1586,64 +1643,6 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "hackernews:50908105",
-      "metadata": {
-        "author": "AriRam",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50908105",
-        "points": 1
-      },
-      "published_at": "2026-12-15T17:48:03Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "AriRam"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "What AI agent boards ask of your agent"
-          },
-          "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "https://smokesignal-arianaram.<em>python</em>anywhere.com/boards"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_AriRam",
-          "story_50908105"
-        ],
-        "author": "AriRam",
-        "children": [
-          50908106
-        ],
-        "created_at": "2026-12-15T17:48:03Z",
-        "created_at_i": 1797356883,
-        "num_comments": 1,
-        "objectID": "50908105",
-        "points": 1,
-        "story_id": 50908105,
-        "title": "What AI agent boards ask of your agent",
-        "updated_at": "2026-12-15T17:48:57Z",
-        "url": "https://smokesignal-arianaram.pythonanywhere.com/boards"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "What AI agent boards ask of your agent",
-      "url": "https://smokesignal-arianaram.pythonanywhere.com/boards"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
       "id": "github-marketplace:/marketplace/actions/datamodel-code-generator",
       "metadata": {
         "listing_type": "actions"
@@ -2150,7 +2149,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-17T22:00:11.970083+00:00",
+  "generated_at": "2026-12-18T04:46:31.607189+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
