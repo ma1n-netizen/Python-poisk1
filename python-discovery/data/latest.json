@@ -12,451 +12,861 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-semimetric-squared-hellinger",
+      "id": "pypi:panel-mic",
       "metadata": {
-        "package_name": "swarmauri-semimetric-squared-hellinger"
+        "package_name": "panel-mic"
       },
-      "published_at": "Fri, 18 Dec 2026 10:01:11 GMT",
+      "published_at": "Fri, 18 Dec 2026 21:41:59 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Compare aligned probability vectors with squared Hellinger values from zero to one.",
-        "guid": "https://pypi.org/project/swarmauri-semimetric-squared-hellinger/",
-        "link": "https://pypi.org/project/swarmauri-semimetric-squared-hellinger/",
-        "pubDate": "Fri, 18 Dec 2026 10:01:11 GMT",
-        "title": "swarmauri_semimetric_squared_hellinger added to PyPI"
+        "author": "maciej.kochanowski@piwet.pulawy.pl",
+        "description": "Deciding whether MIC90, P95 and P99 lie within the dilution panel, from the counts at the highest tested concentration",
+        "guid": "https://pypi.org/project/panel-mic/",
+        "link": "https://pypi.org/project/panel-mic/",
+        "pubDate": "Fri, 18 Dec 2026 21:41:59 GMT",
+        "title": "panel-mic added to PyPI"
       },
       "source": "pypi",
-      "summary": "Compare aligned probability vectors with squared Hellinger values from zero to one.",
-      "title": "swarmauri-semimetric-squared-hellinger",
-      "url": "https://pypi.org/project/swarmauri-semimetric-squared-hellinger/"
+      "summary": "Deciding whether MIC90, P95 and P99 lie within the dilution panel, from the counts at the highest tested concentration",
+      "title": "panel-mic",
+      "url": "https://pypi.org/project/panel-mic/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:vvz-1csrv-postgres-client",
+      "id": "pypi:ledgerllama",
       "metadata": {
-        "package_name": "vvz-1csrv-postgres-client"
+        "package_name": "ledgerllama"
       },
-      "published_at": "Fri, 18 Dec 2026 10:01:00 GMT",
+      "published_at": "Fri, 18 Dec 2026 21:41:25 GMT",
       "raw": {
-        "author": "vasilyvz@gmail.com",
-        "description": "Client package of the 1csrv-postgres service, built on the mcp-proxy-adapter client.",
-        "guid": "https://pypi.org/project/vvz-1csrv-postgres-client/",
-        "link": "https://pypi.org/project/vvz-1csrv-postgres-client/",
-        "pubDate": "Fri, 18 Dec 2026 10:01:00 GMT",
-        "title": "vvz-1csrv-postgres-client added to PyPI"
+        "description": "AI bookkeeping that reads your receipts, reconciles to the evidence, and flags what it can't verify (placeholder release; project in active development).",
+        "guid": "https://pypi.org/project/ledgerllama/",
+        "link": "https://pypi.org/project/ledgerllama/",
+        "pubDate": "Fri, 18 Dec 2026 21:41:25 GMT",
+        "title": "ledgerllama added to PyPI"
       },
       "source": "pypi",
-      "summary": "Client package of the 1csrv-postgres service, built on the mcp-proxy-adapter client.",
-      "title": "vvz-1csrv-postgres-client",
-      "url": "https://pypi.org/project/vvz-1csrv-postgres-client/"
+      "summary": "AI bookkeeping that reads your receipts, reconciles to the evidence, and flags what it can't verify (placeholder release; project in active development).",
+      "title": "ledgerllama",
+      "url": "https://pypi.org/project/ledgerllama/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-semimetric-squared-euclidean",
+      "id": "pypi:reduce-ai-costs",
       "metadata": {
-        "package_name": "swarmauri-semimetric-squared-euclidean"
+        "package_name": "reduce-ai-costs"
       },
-      "published_at": "Fri, 18 Dec 2026 09:58:14 GMT",
+      "published_at": "Fri, 18 Dec 2026 21:39:45 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Squared Euclidean semimetric on equal-length finite real vectors.",
-        "guid": "https://pypi.org/project/swarmauri-semimetric-squared-euclidean/",
-        "link": "https://pypi.org/project/swarmauri-semimetric-squared-euclidean/",
-        "pubDate": "Fri, 18 Dec 2026 09:58:14 GMT",
-        "title": "swarmauri_semimetric_squared_euclidean added to PyPI"
+        "description": "Compare application token costs with Cheaper Inference. Requires Node.js 18.3+.",
+        "guid": "https://pypi.org/project/reduce-ai-costs/",
+        "link": "https://pypi.org/project/reduce-ai-costs/",
+        "pubDate": "Fri, 18 Dec 2026 21:39:45 GMT",
+        "title": "reduce-ai-costs added to PyPI"
       },
       "source": "pypi",
-      "summary": "Squared Euclidean semimetric on equal-length finite real vectors.",
-      "title": "swarmauri-semimetric-squared-euclidean",
-      "url": "https://pypi.org/project/swarmauri-semimetric-squared-euclidean/"
+      "summary": "Compare application token costs with Cheaper Inference. Requires Node.js 18.3+.",
+      "title": "reduce-ai-costs",
+      "url": "https://pypi.org/project/reduce-ai-costs/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:linkguard-cli",
+      "id": "pypi:tokenlite",
       "metadata": {
-        "package_name": "linkguard-cli"
+        "package_name": "tokenlite"
       },
-      "published_at": "Fri, 18 Dec 2026 09:57:41 GMT",
+      "published_at": "Fri, 18 Dec 2026 21:33:59 GMT",
       "raw": {
-        "description": "Check Markdown docs for broken links, missing anchors, and moved/renamed GitHub URLs.",
-        "guid": "https://pypi.org/project/linkguard-cli/",
-        "link": "https://pypi.org/project/linkguard-cli/",
-        "pubDate": "Fri, 18 Dec 2026 09:57:41 GMT",
-        "title": "linkguard-cli added to PyPI"
+        "description": "A free local helper for developers: trims logs and does small coding chores on your own machine, so your paid AI uses fewer tokens.",
+        "guid": "https://pypi.org/project/tokenlite/",
+        "link": "https://pypi.org/project/tokenlite/",
+        "pubDate": "Fri, 18 Dec 2026 21:33:59 GMT",
+        "title": "tokenlite added to PyPI"
       },
       "source": "pypi",
-      "summary": "Check Markdown docs for broken links, missing anchors, and moved/renamed GitHub URLs.",
-      "title": "linkguard-cli",
-      "url": "https://pypi.org/project/linkguard-cli/"
+      "summary": "A free local helper for developers: trims logs and does small coding chores on your own machine, so your paid AI uses fewer tokens.",
+      "title": "tokenlite",
+      "url": "https://pypi.org/project/tokenlite/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:dimprint",
+      "id": "pypi:fadobe",
       "metadata": {
-        "package_name": "dimprint"
+        "package_name": "fadobe"
       },
-      "published_at": "Fri, 18 Dec 2026 09:57:35 GMT",
+      "published_at": "Fri, 18 Dec 2026 21:33:38 GMT",
       "raw": {
-        "description": "Fast, calibrated intrinsic dimension estimation (global and per point) over approximate nearest neighbours",
-        "guid": "https://pypi.org/project/dimprint/",
-        "link": "https://pypi.org/project/dimprint/",
-        "pubDate": "Fri, 18 Dec 2026 09:57:35 GMT",
-        "title": "dimprint added to PyPI"
+        "description": "FAdobe: Global Persian/Arabic Yeh converter (Ctrl+Shift+X) for Adobe Connect",
+        "guid": "https://pypi.org/project/fadobe/",
+        "link": "https://pypi.org/project/fadobe/",
+        "pubDate": "Fri, 18 Dec 2026 21:33:38 GMT",
+        "title": "fadobe added to PyPI"
       },
       "source": "pypi",
-      "summary": "Fast, calibrated intrinsic dimension estimation (global and per point) over approximate nearest neighbours",
-      "title": "dimprint",
-      "url": "https://pypi.org/project/dimprint/"
+      "summary": "FAdobe: Global Persian/Arabic Yeh converter (Ctrl+Shift+X) for Adobe Connect",
+      "title": "fadobe",
+      "url": "https://pypi.org/project/fadobe/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:stagelock-mls-mcp",
+      "id": "pypi:grams-per-token",
       "metadata": {
-        "package_name": "stagelock-mls-mcp"
+        "package_name": "grams-per-token"
       },
-      "published_at": "Fri, 18 Dec 2026 09:57:32 GMT",
+      "published_at": "Fri, 18 Dec 2026 21:31:00 GMT",
       "raw": {
-        "author": "support@valerlabs.com",
-        "description": "Open Architectural Pixel-Lock Grading Standard (A+ to F), SVG attestation badge minter, and U.S. MLS virtual staging compliance MCP server.",
-        "guid": "https://pypi.org/project/stagelock-mls-mcp/",
-        "link": "https://pypi.org/project/stagelock-mls-mcp/",
-        "pubDate": "Fri, 18 Dec 2026 09:57:32 GMT",
-        "title": "stagelock-mls-mcp added to PyPI"
+        "description": "Carbon per token for LLM calls: energy, grid intensity and uncertainty bands for OpenRouter and coding-agent usage",
+        "guid": "https://pypi.org/project/grams-per-token/",
+        "link": "https://pypi.org/project/grams-per-token/",
+        "pubDate": "Fri, 18 Dec 2026 21:31:00 GMT",
+        "title": "grams-per-token added to PyPI"
       },
       "source": "pypi",
-      "summary": "Open Architectural Pixel-Lock Grading Standard (A+ to F), SVG attestation badge minter, and U.S. MLS virtual staging compliance MCP server.",
-      "title": "stagelock-mls-mcp",
-      "url": "https://pypi.org/project/stagelock-mls-mcp/"
+      "summary": "Carbon per token for LLM calls: energy, grid intensity and uncertainty bands for OpenRouter and coding-agent usage",
+      "title": "grams-per-token",
+      "url": "https://pypi.org/project/grams-per-token/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-semimetric-sorensen-dice",
+      "id": "pypi:rampsend",
       "metadata": {
-        "package_name": "swarmauri-semimetric-sorensen-dice"
+        "package_name": "rampsend"
       },
-      "published_at": "Fri, 18 Dec 2026 09:55:10 GMT",
+      "published_at": "Fri, 18 Dec 2026 21:29:49 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Sorensen-Dice semimetric on finite support sets.",
-        "guid": "https://pypi.org/project/swarmauri-semimetric-sorensen-dice/",
-        "link": "https://pypi.org/project/swarmauri-semimetric-sorensen-dice/",
-        "pubDate": "Fri, 18 Dec 2026 09:55:10 GMT",
-        "title": "swarmauri_semimetric_sorensen_dice added to PyPI"
+        "description": "The official Python SDK for the Rampsend email API.",
+        "guid": "https://pypi.org/project/rampsend/",
+        "link": "https://pypi.org/project/rampsend/",
+        "pubDate": "Fri, 18 Dec 2026 21:29:49 GMT",
+        "title": "rampsend added to PyPI"
       },
       "source": "pypi",
-      "summary": "Sorensen-Dice semimetric on finite support sets.",
-      "title": "swarmauri-semimetric-sorensen-dice",
-      "url": "https://pypi.org/project/swarmauri-semimetric-sorensen-dice/"
+      "summary": "The official Python SDK for the Rampsend email API.",
+      "title": "rampsend",
+      "url": "https://pypi.org/project/rampsend/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:jarvis-selenium-assistant",
+      "id": "pypi:github-achievement-tracker",
       "metadata": {
-        "package_name": "jarvis-selenium-assistant"
+        "package_name": "github-achievement-tracker"
       },
-      "published_at": "Fri, 18 Dec 2026 09:54:15 GMT",
+      "published_at": "Fri, 18 Dec 2026 21:28:22 GMT",
       "raw": {
-        "description": "A voice assistant built with Python and Selenium",
-        "guid": "https://pypi.org/project/jarvis-selenium-assistant/",
-        "link": "https://pypi.org/project/jarvis-selenium-assistant/",
-        "pubDate": "Fri, 18 Dec 2026 09:54:15 GMT",
-        "title": "jarvis-selenium-assistant added to PyPI"
+        "description": "Check five public GitHub achievements and generate a local Markdown section.",
+        "guid": "https://pypi.org/project/github-achievement-tracker/",
+        "link": "https://pypi.org/project/github-achievement-tracker/",
+        "pubDate": "Fri, 18 Dec 2026 21:28:22 GMT",
+        "title": "github-achievement-tracker added to PyPI"
       },
       "source": "pypi",
-      "summary": "A voice assistant built with Python and Selenium",
-      "title": "jarvis-selenium-assistant",
-      "url": "https://pypi.org/project/jarvis-selenium-assistant/"
+      "summary": "Check five public GitHub achievements and generate a local Markdown section.",
+      "title": "github-achievement-tracker",
+      "url": "https://pypi.org/project/github-achievement-tracker/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:coppeliasim-python",
+      "id": "pypi:ciada",
       "metadata": {
-        "package_name": "coppeliasim-python"
+        "package_name": "ciada"
       },
-      "published_at": "Fri, 18 Dec 2026 09:52:09 GMT",
+      "published_at": "Fri, 18 Dec 2026 21:27:21 GMT",
       "raw": {
-        "author": "info@coppeliarobotics.com",
-        "description": "Python API for CoppeliaSim (imported as `sim`)",
-        "guid": "https://pypi.org/project/coppeliasim-python/",
-        "link": "https://pypi.org/project/coppeliasim-python/",
-        "pubDate": "Fri, 18 Dec 2026 09:52:09 GMT",
-        "title": "coppeliasim-python added to PyPI"
+        "description": "Forced aligner: word and sound timings for speech in many languages",
+        "guid": "https://pypi.org/project/ciada/",
+        "link": "https://pypi.org/project/ciada/",
+        "pubDate": "Fri, 18 Dec 2026 21:27:21 GMT",
+        "title": "ciada added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python API for CoppeliaSim (imported as `sim`)",
-      "title": "coppeliasim-python",
-      "url": "https://pypi.org/project/coppeliasim-python/"
+      "summary": "Forced aligner: word and sound timings for speech in many languages",
+      "title": "ciada",
+      "url": "https://pypi.org/project/ciada/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pqblocks-openpgp",
+      "id": "pypi:mathbridge-py",
       "metadata": {
-        "package_name": "pqblocks-openpgp"
+        "package_name": "mathbridge-py"
       },
-      "published_at": "Fri, 18 Dec 2026 09:51:45 GMT",
+      "published_at": "Fri, 18 Dec 2026 21:26:41 GMT",
       "raw": {
-        "author": "govinddubeycse+pqblocks@gmail.com",
-        "description": "Post-Quantum OpenPGP SDK per RFC 9980 and NIST FIPS 203/204/205",
-        "guid": "https://pypi.org/project/pqblocks-openpgp/",
-        "link": "https://pypi.org/project/pqblocks-openpgp/",
-        "pubDate": "Fri, 18 Dec 2026 09:51:45 GMT",
-        "title": "pqblocks-openpgp added to PyPI"
+        "description": "Translation between math notations: Nemeth braille, UEB, LaTeX, AsciiMath, UnicodeMath, MathML, and Office Math",
+        "guid": "https://pypi.org/project/mathbridge-py/",
+        "link": "https://pypi.org/project/mathbridge-py/",
+        "pubDate": "Fri, 18 Dec 2026 21:26:41 GMT",
+        "title": "mathbridge-py added to PyPI"
       },
       "source": "pypi",
-      "summary": "Post-Quantum OpenPGP SDK per RFC 9980 and NIST FIPS 203/204/205",
-      "title": "pqblocks-openpgp",
-      "url": "https://pypi.org/project/pqblocks-openpgp/"
+      "summary": "Translation between math notations: Nemeth braille, UEB, LaTeX, AsciiMath, UnicodeMath, MathML, and Office Math",
+      "title": "mathbridge-py",
+      "url": "https://pypi.org/project/mathbridge-py/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-semimetric-power",
+      "id": "pypi:edgerailmcp",
       "metadata": {
-        "package_name": "swarmauri-semimetric-power"
+        "package_name": "edgerailmcp"
       },
-      "published_at": "Fri, 18 Dec 2026 09:51:23 GMT",
+      "published_at": "Fri, 18 Dec 2026 21:25:42 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Raise an injected metric or distance callable to a finite power greater than one.",
-        "guid": "https://pypi.org/project/swarmauri-semimetric-power/",
-        "link": "https://pypi.org/project/swarmauri-semimetric-power/",
-        "pubDate": "Fri, 18 Dec 2026 09:51:23 GMT",
-        "title": "swarmauri_semimetric_power added to PyPI"
+        "description": "AgentPay / EdgeRail for Python — MCP stdio server and SDK. Sub-50ms USD pay, escrow, intent capsules, js-extract.",
+        "guid": "https://pypi.org/project/edgerailmcp/",
+        "link": "https://pypi.org/project/edgerailmcp/",
+        "pubDate": "Fri, 18 Dec 2026 21:25:42 GMT",
+        "title": "edgerailmcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Raise an injected metric or distance callable to a finite power greater than one.",
-      "title": "swarmauri-semimetric-power",
-      "url": "https://pypi.org/project/swarmauri-semimetric-power/"
+      "summary": "AgentPay / EdgeRail for Python — MCP stdio server and SDK. Sub-50ms USD pay, escrow, intent capsules, js-extract.",
+      "title": "edgerailmcp",
+      "url": "https://pypi.org/project/edgerailmcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-semimetric-jensen-shannon",
+      "id": "pypi:scut-cli",
       "metadata": {
-        "package_name": "swarmauri-semimetric-jensen-shannon"
+        "package_name": "scut-cli"
       },
-      "published_at": "Fri, 18 Dec 2026 09:48:21 GMT",
+      "published_at": "Fri, 18 Dec 2026 21:23:31 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Compare aligned probability vectors using Jensen-Shannon divergence in nats.",
-        "guid": "https://pypi.org/project/swarmauri-semimetric-jensen-shannon/",
-        "link": "https://pypi.org/project/swarmauri-semimetric-jensen-shannon/",
-        "pubDate": "Fri, 18 Dec 2026 09:48:21 GMT",
-        "title": "swarmauri_semimetric_jensen_shannon added to PyPI"
+        "description": "A tool for researchers whose CV shouldn't read 'expert in sbatch flags.'",
+        "guid": "https://pypi.org/project/scut-cli/",
+        "link": "https://pypi.org/project/scut-cli/",
+        "pubDate": "Fri, 18 Dec 2026 21:23:31 GMT",
+        "title": "scut-cli added to PyPI"
       },
       "source": "pypi",
-      "summary": "Compare aligned probability vectors using Jensen-Shannon divergence in nats.",
-      "title": "swarmauri-semimetric-jensen-shannon",
-      "url": "https://pypi.org/project/swarmauri-semimetric-jensen-shannon/"
+      "summary": "A tool for researchers whose CV shouldn't read 'expert in sbatch flags.'",
+      "title": "scut-cli",
+      "url": "https://pypi.org/project/scut-cli/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pqblocks-ct-verify",
+      "id": "pypi:langslice",
       "metadata": {
-        "package_name": "pqblocks-ct-verify"
+        "package_name": "langslice"
       },
-      "published_at": "Fri, 18 Dec 2026 09:43:48 GMT",
+      "published_at": "Fri, 18 Dec 2026 21:22:51 GMT",
       "raw": {
-        "author": "govinddubeycse+pqblocks@gmail.com",
-        "description": "Post-quantum Certificate Transparency SCT verification SDK supporting ML-DSA-65 (FIPS 204) and SLH-DSA-SHA2-128s (FIPS 205).",
-        "guid": "https://pypi.org/project/pqblocks-ct-verify/",
-        "link": "https://pypi.org/project/pqblocks-ct-verify/",
-        "pubDate": "Fri, 18 Dec 2026 09:43:48 GMT",
-        "title": "pqblocks-ct-verify added to PyPI"
+        "author": "nfbaughman@gmail.com",
+        "description": "Agent-driven registration of histological brain sections to BrainGlobe atlases",
+        "guid": "https://pypi.org/project/langslice/",
+        "link": "https://pypi.org/project/langslice/",
+        "pubDate": "Fri, 18 Dec 2026 21:22:51 GMT",
+        "title": "langslice added to PyPI"
       },
       "source": "pypi",
-      "summary": "Post-quantum Certificate Transparency SCT verification SDK supporting ML-DSA-65 (FIPS 204) and SLH-DSA-SHA2-128s (FIPS 205).",
-      "title": "pqblocks-ct-verify",
-      "url": "https://pypi.org/project/pqblocks-ct-verify/"
+      "summary": "Agent-driven registration of histological brain sections to BrainGlobe atlases",
+      "title": "langslice",
+      "url": "https://pypi.org/project/langslice/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:ecverify",
+      "id": "pypi:conjure-sdk",
       "metadata": {
-        "package_name": "ecverify"
+        "package_name": "conjure-sdk"
       },
-      "published_at": "Fri, 18 Dec 2026 09:42:06 GMT",
+      "published_at": "Fri, 18 Dec 2026 21:22:29 GMT",
       "raw": {
-        "description": "Zero-dependency, National-Annex-aware Eurocode structural verification and calculation trace engine for Python.",
-        "guid": "https://pypi.org/project/ecverify/",
-        "link": "https://pypi.org/project/ecverify/",
-        "pubDate": "Fri, 18 Dec 2026 09:42:06 GMT",
-        "title": "ecverify added to PyPI"
+        "description": "Client for the Conjure workflow API by majikscale",
+        "guid": "https://pypi.org/project/conjure-sdk/",
+        "link": "https://pypi.org/project/conjure-sdk/",
+        "pubDate": "Fri, 18 Dec 2026 21:22:29 GMT",
+        "title": "conjure-sdk added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency, National-Annex-aware Eurocode structural verification and calculation trace engine for Python.",
-      "title": "ecverify",
-      "url": "https://pypi.org/project/ecverify/"
+      "summary": "Client for the Conjure workflow API by majikscale",
+      "title": "conjure-sdk",
+      "url": "https://pypi.org/project/conjure-sdk/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:yuanji-axiomkit",
+      "id": "pypi:wavelet-voice",
       "metadata": {
-        "package_name": "yuanji-axiomkit"
+        "package_name": "wavelet-voice"
       },
-      "published_at": "Fri, 18 Dec 2026 09:41:24 GMT",
+      "published_at": "Fri, 18 Dec 2026 21:21:21 GMT",
       "raw": {
-        "description": "yuanji-axiomkit: axiom rule-kit component of the yuanji agent stack (developer preview stub).",
-        "guid": "https://pypi.org/project/yuanji-axiomkit/",
-        "link": "https://pypi.org/project/yuanji-axiomkit/",
-        "pubDate": "Fri, 18 Dec 2026 09:41:24 GMT",
-        "title": "yuanji-axiomkit added to PyPI"
+        "description": "End to end modular voice agent framework",
+        "guid": "https://pypi.org/project/wavelet-voice/",
+        "link": "https://pypi.org/project/wavelet-voice/",
+        "pubDate": "Fri, 18 Dec 2026 21:21:21 GMT",
+        "title": "wavelet-voice added to PyPI"
       },
       "source": "pypi",
-      "summary": "yuanji-axiomkit: axiom rule-kit component of the yuanji agent stack (developer preview stub).",
-      "title": "yuanji-axiomkit",
-      "url": "https://pypi.org/project/yuanji-axiomkit/"
+      "summary": "End to end modular voice agent framework",
+      "title": "wavelet-voice",
+      "url": "https://pypi.org/project/wavelet-voice/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:raftis",
+      "id": "pypi:enigma-stego",
       "metadata": {
-        "package_name": "raftis"
+        "package_name": "enigma-stego"
       },
-      "published_at": "Fri, 18 Dec 2026 09:41:01 GMT",
+      "published_at": "Fri, 18 Dec 2026 21:19:08 GMT",
       "raw": {
-        "description": "RAFTIS – Reanalysis And Forecast fields, Tailored In Space-time: cascada (model data) + cumbre (Copernicus DEM) + ladeira (values at the target height) in one install.",
-        "guid": "https://pypi.org/project/raftis/",
-        "link": "https://pypi.org/project/raftis/",
-        "pubDate": "Fri, 18 Dec 2026 09:41:01 GMT",
-        "title": "raftis added to PyPI"
+        "description": "Audio steganography library using DSSS framing, embedding, and decoding.",
+        "guid": "https://pypi.org/project/enigma-stego/",
+        "link": "https://pypi.org/project/enigma-stego/",
+        "pubDate": "Fri, 18 Dec 2026 21:19:08 GMT",
+        "title": "enigma-stego added to PyPI"
       },
       "source": "pypi",
-      "summary": "RAFTIS – Reanalysis And Forecast fields, Tailored In Space-time: cascada (model data) + cumbre (Copernicus DEM) + ladeira (values at the target height) in one install.",
-      "title": "raftis",
-      "url": "https://pypi.org/project/raftis/"
+      "summary": "Audio steganography library using DSSS framing, embedding, and decoding.",
+      "title": "enigma-stego",
+      "url": "https://pypi.org/project/enigma-stego/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:image-archive",
+      "id": "pypi:vayno-integration",
       "metadata": {
-        "package_name": "image-archive"
+        "package_name": "vayno-integration"
       },
-      "published_at": "Fri, 18 Dec 2026 09:40:49 GMT",
+      "published_at": "Fri, 18 Dec 2026 21:18:47 GMT",
       "raw": {
-        "author": "psancheznunez@outlook.com",
-        "description": "Images across digital archives: access, harmonisation, rights and analysis of museum, library and archive collections.",
-        "guid": "https://pypi.org/project/image-archive/",
-        "link": "https://pypi.org/project/image-archive/",
-        "pubDate": "Fri, 18 Dec 2026 09:40:49 GMT",
-        "title": "image-archive added to PyPI"
+        "description": "Beta: server library and command line tool for VAYNO Integration (the service is not open yet)",
+        "guid": "https://pypi.org/project/vayno-integration/",
+        "link": "https://pypi.org/project/vayno-integration/",
+        "pubDate": "Fri, 18 Dec 2026 21:18:47 GMT",
+        "title": "vayno-integration added to PyPI"
       },
       "source": "pypi",
-      "summary": "Images across digital archives: access, harmonisation, rights and analysis of museum, library and archive collections.",
-      "title": "image-archive",
-      "url": "https://pypi.org/project/image-archive/"
+      "summary": "Beta: server library and command line tool for VAYNO Integration (the service is not open yet)",
+      "title": "vayno-integration",
+      "url": "https://pypi.org/project/vayno-integration/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:manypens-projects",
+      "id": "pypi:aioforgejo",
       "metadata": {
-        "package_name": "manypens-projects"
+        "package_name": "aioforgejo"
       },
-      "published_at": "Fri, 18 Dec 2026 09:39:15 GMT",
+      "published_at": "Fri, 18 Dec 2026 21:15:19 GMT",
       "raw": {
-        "description": "ManyPens Projects: projects, missions, and tasks for teams of people and agents, a tool of ManyPens.",
-        "guid": "https://pypi.org/project/manypens-projects/",
-        "link": "https://pypi.org/project/manypens-projects/",
-        "pubDate": "Fri, 18 Dec 2026 09:39:15 GMT",
-        "title": "manypens-projects added to PyPI"
+        "description": "Asynchronous Python client for the Forgejo API",
+        "guid": "https://pypi.org/project/aioforgejo/",
+        "link": "https://pypi.org/project/aioforgejo/",
+        "pubDate": "Fri, 18 Dec 2026 21:15:19 GMT",
+        "title": "aioforgejo added to PyPI"
       },
       "source": "pypi",
-      "summary": "ManyPens Projects: projects, missions, and tasks for teams of people and agents, a tool of ManyPens.",
-      "title": "manypens-projects",
-      "url": "https://pypi.org/project/manypens-projects/"
+      "summary": "Asynchronous Python client for the Forgejo API",
+      "title": "aioforgejo",
+      "url": "https://pypi.org/project/aioforgejo/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:manypens-draw",
+      "id": "pypi:langchain-roamhq",
       "metadata": {
-        "package_name": "manypens-draw"
+        "package_name": "langchain-roamhq"
       },
-      "published_at": "Fri, 18 Dec 2026 09:39:13 GMT",
+      "published_at": "Fri, 18 Dec 2026 21:14:50 GMT",
       "raw": {
-        "description": "ManyPens Draw, the whiteboard of ManyPens, a self-hosted collaborative whiteboard for people and agents.",
-        "guid": "https://pypi.org/project/manypens-draw/",
-        "link": "https://pypi.org/project/manypens-draw/",
-        "pubDate": "Fri, 18 Dec 2026 09:39:13 GMT",
-        "title": "manypens-draw added to PyPI"
+        "author": "developer@ro.am",
+        "description": "LangChain tools for Roam, the virtual office, loaded from Roam's hosted MCP server.",
+        "guid": "https://pypi.org/project/langchain-roamhq/",
+        "link": "https://pypi.org/project/langchain-roamhq/",
+        "pubDate": "Fri, 18 Dec 2026 21:14:50 GMT",
+        "title": "langchain-roamhq added to PyPI"
       },
       "source": "pypi",
-      "summary": "ManyPens Draw, the whiteboard of ManyPens, a self-hosted collaborative whiteboard for people and agents.",
-      "title": "manypens-draw",
-      "url": "https://pypi.org/project/manypens-draw/"
+      "summary": "LangChain tools for Roam, the virtual office, loaded from Roam's hosted MCP server.",
+      "title": "langchain-roamhq",
+      "url": "https://pypi.org/project/langchain-roamhq/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:manypens-core",
+      "id": "pypi:bezier-fitting",
       "metadata": {
-        "package_name": "manypens-core"
+        "package_name": "bezier-fitting"
       },
-      "published_at": "Fri, 18 Dec 2026 09:39:11 GMT",
+      "published_at": "Fri, 18 Dec 2026 21:12:06 GMT",
       "raw": {
-        "description": "The platform of ManyPens, a self-hosted collaborative whiteboard for people and agents.",
-        "guid": "https://pypi.org/project/manypens-core/",
-        "link": "https://pypi.org/project/manypens-core/",
-        "pubDate": "Fri, 18 Dec 2026 09:39:11 GMT",
-        "title": "manypens-core added to PyPI"
+        "description": "N-dimensional Bezier curve and tensor-product fitting with SVD/QR least squares, analytical gradients, Bernstein integration, and companion-matrix root finding",
+        "guid": "https://pypi.org/project/bezier-fitting/",
+        "link": "https://pypi.org/project/bezier-fitting/",
+        "pubDate": "Fri, 18 Dec 2026 21:12:06 GMT",
+        "title": "bezier-fitting added to PyPI"
       },
       "source": "pypi",
-      "summary": "The platform of ManyPens, a self-hosted collaborative whiteboard for people and agents.",
-      "title": "manypens-core",
-      "url": "https://pypi.org/project/manypens-core/"
+      "summary": "N-dimensional Bezier curve and tensor-product fitting with SVD/QR least squares, analytical gradients, Bernstein integration, and companion-matrix root finding",
+      "title": "bezier-fitting",
+      "url": "https://pypi.org/project/bezier-fitting/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50957465",
+      "metadata": {
+        "author": "rmason",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50957465",
+        "points": 1
+      },
+      "published_at": "2026-12-18T21:21:26Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "rmason"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU"
+          },
+          "url": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-<em>python</em>-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_rmason",
+          "story_50957465"
+        ],
+        "author": "rmason",
+        "created_at": "2026-12-18T21:21:26Z",
+        "created_at_i": 1797628886,
+        "num_comments": 0,
+        "objectID": "50957465",
+        "points": 1,
+        "story_id": 50957465,
+        "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
+        "updated_at": "2026-12-18T21:23:07Z",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50956806",
+      "metadata": {
+        "author": "grandimam",
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=50956806",
+        "points": 2
+      },
+      "published_at": "2026-12-18T20:20:20Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "grandimam"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "I wouldn’t be surprised if OpenAI releases a new programming language.<p>We went from <em>Python</em> to Rust to Rust."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Ask HN: How long till OpenAI releases their own programming language"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_grandimam",
+          "story_50956806",
+          "ask_hn"
+        ],
+        "author": "grandimam",
+        "children": [
+          50956945,
+          50956887,
+          50956844,
+          50956943,
+          50956932
+        ],
+        "created_at": "2026-12-18T20:20:20Z",
+        "created_at_i": 1797625220,
+        "num_comments": 5,
+        "objectID": "50956806",
+        "points": 2,
+        "story_id": 50956806,
+        "story_text": "I wouldn’t be surprised if OpenAI releases a new programming language.<p>We went from Python to Rust to Rust.",
+        "title": "Ask HN: How long till OpenAI releases their own programming language",
+        "updated_at": "2026-12-18T20:41:48Z"
+      },
+      "source": "hackernews",
+      "summary": "I wouldn’t be surprised if OpenAI releases a new programming language.<p>We went from Python to Rust to Rust.",
+      "title": "Ask HN: How long till OpenAI releases their own programming language",
+      "url": "https://news.ycombinator.com/item?id=50956806"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50956499",
+      "metadata": {
+        "author": "martibravo",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50956499",
+        "points": 1
+      },
+      "published_at": "2026-12-18T19:55:05Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "martibravo"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Hey HN,<p>I've been building laros, a multi-entity memory (hitting 97% on MEME, about to release) with Claude. It was all good and beautiful until I dived into the code and found out what most seasoned devs discover at some point: Claude lies. Bluffs. Invents its own rules and conventions and follows them to unimaginable ends. We've all seen the stories on the net.<p>The design and architecture of the project was in AGENTS.md, ARCHITECTURE.md, docs/core.md and so on. Claude kept appending, changing, modifying, misinterpreting and maliciously complying with the specs.<p>Until I got fed up. I ended up building a little language and toolchain called Canon.<p>Write one spec, check it until it's correct and let Canon generate types, enums, interfaces, validators, immutable state transitions, decision tables, business rules and action handlers/dispatchers, basically a lot of your implementation. And it's a single-file binary.<p>You can also model existing code with it and find bugs. One of my first findings was in Turf, a JS geospatial lib. Wrote by hand the spec (canon is human-readable, mostly).<p>law nested_segments [pure]<p><pre><code>   because &quot;Two segments starting at zero on the same ray are always nested.&quot;\n</code></pre>\n{<p><pre><code>  for any a: Length, b: Length:\n\n    not overlaps(a, b)\n</code></pre>\n}<p>Its docs say that if one geometry sits entirely inside another, they shouldn't count as overlapping.<p>booleanContains(long, short) // true<p>booleanOverlap(long, short)  // also true<p>Canon gave me a counterexample in &lt;.5s. Reproduced the bug in Node and reported it upstream.<p>A Hydrogen agent with Canon found bugs as quickly in date-fns, es-toolkit and <em>Python</em>'s limits, used by SlowAPI and Flask-Limiter.<p>Supported targets are TypeScript and <em>Python</em>, but you can write a plugin for any language.<p>WIP: Rust. Alloy verification. Lean as target.<p>I've also been dogfooding it on Canon itself, which has been interesting, to say the least.<p>It's MIT licensed and there's a browser playground if you want to mess around without installing anything.<p><a href=\"https://laros.systems/canon/#playground\" rel=\"nofollow\">https://laros.systems/canon/#playground</a>"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: I built a spec language and used it to find bugs in know libraries"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/laros-labs/canon"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_martibravo",
+          "story_50956499",
+          "show_hn"
+        ],
+        "author": "martibravo",
+        "created_at": "2026-12-18T19:55:05Z",
+        "created_at_i": 1797623705,
+        "num_comments": 0,
+        "objectID": "50956499",
+        "points": 1,
+        "story_id": 50956499,
+        "story_text": "Hey HN,<p>I&#x27;ve been building laros, a multi-entity memory (hitting 97% on MEME, about to release) with Claude. It was all good and beautiful until I dived into the code and found out what most seasoned devs discover at some point: Claude lies. Bluffs. Invents its own rules and conventions and follows them to unimaginable ends. We&#x27;ve all seen the stories on the net.<p>The design and architecture of the project was in AGENTS.md, ARCHITECTURE.md, docs&#x2F;core.md and so on. Claude kept appending, changing, modifying, misinterpreting and maliciously complying with the specs.<p>Until I got fed up. I ended up building a little language and toolchain called Canon.<p>Write one spec, check it until it&#x27;s correct and let Canon generate types, enums, interfaces, validators, immutable state transitions, decision tables, business rules and action handlers&#x2F;dispatchers, basically a lot of your implementation. And it&#x27;s a single-file binary.<p>You can also model existing code with it and find bugs. One of my first findings was in Turf, a JS geospatial lib. Wrote by hand the spec (canon is human-readable, mostly).<p>law nested_segments [pure]<p><pre><code>   because &quot;Two segments starting at zero on the same ray are always nested.&quot;\n</code></pre>\n{<p><pre><code>  for any a: Length, b: Length:\n\n    not overlaps(a, b)\n</code></pre>\n}<p>Its docs say that if one geometry sits entirely inside another, they shouldn&#x27;t count as overlapping.<p>booleanContains(long, short) &#x2F;&#x2F; true<p>booleanOverlap(long, short)  &#x2F;&#x2F; also true<p>Canon gave me a counterexample in &lt;.5s. Reproduced the bug in Node and reported it upstream.<p>A Hydrogen agent with Canon found bugs as quickly in date-fns, es-toolkit and Python&#x27;s limits, used by SlowAPI and Flask-Limiter.<p>Supported targets are TypeScript and Python, but you can write a plugin for any language.<p>WIP: Rust. Alloy verification. Lean as target.<p>I&#x27;ve also been dogfooding it on Canon itself, which has been interesting, to say the least.<p>It&#x27;s MIT licensed and there&#x27;s a browser playground if you want to mess around without installing anything.<p><a href=\"https:&#x2F;&#x2F;laros.systems&#x2F;canon&#x2F;#playground\" rel=\"nofollow\">https:&#x2F;&#x2F;laros.systems&#x2F;canon&#x2F;#playground</a>",
+        "title": "Show HN: I built a spec language and used it to find bugs in know libraries",
+        "updated_at": "2026-12-18T19:59:03Z",
+        "url": "https://github.com/laros-labs/canon"
+      },
+      "source": "hackernews",
+      "summary": "Hey HN,<p>I&#x27;ve been building laros, a multi-entity memory (hitting 97% on MEME, about to release) with Claude. It was all good and beautiful until I dived into the code and found out what most seasoned devs discover at some point: Claude lies. Bluffs. Invents its own rules and conventions and follows them to unimaginable ends. We&#x27;ve all seen the stories on the net.<p>The design and architecture of the project was in AGENTS.md, ARCHITECTURE.md, docs&#x2F;core.md and so on. Claude kept appending, changing, modifying, misinterpreting and maliciously complying with the specs.<p>Until I got fed up. I ended up building a little language and toolchain called Canon.<p>Write one spec, check it until it&#x27;s correct and let Canon generate types, enums, interfaces, validators, immutable state transitions, decision tables, business rules and action handlers&#x2F;dispatchers, basically a lot of your implementation. And it&#x27;s a single-file binary.<p>You can also model existing code with it and find bugs. One of my first findings was in Turf, a JS geospatial lib. Wrote by hand the spec (canon is human-readable, mostly).<p>law nested_segments [pure]<p><pre><code>   because &quot;Two segments starting at zero on the same ray are always nested.&quot;\n</code></pre>\n{<p><pre><code>  for any a: Length, b: Length:\n\n    not overlaps(a, b)\n</code></pre>\n}<p>Its docs say that if one geometry sits entirely inside another, they shouldn&#x27;t count as overlapping.<p>booleanContains(long, short) &#x2F;&#x2F; true<p>booleanOverlap(long, short)  &#x2F;&#x2F; also true<p>Canon gave me a counterexample in &lt;.5s. Reproduced the bug in Node and reported it upstream.<p>A Hydrogen agent with Canon found bugs as quickly in date-fns, es-toolkit and Python&#x27;s limits, used by SlowAPI and Flask-Limiter.<p>Supported targets are TypeScript and Python, but you can write a plugin for any language.<p>WIP: Rust. Alloy verification. Lean as target.<p>I&#x27;ve also been dogfooding it on Canon itself, which has been interesting, to say the least.<p>It&#x27;s MIT licensed and there&#x27;s a browser playground if you want to mess around without installing anything.<p><a href=\"https:&#x2F;&#x2F;laros.systems&#x2F;canon&#x2F;#playground\" rel=\"nofollow\">https:&#x2F;&#x2F;laros.systems&#x2F;canon&#x2F;#playground</a>",
+      "title": "Show HN: I built a spec language and used it to find bugs in know libraries",
+      "url": "https://github.com/laros-labs/canon"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50954011",
+      "metadata": {
+        "author": "jwilk",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50954011",
+        "points": 1
+      },
+      "published_at": "2026-12-18T16:58:37Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "jwilk"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Late-bound argument defaults for <em>Python</em>"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://lwn.net/SubscriberLink/1112333/434d7877151d3014/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_jwilk",
+          "story_50954011"
+        ],
+        "author": "jwilk",
+        "created_at": "2026-12-18T16:58:37Z",
+        "created_at_i": 1797613117,
+        "num_comments": 0,
+        "objectID": "50954011",
+        "points": 1,
+        "story_id": 50954011,
+        "title": "Late-bound argument defaults for Python",
+        "updated_at": "2026-12-18T17:01:35Z",
+        "url": "https://lwn.net/SubscriberLink/1112333/434d7877151d3014/"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Late-bound argument defaults for Python",
+      "url": "https://lwn.net/SubscriberLink/1112333/434d7877151d3014/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50953720",
+      "metadata": {
+        "author": "zziccardi",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50953720",
+        "points": 4
+      },
+      "published_at": "2026-12-18T16:41:10Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "zziccardi"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Current state: dual-backend transpiler targeting <em>Python</em> and Lua (zero-overhead interop). The idea was to quickly iterate on language semantics and see what felt right; once the spec was finalized I’d begin work on the native compiler.<p>I originally came up with the idea for Sapphire ~10 years ago when I was writing a lot of JS in Node. TypeScript hadn't yet become popular; ES6 was only just coming out. At that point Sapphire was a very different language – something like a mix of JS and <em>Python</em> (named args, default values, and other niceties from <em>Python</em>, plus fixing a lot of JS's pitfalls).<p>The more immediate impetus is my WIP tactical RPG, which I wrote in Lua with Love2D. This was great for initial experimentation, but as the game grew and I rewrote the engine repeatedly, there were obvious scaling issues: Mutable state everywhere, types/nullability enforced only by annotations, &amp; far too much time guarding against edge cases that shouldn’t be possible in the first place. This got me thinking about language design again.<p>These days I'm a professional SWE where I've written and read a lot of production C++, and like it quite a bit. Performance is a thing I think about all the time. Of course, C++ also has a large number of well-known footguns: UB, use-after-free, etc. I also immensely dislike large class hierarchies, virtual functions, and duck typing. Unsurprisingly, Sapphire has more recently taken on a good deal of Rust inspiration, but with some tweaks for the better I think.<p>Non-primitives pass by const reference by default (with `var` required for inout usage or mutating `self`), moves and expensive copies are explicit, and scope-bound exclusivity exists but without toilsome lifetime annotations.<p>I've intentionally kept some of the more ergonomic aspects of traditional OOP: There’s a `self` keyword and constructor syntax for enforcing invariants. Structural delegation exists in the form of syntax sugar for composition with auto-forwarding of fields/methods.<p>I also tried to stay true to some of the original ideas behind Sapphire: There are JS/Lua-style prototypes, but with CoW and mandatory upfront field declarations (no monkey-patching). Arenas are first-class and all prototypes must be allocated within them. They’re great for cyclical data structures (which Rust struggles with).<p>Perhaps more controversial is construction-contract encapsulation: Plain-data structs have a curly-brace initializer syntax and all fields are readable and writable (unless declared as constants). Structs that must protect their data use explicit constructors – writes outside the defining file require mutating methods (fields remain readable).<p>Proof this isn’t vaporware:<p>I’ve rewritten my entire game in Sapphire and used it to dogfood the compiler, ensuring various ideas made sense in nontrivial scenarios. The game is actually far more efficient now (&amp; much safer) than my handwritten Lua.<p>There’s a CLI, LSP server, and VSC extension, which provide clear errors + hints. The repo contains extensive sample code (incl. demos: a dungeon autobattler &amp; dialogue system), ~270 native Sapphire e2e tests that run across both backends, ~1600 unit tests, and benchmarks (LuaJIT is 4–11x faster than CPython in almost all cases).<p>Honest note on AI tools:<p>The language &amp; compiler pipeline design are fully mine. (I will upload a photo of my textbooks as needed.) I offloaded much of the grunt work to the machine.<p>Up until 6 months ago I was highly skeptical of LLMs. I’m still mourning the loss of our craft. But I’m a realist: This is something I always wanted to work on but was never feasible before.<p>Questions:<p>How do people feel about typed CoW prototypes in lexical arenas?<p>Is construction-contract encapsulation an acceptable tradeoff to avoid public/private everywhere?<p>Any other must-have features before I start working on the native compiler?<p>Thank you!"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Show HN: Sapphire, static language with arena-scoped prototypes (<em>Python</em>/Lua)"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://sapphire-lang.org/playground/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_zziccardi",
+          "story_50953720",
+          "show_hn"
+        ],
+        "author": "zziccardi",
+        "children": [
+          50954543,
+          50953787
+        ],
+        "created_at": "2026-12-18T16:41:10Z",
+        "created_at_i": 1797612070,
+        "num_comments": 1,
+        "objectID": "50953720",
+        "points": 4,
+        "story_id": 50953720,
+        "story_text": "Current state: dual-backend transpiler targeting Python and Lua (zero-overhead interop). The idea was to quickly iterate on language semantics and see what felt right; once the spec was finalized I’d begin work on the native compiler.<p>I originally came up with the idea for Sapphire ~10 years ago when I was writing a lot of JS in Node. TypeScript hadn&#x27;t yet become popular; ES6 was only just coming out. At that point Sapphire was a very different language – something like a mix of JS and Python (named args, default values, and other niceties from Python, plus fixing a lot of JS&#x27;s pitfalls).<p>The more immediate impetus is my WIP tactical RPG, which I wrote in Lua with Love2D. This was great for initial experimentation, but as the game grew and I rewrote the engine repeatedly, there were obvious scaling issues: Mutable state everywhere, types&#x2F;nullability enforced only by annotations, &amp; far too much time guarding against edge cases that shouldn’t be possible in the first place. This got me thinking about language design again.<p>These days I&#x27;m a professional SWE where I&#x27;ve written and read a lot of production C++, and like it quite a bit. Performance is a thing I think about all the time. Of course, C++ also has a large number of well-known footguns: UB, use-after-free, etc. I also immensely dislike large class hierarchies, virtual functions, and duck typing. Unsurprisingly, Sapphire has more recently taken on a good deal of Rust inspiration, but with some tweaks for the better I think.<p>Non-primitives pass by const reference by default (with `var` required for inout usage or mutating `self`), moves and expensive copies are explicit, and scope-bound exclusivity exists but without toilsome lifetime annotations.<p>I&#x27;ve intentionally kept some of the more ergonomic aspects of traditional OOP: There’s a `self` keyword and constructor syntax for enforcing invariants. Structural delegation exists in the form of syntax sugar for composition with auto-forwarding of fields&#x2F;methods.<p>I also tried to stay true to some of the original ideas behind Sapphire: There are JS&#x2F;Lua-style prototypes, but with CoW and mandatory upfront field declarations (no monkey-patching). Arenas are first-class and all prototypes must be allocated within them. They’re great for cyclical data structures (which Rust struggles with).<p>Perhaps more controversial is construction-contract encapsulation: Plain-data structs have a curly-brace initializer syntax and all fields are readable and writable (unless declared as constants). Structs that must protect their data use explicit constructors – writes outside the defining file require mutating methods (fields remain readable).<p>Proof this isn’t vaporware:<p>I’ve rewritten my entire game in Sapphire and used it to dogfood the compiler, ensuring various ideas made sense in nontrivial scenarios. The game is actually far more efficient now (&amp; much safer) than my handwritten Lua.<p>There’s a CLI, LSP server, and VSC extension, which provide clear errors + hints. The repo contains extensive sample code (incl. demos: a dungeon autobattler &amp; dialogue system), ~270 native Sapphire e2e tests that run across both backends, ~1600 unit tests, and benchmarks (LuaJIT is 4–11x faster than CPython in almost all cases).<p>Honest note on AI tools:<p>The language &amp; compiler pipeline design are fully mine. (I will upload a photo of my textbooks as needed.) I offloaded much of the grunt work to the machine.<p>Up until 6 months ago I was highly skeptical of LLMs. I’m still mourning the loss of our craft. But I’m a realist: This is something I always wanted to work on but was never feasible before.<p>Questions:<p>How do people feel about typed CoW prototypes in lexical arenas?<p>Is construction-contract encapsulation an acceptable tradeoff to avoid public&#x2F;private everywhere?<p>Any other must-have features before I start working on the native compiler?<p>Thank you!",
+        "title": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)",
+        "updated_at": "2026-12-18T21:17:52Z",
+        "url": "https://sapphire-lang.org/playground/"
+      },
+      "source": "hackernews",
+      "summary": "Current state: dual-backend transpiler targeting Python and Lua (zero-overhead interop). The idea was to quickly iterate on language semantics and see what felt right; once the spec was finalized I’d begin work on the native compiler.<p>I originally came up with the idea for Sapphire ~10 years ago when I was writing a lot of JS in Node. TypeScript hadn&#x27;t yet become popular; ES6 was only just coming out. At that point Sapphire was a very different language – something like a mix of JS and Python (named args, default values, and other niceties from Python, plus fixing a lot of JS&#x27;s pitfalls).<p>The more immediate impetus is my WIP tactical RPG, which I wrote in Lua with Love2D. This was great for initial experimentation, but as the game grew and I rewrote the engine repeatedly, there were obvious scaling issues: Mutable state everywhere, types&#x2F;nullability enforced only by annotations, &amp; far too much time guarding against edge cases that shouldn’t be possible in the first place. This got me thinking about language design again.<p>These days I&#x27;m a professional SWE where I&#x27;ve written and read a lot of production C++, and like it quite a bit. Performance is a thing I think about all the time. Of course, C++ also has a large number of well-known footguns: UB, use-after-free, etc. I also immensely dislike large class hierarchies, virtual functions, and duck typing. Unsurprisingly, Sapphire has more recently taken on a good deal of Rust inspiration, but with some tweaks for the better I think.<p>Non-primitives pass by const reference by default (with `var` required for inout usage or mutating `self`), moves and expensive copies are explicit, and scope-bound exclusivity exists but without toilsome lifetime annotations.<p>I&#x27;ve intentionally kept some of the more ergonomic aspects of traditional OOP: There’s a `self` keyword and constructor syntax for enforcing invariants. Structural delegation exists in the form of syntax sugar for composition with auto-forwarding of fields&#x2F;methods.<p>I also tried to stay true to some of the original ideas behind Sapphire: There are JS&#x2F;Lua-style prototypes, but with CoW and mandatory upfront field declarations (no monkey-patching). Arenas are first-class and all prototypes must be allocated within them. They’re great for cyclical data structures (which Rust struggles with).<p>Perhaps more controversial is construction-contract encapsulation: Plain-data structs have a curly-brace initializer syntax and all fields are readable and writable (unless declared as constants). Structs that must protect their data use explicit constructors – writes outside the defining file require mutating methods (fields remain readable).<p>Proof this isn’t vaporware:<p>I’ve rewritten my entire game in Sapphire and used it to dogfood the compiler, ensuring various ideas made sense in nontrivial scenarios. The game is actually far more efficient now (&amp; much safer) than my handwritten Lua.<p>There’s a CLI, LSP server, and VSC extension, which provide clear errors + hints. The repo contains extensive sample code (incl. demos: a dungeon autobattler &amp; dialogue system), ~270 native Sapphire e2e tests that run across both backends, ~1600 unit tests, and benchmarks (LuaJIT is 4–11x faster than CPython in almost all cases).<p>Honest note on AI tools:<p>The language &amp; compiler pipeline design are fully mine. (I will upload a photo of my textbooks as needed.) I offloaded much of the grunt work to the machine.<p>Up until 6 months ago I was highly skeptical of LLMs. I’m still mourning the loss of our craft. But I’m a realist: This is something I always wanted to work on but was never feasible before.<p>Questions:<p>How do people feel about typed CoW prototypes in lexical arenas?<p>Is construction-contract encapsulation an acceptable tradeoff to avoid public&#x2F;private everywhere?<p>Any other must-have features before I start working on the native compiler?<p>Thank you!",
+      "title": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)",
+      "url": "https://sapphire-lang.org/playground/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50953621",
+      "metadata": {
+        "author": "jiamo",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50953621",
+        "points": 2
+      },
+      "published_at": "2026-12-18T16:35:22Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "jiamo"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "A native compiler for <em>Python</em> written in <em>Python</em>"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/allstoalls/pcc"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_jiamo",
+          "story_50953621"
+        ],
+        "author": "jiamo",
+        "created_at": "2026-12-18T16:35:22Z",
+        "created_at_i": 1797611722,
+        "num_comments": 0,
+        "objectID": "50953621",
+        "points": 2,
+        "story_id": 50953621,
+        "title": "A native compiler for Python written in Python",
+        "updated_at": "2026-12-18T16:50:04Z",
+        "url": "https://github.com/allstoalls/pcc"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "A native compiler for Python written in Python",
+      "url": "https://github.com/allstoalls/pcc"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50953161",
+      "metadata": {
+        "author": "erlich",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50953161",
+        "points": 1
+      },
+      "published_at": "2026-12-18T16:01:00Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "erlich"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Rewriting in Rust has become easy with AI. But compiles are slow.<p>Interpreted languages are being sped up with compilation. E.g. Typescript has several compilers in the works. <em>Python</em> has Mojo.<p>How is the future going to shake out in your opinion?"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Ask HN: Native rewrites or faster interpreted languages?"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_erlich",
+          "story_50953161",
+          "ask_hn"
+        ],
+        "author": "erlich",
+        "children": [
+          50953244
+        ],
+        "created_at": "2026-12-18T16:01:00Z",
+        "created_at_i": 1797609660,
+        "num_comments": 1,
+        "objectID": "50953161",
+        "points": 1,
+        "story_id": 50953161,
+        "story_text": "Rewriting in Rust has become easy with AI. But compiles are slow.<p>Interpreted languages are being sped up with compilation. E.g. Typescript has several compilers in the works. Python has Mojo.<p>How is the future going to shake out in your opinion?",
+        "title": "Ask HN: Native rewrites or faster interpreted languages?",
+        "updated_at": "2026-12-18T16:17:19Z"
+      },
+      "source": "hackernews",
+      "summary": "Rewriting in Rust has become easy with AI. But compiles are slow.<p>Interpreted languages are being sped up with compilation. E.g. Typescript has several compilers in the works. Python has Mojo.<p>How is the future going to shake out in your opinion?",
+      "title": "Ask HN: Native rewrites or faster interpreted languages?",
+      "url": "https://news.ycombinator.com/item?id=50953161"
     },
     {
       "analysis": {
@@ -631,65 +1041,6 @@
       "summary": "",
       "title": "Show HN: Pyblitz – Compile plain Python loops to multi-core C with safe fallback",
       "url": "https://github.com/barisser/pyblitz"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50942974",
-      "metadata": {
-        "author": "jaekwon",
-        "comments": 2,
-        "hn_url": "https://news.ycombinator.com/item?id=50942974",
-        "points": 3
-      },
-      "published_at": "2026-12-17T21:24:35Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "jaekwon"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Rust isn't overtaking Go, it is overtaking Java. Go is still growing strong.<p>Go is used in the Cosmos ecosystem, has spawned more blockchains since Tendermint 2013. Binance forked from the Cosmos SDK, so it still uses Go. Thousands of blockchains run on Go and are connected by IBC thanks to the original Cosmos Hub. http://Atom.One is just getting started as a fork of the Cosmos Hub. Major banks like Wells Fargo are working on Cosmos based implementations.<p>http://Gno.land is the next Ethereum, but instead of Solidity you can script in Gno. For anyone to be able to program their money it's much easier to learn Go than Rust. For the same reason why Javascript dominated client side, Gno will dominate in smart contract programming.<p>That's not to say that Rust doesn't have a future. In the future even http://Gno.land may implement its blockchain in Rust for speed, but the standard implementation would remain in Go. Both Rust and Go will coexist (along with <em>Python</em> and TypeScript/JS) as dominant languages for decades to come. In general Go for rapid development, Rust for optimizations.<p>Client side programming in TypeScript/Javascript will ride its momentum and persist for the next decade even if AI does most of the programming, until the modern browser is toppled with a new standard not just based on HTML but a hybrid w/ Markdown (and http://Gno.land will be there). PortableMarkdown (https://portablemarkdown.com) will replace PDF.<p><em>Python</em> will remain the tinkerer's language for decades. It is easier to learn <em>Python</em> than most other languages, and it glues together tools like NumPy for scientific programming. But even <em>Python</em> will be replaced with a subset of English for prompt style programming assisted and syntax/type checked by AI or AI coded linters/compilers.<p>Ultimately programming will be performed by AI, and the best language that superintelligent AI can use for safe efficient general programming will be neither TypeScript, Rust, nor Go but Gno3 after a yet unreleased Gno2. Gno3 will be like TypeScript bringing in features from Rust a la carte. Gno3 will last a millenia.<p>https://guenhter.github.io/githubstats/\nhttps://x.com/jaekwon/status/2133671475752448155"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Rust isn't overtaking Go, it is overtaking Java"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_jaekwon",
-          "story_50942974",
-          "ask_hn"
-        ],
-        "author": "jaekwon",
-        "children": [
-          50943281
-        ],
-        "created_at": "2026-12-17T21:24:35Z",
-        "created_at_i": 1797542675,
-        "num_comments": 2,
-        "objectID": "50942974",
-        "points": 3,
-        "story_id": 50942974,
-        "story_text": "Rust isn&#x27;t overtaking Go, it is overtaking Java. Go is still growing strong.<p>Go is used in the Cosmos ecosystem, has spawned more blockchains since Tendermint 2013. Binance forked from the Cosmos SDK, so it still uses Go. Thousands of blockchains run on Go and are connected by IBC thanks to the original Cosmos Hub. http:&#x2F;&#x2F;Atom.One is just getting started as a fork of the Cosmos Hub. Major banks like Wells Fargo are working on Cosmos based implementations.<p>http:&#x2F;&#x2F;Gno.land is the next Ethereum, but instead of Solidity you can script in Gno. For anyone to be able to program their money it&#x27;s much easier to learn Go than Rust. For the same reason why Javascript dominated client side, Gno will dominate in smart contract programming.<p>That&#x27;s not to say that Rust doesn&#x27;t have a future. In the future even http:&#x2F;&#x2F;Gno.land may implement its blockchain in Rust for speed, but the standard implementation would remain in Go. Both Rust and Go will coexist (along with Python and TypeScript&#x2F;JS) as dominant languages for decades to come. In general Go for rapid development, Rust for optimizations.<p>Client side programming in TypeScript&#x2F;Javascript will ride its momentum and persist for the next decade even if AI does most of the programming, until the modern browser is toppled with a new standard not just based on HTML but a hybrid w&#x2F; Markdown (and http:&#x2F;&#x2F;Gno.land will be there). PortableMarkdown (https:&#x2F;&#x2F;portablemarkdown.com) will replace PDF.<p>Python will remain the tinkerer&#x27;s language for decades. It is easier to learn Python than most other languages, and it glues together tools like NumPy for scientific programming. But even Python will be replaced with a subset of English for prompt style programming assisted and syntax&#x2F;type checked by AI or AI coded linters&#x2F;compilers.<p>Ultimately programming will be performed by AI, and the best language that superintelligent AI can use for safe efficient general programming will be neither TypeScript, Rust, nor Go but Gno3 after a yet unreleased Gno2. Gno3 will be like TypeScript bringing in features from Rust a la carte. Gno3 will last a millenia.<p>https:&#x2F;&#x2F;guenhter.github.io&#x2F;githubstats&#x2F;\nhttps:&#x2F;&#x2F;x.com&#x2F;jaekwon&#x2F;status&#x2F;2133671475752448155",
-        "title": "Rust isn't overtaking Go, it is overtaking Java",
-        "updated_at": "2026-12-18T00:31:31Z"
-      },
-      "source": "hackernews",
-      "summary": "Rust isn&#x27;t overtaking Go, it is overtaking Java. Go is still growing strong.<p>Go is used in the Cosmos ecosystem, has spawned more blockchains since Tendermint 2013. Binance forked from the Cosmos SDK, so it still uses Go. Thousands of blockchains run on Go and are connected by IBC thanks to the original Cosmos Hub. http:&#x2F;&#x2F;Atom.One is just getting started as a fork of the Cosmos Hub. Major banks like Wells Fargo are working on Cosmos based implementations.<p>http:&#x2F;&#x2F;Gno.land is the next Ethereum, but instead of Solidity you can script in Gno. For anyone to be able to program their money it&#x27;s much easier to learn Go than Rust. For the same reason why Javascript dominated client side, Gno will dominate in smart contract programming.<p>That&#x27;s not to say that Rust doesn&#x27;t have a future. In the future even http:&#x2F;&#x2F;Gno.land may implement its blockchain in Rust for speed, but the standard implementation would remain in Go. Both Rust and Go will coexist (along with Python and TypeScript&#x2F;JS) as dominant languages for decades to come. In general Go for rapid development, Rust for optimizations.<p>Client side programming in TypeScript&#x2F;Javascript will ride its momentum and persist for the next decade even if AI does most of the programming, until the modern browser is toppled with a new standard not just based on HTML but a hybrid w&#x2F; Markdown (and http:&#x2F;&#x2F;Gno.land will be there). PortableMarkdown (https:&#x2F;&#x2F;portablemarkdown.com) will replace PDF.<p>Python will remain the tinkerer&#x27;s language for decades. It is easier to learn Python than most other languages, and it glues together tools like NumPy for scientific programming. But even Python will be replaced with a subset of English for prompt style programming assisted and syntax&#x2F;type checked by AI or AI coded linters&#x2F;compilers.<p>Ultimately programming will be performed by AI, and the best language that superintelligent AI can use for safe efficient general programming will be neither TypeScript, Rust, nor Go but Gno3 after a yet unreleased Gno2. Gno3 will be like TypeScript bringing in features from Rust a la carte. Gno3 will last a millenia.<p>https:&#x2F;&#x2F;guenhter.github.io&#x2F;githubstats&#x2F;\nhttps:&#x2F;&#x2F;x.com&#x2F;jaekwon&#x2F;status&#x2F;2133671475752448155",
-      "title": "Rust isn't overtaking Go, it is overtaking Java",
-      "url": "https://news.ycombinator.com/item?id=50942974"
     },
     {
       "analysis": {
@@ -881,7 +1232,7 @@
         "author": "vilos1611",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=50938933",
-        "points": 1
+        "points": 2
       },
       "published_at": "2026-12-17T17:10:32Z",
       "raw": {
@@ -917,15 +1268,18 @@
           "show_hn"
         ],
         "author": "vilos1611",
+        "children": [
+          50953053
+        ],
         "created_at": "2026-12-17T17:10:32Z",
         "created_at_i": 1797527432,
         "num_comments": 0,
         "objectID": "50938933",
-        "points": 1,
+        "points": 2,
         "story_id": 50938933,
         "story_text": "I&#x27;ve been working on Typerion because I wanted an easy way to share analysis with other people, without having to re-invent the same primitives repeatedly (like when using tools like Claude artifacts).<p>I wanted this tool to be usable with different languages, either on their own or via mixing and matching. Cells can import from prior cells regardless of their language, and there is support for find references&#x2F;rename&#x2F;go-to-definition across cells and languages. The editor also types values that cross the language barrier, such as a list of dicts being exported from Python and then imported in a TypeScript cell.<p>Typerion comes with a number of interactive primitives such as sliders and buttons that are mapped to signals which can be shared across cells. For example, you can define a Python cell with inputs to manipulate the data, and then export it to a SQL cell which selects from that data, and then render it in a TypeScript cell.<p>There is also a built-in chart function in each language, which works with the libraries you&#x27;d already use: Vega-Lite in TypeScript, Matplotlib&#x2F;Altair&#x2F;Plotly in Python, and ggplot2&#x2F;plotly in R.<p>Everything in Typerion runs in the browser using various WASM runtimes. Python uses Pyodide, R uses webR, SQL uses DuckDB-WASM, etc. The benefit of this is that you can publish your notebooks and share them with readers, and all the code runs in their browser.<p>The editor is open-sourced at: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;typerionlabs&#x2F;typerion\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;typerionlabs&#x2F;typerion</a><p>You can also run it locally (Node 22+) without any of the cloud or publishing capabilities with:<p>npx @typerionlabs&#x2F;typerion ~&#x2F;notebooks<p>Lastly, the hosted version has an MCP server. You can connect an agent, have it read the instructions, and have it create&#x2F;edit&#x2F;publish notebooks on your behalf. For more on this, check out: <a href=\"https:&#x2F;&#x2F;typerion.ai\" rel=\"nofollow\">https:&#x2F;&#x2F;typerion.ai</a><p>Thanks for checking it out! I&#x27;ve poured a lot of effort into this, and while it&#x27;s useful for me I&#x27;m interested in whether it solves any problems for other people.",
         "title": "Show HN: Typerion, an open-source polyglot notebook that runs in the browser",
-        "updated_at": "2026-12-17T17:14:47Z",
+        "updated_at": "2026-12-18T15:54:18Z",
         "url": "https://typerion.dev"
       },
       "source": "hackernews",
@@ -1286,360 +1640,6 @@
       "summary": "",
       "title": "GitHub is post-quantum over SSH but not over HTTPS",
       "url": "https://openteams.com/engineering-blog/python-encryption-nsa-warning/"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50922534",
-      "metadata": {
-        "author": "kristianalberty",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50922534",
-        "points": 2
-      },
-      "published_at": "2026-12-16T17:14:00Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "kristianalberty"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "<em>Python</em> tools for reproducible data research"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/kristianalbertyn-svg/ectolink-dataguard-oss/tree/main/examples/research-pipeline"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_kristianalberty",
-          "story_50922534"
-        ],
-        "author": "kristianalberty",
-        "children": [
-          50922535
-        ],
-        "created_at": "2026-12-16T17:14:00Z",
-        "created_at_i": 1797441240,
-        "num_comments": 1,
-        "objectID": "50922534",
-        "points": 2,
-        "story_id": 50922534,
-        "title": "Python tools for reproducible data research",
-        "updated_at": "2026-12-16T23:17:28Z",
-        "url": "https://github.com/kristianalbertyn-svg/ectolink-dataguard-oss/tree/main/examples/research-pipeline"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Python tools for reproducible data research",
-      "url": "https://github.com/kristianalbertyn-svg/ectolink-dataguard-oss/tree/main/examples/research-pipeline"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50920779",
-      "metadata": {
-        "author": "pykevlar",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50920779",
-        "points": 2
-      },
-      "published_at": "2026-12-16T15:09:06Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "pykevlar"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Show HN: PyKevlar – Rust+C encrypted <em>Python</em> 3.10–3.14 binary compiler"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://pykevlar.com/proof"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_pykevlar",
-          "story_50920779",
-          "show_hn"
-        ],
-        "author": "pykevlar",
-        "children": [
-          50920791
-        ],
-        "created_at": "2026-12-16T15:09:06Z",
-        "created_at_i": 1797433746,
-        "num_comments": 0,
-        "objectID": "50920779",
-        "points": 2,
-        "story_id": 50920779,
-        "title": "Show HN: PyKevlar – Rust+C encrypted Python 3.10–3.14 binary compiler",
-        "updated_at": "2026-12-16T18:43:58Z",
-        "url": "https://pykevlar.com/proof"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: PyKevlar – Rust+C encrypted Python 3.10–3.14 binary compiler",
-      "url": "https://pykevlar.com/proof"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50919997",
-      "metadata": {
-        "author": "andai",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50919997",
-        "points": 2
-      },
-      "published_at": "2026-12-16T14:16:58Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "andai"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Time to rewrite in Rust? ;)<p>I was thinking you could actually set it up so the Arc code is &quot;compiled&quot; (auto-translated) to Rust or C or what have you.<p>I've seen some projects do that, where the reference implementation is in <em>Python</em>, and then the production version is in C++. The difference is that now the second half can be automated."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Tell HN: HN Slow Lately"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_andai",
-          "story_50919997",
-          "ask_hn"
-        ],
-        "author": "andai",
-        "children": [
-          50920234
-        ],
-        "created_at": "2026-12-16T14:16:58Z",
-        "created_at_i": 1797430618,
-        "num_comments": 1,
-        "objectID": "50919997",
-        "points": 2,
-        "story_id": 50919997,
-        "story_text": "Time to rewrite in Rust? ;)<p>I was thinking you could actually set it up so the Arc code is &quot;compiled&quot; (auto-translated) to Rust or C or what have you.<p>I&#x27;ve seen some projects do that, where the reference implementation is in Python, and then the production version is in C++. The difference is that now the second half can be automated.",
-        "title": "Tell HN: HN Slow Lately",
-        "updated_at": "2026-12-17T09:02:00Z"
-      },
-      "source": "hackernews",
-      "summary": "Time to rewrite in Rust? ;)<p>I was thinking you could actually set it up so the Arc code is &quot;compiled&quot; (auto-translated) to Rust or C or what have you.<p>I&#x27;ve seen some projects do that, where the reference implementation is in Python, and then the production version is in C++. The difference is that now the second half can be automated.",
-      "title": "Tell HN: HN Slow Lately",
-      "url": "https://news.ycombinator.com/item?id=50919997"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50919378",
-      "metadata": {
-        "author": "vismit2000",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50919378",
-        "points": 2
-      },
-      "published_at": "2026-12-16T13:32:19Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "vismit2000"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "How and why to run modified <em>Python</em> code using the AST module"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://pydantic.dev/articles/eval-type-backport"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_vismit2000",
-          "story_50919378"
-        ],
-        "author": "vismit2000",
-        "created_at": "2026-12-16T13:32:19Z",
-        "created_at_i": 1797427939,
-        "num_comments": 0,
-        "objectID": "50919378",
-        "points": 2,
-        "story_id": 50919378,
-        "title": "How and why to run modified Python code using the AST module",
-        "updated_at": "2026-12-16T13:37:16Z",
-        "url": "https://pydantic.dev/articles/eval-type-backport"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "How and why to run modified Python code using the AST module",
-      "url": "https://pydantic.dev/articles/eval-type-backport"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50918700",
-      "metadata": {
-        "author": "andai",
-        "comments": 3,
-        "hn_url": "https://news.ycombinator.com/item?id=50918700",
-        "points": 2
-      },
-      "published_at": "2026-12-16T12:35:28Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "andai"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "In response to the 75MB of bloat post, I decided to try one in 75 lines :)<p>Behold!<p><a href=\"https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c\" rel=\"nofollow\">https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f...</a><p>It was 94 lines but I realized the search tool is bloat. Bash can search web too!<p>Also removing tools and just giving them bash actually improves performance of agents:<p><a href=\"https://news.ycombinator.com/item?id=50882234\">https://news.ycombinator.com/item?id=50882234</a><p>Bash is all you need :)<p>--<p>My actual daily driver is basically identical (also &lt;100 lines) but in <em>Python</em>, see comment below."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: General purpose AI agent (coding, bash, web search) in 69 lines of bash"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_andai",
-          "story_50918700",
-          "show_hn"
-        ],
-        "author": "andai",
-        "children": [
-          50920158
-        ],
-        "created_at": "2026-12-16T12:35:28Z",
-        "created_at_i": 1797424528,
-        "num_comments": 3,
-        "objectID": "50918700",
-        "points": 2,
-        "story_id": 50918700,
-        "story_text": "In response to the 75MB of bloat post, I decided to try one in 75 lines :)<p>Behold!<p><a href=\"https:&#x2F;&#x2F;gist.github.com&#x2F;a-n-d-a-i&#x2F;50b420f46549f83b943156840f69c08c\" rel=\"nofollow\">https:&#x2F;&#x2F;gist.github.com&#x2F;a-n-d-a-i&#x2F;50b420f46549f83b943156840f...</a><p>It was 94 lines but I realized the search tool is bloat. Bash can search web too!<p>Also removing tools and just giving them bash actually improves performance of agents:<p><a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50882234\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50882234</a><p>Bash is all you need :)<p>--<p>My actual daily driver is basically identical (also &lt;100 lines) but in Python, see comment below.",
-        "title": "Show HN: General purpose AI agent (coding, bash, web search) in 69 lines of bash",
-        "updated_at": "2026-12-17T05:49:13Z",
-        "url": "https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c"
-      },
-      "source": "hackernews",
-      "summary": "In response to the 75MB of bloat post, I decided to try one in 75 lines :)<p>Behold!<p><a href=\"https:&#x2F;&#x2F;gist.github.com&#x2F;a-n-d-a-i&#x2F;50b420f46549f83b943156840f69c08c\" rel=\"nofollow\">https:&#x2F;&#x2F;gist.github.com&#x2F;a-n-d-a-i&#x2F;50b420f46549f83b943156840f...</a><p>It was 94 lines but I realized the search tool is bloat. Bash can search web too!<p>Also removing tools and just giving them bash actually improves performance of agents:<p><a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50882234\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50882234</a><p>Bash is all you need :)<p>--<p>My actual daily driver is basically identical (also &lt;100 lines) but in Python, see comment below.",
-      "title": "Show HN: General purpose AI agent (coding, bash, web search) in 69 lines of bash",
-      "url": "https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50910022",
-      "metadata": {
-        "author": "dboon",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50910022",
-        "points": 7
-      },
-      "published_at": "2026-12-15T20:08:56Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "dboon"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Xkcd: <em>Python</em> (2007)"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://xkcd.com/353/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_dboon",
-          "story_50910022"
-        ],
-        "author": "dboon",
-        "children": [
-          50929227
-        ],
-        "created_at": "2026-12-15T20:08:56Z",
-        "created_at_i": 1797365336,
-        "num_comments": 0,
-        "objectID": "50910022",
-        "points": 7,
-        "story_id": 50910022,
-        "title": "Xkcd: Python (2007)",
-        "updated_at": "2026-12-17T01:35:59Z",
-        "url": "https://xkcd.com/353/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Xkcd: Python (2007)",
-      "url": "https://xkcd.com/353/"
     },
     {
       "analysis": {
@@ -2152,7 +2152,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-18T12:22:04.853304+00:00",
+  "generated_at": "2026-12-18T21:49:35.319929+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
