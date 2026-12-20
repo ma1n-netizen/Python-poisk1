@@ -12,450 +12,510 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:muniment",
+      "id": "pypi:agentsec-fuzz",
       "metadata": {
-        "package_name": "muniment"
+        "package_name": "agentsec-fuzz"
       },
-      "published_at": "Sat, 19 Dec 2026 20:59:09 GMT",
+      "published_at": "Sun, 20 Dec 2026 04:20:34 GMT",
       "raw": {
-        "author": "101984997+mk12002@users.noreply.github.com",
-        "description": "AI-BOM generator for AI systems — inventory + governance (part of the Hornwork suite).",
-        "guid": "https://pypi.org/project/muniment/",
-        "link": "https://pypi.org/project/muniment/",
-        "pubDate": "Sat, 19 Dec 2026 20:59:09 GMT",
-        "title": "muniment added to PyPI"
+        "description": "Prompt-injection fuzzer for LLM agents (agentsec fuzz): attack corpus, mutators, targets and reports.",
+        "guid": "https://pypi.org/project/agentsec-fuzz/",
+        "link": "https://pypi.org/project/agentsec-fuzz/",
+        "pubDate": "Sun, 20 Dec 2026 04:20:34 GMT",
+        "title": "agentsec-fuzz added to PyPI"
       },
       "source": "pypi",
-      "summary": "AI-BOM generator for AI systems — inventory + governance (part of the Hornwork suite).",
-      "title": "muniment",
-      "url": "https://pypi.org/project/muniment/"
+      "summary": "Prompt-injection fuzzer for LLM agents (agentsec fuzz): attack corpus, mutators, targets and reports.",
+      "title": "agentsec-fuzz",
+      "url": "https://pypi.org/project/agentsec-fuzz/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:hornwork",
+      "id": "pypi:prokrust",
       "metadata": {
-        "package_name": "hornwork"
+        "package_name": "prokrust"
       },
-      "published_at": "Sat, 19 Dec 2026 20:58:55 GMT",
+      "published_at": "Sun, 20 Dec 2026 04:08:51 GMT",
       "raw": {
-        "author": "101984997+mk12002@users.noreply.github.com",
-        "description": "The security stack for agentic AI — one CLI over Bartizan, Keepward, and Muniment.",
-        "guid": "https://pypi.org/project/hornwork/",
-        "link": "https://pypi.org/project/hornwork/",
-        "pubDate": "Sat, 19 Dec 2026 20:58:55 GMT",
-        "title": "hornwork added to PyPI"
+        "description": "Synchronous and asynchronous Prokrust control clients",
+        "guid": "https://pypi.org/project/prokrust/",
+        "link": "https://pypi.org/project/prokrust/",
+        "pubDate": "Sun, 20 Dec 2026 04:08:51 GMT",
+        "title": "prokrust added to PyPI"
       },
       "source": "pypi",
-      "summary": "The security stack for agentic AI — one CLI over Bartizan, Keepward, and Muniment.",
-      "title": "hornwork",
-      "url": "https://pypi.org/project/hornwork/"
+      "summary": "Synchronous and asynchronous Prokrust control clients",
+      "title": "prokrust",
+      "url": "https://pypi.org/project/prokrust/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:hornwork-core",
+      "id": "pypi:medics-ext-oct-analyzer",
       "metadata": {
-        "package_name": "hornwork-core"
+        "package_name": "medics-ext-oct-analyzer"
       },
-      "published_at": "Sat, 19 Dec 2026 20:57:50 GMT",
+      "published_at": "Sun, 20 Dec 2026 04:05:36 GMT",
       "raw": {
-        "author": "101984997+mk12002@users.noreply.github.com",
-        "description": "Shared spine for the Hornwork security stack: findings model, rule engine, reporters, AI layer.",
-        "guid": "https://pypi.org/project/hornwork-core/",
-        "link": "https://pypi.org/project/hornwork-core/",
-        "pubDate": "Sat, 19 Dec 2026 20:57:50 GMT",
-        "title": "hornwork-core added to PyPI"
+        "author": "medics.support@gmail.com",
+        "description": "OCT/OCTA Viewer extension for MedICS",
+        "guid": "https://pypi.org/project/medics-ext-oct-analyzer/",
+        "link": "https://pypi.org/project/medics-ext-oct-analyzer/",
+        "pubDate": "Sun, 20 Dec 2026 04:05:36 GMT",
+        "title": "medics-ext-oct-analyzer added to PyPI"
       },
       "source": "pypi",
-      "summary": "Shared spine for the Hornwork security stack: findings model, rule engine, reporters, AI layer.",
-      "title": "hornwork-core",
-      "url": "https://pypi.org/project/hornwork-core/"
+      "summary": "OCT/OCTA Viewer extension for MedICS",
+      "title": "medics-ext-oct-analyzer",
+      "url": "https://pypi.org/project/medics-ext-oct-analyzer/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:mockpilot-web",
+      "id": "pypi:lucid2-toolkit",
       "metadata": {
-        "package_name": "mockpilot-web"
+        "package_name": "lucid2-toolkit"
       },
-      "published_at": "Sat, 19 Dec 2026 20:56:39 GMT",
+      "published_at": "Sun, 20 Dec 2026 04:04:10 GMT",
       "raw": {
-        "description": "Explicit test-only ASGI/WSGI routing for Mock Pilot companion protocol 1",
-        "guid": "https://pypi.org/project/mockpilot-web/",
-        "link": "https://pypi.org/project/mockpilot-web/",
-        "pubDate": "Sat, 19 Dec 2026 20:56:39 GMT",
-        "title": "mockpilot-web added to PyPI"
+        "description": "Shared Subspace Steering for language models",
+        "guid": "https://pypi.org/project/lucid2-toolkit/",
+        "link": "https://pypi.org/project/lucid2-toolkit/",
+        "pubDate": "Sun, 20 Dec 2026 04:04:10 GMT",
+        "title": "lucid2-toolkit added to PyPI"
       },
       "source": "pypi",
-      "summary": "Explicit test-only ASGI/WSGI routing for Mock Pilot companion protocol 1",
-      "title": "mockpilot-web",
-      "url": "https://pypi.org/project/mockpilot-web/"
+      "summary": "Shared Subspace Steering for language models",
+      "title": "lucid2-toolkit",
+      "url": "https://pypi.org/project/lucid2-toolkit/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:mockpilot-python",
+      "id": "pypi:cellm2d",
       "metadata": {
-        "package_name": "mockpilot-python"
+        "package_name": "cellm2d"
       },
-      "published_at": "Sat, 19 Dec 2026 20:56:07 GMT",
+      "published_at": "Sun, 20 Dec 2026 04:03:43 GMT",
       "raw": {
-        "description": "Mock Pilot server client for Python",
-        "guid": "https://pypi.org/project/mockpilot-python/",
-        "link": "https://pypi.org/project/mockpilot-python/",
-        "pubDate": "Sat, 19 Dec 2026 20:56:07 GMT",
-        "title": "mockpilot-python added to PyPI"
+        "description": "Spatial domain detection from cell-type motifs on single-cell spatial maps.",
+        "guid": "https://pypi.org/project/cellm2d/",
+        "link": "https://pypi.org/project/cellm2d/",
+        "pubDate": "Sun, 20 Dec 2026 04:03:43 GMT",
+        "title": "CellM2D added to PyPI"
       },
       "source": "pypi",
-      "summary": "Mock Pilot server client for Python",
-      "title": "mockpilot-python",
-      "url": "https://pypi.org/project/mockpilot-python/"
+      "summary": "Spatial domain detection from cell-type motifs on single-cell spatial maps.",
+      "title": "cellm2d",
+      "url": "https://pypi.org/project/cellm2d/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:rackmutt",
+      "id": "pypi:flashjson",
       "metadata": {
-        "package_name": "rackmutt"
+        "package_name": "flashjson"
       },
-      "published_at": "Sat, 19 Dec 2026 20:54:20 GMT",
+      "published_at": "Sun, 20 Dec 2026 04:03:18 GMT",
       "raw": {
-        "author": "lex@metafunctor.com",
-        "description": "Discover compute nodes and queue work on a self-hosted pool",
-        "guid": "https://pypi.org/project/rackmutt/",
-        "link": "https://pypi.org/project/rackmutt/",
-        "pubDate": "Sat, 19 Dec 2026 20:54:20 GMT",
-        "title": "rackmutt added to PyPI"
+        "description": "Parse JSON and .jsonbin (JustPack, zstd, LZ4, deflate) in Python",
+        "guid": "https://pypi.org/project/flashjson/",
+        "link": "https://pypi.org/project/flashjson/",
+        "pubDate": "Sun, 20 Dec 2026 04:03:18 GMT",
+        "title": "flashjson added to PyPI"
       },
       "source": "pypi",
-      "summary": "Discover compute nodes and queue work on a self-hosted pool",
-      "title": "rackmutt",
-      "url": "https://pypi.org/project/rackmutt/"
+      "summary": "Parse JSON and .jsonbin (JustPack, zstd, LZ4, deflate) in Python",
+      "title": "flashjson",
+      "url": "https://pypi.org/project/flashjson/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pybea-client",
+      "id": "pypi:sessionist",
       "metadata": {
-        "package_name": "pybea-client"
+        "package_name": "sessionist"
       },
-      "published_at": "Sat, 19 Dec 2026 20:52:13 GMT",
+      "published_at": "Sun, 20 Dec 2026 04:02:54 GMT",
       "raw": {
-        "author": "132693995+hmorao95@users.noreply.github.com",
-        "description": "Python wrapper for the U.S. Bureau of Economic Analysis (BEA) Data API: NIPA, GDP by industry, regional, international transactions, investment position and services trade data as tidy pandas or polars DataFrames.",
-        "guid": "https://pypi.org/project/pybea-client/",
-        "link": "https://pypi.org/project/pybea-client/",
-        "pubDate": "Sat, 19 Dec 2026 20:52:13 GMT",
-        "title": "pybea-client added to PyPI"
+        "description": "Seals the content of OpenTelemetry spans and log records to a public key before any exporter sees them.",
+        "guid": "https://pypi.org/project/sessionist/",
+        "link": "https://pypi.org/project/sessionist/",
+        "pubDate": "Sun, 20 Dec 2026 04:02:54 GMT",
+        "title": "sessionist added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python wrapper for the U.S. Bureau of Economic Analysis (BEA) Data API: NIPA, GDP by industry, regional, international transactions, investment position and services trade data as tidy pandas or polars DataFrames.",
-      "title": "pybea-client",
-      "url": "https://pypi.org/project/pybea-client/"
+      "summary": "Seals the content of OpenTelemetry spans and log records to a public key before any exporter sees them.",
+      "title": "sessionist",
+      "url": "https://pypi.org/project/sessionist/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pybis-client",
+      "id": "pypi:django-cloudflare-access",
       "metadata": {
-        "package_name": "pybis-client"
+        "package_name": "django-cloudflare-access"
       },
-      "published_at": "Sat, 19 Dec 2026 20:52:12 GMT",
+      "published_at": "Sun, 20 Dec 2026 04:02:45 GMT",
       "raw": {
-        "author": "132693995+hmorao95@users.noreply.github.com",
-        "description": "Python wrapper for the Bank for International Settlements (BIS) statistics API (SDMX 2.1 REST): search dataflows, describe their dimensions and codes, fetch BIS statistics (policy rates, exchange rates, credit, property prices, banking and more) as typed, wide or tidy time series, and download the Data Portal's bulk files.",
-        "guid": "https://pypi.org/project/pybis-client/",
-        "link": "https://pypi.org/project/pybis-client/",
-        "pubDate": "Sat, 19 Dec 2026 20:52:12 GMT",
-        "title": "pybis-client added to PyPI"
+        "description": "Verify Cloudflare Access JWTs on your Django origin: gate admin paths, optional login, DRF auth and login notifications.",
+        "guid": "https://pypi.org/project/django-cloudflare-access/",
+        "link": "https://pypi.org/project/django-cloudflare-access/",
+        "pubDate": "Sun, 20 Dec 2026 04:02:45 GMT",
+        "title": "django-cloudflare-access added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python wrapper for the Bank for International Settlements (BIS) statistics API (SDMX 2.1 REST): search dataflows, describe their dimensions and codes, fetch BIS statistics (policy rates, exchange rates, credit, property prices, banking and more) as typed, wide or tidy time series, and download the Data Portal's bulk files.",
-      "title": "pybis-client",
-      "url": "https://pypi.org/project/pybis-client/"
+      "summary": "Verify Cloudflare Access JWTs on your Django origin: gate admin paths, optional login, DRF auth and login notifications.",
+      "title": "django-cloudflare-access",
+      "url": "https://pypi.org/project/django-cloudflare-access/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:live2sport",
+      "id": "pypi:securebucket-client",
       "metadata": {
-        "package_name": "live2sport"
+        "package_name": "securebucket-client"
       },
-      "published_at": "Sat, 19 Dec 2026 20:50:34 GMT",
+      "published_at": "Sun, 20 Dec 2026 04:01:22 GMT",
       "raw": {
-        "author": "info@live2sport.com",
-        "description": "Zero-dependency Python client and CLI for the free Live2Sport / TVEvents Sports API v1 (27 sports: live scores, TV schedules, odds consensus & forecasts, no API key required).",
-        "guid": "https://pypi.org/project/live2sport/",
-        "link": "https://pypi.org/project/live2sport/",
-        "pubDate": "Sat, 19 Dec 2026 20:50:34 GMT",
-        "title": "live2sport added to PyPI"
+        "description": "Official Python SDK and Django Storage backend with SHA-256 integrity verification for SecureBucket",
+        "guid": "https://pypi.org/project/securebucket-client/",
+        "link": "https://pypi.org/project/securebucket-client/",
+        "pubDate": "Sun, 20 Dec 2026 04:01:22 GMT",
+        "title": "securebucket-client added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency Python client and CLI for the free Live2Sport / TVEvents Sports API v1 (27 sports: live scores, TV schedules, odds consensus & forecasts, no API key required).",
-      "title": "live2sport",
-      "url": "https://pypi.org/project/live2sport/"
+      "summary": "Official Python SDK and Django Storage backend with SHA-256 integrity verification for SecureBucket",
+      "title": "securebucket-client",
+      "url": "https://pypi.org/project/securebucket-client/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:zack",
+      "id": "pypi:tba-provider-authenticator-webauthn-local",
       "metadata": {
-        "package_name": "zack"
+        "package_name": "tba-provider-authenticator-webauthn-local"
       },
-      "published_at": "Sat, 19 Dec 2026 20:49:01 GMT",
+      "published_at": "Sun, 20 Dec 2026 04:00:24 GMT",
       "raw": {
-        "description": "A placeholder package.",
-        "guid": "https://pypi.org/project/zack/",
-        "link": "https://pypi.org/project/zack/",
-        "pubDate": "Sat, 19 Dec 2026 20:49:01 GMT",
-        "title": "zack added to PyPI"
+        "author": "jacob@swarmauri.com",
+        "description": "Implement authenticator-side creation and assertion using injected protected signing, trusted presence and verification, credential storage and cancellation",
+        "guid": "https://pypi.org/project/tba-provider-authenticator-webauthn-local/",
+        "link": "https://pypi.org/project/tba-provider-authenticator-webauthn-local/",
+        "pubDate": "Sun, 20 Dec 2026 04:00:24 GMT",
+        "title": "tba-provider-authenticator-webauthn-local added to PyPI"
       },
       "source": "pypi",
-      "summary": "A placeholder package.",
-      "title": "zack",
-      "url": "https://pypi.org/project/zack/"
+      "summary": "Implement authenticator-side creation and assertion using injected protected signing, trusted presence and verification, credential storage and cancellation",
+      "title": "tba-provider-authenticator-webauthn-local",
+      "url": "https://pypi.org/project/tba-provider-authenticator-webauthn-local/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:primus-gateway",
+      "id": "pypi:tba-concrete-credential-ssh-certificate",
       "metadata": {
-        "package_name": "primus-gateway"
+        "package_name": "tba-concrete-credential-ssh-certificate"
       },
-      "published_at": "Sat, 19 Dec 2026 20:47:21 GMT",
+      "published_at": "Sun, 20 Dec 2026 03:57:38 GMT",
       "raw": {
-        "description": "Local plugin-based tool gateway with pluggable transports",
-        "guid": "https://pypi.org/project/primus-gateway/",
-        "link": "https://pypi.org/project/primus-gateway/",
-        "pubDate": "Sat, 19 Dec 2026 20:47:21 GMT",
-        "title": "primus-gateway added to PyPI"
+        "author": "jacob@swarmauri.com",
+        "description": "Certificate identity, principals, validity, CA and signer references",
+        "guid": "https://pypi.org/project/tba-concrete-credential-ssh-certificate/",
+        "link": "https://pypi.org/project/tba-concrete-credential-ssh-certificate/",
+        "pubDate": "Sun, 20 Dec 2026 03:57:38 GMT",
+        "title": "tba-concrete-credential-ssh-certificate added to PyPI"
       },
       "source": "pypi",
-      "summary": "Local plugin-based tool gateway with pluggable transports",
-      "title": "primus-gateway",
-      "url": "https://pypi.org/project/primus-gateway/"
+      "summary": "Certificate identity, principals, validity, CA and signer references",
+      "title": "tba-concrete-credential-ssh-certificate",
+      "url": "https://pypi.org/project/tba-concrete-credential-ssh-certificate/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:bina-krokisi",
+      "id": "pypi:glynne-claude-free",
       "metadata": {
-        "package_name": "bina-krokisi"
+        "package_name": "glynne-claude-free"
       },
-      "published_at": "Sat, 19 Dec 2026 20:46:29 GMT",
+      "published_at": "Sun, 20 Dec 2026 03:54:45 GMT",
       "raw": {
-        "description": "NCN bina koordinatları ve üç fotoğraftan numarataj bina ölçü krokisi (Netcad NCZ, PDF). Claude Code, Codex, Gemini CLI için skill.",
-        "guid": "https://pypi.org/project/bina-krokisi/",
-        "link": "https://pypi.org/project/bina-krokisi/",
-        "pubDate": "Sat, 19 Dec 2026 20:46:29 GMT",
-        "title": "bina-krokisi added to PyPI"
+        "author": "contact@axglynne.com",
+        "description": "Dual AI API Gateway (/v1/messages + /v1/chat/completions) with quota-aware fallback across Groq, Gemini, NVIDIA NIM, and OpenRouter free tiers",
+        "guid": "https://pypi.org/project/glynne-claude-free/",
+        "link": "https://pypi.org/project/glynne-claude-free/",
+        "pubDate": "Sun, 20 Dec 2026 03:54:45 GMT",
+        "title": "glynne-claude-free added to PyPI"
       },
       "source": "pypi",
-      "summary": "NCN bina koordinatları ve üç fotoğraftan numarataj bina ölçü krokisi (Netcad NCZ, PDF). Claude Code, Codex, Gemini CLI için skill.",
-      "title": "bina-krokisi",
-      "url": "https://pypi.org/project/bina-krokisi/"
+      "summary": "Dual AI API Gateway (/v1/messages + /v1/chat/completions) with quota-aware fallback across Groq, Gemini, NVIDIA NIM, and OpenRouter free tiers",
+      "title": "glynne-claude-free",
+      "url": "https://pypi.org/project/glynne-claude-free/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:threatweaverlib",
+      "id": "pypi:tba-concrete-credential-ssh",
       "metadata": {
-        "package_name": "threatweaverlib"
+        "package_name": "tba-concrete-credential-ssh"
       },
-      "published_at": "Sat, 19 Dec 2026 20:46:12 GMT",
+      "published_at": "Sun, 20 Dec 2026 03:54:39 GMT",
       "raw": {
-        "description": "Threat modeling as code",
-        "guid": "https://pypi.org/project/threatweaverlib/",
-        "link": "https://pypi.org/project/threatweaverlib/",
-        "pubDate": "Sat, 19 Dec 2026 20:46:12 GMT",
-        "title": "ThreatWeaverLib added to PyPI"
+        "author": "jacob@swarmauri.com",
+        "description": "SSH user, destination, port, host trust reference and signing handle",
+        "guid": "https://pypi.org/project/tba-concrete-credential-ssh/",
+        "link": "https://pypi.org/project/tba-concrete-credential-ssh/",
+        "pubDate": "Sun, 20 Dec 2026 03:54:39 GMT",
+        "title": "tba-concrete-credential-ssh added to PyPI"
       },
       "source": "pypi",
-      "summary": "Threat modeling as code",
-      "title": "threatweaverlib",
-      "url": "https://pypi.org/project/threatweaverlib/"
+      "summary": "SSH user, destination, port, host trust reference and signing handle",
+      "title": "tba-concrete-credential-ssh",
+      "url": "https://pypi.org/project/tba-concrete-credential-ssh/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pyabs-client",
+      "id": "pypi:tba-concrete-credential-recovery-code-set",
       "metadata": {
-        "package_name": "pyabs-client"
+        "package_name": "tba-concrete-credential-recovery-code-set"
       },
-      "published_at": "Sat, 19 Dec 2026 20:44:16 GMT",
+      "published_at": "Sun, 20 Dec 2026 03:51:49 GMT",
       "raw": {
-        "author": "132693995+hmorao95@users.noreply.github.com",
-        "description": "Python wrapper for the Australian Bureau of Statistics (ABS) Data API (beta, SDMX 2.1): search dataflows, describe their dimensions and codes, and fetch ABS statistics as typed, wide or tidy time series, within the API's 30 s, 10 MB and 5,000-character limits.",
-        "guid": "https://pypi.org/project/pyabs-client/",
-        "link": "https://pypi.org/project/pyabs-client/",
-        "pubDate": "Sat, 19 Dec 2026 20:44:16 GMT",
-        "title": "pyabs-client added to PyPI"
+        "author": "jacob@swarmauri.com",
+        "description": "Set identity, generation and opaque member references",
+        "guid": "https://pypi.org/project/tba-concrete-credential-recovery-code-set/",
+        "link": "https://pypi.org/project/tba-concrete-credential-recovery-code-set/",
+        "pubDate": "Sun, 20 Dec 2026 03:51:49 GMT",
+        "title": "tba-concrete-credential-recovery-code-set added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python wrapper for the Australian Bureau of Statistics (ABS) Data API (beta, SDMX 2.1): search dataflows, describe their dimensions and codes, and fetch ABS statistics as typed, wide or tidy time series, within the API's 30 s, 10 MB and 5,000-character limits.",
-      "title": "pyabs-client",
-      "url": "https://pypi.org/project/pyabs-client/"
+      "summary": "Set identity, generation and opaque member references",
+      "title": "tba-concrete-credential-recovery-code-set",
+      "url": "https://pypi.org/project/tba-concrete-credential-recovery-code-set/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:openapp-apify-mcp",
+      "id": "pypi:beak-duckdb",
       "metadata": {
-        "package_name": "openapp-apify-mcp"
+        "package_name": "beak-duckdb"
       },
-      "published_at": "Sat, 19 Dec 2026 20:42:02 GMT",
+      "published_at": "Sun, 20 Dec 2026 03:49:47 GMT",
       "raw": {
-        "description": "MCP server exposing five openapp Apify Actors (HN hiring, SAM.gov contracts, YC companies, SEC Form D, Shopify app reviews).",
-        "guid": "https://pypi.org/project/openapp-apify-mcp/",
-        "link": "https://pypi.org/project/openapp-apify-mcp/",
-        "pubDate": "Sat, 19 Dec 2026 20:42:02 GMT",
-        "title": "openapp-apify-mcp added to PyPI"
+        "description": "Ask questions about a DuckDB database and inspect how Jev turns them into SQL.",
+        "guid": "https://pypi.org/project/beak-duckdb/",
+        "link": "https://pypi.org/project/beak-duckdb/",
+        "pubDate": "Sun, 20 Dec 2026 03:49:47 GMT",
+        "title": "beak-duckdb added to PyPI"
       },
       "source": "pypi",
-      "summary": "MCP server exposing five openapp Apify Actors (HN hiring, SAM.gov contracts, YC companies, SEC Form D, Shopify app reviews).",
-      "title": "openapp-apify-mcp",
-      "url": "https://pypi.org/project/openapp-apify-mcp/"
+      "summary": "Ask questions about a DuckDB database and inspect how Jev turns them into SQL.",
+      "title": "beak-duckdb",
+      "url": "https://pypi.org/project/beak-duckdb/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:whyfailed",
+      "id": "pypi:tba-concrete-credential-database",
       "metadata": {
-        "package_name": "whyfailed"
+        "package_name": "tba-concrete-credential-database"
       },
-      "published_at": "Sat, 19 Dec 2026 20:40:54 GMT",
+      "published_at": "Sun, 20 Dec 2026 03:49:18 GMT",
       "raw": {
-        "author": "hacc7223@gmail.com",
-        "description": "Debug failed AI agent runs. Deterministic root-cause analysis for LangGraph, OpenTelemetry and OpenInference traces. No LLM calls.",
-        "guid": "https://pypi.org/project/whyfailed/",
-        "link": "https://pypi.org/project/whyfailed/",
-        "pubDate": "Sat, 19 Dec 2026 20:40:54 GMT",
-        "title": "whyfailed added to PyPI"
+        "author": "jacob@swarmauri.com",
+        "description": "Driver, authority, database, principal and authentication reference",
+        "guid": "https://pypi.org/project/tba-concrete-credential-database/",
+        "link": "https://pypi.org/project/tba-concrete-credential-database/",
+        "pubDate": "Sun, 20 Dec 2026 03:49:18 GMT",
+        "title": "tba-concrete-credential-database added to PyPI"
       },
       "source": "pypi",
-      "summary": "Debug failed AI agent runs. Deterministic root-cause analysis for LangGraph, OpenTelemetry and OpenInference traces. No LLM calls.",
-      "title": "whyfailed",
-      "url": "https://pypi.org/project/whyfailed/"
+      "summary": "Driver, authority, database, principal and authentication reference",
+      "title": "tba-concrete-credential-database",
+      "url": "https://pypi.org/project/tba-concrete-credential-database/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:plasma-ai-sdk",
+      "id": "pypi:tba-concrete-credential-bundle",
       "metadata": {
-        "package_name": "plasma-ai-sdk"
+        "package_name": "tba-concrete-credential-bundle"
       },
-      "published_at": "Sat, 19 Dec 2026 20:37:18 GMT",
+      "published_at": "Sun, 20 Dec 2026 03:46:58 GMT",
       "raw": {
-        "author": "eng@plasma.ai",
-        "description": "Official Plasma AI Python SDK (under development)",
-        "guid": "https://pypi.org/project/plasma-ai-sdk/",
-        "link": "https://pypi.org/project/plasma-ai-sdk/",
-        "pubDate": "Sat, 19 Dec 2026 20:37:18 GMT",
-        "title": "plasma-ai-sdk added to PyPI"
+        "author": "jacob@swarmauri.com",
+        "description": "Ordered factor references, required and alternative factors, independence groups",
+        "guid": "https://pypi.org/project/tba-concrete-credential-bundle/",
+        "link": "https://pypi.org/project/tba-concrete-credential-bundle/",
+        "pubDate": "Sun, 20 Dec 2026 03:46:58 GMT",
+        "title": "tba-concrete-credential-bundle added to PyPI"
       },
       "source": "pypi",
-      "summary": "Official Plasma AI Python SDK (under development)",
-      "title": "plasma-ai-sdk",
-      "url": "https://pypi.org/project/plasma-ai-sdk/"
+      "summary": "Ordered factor references, required and alternative factors, independence groups",
+      "title": "tba-concrete-credential-bundle",
+      "url": "https://pypi.org/project/tba-concrete-credential-bundle/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:anscipy",
+      "id": "pypi:frigate-recap",
       "metadata": {
-        "package_name": "anscipy"
+        "package_name": "frigate-recap"
       },
-      "published_at": "Sat, 19 Dec 2026 20:37:08 GMT",
+      "published_at": "Sun, 20 Dec 2026 03:45:34 GMT",
       "raw": {
-        "description": "An open-source scientific computing library for Animal Science.",
-        "guid": "https://pypi.org/project/anscipy/",
-        "link": "https://pypi.org/project/anscipy/",
-        "pubDate": "Sat, 19 Dec 2026 20:37:08 GMT",
-        "title": "anscipy added to PyPI"
+        "description": "Turn one day of Frigate NVR events into a single digest MP4",
+        "guid": "https://pypi.org/project/frigate-recap/",
+        "link": "https://pypi.org/project/frigate-recap/",
+        "pubDate": "Sun, 20 Dec 2026 03:45:34 GMT",
+        "title": "frigate-recap added to PyPI"
       },
       "source": "pypi",
-      "summary": "An open-source scientific computing library for Animal Science.",
-      "title": "anscipy",
-      "url": "https://pypi.org/project/anscipy/"
+      "summary": "Turn one day of Frigate NVR events into a single digest MP4",
+      "title": "frigate-recap",
+      "url": "https://pypi.org/project/frigate-recap/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:himorogi",
+      "id": "pypi:ftrobotx",
       "metadata": {
-        "package_name": "himorogi"
+        "package_name": "ftrobotx"
       },
-      "published_at": "Sat, 19 Dec 2026 20:36:33 GMT",
+      "published_at": "Sun, 20 Dec 2026 03:42:50 GMT",
       "raw": {
-        "description": "Himorogi — a CLI tool for VRM conversion workflows (PMX to VRM), including material conversion and round-trip verification.",
-        "guid": "https://pypi.org/project/himorogi/",
-        "link": "https://pypi.org/project/himorogi/",
-        "pubDate": "Sat, 19 Dec 2026 20:36:33 GMT",
-        "title": "himorogi added to PyPI"
+        "description": "Control del fischertechnik ROBO TX Controller en Python puro, sin DLL (proyecto no oficial)",
+        "guid": "https://pypi.org/project/ftrobotx/",
+        "link": "https://pypi.org/project/ftrobotx/",
+        "pubDate": "Sun, 20 Dec 2026 03:42:50 GMT",
+        "title": "ftrobotx added to PyPI"
       },
       "source": "pypi",
-      "summary": "Himorogi — a CLI tool for VRM conversion workflows (PMX to VRM), including material conversion and round-trip verification.",
-      "title": "himorogi",
-      "url": "https://pypi.org/project/himorogi/"
+      "summary": "Control del fischertechnik ROBO TX Controller en Python puro, sin DLL (proyecto no oficial)",
+      "title": "ftrobotx",
+      "url": "https://pypi.org/project/ftrobotx/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:relay-training",
+      "id": "pypi:core-rs",
       "metadata": {
-        "package_name": "relay-training"
+        "package_name": "core-rs"
       },
-      "published_at": "Sat, 19 Dec 2026 20:34:49 GMT",
+      "published_at": "Sun, 20 Dec 2026 03:40:12 GMT",
       "raw": {
-        "description": "None",
-        "guid": "https://pypi.org/project/relay-training/",
-        "link": "https://pypi.org/project/relay-training/",
-        "pubDate": "Sat, 19 Dec 2026 20:34:49 GMT",
-        "title": "relay-training added to PyPI"
+        "description": "Evaluate CDISC Open Rules and custom YAML rules against Arrow tables",
+        "guid": "https://pypi.org/project/core-rs/",
+        "link": "https://pypi.org/project/core-rs/",
+        "pubDate": "Sun, 20 Dec 2026 03:40:12 GMT",
+        "title": "core-rs added to PyPI"
       },
       "source": "pypi",
-      "summary": "None",
-      "title": "relay-training",
-      "url": "https://pypi.org/project/relay-training/"
+      "summary": "Evaluate CDISC Open Rules and custom YAML rules against Arrow tables",
+      "title": "core-rs",
+      "url": "https://pypi.org/project/core-rs/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50972402",
+      "metadata": {
+        "author": "obsidiantech",
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50972402",
+        "points": 4
+      },
+      "published_at": "2026-12-20T01:29:09Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "obsidiantech"
+          },
+          "story_text": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Kex is a programming language written in rust thats where it gets the real speed you can scale and make apps in seconds with Kex with its minnimal syntax and simple structure and a fast package manager and compiler its a dream for developers who want to change and stop using bloated packages or programming languages to make a simple app you can do in minutes with Kex programming language.<p>Check it out at www.github.com/obsidian-technologies/kex"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "New programming language that beats <em>Python</em> and C"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_obsidiantech",
+          "story_50972402",
+          "ask_hn"
+        ],
+        "author": "obsidiantech",
+        "children": [
+          50972843,
+          50972447,
+          50973044,
+          50972776
+        ],
+        "created_at": "2026-12-20T01:29:09Z",
+        "created_at_i": 1797730149,
+        "num_comments": 3,
+        "objectID": "50972402",
+        "points": 4,
+        "story_id": 50972402,
+        "story_text": "Kex is a programming language written in rust thats where it gets the real speed you can scale and make apps in seconds with Kex with its minnimal syntax and simple structure and a fast package manager and compiler its a dream for developers who want to change and stop using bloated packages or programming languages to make a simple app you can do in minutes with Kex programming language.<p>Check it out at www.github.com&#x2F;obsidian-technologies&#x2F;kex",
+        "title": "New programming language that beats Python and C",
+        "updated_at": "2026-12-20T03:41:52Z"
+      },
+      "source": "hackernews",
+      "summary": "Kex is a programming language written in rust thats where it gets the real speed you can scale and make apps in seconds with Kex with its minnimal syntax and simple structure and a fast package manager and compiler its a dream for developers who want to change and stop using bloated packages or programming languages to make a simple app you can do in minutes with Kex programming language.<p>Check it out at www.github.com&#x2F;obsidian-technologies&#x2F;kex",
+      "title": "New programming language that beats Python and C",
+      "url": "https://news.ycombinator.com/item?id=50972402"
     },
     {
       "analysis": {
@@ -503,6 +563,9 @@
           "show_hn"
         ],
         "author": "jpiech",
+        "children": [
+          50972781
+        ],
         "created_at": "2026-12-19T20:16:01Z",
         "created_at_i": 1797711361,
         "num_comments": 0,
@@ -511,7 +574,7 @@
         "story_id": 50969626,
         "story_text": "GS-Base provides fast native editing of CSV, text, Excel, xBase, SQLite and MySQL data, including files of 4 GB and larger, opening and saving them directly without format conversion, while keeping all data in RAM.<p>Features added since the previous post:<p>* Comparing tables in many formats (up to 256 million rows in total), with timestamped, browsable reports and hyperlinks to the differences found for easy, instant editing.<p>* Generating disk and folder listings, and monitoring file changes with a searchable modification history.<p>* Finding duplicate files and similar photos, music and video files using EXIF and multimedia tags (e.g., MP3&#x2F;MP4) and playing filtered MP3 lists.<p>* Mass renaming, copying and deleting of files based on filtered file listings.<p>* Significantly improved performance. You can edit CSV&#x2F;text files natively. For example, a 5 GB file can be loaded into RAM, have its column data types parsed, and be displayed as a fully browsable table in under a minute on an old, low-end PC with an HDD and 16 GB of RAM.<p>* New, larger scalable icons - you can switch between 24×24 and 16×16.<p>* Redesigned toolbars; improved full dark mode for windows, controls, and dialog boxes.<p>Plus all the previous fast database and spreadsheet functions:\nduplicate detection, distinct values and counts, full-text and fuzzy searches, find-as-you-type queries, quartile analysis, random sampling, calculated fields and one-click statistical breakdowns. You can visualize trends with unlimited sparklines. You can analyze, query, calculate, merge and join datasets of up to 256 million rows, and summarize them with pivot tables that offer a wide range of pivot functions, while still running efficiently on older PCs.<p>No programming is needed, but you can extend GS-Base with Python integration and scripting.",
         "title": "Show HN: GS-Base – high-performance data management tool with minimal footprint",
-        "updated_at": "2026-12-19T20:23:21Z",
+        "updated_at": "2026-12-20T02:33:07Z",
         "url": "https://citadel5.com/gs-base.html"
       },
       "source": "hackernews",
@@ -1586,61 +1649,6 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "hackernews:50940824",
-      "metadata": {
-        "author": "todsacerdoti",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50940824",
-        "points": 1
-      },
-      "published_at": "2026-12-17T19:05:09Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "todsacerdoti"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Stable ABI for Free-Threaded Builds"
-          },
-          "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "https://blog.<em>python</em>.org/2026/12/abi3t/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_todsacerdoti",
-          "story_50940824"
-        ],
-        "author": "todsacerdoti",
-        "created_at": "2026-12-17T19:05:09Z",
-        "created_at_i": 1797534309,
-        "num_comments": 0,
-        "objectID": "50940824",
-        "points": 1,
-        "story_id": 50940824,
-        "title": "Stable ABI for Free-Threaded Builds",
-        "updated_at": "2026-12-17T19:05:45Z",
-        "url": "https://blog.python.org/2026/12/abi3t/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Stable ABI for Free-Threaded Builds",
-      "url": "https://blog.python.org/2026/12/abi3t/"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
       "id": "github-marketplace:/marketplace/actions/datamodel-code-generator",
       "metadata": {
         "listing_type": "actions"
@@ -2147,7 +2155,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-19T21:05:29.996113+00:00",
+  "generated_at": "2026-12-20T04:27:24.181735+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
