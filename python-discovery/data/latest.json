@@ -12,446 +12,442 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:nbtcode",
+      "id": "pypi:noidle-agent",
       "metadata": {
-        "package_name": "nbtcode"
+        "package_name": "noidle-agent"
       },
-      "published_at": "Sun, 20 Dec 2026 17:03:01 GMT",
+      "published_at": "Sun, 20 Dec 2026 21:03:57 GMT",
       "raw": {
-        "description": "BMW NBT EVO + NBT original coding, FSC and root-access tooling over ENET/HSFZ — pure stdlib.",
-        "guid": "https://pypi.org/project/nbtcode/",
-        "link": "https://pypi.org/project/nbtcode/",
-        "pubDate": "Sun, 20 Dec 2026 17:03:01 GMT",
-        "title": "nbtcode added to PyPI"
+        "description": "NoIdle Agent: stops your AI agent from idling, dropping tasks, sliding into lazy short answers, and claiming done without proof",
+        "guid": "https://pypi.org/project/noidle-agent/",
+        "link": "https://pypi.org/project/noidle-agent/",
+        "pubDate": "Sun, 20 Dec 2026 21:03:57 GMT",
+        "title": "noidle-agent added to PyPI"
       },
       "source": "pypi",
-      "summary": "BMW NBT EVO + NBT original coding, FSC and root-access tooling over ENET/HSFZ — pure stdlib.",
-      "title": "nbtcode",
-      "url": "https://pypi.org/project/nbtcode/"
+      "summary": "NoIdle Agent: stops your AI agent from idling, dropping tasks, sliding into lazy short answers, and claiming done without proof",
+      "title": "noidle-agent",
+      "url": "https://pypi.org/project/noidle-agent/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:surveillanceqc",
+      "id": "pypi:oxiport-inflect",
       "metadata": {
-        "package_name": "surveillanceqc"
+        "package_name": "oxiport-inflect"
       },
-      "published_at": "Sun, 20 Dec 2026 17:02:16 GMT",
+      "published_at": "Sun, 20 Dec 2026 21:01:47 GMT",
       "raw": {
-        "description": "Local, transparent checks for aggregate surveillance count CSVs",
-        "guid": "https://pypi.org/project/surveillanceqc/",
-        "link": "https://pypi.org/project/surveillanceqc/",
-        "pubDate": "Sun, 20 Dec 2026 17:02:16 GMT",
-        "title": "surveillanceqc added to PyPI"
+        "description": "Rust-powered drop-in replacement for inflect",
+        "guid": "https://pypi.org/project/oxiport-inflect/",
+        "link": "https://pypi.org/project/oxiport-inflect/",
+        "pubDate": "Sun, 20 Dec 2026 21:01:47 GMT",
+        "title": "oxiport-inflect added to PyPI"
       },
       "source": "pypi",
-      "summary": "Local, transparent checks for aggregate surveillance count CSVs",
-      "title": "surveillanceqc",
-      "url": "https://pypi.org/project/surveillanceqc/"
+      "summary": "Rust-powered drop-in replacement for inflect",
+      "title": "oxiport-inflect",
+      "url": "https://pypi.org/project/oxiport-inflect/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:validate-dataclass",
+      "id": "pypi:stablesent",
       "metadata": {
-        "package_name": "validate-dataclass"
+        "package_name": "stablesent"
       },
-      "published_at": "Sun, 20 Dec 2026 17:00:43 GMT",
+      "published_at": "Sun, 20 Dec 2026 21:00:57 GMT",
       "raw": {
-        "description": "Value validation for dataclasses — import-time constraints, coercion, clear diagnostics.",
-        "guid": "https://pypi.org/project/validate-dataclass/",
-        "link": "https://pypi.org/project/validate-dataclass/",
-        "pubDate": "Sun, 20 Dec 2026 17:00:43 GMT",
-        "title": "validate-dataclass added to PyPI"
+        "description": "Stablesent for Python agents and sellers: paid HTTP calls through the local paying proxy, and the seller's signature check. Testnet only.",
+        "guid": "https://pypi.org/project/stablesent/",
+        "link": "https://pypi.org/project/stablesent/",
+        "pubDate": "Sun, 20 Dec 2026 21:00:57 GMT",
+        "title": "stablesent added to PyPI"
       },
       "source": "pypi",
-      "summary": "Value validation for dataclasses — import-time constraints, coercion, clear diagnostics.",
-      "title": "validate-dataclass",
-      "url": "https://pypi.org/project/validate-dataclass/"
+      "summary": "Stablesent for Python agents and sellers: paid HTTP calls through the local paying proxy, and the seller's signature check. Testnet only.",
+      "title": "stablesent",
+      "url": "https://pypi.org/project/stablesent/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:code-ratchet",
+      "id": "pypi:cistep",
       "metadata": {
-        "package_name": "code-ratchet"
+        "package_name": "cistep"
       },
-      "published_at": "Sun, 20 Dec 2026 17:00:37 GMT",
+      "published_at": "Sun, 20 Dec 2026 21:00:52 GMT",
       "raw": {
-        "author": "hello@physmatlab.com",
-        "description": "Zero-dependency AST anti-regression ratchet stopping AI coding agents from faking tests or introducing dependency cycles",
-        "guid": "https://pypi.org/project/code-ratchet/",
-        "link": "https://pypi.org/project/code-ratchet/",
-        "pubDate": "Sun, 20 Dec 2026 17:00:37 GMT",
-        "title": "code-ratchet added to PyPI"
+        "description": "Interactive local step-debugger, per-step container snapshot cache, and lossless YAML patcher for GitHub Actions.",
+        "guid": "https://pypi.org/project/cistep/",
+        "link": "https://pypi.org/project/cistep/",
+        "pubDate": "Sun, 20 Dec 2026 21:00:52 GMT",
+        "title": "cistep added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency AST anti-regression ratchet stopping AI coding agents from faking tests or introducing dependency cycles",
-      "title": "code-ratchet",
-      "url": "https://pypi.org/project/code-ratchet/"
+      "summary": "Interactive local step-debugger, per-step container snapshot cache, and lossless YAML patcher for GitHub Actions.",
+      "title": "cistep",
+      "url": "https://pypi.org/project/cistep/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:ai-err-slim",
+      "id": "pypi:diffscope-cli",
       "metadata": {
-        "package_name": "ai-err-slim"
+        "package_name": "diffscope-cli"
       },
-      "published_at": "Sun, 20 Dec 2026 17:00:33 GMT",
+      "published_at": "Sun, 20 Dec 2026 21:00:42 GMT",
       "raw": {
-        "author": "hello@physmatlab.com",
-        "description": "Zero-dependency compiler and traceback log compressor for AI coding workflows",
-        "guid": "https://pypi.org/project/ai-err-slim/",
-        "link": "https://pypi.org/project/ai-err-slim/",
-        "pubDate": "Sun, 20 Dec 2026 17:00:33 GMT",
-        "title": "ai-err-slim added to PyPI"
+        "description": "Semantic, risk-first local PR and Git diff reviewer built for the AI-generated code era.",
+        "guid": "https://pypi.org/project/diffscope-cli/",
+        "link": "https://pypi.org/project/diffscope-cli/",
+        "pubDate": "Sun, 20 Dec 2026 21:00:42 GMT",
+        "title": "diffscope-cli added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency compiler and traceback log compressor for AI coding workflows",
-      "title": "ai-err-slim",
-      "url": "https://pypi.org/project/ai-err-slim/"
+      "summary": "Semantic, risk-first local PR and Git diff reviewer built for the AI-generated code era.",
+      "title": "diffscope-cli",
+      "url": "https://pypi.org/project/diffscope-cli/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:agentbait",
+      "id": "pypi:oncecall-mcp",
       "metadata": {
-        "package_name": "agentbait"
+        "package_name": "oncecall-mcp"
       },
-      "published_at": "Sun, 20 Dec 2026 16:59:39 GMT",
+      "published_at": "Sun, 20 Dec 2026 20:59:07 GMT",
       "raw": {
-        "description": "Test AI agents for prompt injection: plant attacks in what the agent reads, see if it takes the bait, compare defenses.",
-        "guid": "https://pypi.org/project/agentbait/",
-        "link": "https://pypi.org/project/agentbait/",
-        "pubDate": "Sun, 20 Dec 2026 16:59:39 GMT",
-        "title": "agentbait added to PyPI"
+        "description": "Tests whether a retried AI-agent tool call repeats its side effect",
+        "guid": "https://pypi.org/project/oncecall-mcp/",
+        "link": "https://pypi.org/project/oncecall-mcp/",
+        "pubDate": "Sun, 20 Dec 2026 20:59:07 GMT",
+        "title": "oncecall-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Test AI agents for prompt injection: plant attacks in what the agent reads, see if it takes the bait, compare defenses.",
-      "title": "agentbait",
-      "url": "https://pypi.org/project/agentbait/"
+      "summary": "Tests whether a retried AI-agent tool call repeats its side effect",
+      "title": "oncecall-mcp",
+      "url": "https://pypi.org/project/oncecall-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:packctx",
+      "id": "pypi:gulfo",
       "metadata": {
-        "package_name": "packctx"
+        "package_name": "gulfo"
       },
-      "published_at": "Sun, 20 Dec 2026 16:57:54 GMT",
+      "published_at": "Sun, 20 Dec 2026 20:57:31 GMT",
       "raw": {
-        "description": "Zero-dependency context window packer for LLMs: priority budgets, RAG deduplication, JSON compaction, secret redaction, and token X-ray reports.",
-        "guid": "https://pypi.org/project/packctx/",
-        "link": "https://pypi.org/project/packctx/",
-        "pubDate": "Sun, 20 Dec 2026 16:57:54 GMT",
-        "title": "packctx added to PyPI"
+        "description": "Python bindings for the Rust implementation of the Gulfo grid data format",
+        "guid": "https://pypi.org/project/gulfo/",
+        "link": "https://pypi.org/project/gulfo/",
+        "pubDate": "Sun, 20 Dec 2026 20:57:31 GMT",
+        "title": "gulfo added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency context window packer for LLMs: priority budgets, RAG deduplication, JSON compaction, secret redaction, and token X-ray reports.",
-      "title": "packctx",
-      "url": "https://pypi.org/project/packctx/"
+      "summary": "Python bindings for the Rust implementation of the Gulfo grid data format",
+      "title": "gulfo",
+      "url": "https://pypi.org/project/gulfo/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:purl-ecma427",
+      "id": "pypi:jumis-mcp",
       "metadata": {
-        "package_name": "purl-ecma427"
+        "package_name": "jumis-mcp"
       },
-      "published_at": "Sun, 20 Dec 2026 16:56:44 GMT",
+      "published_at": "Sun, 20 Dec 2026 20:56:22 GMT",
       "raw": {
-        "description": "Package URL (PURL) parsing, building and validation conforming to ECMA-427 and the registered PURL type definitions",
-        "guid": "https://pypi.org/project/purl-ecma427/",
-        "link": "https://pypi.org/project/purl-ecma427/",
-        "pubDate": "Sun, 20 Dec 2026 16:56:44 GMT",
-        "title": "purl-ecma427 added to PyPI"
+        "description": "MCP server for Jumis Pro cloud accounting (Latvia): read-only partners, products, financial and warehouse documents",
+        "guid": "https://pypi.org/project/jumis-mcp/",
+        "link": "https://pypi.org/project/jumis-mcp/",
+        "pubDate": "Sun, 20 Dec 2026 20:56:22 GMT",
+        "title": "jumis-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Package URL (PURL) parsing, building and validation conforming to ECMA-427 and the registered PURL type definitions",
-      "title": "purl-ecma427",
-      "url": "https://pypi.org/project/purl-ecma427/"
+      "summary": "MCP server for Jumis Pro cloud accounting (Latvia): read-only partners, products, financial and warehouse documents",
+      "title": "jumis-mcp",
+      "url": "https://pypi.org/project/jumis-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:microlab-tools",
+      "id": "pypi:pyhamiltonian",
       "metadata": {
-        "package_name": "microlab-tools"
+        "package_name": "pyhamiltonian"
       },
-      "published_at": "Sun, 20 Dec 2026 16:54:16 GMT",
+      "published_at": "Sun, 20 Dec 2026 20:56:18 GMT",
       "raw": {
-        "description": "Web page to Markdown, PDF to text and email validation tools for AI agents (LangChain, LlamaIndex, CrewAI), pay-per-use via Apify",
-        "guid": "https://pypi.org/project/microlab-tools/",
-        "link": "https://pypi.org/project/microlab-tools/",
-        "pubDate": "Sun, 20 Dec 2026 16:54:16 GMT",
-        "title": "microlab-tools added to PyPI"
+        "author": "yahya.saleh@robochimps.com, andrey.yachmenev@robochimps.com, alvaro.corral@robochimps.com, emil.vogt@robochimps.com",
+        "description": "A python package for differentiable molecular kinetic and potential energy operators",
+        "guid": "https://pypi.org/project/pyhamiltonian/",
+        "link": "https://pypi.org/project/pyhamiltonian/",
+        "pubDate": "Sun, 20 Dec 2026 20:56:18 GMT",
+        "title": "pyhamiltonian added to PyPI"
       },
       "source": "pypi",
-      "summary": "Web page to Markdown, PDF to text and email validation tools for AI agents (LangChain, LlamaIndex, CrewAI), pay-per-use via Apify",
-      "title": "microlab-tools",
-      "url": "https://pypi.org/project/microlab-tools/"
+      "summary": "A python package for differentiable molecular kinetic and potential energy operators",
+      "title": "pyhamiltonian",
+      "url": "https://pypi.org/project/pyhamiltonian/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:se-illumination-kit",
+      "id": "pypi:ovos-skill-prospector",
       "metadata": {
-        "package_name": "se-illumination-kit"
+        "package_name": "ovos-skill-prospector"
       },
-      "published_at": "Sun, 20 Dec 2026 16:52:40 GMT",
+      "published_at": "Sun, 20 Dec 2026 20:56:02 GMT",
       "raw": {
-        "author": "se@structural-explainability.org",
-        "description": "Reusable infrastructure for building interactive investigations of structural relationships, evidence, assumptions, and change.",
-        "guid": "https://pypi.org/project/se-illumination-kit/",
-        "link": "https://pypi.org/project/se-illumination-kit/",
-        "pubDate": "Sun, 20 Dec 2026 16:52:40 GMT",
-        "title": "se-illumination-kit added to PyPI"
+        "description": "OpenVoiceOS' whole ecosystem, asked by voice: which skill would take a sentence, which OVOS channel this device is on, how a skill is doing, what's new and whether a skill for something exists. Made for Emkay, works on any OpenVoiceOS",
+        "guid": "https://pypi.org/project/ovos-skill-prospector/",
+        "link": "https://pypi.org/project/ovos-skill-prospector/",
+        "pubDate": "Sun, 20 Dec 2026 20:56:02 GMT",
+        "title": "ovos-skill-prospector added to PyPI"
       },
       "source": "pypi",
-      "summary": "Reusable infrastructure for building interactive investigations of structural relationships, evidence, assumptions, and change.",
-      "title": "se-illumination-kit",
-      "url": "https://pypi.org/project/se-illumination-kit/"
+      "summary": "OpenVoiceOS' whole ecosystem, asked by voice: which skill would take a sentence, which OVOS channel this device is on, how a skill is doing, what's new and whether a skill for something exists. Made for Emkay, works on any OpenVoiceOS",
+      "title": "ovos-skill-prospector",
+      "url": "https://pypi.org/project/ovos-skill-prospector/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:uztext",
+      "id": "pypi:horizon-mcp",
       "metadata": {
-        "package_name": "uztext"
+        "package_name": "horizon-mcp"
       },
-      "published_at": "Sun, 20 Dec 2026 16:52:12 GMT",
+      "published_at": "Sun, 20 Dec 2026 20:56:01 GMT",
       "raw": {
-        "author": "hello@kobzi.dev",
-        "description": "Uzbek phone numbers (+998) and Latin/Cyrillic transliteration that follows the official rules",
-        "guid": "https://pypi.org/project/uztext/",
-        "link": "https://pypi.org/project/uztext/",
-        "pubDate": "Sun, 20 Dec 2026 16:52:12 GMT",
-        "title": "uztext added to PyPI"
+        "description": "MCP server for Visma Horizon (Latvia): read-only access to any Horizon list or document through the Horizon REST API",
+        "guid": "https://pypi.org/project/horizon-mcp/",
+        "link": "https://pypi.org/project/horizon-mcp/",
+        "pubDate": "Sun, 20 Dec 2026 20:56:01 GMT",
+        "title": "horizon-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Uzbek phone numbers (+998) and Latin/Cyrillic transliteration that follows the official rules",
-      "title": "uztext",
-      "url": "https://pypi.org/project/uztext/"
+      "summary": "MCP server for Visma Horizon (Latvia): read-only access to any Horizon list or document through the Horizon REST API",
+      "title": "horizon-mcp",
+      "url": "https://pypi.org/project/horizon-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:ouro-cli",
+      "id": "pypi:swarmauri-evolutionstrategy-convergencefirst",
       "metadata": {
-        "package_name": "ouro-cli"
+        "package_name": "swarmauri-evolutionstrategy-convergencefirst"
       },
-      "published_at": "Sun, 20 Dec 2026 16:51:58 GMT",
+      "published_at": "Sun, 20 Dec 2026 20:51:50 GMT",
       "raw": {
-        "description": "A coding agent for your terminal that proves its bug fixes",
-        "guid": "https://pypi.org/project/ouro-cli/",
-        "link": "https://pypi.org/project/ouro-cli/",
-        "pubDate": "Sun, 20 Dec 2026 16:51:58 GMT",
-        "title": "ouro-cli added to PyPI"
+        "author": "jacob@swarmauri.com",
+        "description": "Combine historical evidence into one report before invoking a targeted proposal callback.",
+        "guid": "https://pypi.org/project/swarmauri-evolutionstrategy-convergencefirst/",
+        "link": "https://pypi.org/project/swarmauri-evolutionstrategy-convergencefirst/",
+        "pubDate": "Sun, 20 Dec 2026 20:51:50 GMT",
+        "title": "swarmauri_evolutionstrategy_convergencefirst added to PyPI"
       },
       "source": "pypi",
-      "summary": "A coding agent for your terminal that proves its bug fixes",
-      "title": "ouro-cli",
-      "url": "https://pypi.org/project/ouro-cli/"
+      "summary": "Combine historical evidence into one report before invoking a targeted proposal callback.",
+      "title": "swarmauri-evolutionstrategy-convergencefirst",
+      "url": "https://pypi.org/project/swarmauri-evolutionstrategy-convergencefirst/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:tolovkit",
+      "id": "pypi:webrouter-data-driven",
       "metadata": {
-        "package_name": "tolovkit"
+        "package_name": "webrouter-data-driven"
       },
-      "published_at": "Sun, 20 Dec 2026 16:51:31 GMT",
+      "published_at": "Sun, 20 Dec 2026 20:50:58 GMT",
       "raw": {
-        "author": "hello@kobzi.dev",
-        "description": "Click and Payme payments for Python: async, typed, framework-agnostic, with FastAPI and aiogram adapters",
-        "guid": "https://pypi.org/project/tolovkit/",
-        "link": "https://pypi.org/project/tolovkit/",
-        "pubDate": "Sun, 20 Dec 2026 16:51:31 GMT",
-        "title": "tolovkit added to PyPI"
+        "description": "web-router's data-driven router as a router plugin: web methods and backends ranked from measured tables, with no model call",
+        "guid": "https://pypi.org/project/webrouter-data-driven/",
+        "link": "https://pypi.org/project/webrouter-data-driven/",
+        "pubDate": "Sun, 20 Dec 2026 20:50:58 GMT",
+        "title": "webrouter-data-driven added to PyPI"
       },
       "source": "pypi",
-      "summary": "Click and Payme payments for Python: async, typed, framework-agnostic, with FastAPI and aiogram adapters",
-      "title": "tolovkit",
-      "url": "https://pypi.org/project/tolovkit/"
+      "summary": "web-router's data-driven router as a router plugin: web methods and backends ranked from measured tables, with no model call",
+      "title": "webrouter-data-driven",
+      "url": "https://pypi.org/project/webrouter-data-driven/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:lunia",
+      "id": "pypi:duckroom",
       "metadata": {
-        "package_name": "lunia"
+        "package_name": "duckroom"
       },
-      "published_at": "Sun, 20 Dec 2026 16:49:55 GMT",
+      "published_at": "Sun, 20 Dec 2026 20:49:56 GMT",
       "raw": {
-        "description": "A runtime framework for virtual characters with continuous perception, real-time interaction, and autonomous behavior.",
-        "guid": "https://pypi.org/project/lunia/",
-        "link": "https://pypi.org/project/lunia/",
-        "pubDate": "Sun, 20 Dec 2026 16:49:55 GMT",
-        "title": "lunia added to PyPI"
+        "description": "Read photo metadata with SQL, and audit and select images in parquet datasets without decoding them",
+        "guid": "https://pypi.org/project/duckroom/",
+        "link": "https://pypi.org/project/duckroom/",
+        "pubDate": "Sun, 20 Dec 2026 20:49:56 GMT",
+        "title": "duckroom added to PyPI"
       },
       "source": "pypi",
-      "summary": "A runtime framework for virtual characters with continuous perception, real-time interaction, and autonomous behavior.",
-      "title": "lunia",
-      "url": "https://pypi.org/project/lunia/"
+      "summary": "Read photo metadata with SQL, and audit and select images in parquet datasets without decoding them",
+      "title": "duckroom",
+      "url": "https://pypi.org/project/duckroom/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:tabjepa",
+      "id": "pypi:pronto-raster",
       "metadata": {
-        "package_name": "tabjepa"
+        "package_name": "pronto-raster"
       },
-      "published_at": "Sun, 20 Dec 2026 16:47:09 GMT",
+      "published_at": "Sun, 20 Dec 2026 20:48:39 GMT",
       "raw": {
-        "description": "Self-supervised Tabular Joint-Embedding Predictive Architecture (T-JEPA + SADL) with XGBoost-style API, native missing-value latent imputation, zero-label OOD detection, and self-sparsifying retrieval codes.",
-        "guid": "https://pypi.org/project/tabjepa/",
-        "link": "https://pypi.org/project/tabjepa/",
-        "pubDate": "Sun, 20 Dec 2026 16:47:09 GMT",
-        "title": "tabjepa added to PyPI"
+        "description": "Out-of-core moving-window analysis for raster data",
+        "guid": "https://pypi.org/project/pronto-raster/",
+        "link": "https://pypi.org/project/pronto-raster/",
+        "pubDate": "Sun, 20 Dec 2026 20:48:39 GMT",
+        "title": "pronto-raster added to PyPI"
       },
       "source": "pypi",
-      "summary": "Self-supervised Tabular Joint-Embedding Predictive Architecture (T-JEPA + SADL) with XGBoost-style API, native missing-value latent imputation, zero-label OOD detection, and self-sparsifying retrieval codes.",
-      "title": "tabjepa",
-      "url": "https://pypi.org/project/tabjepa/"
+      "summary": "Out-of-core moving-window analysis for raster data",
+      "title": "pronto-raster",
+      "url": "https://pypi.org/project/pronto-raster/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:raywarp",
+      "id": "pypi:awaykit",
       "metadata": {
-        "package_name": "raywarp"
+        "package_name": "awaykit"
       },
-      "published_at": "Sun, 20 Dec 2026 16:45:58 GMT",
+      "published_at": "Sun, 20 Dec 2026 20:48:36 GMT",
       "raw": {
-        "description": "Batched GPU physically based renderer in NVIDIA Warp for batch RL and dataset generation: MuJoCo / MuJoCo Warp, Newton, Isaac Lab, mjlab, USD and glTF",
-        "guid": "https://pypi.org/project/raywarp/",
-        "link": "https://pypi.org/project/raywarp/",
-        "pubDate": "Sun, 20 Dec 2026 16:45:58 GMT",
-        "title": "raywarp added to PyPI"
+        "description": "Convert Away3D AWD models, Adobe ATF textures and AWP particle effects to glTF, OBJ, pictures and sprite sheets",
+        "guid": "https://pypi.org/project/awaykit/",
+        "link": "https://pypi.org/project/awaykit/",
+        "pubDate": "Sun, 20 Dec 2026 20:48:36 GMT",
+        "title": "awaykit added to PyPI"
       },
       "source": "pypi",
-      "summary": "Batched GPU physically based renderer in NVIDIA Warp for batch RL and dataset generation: MuJoCo / MuJoCo Warp, Newton, Isaac Lab, mjlab, USD and glTF",
-      "title": "raywarp",
-      "url": "https://pypi.org/project/raywarp/"
+      "summary": "Convert Away3D AWD models, Adobe ATF textures and AWP particle effects to glTF, OBJ, pictures and sprite sheets",
+      "title": "awaykit",
+      "url": "https://pypi.org/project/awaykit/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:claude-dispatcher",
+      "id": "pypi:agent-ctxtop",
       "metadata": {
-        "package_name": "claude-dispatcher"
+        "package_name": "agent-ctxtop"
       },
-      "published_at": "Sun, 20 Dec 2026 16:43:42 GMT",
+      "published_at": "Sun, 20 Dec 2026 20:48:33 GMT",
       "raw": {
-        "description": "Start Claude Code sessions in any project on your Mac from your phone: a Remote Control dispatcher, project cards, live sessions and orphaned processes (macOS + Warp)",
-        "guid": "https://pypi.org/project/claude-dispatcher/",
-        "link": "https://pypi.org/project/claude-dispatcher/",
-        "pubDate": "Sun, 20 Dec 2026 16:43:42 GMT",
-        "title": "claude-dispatcher added to PyPI"
+        "description": "Local htop-style live token, context window, MCP bloat and cost X-Ray dashboard for AI coding agents.",
+        "guid": "https://pypi.org/project/agent-ctxtop/",
+        "link": "https://pypi.org/project/agent-ctxtop/",
+        "pubDate": "Sun, 20 Dec 2026 20:48:33 GMT",
+        "title": "agent-ctxtop added to PyPI"
       },
       "source": "pypi",
-      "summary": "Start Claude Code sessions in any project on your Mac from your phone: a Remote Control dispatcher, project cards, live sessions and orphaned processes (macOS + Warp)",
-      "title": "claude-dispatcher",
-      "url": "https://pypi.org/project/claude-dispatcher/"
+      "summary": "Local htop-style live token, context window, MCP bloat and cost X-Ray dashboard for AI coding agents.",
+      "title": "agent-ctxtop",
+      "url": "https://pypi.org/project/agent-ctxtop/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:wingbay",
+      "id": "pypi:agent-airlock-cli",
       "metadata": {
-        "package_name": "wingbay"
+        "package_name": "agent-airlock-cli"
       },
-      "published_at": "Sun, 20 Dec 2026 16:42:14 GMT",
+      "published_at": "Sun, 20 Dec 2026 20:48:29 GMT",
       "raw": {
-        "description": "Keyboard-driven terminal app for bulk WinGet installs, upgrades, and uninstalls.",
-        "guid": "https://pypi.org/project/wingbay/",
-        "link": "https://pypi.org/project/wingbay/",
-        "pubDate": "Sun, 20 Dec 2026 16:42:14 GMT",
-        "title": "wingbay added to PyPI"
+        "description": "Local-first firewall, secret exfiltration guard, stdio MCP proxy, and hidden-git shadow time-machine for AI coding agents.",
+        "guid": "https://pypi.org/project/agent-airlock-cli/",
+        "link": "https://pypi.org/project/agent-airlock-cli/",
+        "pubDate": "Sun, 20 Dec 2026 20:48:29 GMT",
+        "title": "agent-airlock-cli added to PyPI"
       },
       "source": "pypi",
-      "summary": "Keyboard-driven terminal app for bulk WinGet installs, upgrades, and uninstalls.",
-      "title": "wingbay",
-      "url": "https://pypi.org/project/wingbay/"
+      "summary": "Local-first firewall, secret exfiltration guard, stdio MCP proxy, and hidden-git shadow time-machine for AI coding agents.",
+      "title": "agent-airlock-cli",
+      "url": "https://pypi.org/project/agent-airlock-cli/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:aziron",
+      "id": "pypi:pyfixturecache",
       "metadata": {
-        "package_name": "aziron"
+        "package_name": "pyfixturecache"
       },
-      "published_at": "Sun, 20 Dec 2026 16:41:31 GMT",
+      "published_at": "Sun, 20 Dec 2026 20:45:11 GMT",
       "raw": {
-        "description": "Launcher for Aziron: downloads and verifies the installer for this computer",
-        "guid": "https://pypi.org/project/aziron/",
-        "link": "https://pypi.org/project/aziron/",
-        "pubDate": "Sun, 20 Dec 2026 16:41:31 GMT",
-        "title": "aziron added to PyPI"
+        "description": "Verified test fixtures from local trees, archives and HTTP mirrors",
+        "guid": "https://pypi.org/project/pyfixturecache/",
+        "link": "https://pypi.org/project/pyfixturecache/",
+        "pubDate": "Sun, 20 Dec 2026 20:45:11 GMT",
+        "title": "pyfixturecache added to PyPI"
       },
       "source": "pypi",
-      "summary": "Launcher for Aziron: downloads and verifies the installer for this computer",
-      "title": "aziron",
-      "url": "https://pypi.org/project/aziron/"
+      "summary": "Verified test fixtures from local trees, archives and HTTP mirrors",
+      "title": "pyfixturecache",
+      "url": "https://pypi.org/project/pyfixturecache/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:datacraft-infer",
+      "id": "pypi:karun",
       "metadata": {
-        "package_name": "datacraft-infer"
+        "package_name": "karun"
       },
-      "published_at": "Sun, 20 Dec 2026 16:41:08 GMT",
+      "published_at": "Sun, 20 Dec 2026 20:44:29 GMT",
       "raw": {
-        "author": "bbux.dev@gmail.com",
-        "description": "Infers datacraft Data Specs from example data",
-        "guid": "https://pypi.org/project/datacraft-infer/",
-        "link": "https://pypi.org/project/datacraft-infer/",
-        "pubDate": "Sun, 20 Dec 2026 16:41:08 GMT",
-        "title": "datacraft-infer added to PyPI"
+        "description": "Precision wearable neuroimaging: within-person analysis of densely sampled, multimodal fNIRS, EEG, physiology and EMA data",
+        "guid": "https://pypi.org/project/karun/",
+        "link": "https://pypi.org/project/karun/",
+        "pubDate": "Sun, 20 Dec 2026 20:44:29 GMT",
+        "title": "karun added to PyPI"
       },
       "source": "pypi",
-      "summary": "Infers datacraft Data Specs from example data",
-      "title": "datacraft-infer",
-      "url": "https://pypi.org/project/datacraft-infer/"
+      "summary": "Precision wearable neuroimaging: within-person analysis of densely sampled, multimodal fNIRS, EEG, physiology and EMA data",
+      "title": "karun",
+      "url": "https://pypi.org/project/karun/"
     },
     {
       "analysis": {
@@ -463,7 +459,7 @@
         "author": "rbanffy",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=50978815",
-        "points": 1
+        "points": 2
       },
       "published_at": "2026-12-20T16:59:16Z",
       "raw": {
@@ -497,10 +493,10 @@
         "created_at_i": 1797785956,
         "num_comments": 0,
         "objectID": "50978815",
-        "points": 1,
+        "points": 2,
         "story_id": 50978815,
         "title": "Securing Python projects from supply-chain attacks",
-        "updated_at": "2026-12-20T17:02:55Z",
+        "updated_at": "2026-12-20T20:09:25Z",
         "url": "https://astral.sh/blog/securing-from-supply-chain-attacks"
       },
       "source": "hackernews",
@@ -2157,7 +2153,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-20T17:08:01.905197+00:00",
+  "generated_at": "2026-12-20T21:23:07.778242+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
