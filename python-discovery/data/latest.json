@@ -12,445 +12,566 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:readonly-db-mcp-server",
+      "id": "pypi:nbtcode",
       "metadata": {
-        "package_name": "readonly-db-mcp-server"
+        "package_name": "nbtcode"
       },
-      "published_at": "Sun, 20 Dec 2026 11:46:47 GMT",
+      "published_at": "Sun, 20 Dec 2026 17:03:01 GMT",
       "raw": {
-        "description": "Enterprise Read-Only DBA MCP Server for Oracle (11g/12c/19c RAC), MySQL (5.7/8.0/8.4), PostgreSQL (14-17), and SQLite with 6-layer SQL firewall and declarative YAML diagnostics.",
-        "guid": "https://pypi.org/project/readonly-db-mcp-server/",
-        "link": "https://pypi.org/project/readonly-db-mcp-server/",
-        "pubDate": "Sun, 20 Dec 2026 11:46:47 GMT",
-        "title": "readonly-db-mcp-server added to PyPI"
+        "description": "BMW NBT EVO + NBT original coding, FSC and root-access tooling over ENET/HSFZ — pure stdlib.",
+        "guid": "https://pypi.org/project/nbtcode/",
+        "link": "https://pypi.org/project/nbtcode/",
+        "pubDate": "Sun, 20 Dec 2026 17:03:01 GMT",
+        "title": "nbtcode added to PyPI"
       },
       "source": "pypi",
-      "summary": "Enterprise Read-Only DBA MCP Server for Oracle (11g/12c/19c RAC), MySQL (5.7/8.0/8.4), PostgreSQL (14-17), and SQLite with 6-layer SQL firewall and declarative YAML diagnostics.",
-      "title": "readonly-db-mcp-server",
-      "url": "https://pypi.org/project/readonly-db-mcp-server/"
+      "summary": "BMW NBT EVO + NBT original coding, FSC and root-access tooling over ENET/HSFZ — pure stdlib.",
+      "title": "nbtcode",
+      "url": "https://pypi.org/project/nbtcode/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:nsmbulib",
+      "id": "pypi:surveillanceqc",
       "metadata": {
-        "package_name": "nsmbulib"
+        "package_name": "surveillanceqc"
       },
-      "published_at": "Sun, 20 Dec 2026 11:45:43 GMT",
+      "published_at": "Sun, 20 Dec 2026 17:02:16 GMT",
       "raw": {
-        "description": "Python library for New Super Mario Bros. U file formats",
-        "guid": "https://pypi.org/project/nsmbulib/",
-        "link": "https://pypi.org/project/nsmbulib/",
-        "pubDate": "Sun, 20 Dec 2026 11:45:43 GMT",
-        "title": "nsmbulib added to PyPI"
+        "description": "Local, transparent checks for aggregate surveillance count CSVs",
+        "guid": "https://pypi.org/project/surveillanceqc/",
+        "link": "https://pypi.org/project/surveillanceqc/",
+        "pubDate": "Sun, 20 Dec 2026 17:02:16 GMT",
+        "title": "surveillanceqc added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python library for New Super Mario Bros. U file formats",
-      "title": "nsmbulib",
-      "url": "https://pypi.org/project/nsmbulib/"
+      "summary": "Local, transparent checks for aggregate surveillance count CSVs",
+      "title": "surveillanceqc",
+      "url": "https://pypi.org/project/surveillanceqc/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:eli-codec",
+      "id": "pypi:validate-dataclass",
       "metadata": {
-        "package_name": "eli-codec"
+        "package_name": "validate-dataclass"
       },
-      "published_at": "Sun, 20 Dec 2026 11:44:24 GMT",
+      "published_at": "Sun, 20 Dec 2026 17:00:43 GMT",
       "raw": {
-        "description": "Pure-Rust ELIG v2 neural weight compression codec — zero calibration, zero CUDA.",
-        "guid": "https://pypi.org/project/eli-codec/",
-        "link": "https://pypi.org/project/eli-codec/",
-        "pubDate": "Sun, 20 Dec 2026 11:44:24 GMT",
-        "title": "eli-codec added to PyPI"
+        "description": "Value validation for dataclasses — import-time constraints, coercion, clear diagnostics.",
+        "guid": "https://pypi.org/project/validate-dataclass/",
+        "link": "https://pypi.org/project/validate-dataclass/",
+        "pubDate": "Sun, 20 Dec 2026 17:00:43 GMT",
+        "title": "validate-dataclass added to PyPI"
       },
       "source": "pypi",
-      "summary": "Pure-Rust ELIG v2 neural weight compression codec — zero calibration, zero CUDA.",
-      "title": "eli-codec",
-      "url": "https://pypi.org/project/eli-codec/"
+      "summary": "Value validation for dataclasses — import-time constraints, coercion, clear diagnostics.",
+      "title": "validate-dataclass",
+      "url": "https://pypi.org/project/validate-dataclass/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:ps-calibrated-dml",
+      "id": "pypi:code-ratchet",
       "metadata": {
-        "package_name": "ps-calibrated-dml"
+        "package_name": "code-ratchet"
       },
-      "published_at": "Sun, 20 Dec 2026 11:43:08 GMT",
+      "published_at": "Sun, 20 Dec 2026 17:00:37 GMT",
       "raw": {
-        "description": "Double/debiased machine learning with propensity score calibration.",
-        "guid": "https://pypi.org/project/ps-calibrated-dml/",
-        "link": "https://pypi.org/project/ps-calibrated-dml/",
-        "pubDate": "Sun, 20 Dec 2026 11:43:08 GMT",
-        "title": "ps-calibrated-dml added to PyPI"
+        "author": "hello@physmatlab.com",
+        "description": "Zero-dependency AST anti-regression ratchet stopping AI coding agents from faking tests or introducing dependency cycles",
+        "guid": "https://pypi.org/project/code-ratchet/",
+        "link": "https://pypi.org/project/code-ratchet/",
+        "pubDate": "Sun, 20 Dec 2026 17:00:37 GMT",
+        "title": "code-ratchet added to PyPI"
       },
       "source": "pypi",
-      "summary": "Double/debiased machine learning with propensity score calibration.",
-      "title": "ps-calibrated-dml",
-      "url": "https://pypi.org/project/ps-calibrated-dml/"
+      "summary": "Zero-dependency AST anti-regression ratchet stopping AI coding agents from faking tests or introducing dependency cycles",
+      "title": "code-ratchet",
+      "url": "https://pypi.org/project/code-ratchet/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:httpsign",
+      "id": "pypi:ai-err-slim",
       "metadata": {
-        "package_name": "httpsign"
+        "package_name": "ai-err-slim"
       },
-      "published_at": "Sun, 20 Dec 2026 11:40:09 GMT",
+      "published_at": "Sun, 20 Dec 2026 17:00:33 GMT",
       "raw": {
-        "author": "neil@nsmith.net",
-        "description": "HTTP Message Signatures (RFC 9421) for Python.",
-        "guid": "https://pypi.org/project/httpsign/",
-        "link": "https://pypi.org/project/httpsign/",
-        "pubDate": "Sun, 20 Dec 2026 11:40:09 GMT",
-        "title": "httpsign added to PyPI"
+        "author": "hello@physmatlab.com",
+        "description": "Zero-dependency compiler and traceback log compressor for AI coding workflows",
+        "guid": "https://pypi.org/project/ai-err-slim/",
+        "link": "https://pypi.org/project/ai-err-slim/",
+        "pubDate": "Sun, 20 Dec 2026 17:00:33 GMT",
+        "title": "ai-err-slim added to PyPI"
       },
       "source": "pypi",
-      "summary": "HTTP Message Signatures (RFC 9421) for Python.",
-      "title": "httpsign",
-      "url": "https://pypi.org/project/httpsign/"
+      "summary": "Zero-dependency compiler and traceback log compressor for AI coding workflows",
+      "title": "ai-err-slim",
+      "url": "https://pypi.org/project/ai-err-slim/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:win-agent-mcp",
+      "id": "pypi:agentbait",
       "metadata": {
-        "package_name": "win-agent-mcp"
+        "package_name": "agentbait"
       },
-      "published_at": "Sun, 20 Dec 2026 11:38:52 GMT",
+      "published_at": "Sun, 20 Dec 2026 16:59:39 GMT",
       "raw": {
-        "description": "Windows desktop control MCP server with a virtual cursor overlay, mouse-free UI Automation clicking, and pixel/state verification.",
-        "guid": "https://pypi.org/project/win-agent-mcp/",
-        "link": "https://pypi.org/project/win-agent-mcp/",
-        "pubDate": "Sun, 20 Dec 2026 11:38:52 GMT",
-        "title": "win-agent-mcp added to PyPI"
+        "description": "Test AI agents for prompt injection: plant attacks in what the agent reads, see if it takes the bait, compare defenses.",
+        "guid": "https://pypi.org/project/agentbait/",
+        "link": "https://pypi.org/project/agentbait/",
+        "pubDate": "Sun, 20 Dec 2026 16:59:39 GMT",
+        "title": "agentbait added to PyPI"
       },
       "source": "pypi",
-      "summary": "Windows desktop control MCP server with a virtual cursor overlay, mouse-free UI Automation clicking, and pixel/state verification.",
-      "title": "win-agent-mcp",
-      "url": "https://pypi.org/project/win-agent-mcp/"
+      "summary": "Test AI agents for prompt injection: plant attacks in what the agent reads, see if it takes the bait, compare defenses.",
+      "title": "agentbait",
+      "url": "https://pypi.org/project/agentbait/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:stowscan",
+      "id": "pypi:packctx",
       "metadata": {
-        "package_name": "stowscan"
+        "package_name": "packctx"
       },
-      "published_at": "Sun, 20 Dec 2026 11:37:15 GMT",
+      "published_at": "Sun, 20 Dec 2026 16:57:54 GMT",
       "raw": {
-        "author": "101984997+mk12002@users.noreply.github.com",
-        "description": "Is this repository safe to open, install and build? Offline supply-chain scanner for npm, PyPI, Go and Cargo: known malware, typosquats, malicious install hooks, tampered lockfiles, auto-run files.",
-        "guid": "https://pypi.org/project/stowscan/",
-        "link": "https://pypi.org/project/stowscan/",
-        "pubDate": "Sun, 20 Dec 2026 11:37:15 GMT",
-        "title": "stowscan added to PyPI"
+        "description": "Zero-dependency context window packer for LLMs: priority budgets, RAG deduplication, JSON compaction, secret redaction, and token X-ray reports.",
+        "guid": "https://pypi.org/project/packctx/",
+        "link": "https://pypi.org/project/packctx/",
+        "pubDate": "Sun, 20 Dec 2026 16:57:54 GMT",
+        "title": "packctx added to PyPI"
       },
       "source": "pypi",
-      "summary": "Is this repository safe to open, install and build? Offline supply-chain scanner for npm, PyPI, Go and Cargo: known malware, typosquats, malicious install hooks, tampered lockfiles, auto-run files.",
-      "title": "stowscan",
-      "url": "https://pypi.org/project/stowscan/"
+      "summary": "Zero-dependency context window packer for LLMs: priority budgets, RAG deduplication, JSON compaction, secret redaction, and token X-ray reports.",
+      "title": "packctx",
+      "url": "https://pypi.org/project/packctx/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:lknpd-py",
+      "id": "pypi:purl-ecma427",
       "metadata": {
-        "package_name": "lknpd-py"
+        "package_name": "purl-ecma427"
       },
-      "published_at": "Sun, 20 Dec 2026 11:31:48 GMT",
+      "published_at": "Sun, 20 Dec 2026 16:56:44 GMT",
       "raw": {
-        "description": "Асинхронный Python-клиент неофициального API ФНС «Мой налог» (lknpd.nalog.ru): чеки самозанятых, защита от дублей, Decimal, Pydantic v2",
-        "guid": "https://pypi.org/project/lknpd-py/",
-        "link": "https://pypi.org/project/lknpd-py/",
-        "pubDate": "Sun, 20 Dec 2026 11:31:48 GMT",
-        "title": "lknpd-py added to PyPI"
+        "description": "Package URL (PURL) parsing, building and validation conforming to ECMA-427 and the registered PURL type definitions",
+        "guid": "https://pypi.org/project/purl-ecma427/",
+        "link": "https://pypi.org/project/purl-ecma427/",
+        "pubDate": "Sun, 20 Dec 2026 16:56:44 GMT",
+        "title": "purl-ecma427 added to PyPI"
       },
       "source": "pypi",
-      "summary": "Асинхронный Python-клиент неофициального API ФНС «Мой налог» (lknpd.nalog.ru): чеки самозанятых, защита от дублей, Decimal, Pydantic v2",
-      "title": "lknpd-py",
-      "url": "https://pypi.org/project/lknpd-py/"
+      "summary": "Package URL (PURL) parsing, building and validation conforming to ECMA-427 and the registered PURL type definitions",
+      "title": "purl-ecma427",
+      "url": "https://pypi.org/project/purl-ecma427/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:recon-diff",
+      "id": "pypi:microlab-tools",
       "metadata": {
-        "package_name": "recon-diff"
+        "package_name": "microlab-tools"
       },
-      "published_at": "Sun, 20 Dec 2026 11:28:48 GMT",
+      "published_at": "Sun, 20 Dec 2026 16:54:16 GMT",
       "raw": {
-        "description": "Explain why two reports do not match: key-aligned diff, root-cause attribution, and audit-ready reports.",
-        "guid": "https://pypi.org/project/recon-diff/",
-        "link": "https://pypi.org/project/recon-diff/",
-        "pubDate": "Sun, 20 Dec 2026 11:28:48 GMT",
-        "title": "recon-diff added to PyPI"
+        "description": "Web page to Markdown, PDF to text and email validation tools for AI agents (LangChain, LlamaIndex, CrewAI), pay-per-use via Apify",
+        "guid": "https://pypi.org/project/microlab-tools/",
+        "link": "https://pypi.org/project/microlab-tools/",
+        "pubDate": "Sun, 20 Dec 2026 16:54:16 GMT",
+        "title": "microlab-tools added to PyPI"
       },
       "source": "pypi",
-      "summary": "Explain why two reports do not match: key-aligned diff, root-cause attribution, and audit-ready reports.",
-      "title": "recon-diff",
-      "url": "https://pypi.org/project/recon-diff/"
+      "summary": "Web page to Markdown, PDF to text and email validation tools for AI agents (LangChain, LlamaIndex, CrewAI), pay-per-use via Apify",
+      "title": "microlab-tools",
+      "url": "https://pypi.org/project/microlab-tools/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pizzas",
+      "id": "pypi:se-illumination-kit",
       "metadata": {
-        "package_name": "pizzas"
+        "package_name": "se-illumination-kit"
       },
-      "published_at": "Sun, 20 Dec 2026 11:27:05 GMT",
+      "published_at": "Sun, 20 Dec 2026 16:52:40 GMT",
       "raw": {
-        "description": "A tiny Python package that prints a random pizza-slice fortune.",
-        "guid": "https://pypi.org/project/pizzas/",
-        "link": "https://pypi.org/project/pizzas/",
-        "pubDate": "Sun, 20 Dec 2026 11:27:05 GMT",
-        "title": "pizzas added to PyPI"
+        "author": "se@structural-explainability.org",
+        "description": "Reusable infrastructure for building interactive investigations of structural relationships, evidence, assumptions, and change.",
+        "guid": "https://pypi.org/project/se-illumination-kit/",
+        "link": "https://pypi.org/project/se-illumination-kit/",
+        "pubDate": "Sun, 20 Dec 2026 16:52:40 GMT",
+        "title": "se-illumination-kit added to PyPI"
       },
       "source": "pypi",
-      "summary": "A tiny Python package that prints a random pizza-slice fortune.",
-      "title": "pizzas",
-      "url": "https://pypi.org/project/pizzas/"
+      "summary": "Reusable infrastructure for building interactive investigations of structural relationships, evidence, assumptions, and change.",
+      "title": "se-illumination-kit",
+      "url": "https://pypi.org/project/se-illumination-kit/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:ocrmypdf-aistudio",
+      "id": "pypi:uztext",
       "metadata": {
-        "package_name": "ocrmypdf-aistudio"
+        "package_name": "uztext"
       },
-      "published_at": "Sun, 20 Dec 2026 11:24:46 GMT",
+      "published_at": "Sun, 20 Dec 2026 16:52:12 GMT",
       "raw": {
-        "description": "OCRmyPDF plugin that uses Baidu AI Studio PaddleOCR-VL as its OCR engine",
-        "guid": "https://pypi.org/project/ocrmypdf-aistudio/",
-        "link": "https://pypi.org/project/ocrmypdf-aistudio/",
-        "pubDate": "Sun, 20 Dec 2026 11:24:46 GMT",
-        "title": "ocrmypdf-aistudio added to PyPI"
+        "author": "hello@kobzi.dev",
+        "description": "Uzbek phone numbers (+998) and Latin/Cyrillic transliteration that follows the official rules",
+        "guid": "https://pypi.org/project/uztext/",
+        "link": "https://pypi.org/project/uztext/",
+        "pubDate": "Sun, 20 Dec 2026 16:52:12 GMT",
+        "title": "uztext added to PyPI"
       },
       "source": "pypi",
-      "summary": "OCRmyPDF plugin that uses Baidu AI Studio PaddleOCR-VL as its OCR engine",
-      "title": "ocrmypdf-aistudio",
-      "url": "https://pypi.org/project/ocrmypdf-aistudio/"
+      "summary": "Uzbek phone numbers (+998) and Latin/Cyrillic transliteration that follows the official rules",
+      "title": "uztext",
+      "url": "https://pypi.org/project/uztext/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pygie-client",
+      "id": "pypi:ouro-cli",
       "metadata": {
-        "package_name": "pygie-client"
+        "package_name": "ouro-cli"
       },
-      "published_at": "Sun, 20 Dec 2026 11:24:45 GMT",
+      "published_at": "Sun, 20 Dec 2026 16:51:58 GMT",
       "raw": {
-        "author": "132693995+hmorao95@users.noreply.github.com",
-        "description": "Python wrapper for GIE transparency platforms: AGSI+ gas storage, ALSI LNG terminals and IIP urgent market messages.",
-        "guid": "https://pypi.org/project/pygie-client/",
-        "link": "https://pypi.org/project/pygie-client/",
-        "pubDate": "Sun, 20 Dec 2026 11:24:45 GMT",
-        "title": "pygie-client added to PyPI"
+        "description": "A coding agent for your terminal that proves its bug fixes",
+        "guid": "https://pypi.org/project/ouro-cli/",
+        "link": "https://pypi.org/project/ouro-cli/",
+        "pubDate": "Sun, 20 Dec 2026 16:51:58 GMT",
+        "title": "ouro-cli added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python wrapper for GIE transparency platforms: AGSI+ gas storage, ALSI LNG terminals and IIP urgent market messages.",
-      "title": "pygie-client",
-      "url": "https://pypi.org/project/pygie-client/"
+      "summary": "A coding agent for your terminal that proves its bug fixes",
+      "title": "ouro-cli",
+      "url": "https://pypi.org/project/ouro-cli/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:opencode-delegate",
+      "id": "pypi:tolovkit",
       "metadata": {
-        "package_name": "opencode-delegate"
+        "package_name": "tolovkit"
       },
-      "published_at": "Sun, 20 Dec 2026 11:17:31 GMT",
+      "published_at": "Sun, 20 Dec 2026 16:51:31 GMT",
       "raw": {
-        "description": "Delegate bounded tasks from any MCP client to a local OpenCode worker, so premium model quota is spent on scoping and review instead of execution.",
-        "guid": "https://pypi.org/project/opencode-delegate/",
-        "link": "https://pypi.org/project/opencode-delegate/",
-        "pubDate": "Sun, 20 Dec 2026 11:17:31 GMT",
-        "title": "opencode-delegate added to PyPI"
+        "author": "hello@kobzi.dev",
+        "description": "Click and Payme payments for Python: async, typed, framework-agnostic, with FastAPI and aiogram adapters",
+        "guid": "https://pypi.org/project/tolovkit/",
+        "link": "https://pypi.org/project/tolovkit/",
+        "pubDate": "Sun, 20 Dec 2026 16:51:31 GMT",
+        "title": "tolovkit added to PyPI"
       },
       "source": "pypi",
-      "summary": "Delegate bounded tasks from any MCP client to a local OpenCode worker, so premium model quota is spent on scoping and review instead of execution.",
-      "title": "opencode-delegate",
-      "url": "https://pypi.org/project/opencode-delegate/"
+      "summary": "Click and Payme payments for Python: async, typed, framework-agnostic, with FastAPI and aiogram adapters",
+      "title": "tolovkit",
+      "url": "https://pypi.org/project/tolovkit/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:simplesent",
+      "id": "pypi:lunia",
       "metadata": {
-        "package_name": "simplesent"
+        "package_name": "lunia"
       },
-      "published_at": "Sun, 20 Dec 2026 11:15:45 GMT",
+      "published_at": "Sun, 20 Dec 2026 16:49:55 GMT",
       "raw": {
-        "description": "Send email with SimpleSent",
-        "guid": "https://pypi.org/project/simplesent/",
-        "link": "https://pypi.org/project/simplesent/",
-        "pubDate": "Sun, 20 Dec 2026 11:15:45 GMT",
-        "title": "simplesent added to PyPI"
+        "description": "A runtime framework for virtual characters with continuous perception, real-time interaction, and autonomous behavior.",
+        "guid": "https://pypi.org/project/lunia/",
+        "link": "https://pypi.org/project/lunia/",
+        "pubDate": "Sun, 20 Dec 2026 16:49:55 GMT",
+        "title": "lunia added to PyPI"
       },
       "source": "pypi",
-      "summary": "Send email with SimpleSent",
-      "title": "simplesent",
-      "url": "https://pypi.org/project/simplesent/"
+      "summary": "A runtime framework for virtual characters with continuous perception, real-time interaction, and autonomous behavior.",
+      "title": "lunia",
+      "url": "https://pypi.org/project/lunia/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:vram-sizer",
+      "id": "pypi:tabjepa",
       "metadata": {
-        "package_name": "vram-sizer"
+        "package_name": "tabjepa"
       },
-      "published_at": "Sun, 20 Dec 2026 11:15:44 GMT",
+      "published_at": "Sun, 20 Dec 2026 16:47:09 GMT",
       "raw": {
-        "description": "Deterministic, zero-dependency CLI for estimating local LLM VRAM, KV-cache growth, and safe context headroom (GGUF/FP16/Q8/Q4).",
-        "guid": "https://pypi.org/project/vram-sizer/",
-        "link": "https://pypi.org/project/vram-sizer/",
-        "pubDate": "Sun, 20 Dec 2026 11:15:44 GMT",
-        "title": "vram-sizer added to PyPI"
+        "description": "Self-supervised Tabular Joint-Embedding Predictive Architecture (T-JEPA + SADL) with XGBoost-style API, native missing-value latent imputation, zero-label OOD detection, and self-sparsifying retrieval codes.",
+        "guid": "https://pypi.org/project/tabjepa/",
+        "link": "https://pypi.org/project/tabjepa/",
+        "pubDate": "Sun, 20 Dec 2026 16:47:09 GMT",
+        "title": "tabjepa added to PyPI"
       },
       "source": "pypi",
-      "summary": "Deterministic, zero-dependency CLI for estimating local LLM VRAM, KV-cache growth, and safe context headroom (GGUF/FP16/Q8/Q4).",
-      "title": "vram-sizer",
-      "url": "https://pypi.org/project/vram-sizer/"
+      "summary": "Self-supervised Tabular Joint-Embedding Predictive Architecture (T-JEPA + SADL) with XGBoost-style API, native missing-value latent imputation, zero-label OOD detection, and self-sparsifying retrieval codes.",
+      "title": "tabjepa",
+      "url": "https://pypi.org/project/tabjepa/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:crazi-ffx7",
+      "id": "pypi:raywarp",
       "metadata": {
-        "package_name": "crazi-ffx7"
+        "package_name": "raywarp"
       },
-      "published_at": "Sun, 20 Dec 2026 11:15:20 GMT",
+      "published_at": "Sun, 20 Dec 2026 16:45:58 GMT",
       "raw": {
-        "description": "Crazi FFX7 & FF Shop Tool",
-        "guid": "https://pypi.org/project/crazi-ffx7/",
-        "link": "https://pypi.org/project/crazi-ffx7/",
-        "pubDate": "Sun, 20 Dec 2026 11:15:20 GMT",
-        "title": "crazi-ffx7 added to PyPI"
+        "description": "Batched GPU physically based renderer in NVIDIA Warp for batch RL and dataset generation: MuJoCo / MuJoCo Warp, Newton, Isaac Lab, mjlab, USD and glTF",
+        "guid": "https://pypi.org/project/raywarp/",
+        "link": "https://pypi.org/project/raywarp/",
+        "pubDate": "Sun, 20 Dec 2026 16:45:58 GMT",
+        "title": "raywarp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Crazi FFX7 & FF Shop Tool",
-      "title": "crazi-ffx7",
-      "url": "https://pypi.org/project/crazi-ffx7/"
+      "summary": "Batched GPU physically based renderer in NVIDIA Warp for batch RL and dataset generation: MuJoCo / MuJoCo Warp, Newton, Isaac Lab, mjlab, USD and glTF",
+      "title": "raywarp",
+      "url": "https://pypi.org/project/raywarp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:phoskintime-ude",
+      "id": "pypi:claude-dispatcher",
       "metadata": {
-        "package_name": "phoskintime-ude"
+        "package_name": "claude-dispatcher"
       },
-      "published_at": "Sun, 20 Dec 2026 11:13:26 GMT",
+      "published_at": "Sun, 20 Dec 2026 16:43:42 GMT",
       "raw": {
-        "author": "mishraabhinav36@gmail.com",
-        "description": "Find what a fitted PhosKinTime model misses: a neural correction on its reaction rates, with every fitted parameter frozen.",
-        "guid": "https://pypi.org/project/phoskintime-ude/",
-        "link": "https://pypi.org/project/phoskintime-ude/",
-        "pubDate": "Sun, 20 Dec 2026 11:13:26 GMT",
-        "title": "phoskintime-ude added to PyPI"
+        "description": "Start Claude Code sessions in any project on your Mac from your phone: a Remote Control dispatcher, project cards, live sessions and orphaned processes (macOS + Warp)",
+        "guid": "https://pypi.org/project/claude-dispatcher/",
+        "link": "https://pypi.org/project/claude-dispatcher/",
+        "pubDate": "Sun, 20 Dec 2026 16:43:42 GMT",
+        "title": "claude-dispatcher added to PyPI"
       },
       "source": "pypi",
-      "summary": "Find what a fitted PhosKinTime model misses: a neural correction on its reaction rates, with every fitted parameter frozen.",
-      "title": "phoskintime-ude",
-      "url": "https://pypi.org/project/phoskintime-ude/"
+      "summary": "Start Claude Code sessions in any project on your Mac from your phone: a Remote Control dispatcher, project cards, live sessions and orphaned processes (macOS + Warp)",
+      "title": "claude-dispatcher",
+      "url": "https://pypi.org/project/claude-dispatcher/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:balanced-match",
+      "id": "pypi:wingbay",
       "metadata": {
-        "package_name": "balanced-match"
+        "package_name": "wingbay"
       },
-      "published_at": "Sun, 20 Dec 2026 11:12:25 GMT",
+      "published_at": "Sun, 20 Dec 2026 16:42:14 GMT",
       "raw": {
-        "author": "sashsinha1@gmail.com",
-        "description": "Find the first balanced pair of delimiters, like { and } or <b> and </b>, in a string.",
-        "guid": "https://pypi.org/project/balanced-match/",
-        "link": "https://pypi.org/project/balanced-match/",
-        "pubDate": "Sun, 20 Dec 2026 11:12:25 GMT",
-        "title": "balanced-match added to PyPI"
+        "description": "Keyboard-driven terminal app for bulk WinGet installs, upgrades, and uninstalls.",
+        "guid": "https://pypi.org/project/wingbay/",
+        "link": "https://pypi.org/project/wingbay/",
+        "pubDate": "Sun, 20 Dec 2026 16:42:14 GMT",
+        "title": "wingbay added to PyPI"
       },
       "source": "pypi",
-      "summary": "Find the first balanced pair of delimiters, like { and } or <b> and </b>, in a string.",
-      "title": "balanced-match",
-      "url": "https://pypi.org/project/balanced-match/"
+      "summary": "Keyboard-driven terminal app for bulk WinGet installs, upgrades, and uninstalls.",
+      "title": "wingbay",
+      "url": "https://pypi.org/project/wingbay/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:mcptoon-enterprise",
+      "id": "pypi:aziron",
       "metadata": {
-        "package_name": "mcptoon-enterprise"
+        "package_name": "aziron"
       },
-      "published_at": "Sun, 20 Dec 2026 11:09:52 GMT",
+      "published_at": "Sun, 20 Dec 2026 16:41:31 GMT",
       "raw": {
-        "description": "Team edition add-on for mcptoon: signed team config, policy, audit, report, offline license.",
-        "guid": "https://pypi.org/project/mcptoon-enterprise/",
-        "link": "https://pypi.org/project/mcptoon-enterprise/",
-        "pubDate": "Sun, 20 Dec 2026 11:09:52 GMT",
-        "title": "mcptoon-enterprise added to PyPI"
+        "description": "Launcher for Aziron: downloads and verifies the installer for this computer",
+        "guid": "https://pypi.org/project/aziron/",
+        "link": "https://pypi.org/project/aziron/",
+        "pubDate": "Sun, 20 Dec 2026 16:41:31 GMT",
+        "title": "aziron added to PyPI"
       },
       "source": "pypi",
-      "summary": "Team edition add-on for mcptoon: signed team config, policy, audit, report, offline license.",
-      "title": "mcptoon-enterprise",
-      "url": "https://pypi.org/project/mcptoon-enterprise/"
+      "summary": "Launcher for Aziron: downloads and verifies the installer for this computer",
+      "title": "aziron",
+      "url": "https://pypi.org/project/aziron/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:droidgui",
+      "id": "pypi:datacraft-infer",
       "metadata": {
-        "package_name": "droidgui"
+        "package_name": "datacraft-infer"
       },
-      "published_at": "Sun, 20 Dec 2026 11:03:19 GMT",
+      "published_at": "Sun, 20 Dec 2026 16:41:08 GMT",
       "raw": {
-        "description": "Android GUI automation over authorized ADB",
-        "guid": "https://pypi.org/project/droidgui/",
-        "link": "https://pypi.org/project/droidgui/",
-        "pubDate": "Sun, 20 Dec 2026 11:03:19 GMT",
-        "title": "droidgui added to PyPI"
+        "author": "bbux.dev@gmail.com",
+        "description": "Infers datacraft Data Specs from example data",
+        "guid": "https://pypi.org/project/datacraft-infer/",
+        "link": "https://pypi.org/project/datacraft-infer/",
+        "pubDate": "Sun, 20 Dec 2026 16:41:08 GMT",
+        "title": "datacraft-infer added to PyPI"
       },
       "source": "pypi",
-      "summary": "Android GUI automation over authorized ADB",
-      "title": "droidgui",
-      "url": "https://pypi.org/project/droidgui/"
+      "summary": "Infers datacraft Data Specs from example data",
+      "title": "datacraft-infer",
+      "url": "https://pypi.org/project/datacraft-infer/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50978815",
+      "metadata": {
+        "author": "rbanffy",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50978815",
+        "points": 1
+      },
+      "published_at": "2026-12-20T16:59:16Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "rbanffy"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Securing <em>Python</em> projects from supply-chain attacks"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://astral.sh/blog/securing-from-supply-chain-attacks"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_rbanffy",
+          "story_50978815"
+        ],
+        "author": "rbanffy",
+        "created_at": "2026-12-20T16:59:16Z",
+        "created_at_i": 1797785956,
+        "num_comments": 0,
+        "objectID": "50978815",
+        "points": 1,
+        "story_id": 50978815,
+        "title": "Securing Python projects from supply-chain attacks",
+        "updated_at": "2026-12-20T17:02:55Z",
+        "url": "https://astral.sh/blog/securing-from-supply-chain-attacks"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Securing Python projects from supply-chain attacks",
+      "url": "https://astral.sh/blog/securing-from-supply-chain-attacks"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50978073",
+      "metadata": {
+        "author": "grey-area",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50978073",
+        "points": 2
+      },
+      "published_at": "2026-12-20T15:45:01Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "grey-area"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Here are the results of trying to persuade Claude to transcribe a simple set of pieces by Mozart and play it with a bit of feeling. I chose 12 variations as it's a simple beginner set of variations which can still be played in interesting ways.<p>This page documents the process, along with a go app and/or <em>python</em> scripts for playing and annotating music with style directions. All the source content, musicxml, PDF scores, and generated style settings mp3 and midi performances are in the repo.  So try it out yourself or just listen to the music and see what you think about the level."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Playing Mozart with Claude"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://kennygrant.github.io/mozart/index.html"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_grey-area",
+          "story_50978073",
+          "show_hn"
+        ],
+        "author": "grey-area",
+        "children": [
+          50978109
+        ],
+        "created_at": "2026-12-20T15:45:01Z",
+        "created_at_i": 1797781501,
+        "num_comments": 1,
+        "objectID": "50978073",
+        "points": 2,
+        "story_id": 50978073,
+        "story_text": "Here are the results of trying to persuade Claude to transcribe a simple set of pieces by Mozart and play it with a bit of feeling. I chose 12 variations as it&#x27;s a simple beginner set of variations which can still be played in interesting ways.<p>This page documents the process, along with a go app and&#x2F;or python scripts for playing and annotating music with style directions. All the source content, musicxml, PDF scores, and generated style settings mp3 and midi performances are in the repo.  So try it out yourself or just listen to the music and see what you think about the level.",
+        "title": "Show HN: Playing Mozart with Claude",
+        "updated_at": "2026-12-20T16:08:40Z",
+        "url": "https://kennygrant.github.io/mozart/index.html"
+      },
+      "source": "hackernews",
+      "summary": "Here are the results of trying to persuade Claude to transcribe a simple set of pieces by Mozart and play it with a bit of feeling. I chose 12 variations as it&#x27;s a simple beginner set of variations which can still be played in interesting ways.<p>This page documents the process, along with a go app and&#x2F;or python scripts for playing and annotating music with style directions. All the source content, musicxml, PDF scores, and generated style settings mp3 and midi performances are in the repo.  So try it out yourself or just listen to the music and see what you think about the level.",
+      "title": "Show HN: Playing Mozart with Claude",
+      "url": "https://kennygrant.github.io/mozart/index.html"
     },
     {
       "analysis": {
@@ -497,7 +618,8 @@
           50972843,
           50972447,
           50973044,
-          50972776
+          50972776,
+          50976456
         ],
         "created_at": "2026-12-20T01:29:09Z",
         "created_at_i": 1797730149,
@@ -507,7 +629,7 @@
         "story_id": 50972402,
         "story_text": "Kex is a programming language written in rust thats where it gets the real speed you can scale and make apps in seconds with Kex with its minnimal syntax and simple structure and a fast package manager and compiler its a dream for developers who want to change and stop using bloated packages or programming languages to make a simple app you can do in minutes with Kex programming language.<p>Check it out at www.github.com&#x2F;obsidian-technologies&#x2F;kex",
         "title": "New programming language that beats Python and C",
-        "updated_at": "2026-12-20T06:59:53Z"
+        "updated_at": "2026-12-20T15:18:56Z"
       },
       "source": "hackernews",
       "summary": "Kex is a programming language written in rust thats where it gets the real speed you can scale and make apps in seconds with Kex with its minnimal syntax and simple structure and a fast package manager and compiler its a dream for developers who want to change and stop using bloated packages or programming languages to make a simple app you can do in minutes with Kex programming language.<p>Check it out at www.github.com&#x2F;obsidian-technologies&#x2F;kex",
@@ -1181,7 +1303,7 @@
         "author": "jwilk",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=50954011",
-        "points": 1
+        "points": 3
       },
       "published_at": "2026-12-18T16:58:37Z",
       "raw": {
@@ -1215,10 +1337,10 @@
         "created_at_i": 1797613117,
         "num_comments": 0,
         "objectID": "50954011",
-        "points": 1,
+        "points": 3,
         "story_id": 50954011,
         "title": "Late-bound argument defaults for Python",
-        "updated_at": "2026-12-18T17:01:35Z",
+        "updated_at": "2026-12-20T14:14:10Z",
         "url": "https://lwn.net/SubscriberLink/1112333/434d7877151d3014/"
       },
       "source": "hackernews",
@@ -1419,7 +1541,7 @@
         "author": "fircelik",
         "comments": 1,
         "hn_url": "https://news.ycombinator.com/item?id=50949132",
-        "points": 1
+        "points": 2
       },
       "published_at": "2026-12-18T09:42:45Z",
       "raw": {
@@ -1458,10 +1580,10 @@
         "created_at_i": 1797586965,
         "num_comments": 1,
         "objectID": "50949132",
-        "points": 1,
+        "points": 2,
         "story_id": 50949132,
         "title": "Show HN: 6 languages (Go, Rust, Python, Java, .NET, Julia) on a messy pipeline",
-        "updated_at": "2026-12-18T22:52:05Z",
+        "updated_at": "2026-12-20T13:55:10Z",
         "url": "https://github.com/firfircelik/six-language-pipeline-bench"
       },
       "source": "hackernews",
@@ -1523,123 +1645,6 @@
       "summary": "",
       "title": "Python for Engineers and Scientists",
       "url": "https://link.springer.com/book/10.1007/979-8-8688-3165-2"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50946460",
-      "metadata": {
-        "author": "barisser",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50946460",
-        "points": 1
-      },
-      "published_at": "2026-12-18T03:14:48Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "barisser"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Show HN: Pyblitz – Compile plain <em>Python</em> loops to multi-core C with safe fallback"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/barisser/pyblitz"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_barisser",
-          "story_50946460",
-          "show_hn"
-        ],
-        "author": "barisser",
-        "children": [
-          50946463
-        ],
-        "created_at": "2026-12-18T03:14:48Z",
-        "created_at_i": 1797563688,
-        "num_comments": 0,
-        "objectID": "50946460",
-        "points": 1,
-        "story_id": 50946460,
-        "title": "Show HN: Pyblitz – Compile plain Python loops to multi-core C with safe fallback",
-        "updated_at": "2026-12-18T03:18:46Z",
-        "url": "https://github.com/barisser/pyblitz"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: Pyblitz – Compile plain Python loops to multi-core C with safe fallback",
-      "url": "https://github.com/barisser/pyblitz"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50942129",
-      "metadata": {
-        "author": "jonbaer",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50942129",
-        "points": 1
-      },
-      "published_at": "2026-12-17T20:28:09Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "jonbaer"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "<em>Python</em> Developers Survey 2026"
-          },
-          "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "https://www.jetbrains.com/lp/<em>python</em>-developers-survey-2026/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_jonbaer",
-          "story_50942129"
-        ],
-        "author": "jonbaer",
-        "created_at": "2026-12-17T20:28:09Z",
-        "created_at_i": 1797539289,
-        "num_comments": 0,
-        "objectID": "50942129",
-        "points": 1,
-        "story_id": 50942129,
-        "title": "Python Developers Survey 2026",
-        "updated_at": "2026-12-17T20:30:03Z",
-        "url": "https://www.jetbrains.com/lp/python-developers-survey-2026/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Python Developers Survey 2026",
-      "url": "https://www.jetbrains.com/lp/python-developers-survey-2026/"
     },
     {
       "analysis": {
@@ -2152,7 +2157,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-20T11:55:33.875042+00:00",
+  "generated_at": "2026-12-20T17:08:01.905197+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
