@@ -12,442 +12,509 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:noidle-agent",
+      "id": "pypi:datafitch-cli",
       "metadata": {
-        "package_name": "noidle-agent"
+        "package_name": "datafitch-cli"
       },
-      "published_at": "Sun, 20 Dec 2026 21:03:57 GMT",
+      "published_at": "Mon, 21 Dec 2026 04:38:43 GMT",
       "raw": {
-        "description": "NoIdle Agent: stops your AI agent from idling, dropping tasks, sliding into lazy short answers, and claiming done without proof",
-        "guid": "https://pypi.org/project/noidle-agent/",
-        "link": "https://pypi.org/project/noidle-agent/",
-        "pubDate": "Sun, 20 Dec 2026 21:03:57 GMT",
-        "title": "noidle-agent added to PyPI"
+        "description": "Write, test and publish DataFitch plugins from your own editor.",
+        "guid": "https://pypi.org/project/datafitch-cli/",
+        "link": "https://pypi.org/project/datafitch-cli/",
+        "pubDate": "Mon, 21 Dec 2026 04:38:43 GMT",
+        "title": "datafitch-cli added to PyPI"
       },
       "source": "pypi",
-      "summary": "NoIdle Agent: stops your AI agent from idling, dropping tasks, sliding into lazy short answers, and claiming done without proof",
-      "title": "noidle-agent",
-      "url": "https://pypi.org/project/noidle-agent/"
+      "summary": "Write, test and publish DataFitch plugins from your own editor.",
+      "title": "datafitch-cli",
+      "url": "https://pypi.org/project/datafitch-cli/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:oxiport-inflect",
+      "id": "pypi:deskcheck",
       "metadata": {
-        "package_name": "oxiport-inflect"
+        "package_name": "deskcheck"
       },
-      "published_at": "Sun, 20 Dec 2026 21:01:47 GMT",
+      "published_at": "Mon, 21 Dec 2026 04:37:25 GMT",
       "raw": {
-        "description": "Rust-powered drop-in replacement for inflect",
-        "guid": "https://pypi.org/project/oxiport-inflect/",
-        "link": "https://pypi.org/project/oxiport-inflect/",
-        "pubDate": "Sun, 20 Dec 2026 21:01:47 GMT",
-        "title": "oxiport-inflect added to PyPI"
+        "description": "Find what gets your ML paper desk-rejected before reviewers do: page limit, required statements, anonymity leaks, hidden prompts, unverifiable references.",
+        "guid": "https://pypi.org/project/deskcheck/",
+        "link": "https://pypi.org/project/deskcheck/",
+        "pubDate": "Mon, 21 Dec 2026 04:37:25 GMT",
+        "title": "deskcheck added to PyPI"
       },
       "source": "pypi",
-      "summary": "Rust-powered drop-in replacement for inflect",
-      "title": "oxiport-inflect",
-      "url": "https://pypi.org/project/oxiport-inflect/"
+      "summary": "Find what gets your ML paper desk-rejected before reviewers do: page limit, required statements, anonymity leaks, hidden prompts, unverifiable references.",
+      "title": "deskcheck",
+      "url": "https://pypi.org/project/deskcheck/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:stablesent",
+      "id": "pypi:baseconsole",
       "metadata": {
-        "package_name": "stablesent"
+        "package_name": "baseconsole"
       },
-      "published_at": "Sun, 20 Dec 2026 21:00:57 GMT",
+      "published_at": "Mon, 21 Dec 2026 04:37:22 GMT",
       "raw": {
-        "description": "Stablesent for Python agents and sellers: paid HTTP calls through the local paying proxy, and the seller's signature check. Testnet only.",
-        "guid": "https://pypi.org/project/stablesent/",
-        "link": "https://pypi.org/project/stablesent/",
-        "pubDate": "Sun, 20 Dec 2026 21:00:57 GMT",
-        "title": "stablesent added to PyPI"
+        "description": "The control plane for autonomous AI agents.",
+        "guid": "https://pypi.org/project/baseconsole/",
+        "link": "https://pypi.org/project/baseconsole/",
+        "pubDate": "Mon, 21 Dec 2026 04:37:22 GMT",
+        "title": "baseconsole added to PyPI"
       },
       "source": "pypi",
-      "summary": "Stablesent for Python agents and sellers: paid HTTP calls through the local paying proxy, and the seller's signature check. Testnet only.",
-      "title": "stablesent",
-      "url": "https://pypi.org/project/stablesent/"
+      "summary": "The control plane for autonomous AI agents.",
+      "title": "baseconsole",
+      "url": "https://pypi.org/project/baseconsole/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:cistep",
+      "id": "pypi:kovallent",
       "metadata": {
-        "package_name": "cistep"
+        "package_name": "kovallent"
       },
-      "published_at": "Sun, 20 Dec 2026 21:00:52 GMT",
+      "published_at": "Mon, 21 Dec 2026 04:34:37 GMT",
       "raw": {
-        "description": "Interactive local step-debugger, per-step container snapshot cache, and lossless YAML patcher for GitHub Actions.",
-        "guid": "https://pypi.org/project/cistep/",
-        "link": "https://pypi.org/project/cistep/",
-        "pubDate": "Sun, 20 Dec 2026 21:00:52 GMT",
-        "title": "cistep added to PyPI"
+        "description": "Contract guardrails for data pipelines: missing parameters, hardcoded secrets and pinned infrastructure, caught before code leaves the workstation.",
+        "guid": "https://pypi.org/project/kovallent/",
+        "link": "https://pypi.org/project/kovallent/",
+        "pubDate": "Mon, 21 Dec 2026 04:34:37 GMT",
+        "title": "kovallent added to PyPI"
       },
       "source": "pypi",
-      "summary": "Interactive local step-debugger, per-step container snapshot cache, and lossless YAML patcher for GitHub Actions.",
-      "title": "cistep",
-      "url": "https://pypi.org/project/cistep/"
+      "summary": "Contract guardrails for data pipelines: missing parameters, hardcoded secrets and pinned infrastructure, caught before code leaves the workstation.",
+      "title": "kovallent",
+      "url": "https://pypi.org/project/kovallent/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:diffscope-cli",
+      "id": "pypi:llama-index-tools-serpent",
       "metadata": {
-        "package_name": "diffscope-cli"
+        "package_name": "llama-index-tools-serpent"
       },
-      "published_at": "Sun, 20 Dec 2026 21:00:42 GMT",
+      "published_at": "Mon, 21 Dec 2026 04:18:54 GMT",
       "raw": {
-        "description": "Semantic, risk-first local PR and Git diff reviewer built for the AI-generated code era.",
-        "guid": "https://pypi.org/project/diffscope-cli/",
-        "link": "https://pypi.org/project/diffscope-cli/",
-        "pubDate": "Sun, 20 Dec 2026 21:00:42 GMT",
-        "title": "diffscope-cli added to PyPI"
+        "description": "Serpent web search for LlamaIndex",
+        "guid": "https://pypi.org/project/llama-index-tools-serpent/",
+        "link": "https://pypi.org/project/llama-index-tools-serpent/",
+        "pubDate": "Mon, 21 Dec 2026 04:18:54 GMT",
+        "title": "llama-index-tools-serpent added to PyPI"
       },
       "source": "pypi",
-      "summary": "Semantic, risk-first local PR and Git diff reviewer built for the AI-generated code era.",
-      "title": "diffscope-cli",
-      "url": "https://pypi.org/project/diffscope-cli/"
+      "summary": "Serpent web search for LlamaIndex",
+      "title": "llama-index-tools-serpent",
+      "url": "https://pypi.org/project/llama-index-tools-serpent/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:oncecall-mcp",
+      "id": "pypi:receiptedit",
       "metadata": {
-        "package_name": "oncecall-mcp"
+        "package_name": "receiptedit"
       },
-      "published_at": "Sun, 20 Dec 2026 20:59:07 GMT",
+      "published_at": "Mon, 21 Dec 2026 04:15:32 GMT",
       "raw": {
-        "description": "Tests whether a retried AI-agent tool call repeats its side effect",
-        "guid": "https://pypi.org/project/oncecall-mcp/",
-        "link": "https://pypi.org/project/oncecall-mcp/",
-        "pubDate": "Sun, 20 Dec 2026 20:59:07 GMT",
-        "title": "oncecall-mcp added to PyPI"
+        "author": "hello@receiptedit.com",
+        "description": "Official client for the free ReceiptEdit API: invoice and receipt PDFs, document totals and US sales tax rates.",
+        "guid": "https://pypi.org/project/receiptedit/",
+        "link": "https://pypi.org/project/receiptedit/",
+        "pubDate": "Mon, 21 Dec 2026 04:15:32 GMT",
+        "title": "receiptedit added to PyPI"
       },
       "source": "pypi",
-      "summary": "Tests whether a retried AI-agent tool call repeats its side effect",
-      "title": "oncecall-mcp",
-      "url": "https://pypi.org/project/oncecall-mcp/"
+      "summary": "Official client for the free ReceiptEdit API: invoice and receipt PDFs, document totals and US sales tax rates.",
+      "title": "receiptedit",
+      "url": "https://pypi.org/project/receiptedit/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:gulfo",
+      "id": "pypi:nwxhub",
       "metadata": {
-        "package_name": "gulfo"
+        "package_name": "nwxhub"
       },
-      "published_at": "Sun, 20 Dec 2026 20:57:31 GMT",
+      "published_at": "Mon, 21 Dec 2026 04:11:22 GMT",
       "raw": {
-        "description": "Python bindings for the Rust implementation of the Gulfo grid data format",
-        "guid": "https://pypi.org/project/gulfo/",
-        "link": "https://pypi.org/project/gulfo/",
-        "pubDate": "Sun, 20 Dec 2026 20:57:31 GMT",
-        "title": "gulfo added to PyPI"
+        "description": "Official nwxhub Python package (Alpha pre-release). Coming soon.",
+        "guid": "https://pypi.org/project/nwxhub/",
+        "link": "https://pypi.org/project/nwxhub/",
+        "pubDate": "Mon, 21 Dec 2026 04:11:22 GMT",
+        "title": "nwxhub added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python bindings for the Rust implementation of the Gulfo grid data format",
-      "title": "gulfo",
-      "url": "https://pypi.org/project/gulfo/"
+      "summary": "Official nwxhub Python package (Alpha pre-release). Coming soon.",
+      "title": "nwxhub",
+      "url": "https://pypi.org/project/nwxhub/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:jumis-mcp",
+      "id": "pypi:nwxpresets",
       "metadata": {
-        "package_name": "jumis-mcp"
+        "package_name": "nwxpresets"
       },
-      "published_at": "Sun, 20 Dec 2026 20:56:22 GMT",
+      "published_at": "Mon, 21 Dec 2026 04:11:17 GMT",
       "raw": {
-        "description": "MCP server for Jumis Pro cloud accounting (Latvia): read-only partners, products, financial and warehouse documents",
-        "guid": "https://pypi.org/project/jumis-mcp/",
-        "link": "https://pypi.org/project/jumis-mcp/",
-        "pubDate": "Sun, 20 Dec 2026 20:56:22 GMT",
-        "title": "jumis-mcp added to PyPI"
+        "description": "Official nwxpresets Python package (Alpha pre-release). Coming soon.",
+        "guid": "https://pypi.org/project/nwxpresets/",
+        "link": "https://pypi.org/project/nwxpresets/",
+        "pubDate": "Mon, 21 Dec 2026 04:11:17 GMT",
+        "title": "nwxpresets added to PyPI"
       },
       "source": "pypi",
-      "summary": "MCP server for Jumis Pro cloud accounting (Latvia): read-only partners, products, financial and warehouse documents",
-      "title": "jumis-mcp",
-      "url": "https://pypi.org/project/jumis-mcp/"
+      "summary": "Official nwxpresets Python package (Alpha pre-release). Coming soon.",
+      "title": "nwxpresets",
+      "url": "https://pypi.org/project/nwxpresets/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pyhamiltonian",
+      "id": "pypi:llm-prompt-injection-test-pack",
       "metadata": {
-        "package_name": "pyhamiltonian"
+        "package_name": "llm-prompt-injection-test-pack"
       },
-      "published_at": "Sun, 20 Dec 2026 20:56:18 GMT",
+      "published_at": "Mon, 21 Dec 2026 04:10:06 GMT",
       "raw": {
-        "author": "yahya.saleh@robochimps.com, andrey.yachmenev@robochimps.com, alvaro.corral@robochimps.com, emil.vogt@robochimps.com",
-        "description": "A python package for differentiable molecular kinetic and potential energy operators",
-        "guid": "https://pypi.org/project/pyhamiltonian/",
-        "link": "https://pypi.org/project/pyhamiltonian/",
-        "pubDate": "Sun, 20 Dec 2026 20:56:18 GMT",
-        "title": "pyhamiltonian added to PyPI"
+        "description": "Zero-dependency prompt-injection scanner and evidence-bound CI regression gate for LLM workflows",
+        "guid": "https://pypi.org/project/llm-prompt-injection-test-pack/",
+        "link": "https://pypi.org/project/llm-prompt-injection-test-pack/",
+        "pubDate": "Mon, 21 Dec 2026 04:10:06 GMT",
+        "title": "llm-prompt-injection-test-pack added to PyPI"
       },
       "source": "pypi",
-      "summary": "A python package for differentiable molecular kinetic and potential energy operators",
-      "title": "pyhamiltonian",
-      "url": "https://pypi.org/project/pyhamiltonian/"
+      "summary": "Zero-dependency prompt-injection scanner and evidence-bound CI regression gate for LLM workflows",
+      "title": "llm-prompt-injection-test-pack",
+      "url": "https://pypi.org/project/llm-prompt-injection-test-pack/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:ovos-skill-prospector",
+      "id": "pypi:citeable-mcp",
       "metadata": {
-        "package_name": "ovos-skill-prospector"
+        "package_name": "citeable-mcp"
       },
-      "published_at": "Sun, 20 Dec 2026 20:56:02 GMT",
+      "published_at": "Mon, 21 Dec 2026 04:10:00 GMT",
       "raw": {
-        "description": "OpenVoiceOS' whole ecosystem, asked by voice: which skill would take a sentence, which OVOS channel this device is on, how a skill is doing, what's new and whether a skill for something exists. Made for Emkay, works on any OpenVoiceOS",
-        "guid": "https://pypi.org/project/ovos-skill-prospector/",
-        "link": "https://pypi.org/project/ovos-skill-prospector/",
-        "pubDate": "Sun, 20 Dec 2026 20:56:02 GMT",
-        "title": "ovos-skill-prospector added to PyPI"
+        "description": "MCP server for Citeable: live web and news search with full page text, page reading, site maps and site crawls for Claude, Cursor and other MCP clients.",
+        "guid": "https://pypi.org/project/citeable-mcp/",
+        "link": "https://pypi.org/project/citeable-mcp/",
+        "pubDate": "Mon, 21 Dec 2026 04:10:00 GMT",
+        "title": "citeable-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "OpenVoiceOS' whole ecosystem, asked by voice: which skill would take a sentence, which OVOS channel this device is on, how a skill is doing, what's new and whether a skill for something exists. Made for Emkay, works on any OpenVoiceOS",
-      "title": "ovos-skill-prospector",
-      "url": "https://pypi.org/project/ovos-skill-prospector/"
+      "summary": "MCP server for Citeable: live web and news search with full page text, page reading, site maps and site crawls for Claude, Cursor and other MCP clients.",
+      "title": "citeable-mcp",
+      "url": "https://pypi.org/project/citeable-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:horizon-mcp",
+      "id": "pypi:citeable-sdk",
       "metadata": {
-        "package_name": "horizon-mcp"
+        "package_name": "citeable-sdk"
       },
-      "published_at": "Sun, 20 Dec 2026 20:56:01 GMT",
+      "published_at": "Mon, 21 Dec 2026 04:09:38 GMT",
       "raw": {
-        "description": "MCP server for Visma Horizon (Latvia): read-only access to any Horizon list or document through the Horizon REST API",
-        "guid": "https://pypi.org/project/horizon-mcp/",
-        "link": "https://pypi.org/project/horizon-mcp/",
-        "pubDate": "Sun, 20 Dec 2026 20:56:01 GMT",
-        "title": "horizon-mcp added to PyPI"
+        "description": "Official Python client for the Citeable API: web search with full page text, page extraction, site maps and site crawls for AI agents and RAG.",
+        "guid": "https://pypi.org/project/citeable-sdk/",
+        "link": "https://pypi.org/project/citeable-sdk/",
+        "pubDate": "Mon, 21 Dec 2026 04:09:38 GMT",
+        "title": "citeable-sdk added to PyPI"
       },
       "source": "pypi",
-      "summary": "MCP server for Visma Horizon (Latvia): read-only access to any Horizon list or document through the Horizon REST API",
-      "title": "horizon-mcp",
-      "url": "https://pypi.org/project/horizon-mcp/"
+      "summary": "Official Python client for the Citeable API: web search with full page text, page extraction, site maps and site crawls for AI agents and RAG.",
+      "title": "citeable-sdk",
+      "url": "https://pypi.org/project/citeable-sdk/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-evolutionstrategy-convergencefirst",
+      "id": "pypi:phoneflow",
       "metadata": {
-        "package_name": "swarmauri-evolutionstrategy-convergencefirst"
+        "package_name": "phoneflow"
       },
-      "published_at": "Sun, 20 Dec 2026 20:51:50 GMT",
+      "published_at": "Mon, 21 Dec 2026 04:07:39 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Combine historical evidence into one report before invoking a targeted proposal callback.",
-        "guid": "https://pypi.org/project/swarmauri-evolutionstrategy-convergencefirst/",
-        "link": "https://pypi.org/project/swarmauri-evolutionstrategy-convergencefirst/",
-        "pubDate": "Sun, 20 Dec 2026 20:51:50 GMT",
-        "title": "swarmauri_evolutionstrategy_convergencefirst added to PyPI"
+        "description": "Phoneflow Python SDK",
+        "guid": "https://pypi.org/project/phoneflow/",
+        "link": "https://pypi.org/project/phoneflow/",
+        "pubDate": "Mon, 21 Dec 2026 04:07:39 GMT",
+        "title": "phoneflow added to PyPI"
       },
       "source": "pypi",
-      "summary": "Combine historical evidence into one report before invoking a targeted proposal callback.",
-      "title": "swarmauri-evolutionstrategy-convergencefirst",
-      "url": "https://pypi.org/project/swarmauri-evolutionstrategy-convergencefirst/"
+      "summary": "Phoneflow Python SDK",
+      "title": "phoneflow",
+      "url": "https://pypi.org/project/phoneflow/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:webrouter-data-driven",
+      "id": "pypi:silkline",
       "metadata": {
-        "package_name": "webrouter-data-driven"
+        "package_name": "silkline"
       },
-      "published_at": "Sun, 20 Dec 2026 20:50:58 GMT",
+      "published_at": "Mon, 21 Dec 2026 04:06:40 GMT",
       "raw": {
-        "description": "web-router's data-driven router as a router plugin: web methods and backends ranked from measured tables, with no model call",
-        "guid": "https://pypi.org/project/webrouter-data-driven/",
-        "link": "https://pypi.org/project/webrouter-data-driven/",
-        "pubDate": "Sun, 20 Dec 2026 20:50:58 GMT",
-        "title": "webrouter-data-driven added to PyPI"
+        "author": "hello@silklinedata.com",
+        "description": "Live data from Xiaohongshu, Douyin, Weibo, Taobao, TikTok and 30 more platforms through one API. Pay per record.",
+        "guid": "https://pypi.org/project/silkline/",
+        "link": "https://pypi.org/project/silkline/",
+        "pubDate": "Mon, 21 Dec 2026 04:06:40 GMT",
+        "title": "silkline added to PyPI"
       },
       "source": "pypi",
-      "summary": "web-router's data-driven router as a router plugin: web methods and backends ranked from measured tables, with no model call",
-      "title": "webrouter-data-driven",
-      "url": "https://pypi.org/project/webrouter-data-driven/"
+      "summary": "Live data from Xiaohongshu, Douyin, Weibo, Taobao, TikTok and 30 more platforms through one API. Pay per record.",
+      "title": "silkline",
+      "url": "https://pypi.org/project/silkline/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:duckroom",
+      "id": "pypi:sigw",
       "metadata": {
-        "package_name": "duckroom"
+        "package_name": "sigw"
       },
-      "published_at": "Sun, 20 Dec 2026 20:49:56 GMT",
+      "published_at": "Mon, 21 Dec 2026 04:04:27 GMT",
       "raw": {
-        "description": "Read photo metadata with SQL, and audit and select images in parquet datasets without decoding them",
-        "guid": "https://pypi.org/project/duckroom/",
-        "link": "https://pypi.org/project/duckroom/",
-        "pubDate": "Sun, 20 Dec 2026 20:49:56 GMT",
-        "title": "duckroom added to PyPI"
+        "description": "sigw: production tools for AI agents, with least privilege enforced per tool",
+        "guid": "https://pypi.org/project/sigw/",
+        "link": "https://pypi.org/project/sigw/",
+        "pubDate": "Mon, 21 Dec 2026 04:04:27 GMT",
+        "title": "sigw added to PyPI"
       },
       "source": "pypi",
-      "summary": "Read photo metadata with SQL, and audit and select images in parquet datasets without decoding them",
-      "title": "duckroom",
-      "url": "https://pypi.org/project/duckroom/"
+      "summary": "sigw: production tools for AI agents, with least privilege enforced per tool",
+      "title": "sigw",
+      "url": "https://pypi.org/project/sigw/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pronto-raster",
+      "id": "pypi:leancent",
       "metadata": {
-        "package_name": "pronto-raster"
+        "package_name": "leancent"
       },
-      "published_at": "Sun, 20 Dec 2026 20:48:39 GMT",
+      "published_at": "Mon, 21 Dec 2026 04:01:34 GMT",
       "raw": {
-        "description": "Out-of-core moving-window analysis for raster data",
-        "guid": "https://pypi.org/project/pronto-raster/",
-        "link": "https://pypi.org/project/pronto-raster/",
-        "pubDate": "Sun, 20 Dec 2026 20:48:39 GMT",
-        "title": "pronto-raster added to PyPI"
+        "description": "Type-safe money with proven split totals (leanfran Python bindings)",
+        "guid": "https://pypi.org/project/leancent/",
+        "link": "https://pypi.org/project/leancent/",
+        "pubDate": "Mon, 21 Dec 2026 04:01:34 GMT",
+        "title": "leancent added to PyPI"
       },
       "source": "pypi",
-      "summary": "Out-of-core moving-window analysis for raster data",
-      "title": "pronto-raster",
-      "url": "https://pypi.org/project/pronto-raster/"
+      "summary": "Type-safe money with proven split totals (leanfran Python bindings)",
+      "title": "leancent",
+      "url": "https://pypi.org/project/leancent/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:awaykit",
+      "id": "pypi:pxr-usd-lux-dev",
       "metadata": {
-        "package_name": "awaykit"
+        "package_name": "pxr-usd-lux-dev"
       },
-      "published_at": "Sun, 20 Dec 2026 20:48:36 GMT",
+      "published_at": "Mon, 21 Dec 2026 03:59:26 GMT",
       "raw": {
-        "description": "Convert Away3D AWD models, Adobe ATF textures and AWP particle effects to glTF, OBJ, pictures and sprite sheets",
-        "guid": "https://pypi.org/project/awaykit/",
-        "link": "https://pypi.org/project/awaykit/",
-        "pubDate": "Sun, 20 Dec 2026 20:48:36 GMT",
-        "title": "awaykit added to PyPI"
+        "description": "C++ headers and CMake config for developing with pxr-usd-lux",
+        "guid": "https://pypi.org/project/pxr-usd-lux-dev/",
+        "link": "https://pypi.org/project/pxr-usd-lux-dev/",
+        "pubDate": "Mon, 21 Dec 2026 03:59:26 GMT",
+        "title": "pxr-usd-lux-dev added to PyPI"
       },
       "source": "pypi",
-      "summary": "Convert Away3D AWD models, Adobe ATF textures and AWP particle effects to glTF, OBJ, pictures and sprite sheets",
-      "title": "awaykit",
-      "url": "https://pypi.org/project/awaykit/"
+      "summary": "C++ headers and CMake config for developing with pxr-usd-lux",
+      "title": "pxr-usd-lux-dev",
+      "url": "https://pypi.org/project/pxr-usd-lux-dev/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:agent-ctxtop",
+      "id": "pypi:semantic-agent",
       "metadata": {
-        "package_name": "agent-ctxtop"
+        "package_name": "semantic-agent"
       },
-      "published_at": "Sun, 20 Dec 2026 20:48:33 GMT",
+      "published_at": "Mon, 21 Dec 2026 03:55:13 GMT",
       "raw": {
-        "description": "Local htop-style live token, context window, MCP bloat and cost X-Ray dashboard for AI coding agents.",
-        "guid": "https://pypi.org/project/agent-ctxtop/",
-        "link": "https://pypi.org/project/agent-ctxtop/",
-        "pubDate": "Sun, 20 Dec 2026 20:48:33 GMT",
-        "title": "agent-ctxtop added to PyPI"
+        "description": "Agents that work on OWL ontologies through a shared toolbox",
+        "guid": "https://pypi.org/project/semantic-agent/",
+        "link": "https://pypi.org/project/semantic-agent/",
+        "pubDate": "Mon, 21 Dec 2026 03:55:13 GMT",
+        "title": "semantic-agent added to PyPI"
       },
       "source": "pypi",
-      "summary": "Local htop-style live token, context window, MCP bloat and cost X-Ray dashboard for AI coding agents.",
-      "title": "agent-ctxtop",
-      "url": "https://pypi.org/project/agent-ctxtop/"
+      "summary": "Agents that work on OWL ontologies through a shared toolbox",
+      "title": "semantic-agent",
+      "url": "https://pypi.org/project/semantic-agent/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:agent-airlock-cli",
+      "id": "pypi:event-spec-provider",
       "metadata": {
-        "package_name": "agent-airlock-cli"
+        "package_name": "event-spec-provider"
       },
-      "published_at": "Sun, 20 Dec 2026 20:48:29 GMT",
+      "published_at": "Mon, 21 Dec 2026 03:53:35 GMT",
       "raw": {
-        "description": "Local-first firewall, secret exfiltration guard, stdio MCP proxy, and hidden-git shadow time-machine for AI coding agents.",
-        "guid": "https://pypi.org/project/agent-airlock-cli/",
-        "link": "https://pypi.org/project/agent-airlock-cli/",
-        "pubDate": "Sun, 20 Dec 2026 20:48:29 GMT",
-        "title": "agent-airlock-cli added to PyPI"
+        "description": "event-spec server provider for the event-spec Python runtime: forwards every call to an event-spec server",
+        "guid": "https://pypi.org/project/event-spec-provider/",
+        "link": "https://pypi.org/project/event-spec-provider/",
+        "pubDate": "Mon, 21 Dec 2026 03:53:35 GMT",
+        "title": "event-spec-provider added to PyPI"
       },
       "source": "pypi",
-      "summary": "Local-first firewall, secret exfiltration guard, stdio MCP proxy, and hidden-git shadow time-machine for AI coding agents.",
-      "title": "agent-airlock-cli",
-      "url": "https://pypi.org/project/agent-airlock-cli/"
+      "summary": "event-spec server provider for the event-spec Python runtime: forwards every call to an event-spec server",
+      "title": "event-spec-provider",
+      "url": "https://pypi.org/project/event-spec-provider/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pyfixturecache",
+      "id": "pypi:pristine-sdk",
       "metadata": {
-        "package_name": "pyfixturecache"
+        "package_name": "pristine-sdk"
       },
-      "published_at": "Sun, 20 Dec 2026 20:45:11 GMT",
+      "published_at": "Mon, 21 Dec 2026 03:51:31 GMT",
       "raw": {
-        "description": "Verified test fixtures from local trees, archives and HTTP mirrors",
-        "guid": "https://pypi.org/project/pyfixturecache/",
-        "link": "https://pypi.org/project/pyfixturecache/",
-        "pubDate": "Sun, 20 Dec 2026 20:45:11 GMT",
-        "title": "pyfixturecache added to PyPI"
+        "author": "support@isaacus.com",
+        "description": "Generates Python and TypeScript SDKs from an OpenAPI spec and a config.",
+        "guid": "https://pypi.org/project/pristine-sdk/",
+        "link": "https://pypi.org/project/pristine-sdk/",
+        "pubDate": "Mon, 21 Dec 2026 03:51:31 GMT",
+        "title": "pristine-sdk added to PyPI"
       },
       "source": "pypi",
-      "summary": "Verified test fixtures from local trees, archives and HTTP mirrors",
-      "title": "pyfixturecache",
-      "url": "https://pypi.org/project/pyfixturecache/"
+      "summary": "Generates Python and TypeScript SDKs from an OpenAPI spec and a config.",
+      "title": "pristine-sdk",
+      "url": "https://pypi.org/project/pristine-sdk/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:karun",
+      "id": "pypi:event-spec-amplitude",
       "metadata": {
-        "package_name": "karun"
+        "package_name": "event-spec-amplitude"
       },
-      "published_at": "Sun, 20 Dec 2026 20:44:29 GMT",
+      "published_at": "Mon, 21 Dec 2026 03:50:00 GMT",
       "raw": {
-        "description": "Precision wearable neuroimaging: within-person analysis of densely sampled, multimodal fNIRS, EEG, physiology and EMA data",
-        "guid": "https://pypi.org/project/karun/",
-        "link": "https://pypi.org/project/karun/",
-        "pubDate": "Sun, 20 Dec 2026 20:44:29 GMT",
-        "title": "karun added to PyPI"
+        "description": "Amplitude provider for the event-spec Python runtime",
+        "guid": "https://pypi.org/project/event-spec-amplitude/",
+        "link": "https://pypi.org/project/event-spec-amplitude/",
+        "pubDate": "Mon, 21 Dec 2026 03:50:00 GMT",
+        "title": "event-spec-amplitude added to PyPI"
       },
       "source": "pypi",
-      "summary": "Precision wearable neuroimaging: within-person analysis of densely sampled, multimodal fNIRS, EEG, physiology and EMA data",
-      "title": "karun",
-      "url": "https://pypi.org/project/karun/"
+      "summary": "Amplitude provider for the event-spec Python runtime",
+      "title": "event-spec-amplitude",
+      "url": "https://pypi.org/project/event-spec-amplitude/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50983558",
+      "metadata": {
+        "author": "bienestre",
+        "comments": 16,
+        "hn_url": "https://news.ycombinator.com/item?id=50983558",
+        "points": 67
+      },
+      "published_at": "2026-12-21T00:30:04Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "bienestre"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn't find this documented on standard Easter egg indexes.<p>See it in action (GIF): https://i.imgur.com/lMyhlc7.gif<p>To trigger it, play an AVI file in MCI's default playback window (e.g., mplay32.exe, File&gt;Open&gt;[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2:<p>click click ... click click click click ... click click<p>Clicks within a group must be under 300ms apart, and the two pauses must be between 500ms and 1500ms. This spells out &quot;AVI&quot; (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don't matter.<p>The video stops, then the credits scroll up over a black background with rainbow-coloured text.<p>Tested on Windows NT 4.0 Build 1381, service pack 6.<p>mciavi32.dll 4.00, linked 1999-02-23, 90,896 bytes\nSHA-256 92f7c51a42b9c5b2dd478de6737c3d6093e96f4cec33653df50a629732c2c1c1\nResource MMSCR/MMS is 1,100 bytes in the build I have\nArrays are at file offsets 0x108C0 / 0x108E0\nClick check is at file offset 0xCB1E (VA 0x7641CB1E)<p>To test this on your own copy:<p>1. Locate the DLL. On an installed system, it's %SystemRoot%\\system32\\MCIAVI32.DLL. On the install CD, it's compressed as \\I386\\MCIAVI32.DL_ (use command &quot;expand MCIAVI32.DL_ mciavi32.dll&quot; to decompress).<p>2. Check the resource (no disassembler needed). The credits sit in a custom resource of type &quot;MMSCR&quot;, name &quot;MMS&quot;, XOR-encrypted with a running key, 0x80 | (i &amp; 0x7f). With <em>Python</em> and pefile (pip install pefile):<p><pre><code>   <em>python</em> -c &quot;import pefile,sys;p=pefile.PE(sys.argv[1]);t=[e for e in p.DIRECTORY_ENTRY_RESOURCE.entries if str(e.name)=='MMSCR'][0];l=t.directory.entries[0].directory.entries[0].data.struct;d=p.get_data(l.OffsetToData,l.Size);print(bytes(b^(128|i&amp;127) for i,b in enumerate(d)).split(b'@')[0].decode('latin1'))&quot; MCIAVI32.DLL\n\n   If you don't have the pefile, extract it with a tool like Resource Hacker as MMS.bin instead and run:\n\n   <em>python</em> -c &quot;import sys;print(bytes(b^(128|i&amp;127) for i,b in enumerate(open(sys.argv[1],'rb').read())).split(b'@')[0].decode('latin1'))&quot; MMS.bin\n</code></pre>\n3. The click gaps are defined in two arrays of seven DWORDs in .data. 300,1500,300,300,300,1500,300 (upper) and 0,500,0,0,0,500,0 (lower). The WM_LBUTTONDOWN case of the playback window's procedure calls timeGetTime, checks the gap against both arrays, counts to 7, stops playback, and calls the routine that loads L&quot;MMSCR&quot;.<p>If anyone has seen this before, let me know in the comments."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_bienestre",
+          "story_50983558",
+          "ask_hn",
+          "front_page"
+        ],
+        "author": "bienestre",
+        "children": [
+          50984901,
+          50984217,
+          50984301,
+          50984128,
+          50985114,
+          50985757,
+          50984734
+        ],
+        "created_at": "2026-12-21T00:30:04Z",
+        "created_at_i": 1797813004,
+        "num_comments": 16,
+        "objectID": "50983558",
+        "points": 67,
+        "story_id": 50983558,
+        "story_text": "Windows NT 4.0&#x27;s AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn&#x27;t find this documented on standard Easter egg indexes.<p>See it in action (GIF): https:&#x2F;&#x2F;i.imgur.com&#x2F;lMyhlc7.gif<p>To trigger it, play an AVI file in MCI&#x27;s default playback window (e.g., mplay32.exe, File&gt;Open&gt;[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2:<p>click click ... click click click click ... click click<p>Clicks within a group must be under 300ms apart, and the two pauses must be between 500ms and 1500ms. This spells out &quot;AVI&quot; (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don&#x27;t matter.<p>The video stops, then the credits scroll up over a black background with rainbow-coloured text.<p>Tested on Windows NT 4.0 Build 1381, service pack 6.<p>mciavi32.dll 4.00, linked 1999-02-23, 90,896 bytes\nSHA-256 92f7c51a42b9c5b2dd478de6737c3d6093e96f4cec33653df50a629732c2c1c1\nResource MMSCR&#x2F;MMS is 1,100 bytes in the build I have\nArrays are at file offsets 0x108C0 &#x2F; 0x108E0\nClick check is at file offset 0xCB1E (VA 0x7641CB1E)<p>To test this on your own copy:<p>1. Locate the DLL. On an installed system, it&#x27;s %SystemRoot%\\system32\\MCIAVI32.DLL. On the install CD, it&#x27;s compressed as \\I386\\MCIAVI32.DL_ (use command &quot;expand MCIAVI32.DL_ mciavi32.dll&quot; to decompress).<p>2. Check the resource (no disassembler needed). The credits sit in a custom resource of type &quot;MMSCR&quot;, name &quot;MMS&quot;, XOR-encrypted with a running key, 0x80 | (i &amp; 0x7f). With Python and pefile (pip install pefile):<p><pre><code>   python -c &quot;import pefile,sys;p=pefile.PE(sys.argv[1]);t=[e for e in p.DIRECTORY_ENTRY_RESOURCE.entries if str(e.name)==&#x27;MMSCR&#x27;][0];l=t.directory.entries[0].directory.entries[0].data.struct;d=p.get_data(l.OffsetToData,l.Size);print(bytes(b^(128|i&amp;127) for i,b in enumerate(d)).split(b&#x27;@&#x27;)[0].decode(&#x27;latin1&#x27;))&quot; MCIAVI32.DLL\n\n   If you don&#x27;t have the pefile, extract it with a tool like Resource Hacker as MMS.bin instead and run:\n\n   python -c &quot;import sys;print(bytes(b^(128|i&amp;127) for i,b in enumerate(open(sys.argv[1],&#x27;rb&#x27;).read())).split(b&#x27;@&#x27;)[0].decode(&#x27;latin1&#x27;))&quot; MMS.bin\n</code></pre>\n3. The click gaps are defined in two arrays of seven DWORDs in .data. 300,1500,300,300,300,1500,300 (upper) and 0,500,0,0,0,500,0 (lower). The WM_LBUTTONDOWN case of the playback window&#x27;s procedure calls timeGetTime, checks the gap against both arrays, counts to 7, stops playback, and calls the routine that loads L&quot;MMSCR&quot;.<p>If anyone has seen this before, let me know in the comments.",
+        "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+        "updated_at": "2026-12-21T04:44:28Z"
+      },
+      "source": "hackernews",
+      "summary": "Windows NT 4.0&#x27;s AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn&#x27;t find this documented on standard Easter egg indexes.<p>See it in action (GIF): https:&#x2F;&#x2F;i.imgur.com&#x2F;lMyhlc7.gif<p>To trigger it, play an AVI file in MCI&#x27;s default playback window (e.g., mplay32.exe, File&gt;Open&gt;[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2:<p>click click ... click click click click ... click click<p>Clicks within a group must be under 300ms apart, and the two pauses must be between 500ms and 1500ms. This spells out &quot;AVI&quot; (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don&#x27;t matter.<p>The video stops, then the credits scroll up over a black background with rainbow-coloured text.<p>Tested on Windows NT 4.0 Build 1381, service pack 6.<p>mciavi32.dll 4.00, linked 1999-02-23, 90,896 bytes\nSHA-256 92f7c51a42b9c5b2dd478de6737c3d6093e96f4cec33653df50a629732c2c1c1\nResource MMSCR&#x2F;MMS is 1,100 bytes in the build I have\nArrays are at file offsets 0x108C0 &#x2F; 0x108E0\nClick check is at file offset 0xCB1E (VA 0x7641CB1E)<p>To test this on your own copy:<p>1. Locate the DLL. On an installed system, it&#x27;s %SystemRoot%\\system32\\MCIAVI32.DLL. On the install CD, it&#x27;s compressed as \\I386\\MCIAVI32.DL_ (use command &quot;expand MCIAVI32.DL_ mciavi32.dll&quot; to decompress).<p>2. Check the resource (no disassembler needed). The credits sit in a custom resource of type &quot;MMSCR&quot;, name &quot;MMS&quot;, XOR-encrypted with a running key, 0x80 | (i &amp; 0x7f). With Python and pefile (pip install pefile):<p><pre><code>   python -c &quot;import pefile,sys;p=pefile.PE(sys.argv[1]);t=[e for e in p.DIRECTORY_ENTRY_RESOURCE.entries if str(e.name)==&#x27;MMSCR&#x27;][0];l=t.directory.entries[0].directory.entries[0].data.struct;d=p.get_data(l.OffsetToData,l.Size);print(bytes(b^(128|i&amp;127) for i,b in enumerate(d)).split(b&#x27;@&#x27;)[0].decode(&#x27;latin1&#x27;))&quot; MCIAVI32.DLL\n\n   If you don&#x27;t have the pefile, extract it with a tool like Resource Hacker as MMS.bin instead and run:\n\n   python -c &quot;import sys;print(bytes(b^(128|i&amp;127) for i,b in enumerate(open(sys.argv[1],&#x27;rb&#x27;).read())).split(b&#x27;@&#x27;)[0].decode(&#x27;latin1&#x27;))&quot; MMS.bin\n</code></pre>\n3. The click gaps are defined in two arrays of seven DWORDs in .data. 300,1500,300,300,300,1500,300 (upper) and 0,500,0,0,0,500,0 (lower). The WM_LBUTTONDOWN case of the playback window&#x27;s procedure calls timeGetTime, checks the gap against both arrays, counts to 7, stops playback, and calls the routine that loads L&quot;MMSCR&quot;.<p>If anyone has seen this before, let me know in the comments.",
+      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+      "url": "https://news.ycombinator.com/item?id=50983558"
     },
     {
       "analysis": {
@@ -577,7 +644,7 @@
       "id": "hackernews:50972402",
       "metadata": {
         "author": "obsidiantech",
-        "comments": 3,
+        "comments": 4,
         "hn_url": "https://news.ycombinator.com/item?id=50972402",
         "points": 5
       },
@@ -619,13 +686,13 @@
         ],
         "created_at": "2026-12-20T01:29:09Z",
         "created_at_i": 1797730149,
-        "num_comments": 3,
+        "num_comments": 4,
         "objectID": "50972402",
         "points": 5,
         "story_id": 50972402,
         "story_text": "Kex is a programming language written in rust thats where it gets the real speed you can scale and make apps in seconds with Kex with its minnimal syntax and simple structure and a fast package manager and compiler its a dream for developers who want to change and stop using bloated packages or programming languages to make a simple app you can do in minutes with Kex programming language.<p>Check it out at www.github.com&#x2F;obsidian-technologies&#x2F;kex",
         "title": "New programming language that beats Python and C",
-        "updated_at": "2026-12-20T15:18:56Z"
+        "updated_at": "2026-12-20T22:12:12Z"
       },
       "source": "hackernews",
       "summary": "Kex is a programming language written in rust thats where it gets the real speed you can scale and make apps in seconds with Kex with its minnimal syntax and simple structure and a fast package manager and compiler its a dream for developers who want to change and stop using bloated packages or programming languages to make a simple app you can do in minutes with Kex programming language.<p>Check it out at www.github.com&#x2F;obsidian-technologies&#x2F;kex",
@@ -1537,7 +1604,7 @@
         "author": "fircelik",
         "comments": 1,
         "hn_url": "https://news.ycombinator.com/item?id=50949132",
-        "points": 2
+        "points": 3
       },
       "published_at": "2026-12-18T09:42:45Z",
       "raw": {
@@ -1576,71 +1643,16 @@
         "created_at_i": 1797586965,
         "num_comments": 1,
         "objectID": "50949132",
-        "points": 2,
+        "points": 3,
         "story_id": 50949132,
         "title": "Show HN: 6 languages (Go, Rust, Python, Java, .NET, Julia) on a messy pipeline",
-        "updated_at": "2026-12-20T13:55:10Z",
+        "updated_at": "2026-12-21T00:31:43Z",
         "url": "https://github.com/firfircelik/six-language-pipeline-bench"
       },
       "source": "hackernews",
       "summary": "",
       "title": "Show HN: 6 languages (Go, Rust, Python, Java, .NET, Julia) on a messy pipeline",
       "url": "https://github.com/firfircelik/six-language-pipeline-bench"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50948421",
-      "metadata": {
-        "author": "teleforce",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50948421",
-        "points": 2
-      },
-      "published_at": "2026-12-18T08:14:10Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "teleforce"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "<em>Python</em> for Engineers and Scientists"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://link.springer.com/book/10.1007/979-8-8688-3165-2"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_teleforce",
-          "story_50948421"
-        ],
-        "author": "teleforce",
-        "created_at": "2026-12-18T08:14:10Z",
-        "created_at_i": 1797581650,
-        "num_comments": 0,
-        "objectID": "50948421",
-        "points": 2,
-        "story_id": 50948421,
-        "title": "Python for Engineers and Scientists",
-        "updated_at": "2026-12-18T09:12:32Z",
-        "url": "https://link.springer.com/book/10.1007/979-8-8688-3165-2"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Python for Engineers and Scientists",
-      "url": "https://link.springer.com/book/10.1007/979-8-8688-3165-2"
     },
     {
       "analysis": {
@@ -2153,7 +2165,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-20T21:23:07.778242+00:00",
+  "generated_at": "2026-12-21T04:54:11.156783+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
