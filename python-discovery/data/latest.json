@@ -12,443 +12,685 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:datafitch-cli",
+      "id": "pypi:security-vision-alchemy",
       "metadata": {
-        "package_name": "datafitch-cli"
+        "package_name": "security-vision-alchemy"
       },
-      "published_at": "Mon, 21 Dec 2026 04:38:43 GMT",
+      "published_at": "Mon, 21 Dec 2026 14:40:16 GMT",
       "raw": {
-        "description": "Write, test and publish DataFitch plugins from your own editor.",
-        "guid": "https://pypi.org/project/datafitch-cli/",
-        "link": "https://pypi.org/project/datafitch-cli/",
-        "pubDate": "Mon, 21 Dec 2026 04:38:43 GMT",
-        "title": "datafitch-cli added to PyPI"
+        "description": "Declarative SQLAlchemy Core layer for direct SecurityVision PostgreSQL queries",
+        "guid": "https://pypi.org/project/security-vision-alchemy/",
+        "link": "https://pypi.org/project/security-vision-alchemy/",
+        "pubDate": "Mon, 21 Dec 2026 14:40:16 GMT",
+        "title": "security-vision-alchemy added to PyPI"
       },
       "source": "pypi",
-      "summary": "Write, test and publish DataFitch plugins from your own editor.",
-      "title": "datafitch-cli",
-      "url": "https://pypi.org/project/datafitch-cli/"
+      "summary": "Declarative SQLAlchemy Core layer for direct SecurityVision PostgreSQL queries",
+      "title": "security-vision-alchemy",
+      "url": "https://pypi.org/project/security-vision-alchemy/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:deskcheck",
+      "id": "pypi:duckpanel",
       "metadata": {
-        "package_name": "deskcheck"
+        "package_name": "duckpanel"
       },
-      "published_at": "Mon, 21 Dec 2026 04:37:25 GMT",
+      "published_at": "Mon, 21 Dec 2026 14:38:44 GMT",
       "raw": {
-        "description": "Find what gets your ML paper desk-rejected before reviewers do: page limit, required statements, anonymity leaks, hidden prompts, unverifiable references.",
-        "guid": "https://pypi.org/project/deskcheck/",
-        "link": "https://pypi.org/project/deskcheck/",
-        "pubDate": "Mon, 21 Dec 2026 04:37:25 GMT",
-        "title": "deskcheck added to PyPI"
+        "description": "Track events and capture errors with Duckpanel device and server clients.",
+        "guid": "https://pypi.org/project/duckpanel/",
+        "link": "https://pypi.org/project/duckpanel/",
+        "pubDate": "Mon, 21 Dec 2026 14:38:44 GMT",
+        "title": "duckpanel added to PyPI"
       },
       "source": "pypi",
-      "summary": "Find what gets your ML paper desk-rejected before reviewers do: page limit, required statements, anonymity leaks, hidden prompts, unverifiable references.",
-      "title": "deskcheck",
-      "url": "https://pypi.org/project/deskcheck/"
+      "summary": "Track events and capture errors with Duckpanel device and server clients.",
+      "title": "duckpanel",
+      "url": "https://pypi.org/project/duckpanel/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:baseconsole",
+      "id": "pypi:terma-wylie",
       "metadata": {
-        "package_name": "baseconsole"
+        "package_name": "terma-wylie"
       },
-      "published_at": "Mon, 21 Dec 2026 04:37:22 GMT",
+      "published_at": "Mon, 21 Dec 2026 14:37:43 GMT",
       "raw": {
-        "description": "The control plane for autonomous AI agents.",
-        "guid": "https://pypi.org/project/baseconsole/",
-        "link": "https://pypi.org/project/baseconsole/",
-        "pubDate": "Mon, 21 Dec 2026 04:37:22 GMT",
-        "title": "baseconsole added to PyPI"
+        "description": "Tibetan script <-> Wylie (EWTS) for real text: mixed Wylie, pasted Tibetan and English, round trips that come back unchanged.",
+        "guid": "https://pypi.org/project/terma-wylie/",
+        "link": "https://pypi.org/project/terma-wylie/",
+        "pubDate": "Mon, 21 Dec 2026 14:37:43 GMT",
+        "title": "terma-wylie added to PyPI"
       },
       "source": "pypi",
-      "summary": "The control plane for autonomous AI agents.",
-      "title": "baseconsole",
-      "url": "https://pypi.org/project/baseconsole/"
+      "summary": "Tibetan script <-> Wylie (EWTS) for real text: mixed Wylie, pasted Tibetan and English, round trips that come back unchanged.",
+      "title": "terma-wylie",
+      "url": "https://pypi.org/project/terma-wylie/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:kovallent",
+      "id": "pypi:pushikoo-sdk",
       "metadata": {
-        "package_name": "kovallent"
+        "package_name": "pushikoo-sdk"
       },
-      "published_at": "Mon, 21 Dec 2026 04:34:37 GMT",
+      "published_at": "Mon, 21 Dec 2026 14:37:00 GMT",
       "raw": {
-        "description": "Contract guardrails for data pipelines: missing parameters, hardcoded secrets and pinned infrastructure, caught before code leaves the workstation.",
-        "guid": "https://pypi.org/project/kovallent/",
-        "link": "https://pypi.org/project/kovallent/",
-        "pubDate": "Mon, 21 Dec 2026 04:34:37 GMT",
-        "title": "kovallent added to PyPI"
+        "description": "Python SDK and Markdown tools for Pushikoo HTTP plugins",
+        "guid": "https://pypi.org/project/pushikoo-sdk/",
+        "link": "https://pypi.org/project/pushikoo-sdk/",
+        "pubDate": "Mon, 21 Dec 2026 14:37:00 GMT",
+        "title": "pushikoo-sdk added to PyPI"
       },
       "source": "pypi",
-      "summary": "Contract guardrails for data pipelines: missing parameters, hardcoded secrets and pinned infrastructure, caught before code leaves the workstation.",
-      "title": "kovallent",
-      "url": "https://pypi.org/project/kovallent/"
+      "summary": "Python SDK and Markdown tools for Pushikoo HTTP plugins",
+      "title": "pushikoo-sdk",
+      "url": "https://pypi.org/project/pushikoo-sdk/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:llama-index-tools-serpent",
+      "id": "pypi:cardkits",
       "metadata": {
-        "package_name": "llama-index-tools-serpent"
+        "package_name": "cardkits"
       },
-      "published_at": "Mon, 21 Dec 2026 04:18:54 GMT",
+      "published_at": "Mon, 21 Dec 2026 14:36:41 GMT",
       "raw": {
-        "description": "Serpent web search for LlamaIndex",
-        "guid": "https://pypi.org/project/llama-index-tools-serpent/",
-        "link": "https://pypi.org/project/llama-index-tools-serpent/",
-        "pubDate": "Mon, 21 Dec 2026 04:18:54 GMT",
-        "title": "llama-index-tools-serpent added to PyPI"
+        "description": "CardKit Python SDK: provider runtime, Canvas and native frame transport helpers",
+        "guid": "https://pypi.org/project/cardkits/",
+        "link": "https://pypi.org/project/cardkits/",
+        "pubDate": "Mon, 21 Dec 2026 14:36:41 GMT",
+        "title": "cardkits added to PyPI"
       },
       "source": "pypi",
-      "summary": "Serpent web search for LlamaIndex",
-      "title": "llama-index-tools-serpent",
-      "url": "https://pypi.org/project/llama-index-tools-serpent/"
+      "summary": "CardKit Python SDK: provider runtime, Canvas and native frame transport helpers",
+      "title": "cardkits",
+      "url": "https://pypi.org/project/cardkits/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:receiptedit",
+      "id": "pypi:falkon",
       "metadata": {
-        "package_name": "receiptedit"
+        "package_name": "falkon"
       },
-      "published_at": "Mon, 21 Dec 2026 04:15:32 GMT",
+      "published_at": "Mon, 21 Dec 2026 14:33:44 GMT",
       "raw": {
-        "author": "hello@receiptedit.com",
-        "description": "Official client for the free ReceiptEdit API: invoice and receipt PDFs, document totals and US sales tax rates.",
-        "guid": "https://pypi.org/project/receiptedit/",
-        "link": "https://pypi.org/project/receiptedit/",
-        "pubDate": "Mon, 21 Dec 2026 04:15:32 GMT",
-        "title": "receiptedit added to PyPI"
+        "author": "giacomo.meanti@gmail.com",
+        "description": "Fast, GPU enabled, approximate kernel ridge regression solver.",
+        "guid": "https://pypi.org/project/falkon/",
+        "link": "https://pypi.org/project/falkon/",
+        "pubDate": "Mon, 21 Dec 2026 14:33:44 GMT",
+        "title": "falkon added to PyPI"
       },
       "source": "pypi",
-      "summary": "Official client for the free ReceiptEdit API: invoice and receipt PDFs, document totals and US sales tax rates.",
-      "title": "receiptedit",
-      "url": "https://pypi.org/project/receiptedit/"
+      "summary": "Fast, GPU enabled, approximate kernel ridge regression solver.",
+      "title": "falkon",
+      "url": "https://pypi.org/project/falkon/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:nwxhub",
+      "id": "pypi:shipvoice-integration-x",
       "metadata": {
-        "package_name": "nwxhub"
+        "package_name": "shipvoice-integration-x"
       },
-      "published_at": "Mon, 21 Dec 2026 04:11:22 GMT",
+      "published_at": "Mon, 21 Dec 2026 14:32:48 GMT",
       "raw": {
-        "description": "Official nwxhub Python package (Alpha pre-release). Coming soon.",
-        "guid": "https://pypi.org/project/nwxhub/",
-        "link": "https://pypi.org/project/nwxhub/",
-        "pubDate": "Mon, 21 Dec 2026 04:11:22 GMT",
-        "title": "nwxhub added to PyPI"
+        "description": "X for ShipVoice: a client's X account posts, replies and answers direct messages, on X's own SDK",
+        "guid": "https://pypi.org/project/shipvoice-integration-x/",
+        "link": "https://pypi.org/project/shipvoice-integration-x/",
+        "pubDate": "Mon, 21 Dec 2026 14:32:48 GMT",
+        "title": "shipvoice-integration-x added to PyPI"
       },
       "source": "pypi",
-      "summary": "Official nwxhub Python package (Alpha pre-release). Coming soon.",
-      "title": "nwxhub",
-      "url": "https://pypi.org/project/nwxhub/"
+      "summary": "X for ShipVoice: a client's X account posts, replies and answers direct messages, on X's own SDK",
+      "title": "shipvoice-integration-x",
+      "url": "https://pypi.org/project/shipvoice-integration-x/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:nwxpresets",
+      "id": "pypi:shipvoice-integration-github",
       "metadata": {
-        "package_name": "nwxpresets"
+        "package_name": "shipvoice-integration-github"
       },
-      "published_at": "Mon, 21 Dec 2026 04:11:17 GMT",
+      "published_at": "Mon, 21 Dec 2026 14:32:44 GMT",
       "raw": {
-        "description": "Official nwxpresets Python package (Alpha pre-release). Coming soon.",
-        "guid": "https://pypi.org/project/nwxpresets/",
-        "link": "https://pypi.org/project/nwxpresets/",
-        "pubDate": "Mon, 21 Dec 2026 04:11:17 GMT",
-        "title": "nwxpresets added to PyPI"
+        "description": "GitHub for ShipVoice: a repository's published releases, posted by webhook",
+        "guid": "https://pypi.org/project/shipvoice-integration-github/",
+        "link": "https://pypi.org/project/shipvoice-integration-github/",
+        "pubDate": "Mon, 21 Dec 2026 14:32:44 GMT",
+        "title": "shipvoice-integration-github added to PyPI"
       },
       "source": "pypi",
-      "summary": "Official nwxpresets Python package (Alpha pre-release). Coming soon.",
-      "title": "nwxpresets",
-      "url": "https://pypi.org/project/nwxpresets/"
+      "summary": "GitHub for ShipVoice: a repository's published releases, posted by webhook",
+      "title": "shipvoice-integration-github",
+      "url": "https://pypi.org/project/shipvoice-integration-github/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:llm-prompt-injection-test-pack",
+      "id": "pypi:shipvoice-integration-twilio",
       "metadata": {
-        "package_name": "llm-prompt-injection-test-pack"
+        "package_name": "shipvoice-integration-twilio"
       },
-      "published_at": "Mon, 21 Dec 2026 04:10:06 GMT",
+      "published_at": "Mon, 21 Dec 2026 14:32:44 GMT",
       "raw": {
-        "description": "Zero-dependency prompt-injection scanner and evidence-bound CI regression gate for LLM workflows",
-        "guid": "https://pypi.org/project/llm-prompt-injection-test-pack/",
-        "link": "https://pypi.org/project/llm-prompt-injection-test-pack/",
-        "pubDate": "Mon, 21 Dec 2026 04:10:06 GMT",
-        "title": "llm-prompt-injection-test-pack added to PyPI"
+        "description": "Twilio for ShipVoice: a client's numbers, searched, bought and trusted on its own Twilio account",
+        "guid": "https://pypi.org/project/shipvoice-integration-twilio/",
+        "link": "https://pypi.org/project/shipvoice-integration-twilio/",
+        "pubDate": "Mon, 21 Dec 2026 14:32:44 GMT",
+        "title": "shipvoice-integration-twilio added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency prompt-injection scanner and evidence-bound CI regression gate for LLM workflows",
-      "title": "llm-prompt-injection-test-pack",
-      "url": "https://pypi.org/project/llm-prompt-injection-test-pack/"
+      "summary": "Twilio for ShipVoice: a client's numbers, searched, bought and trusted on its own Twilio account",
+      "title": "shipvoice-integration-twilio",
+      "url": "https://pypi.org/project/shipvoice-integration-twilio/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:citeable-mcp",
+      "id": "pypi:daworld",
       "metadata": {
-        "package_name": "citeable-mcp"
+        "package_name": "daworld"
       },
-      "published_at": "Mon, 21 Dec 2026 04:10:00 GMT",
+      "published_at": "Mon, 21 Dec 2026 14:32:41 GMT",
       "raw": {
-        "description": "MCP server for Citeable: live web and news search with full page text, page reading, site maps and site crawls for Claude, Cursor and other MCP clients.",
-        "guid": "https://pypi.org/project/citeable-mcp/",
-        "link": "https://pypi.org/project/citeable-mcp/",
-        "pubDate": "Mon, 21 Dec 2026 04:10:00 GMT",
-        "title": "citeable-mcp added to PyPI"
+        "description": "A simple package that prints Hello World",
+        "guid": "https://pypi.org/project/daworld/",
+        "link": "https://pypi.org/project/daworld/",
+        "pubDate": "Mon, 21 Dec 2026 14:32:41 GMT",
+        "title": "daworld added to PyPI"
       },
       "source": "pypi",
-      "summary": "MCP server for Citeable: live web and news search with full page text, page reading, site maps and site crawls for Claude, Cursor and other MCP clients.",
-      "title": "citeable-mcp",
-      "url": "https://pypi.org/project/citeable-mcp/"
+      "summary": "A simple package that prints Hello World",
+      "title": "daworld",
+      "url": "https://pypi.org/project/daworld/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:citeable-sdk",
+      "id": "pypi:uzoocode",
       "metadata": {
-        "package_name": "citeable-sdk"
+        "package_name": "uzoocode"
       },
-      "published_at": "Mon, 21 Dec 2026 04:09:38 GMT",
+      "published_at": "Mon, 21 Dec 2026 14:32:30 GMT",
       "raw": {
-        "description": "Official Python client for the Citeable API: web search with full page text, page extraction, site maps and site crawls for AI agents and RAG.",
-        "guid": "https://pypi.org/project/citeable-sdk/",
-        "link": "https://pypi.org/project/citeable-sdk/",
-        "pubDate": "Mon, 21 Dec 2026 04:09:38 GMT",
-        "title": "citeable-sdk added to PyPI"
+        "description": "Terminal coding agent (pi-inspired) on threads + Rich",
+        "guid": "https://pypi.org/project/uzoocode/",
+        "link": "https://pypi.org/project/uzoocode/",
+        "pubDate": "Mon, 21 Dec 2026 14:32:30 GMT",
+        "title": "uzoocode added to PyPI"
       },
       "source": "pypi",
-      "summary": "Official Python client for the Citeable API: web search with full page text, page extraction, site maps and site crawls for AI agents and RAG.",
-      "title": "citeable-sdk",
-      "url": "https://pypi.org/project/citeable-sdk/"
+      "summary": "Terminal coding agent (pi-inspired) on threads + Rich",
+      "title": "uzoocode",
+      "url": "https://pypi.org/project/uzoocode/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:phoneflow",
+      "id": "pypi:bmo-ko",
       "metadata": {
-        "package_name": "phoneflow"
+        "package_name": "bmo-ko"
       },
-      "published_at": "Mon, 21 Dec 2026 04:07:39 GMT",
+      "published_at": "Mon, 21 Dec 2026 14:32:18 GMT",
       "raw": {
-        "description": "Phoneflow Python SDK",
-        "guid": "https://pypi.org/project/phoneflow/",
-        "link": "https://pypi.org/project/phoneflow/",
-        "pubDate": "Mon, 21 Dec 2026 04:07:39 GMT",
-        "title": "phoneflow added to PyPI"
+        "description": "Fast native Korean morphological analyzer (Python SDK with bundled libbmo)",
+        "guid": "https://pypi.org/project/bmo-ko/",
+        "link": "https://pypi.org/project/bmo-ko/",
+        "pubDate": "Mon, 21 Dec 2026 14:32:18 GMT",
+        "title": "bmo-ko added to PyPI"
       },
       "source": "pypi",
-      "summary": "Phoneflow Python SDK",
-      "title": "phoneflow",
-      "url": "https://pypi.org/project/phoneflow/"
+      "summary": "Fast native Korean morphological analyzer (Python SDK with bundled libbmo)",
+      "title": "bmo-ko",
+      "url": "https://pypi.org/project/bmo-ko/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:silkline",
+      "id": "pypi:bmo-ko-models",
       "metadata": {
-        "package_name": "silkline"
+        "package_name": "bmo-ko-models"
       },
-      "published_at": "Mon, 21 Dec 2026 04:06:40 GMT",
+      "published_at": "Mon, 21 Dec 2026 14:32:15 GMT",
       "raw": {
-        "author": "hello@silklinedata.com",
-        "description": "Live data from Xiaohongshu, Douyin, Weibo, Taobao, TikTok and 30 more platforms through one API. Pay per record.",
-        "guid": "https://pypi.org/project/silkline/",
-        "link": "https://pypi.org/project/silkline/",
-        "pubDate": "Mon, 21 Dec 2026 04:06:40 GMT",
-        "title": "silkline added to PyPI"
+        "description": "Bundled lexicon and model files for bmo-ko Korean morphological analyzer",
+        "guid": "https://pypi.org/project/bmo-ko-models/",
+        "link": "https://pypi.org/project/bmo-ko-models/",
+        "pubDate": "Mon, 21 Dec 2026 14:32:15 GMT",
+        "title": "bmo-ko-models added to PyPI"
       },
       "source": "pypi",
-      "summary": "Live data from Xiaohongshu, Douyin, Weibo, Taobao, TikTok and 30 more platforms through one API. Pay per record.",
-      "title": "silkline",
-      "url": "https://pypi.org/project/silkline/"
+      "summary": "Bundled lexicon and model files for bmo-ko Korean morphological analyzer",
+      "title": "bmo-ko-models",
+      "url": "https://pypi.org/project/bmo-ko-models/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:sigw",
+      "id": "pypi:vabi",
       "metadata": {
-        "package_name": "sigw"
+        "package_name": "vabi"
       },
-      "published_at": "Mon, 21 Dec 2026 04:04:27 GMT",
+      "published_at": "Mon, 21 Dec 2026 14:32:02 GMT",
       "raw": {
-        "description": "sigw: production tools for AI agents, with least privilege enforced per tool",
-        "guid": "https://pypi.org/project/sigw/",
-        "link": "https://pypi.org/project/sigw/",
-        "pubDate": "Mon, 21 Dec 2026 04:04:27 GMT",
-        "title": "sigw added to PyPI"
+        "description": "Python SDK for the vabi API",
+        "guid": "https://pypi.org/project/vabi/",
+        "link": "https://pypi.org/project/vabi/",
+        "pubDate": "Mon, 21 Dec 2026 14:32:02 GMT",
+        "title": "vabi added to PyPI"
       },
       "source": "pypi",
-      "summary": "sigw: production tools for AI agents, with least privilege enforced per tool",
-      "title": "sigw",
-      "url": "https://pypi.org/project/sigw/"
+      "summary": "Python SDK for the vabi API",
+      "title": "vabi",
+      "url": "https://pypi.org/project/vabi/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:leancent",
+      "id": "pypi:shipvoice-integration-teams",
       "metadata": {
-        "package_name": "leancent"
+        "package_name": "shipvoice-integration-teams"
       },
-      "published_at": "Mon, 21 Dec 2026 04:01:34 GMT",
+      "published_at": "Mon, 21 Dec 2026 14:29:08 GMT",
       "raw": {
-        "description": "Type-safe money with proven split totals (leanfran Python bindings)",
-        "guid": "https://pypi.org/project/leancent/",
-        "link": "https://pypi.org/project/leancent/",
-        "pubDate": "Mon, 21 Dec 2026 04:01:34 GMT",
-        "title": "leancent added to PyPI"
+        "description": "Microsoft Teams for ShipVoice: a team hears its alerts in a Teams channel, through a workflow webhook",
+        "guid": "https://pypi.org/project/shipvoice-integration-teams/",
+        "link": "https://pypi.org/project/shipvoice-integration-teams/",
+        "pubDate": "Mon, 21 Dec 2026 14:29:08 GMT",
+        "title": "shipvoice-integration-teams added to PyPI"
       },
       "source": "pypi",
-      "summary": "Type-safe money with proven split totals (leanfran Python bindings)",
-      "title": "leancent",
-      "url": "https://pypi.org/project/leancent/"
+      "summary": "Microsoft Teams for ShipVoice: a team hears its alerts in a Teams channel, through a workflow webhook",
+      "title": "shipvoice-integration-teams",
+      "url": "https://pypi.org/project/shipvoice-integration-teams/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pxr-usd-lux-dev",
+      "id": "pypi:shipvoice-integration-discord",
       "metadata": {
-        "package_name": "pxr-usd-lux-dev"
+        "package_name": "shipvoice-integration-discord"
       },
-      "published_at": "Mon, 21 Dec 2026 03:59:26 GMT",
+      "published_at": "Mon, 21 Dec 2026 14:29:07 GMT",
       "raw": {
-        "description": "C++ headers and CMake config for developing with pxr-usd-lux",
-        "guid": "https://pypi.org/project/pxr-usd-lux-dev/",
-        "link": "https://pypi.org/project/pxr-usd-lux-dev/",
-        "pubDate": "Mon, 21 Dec 2026 03:59:26 GMT",
-        "title": "pxr-usd-lux-dev added to PyPI"
+        "description": "Discord for ShipVoice: a team hears its alerts in a Discord channel, through one webhook",
+        "guid": "https://pypi.org/project/shipvoice-integration-discord/",
+        "link": "https://pypi.org/project/shipvoice-integration-discord/",
+        "pubDate": "Mon, 21 Dec 2026 14:29:07 GMT",
+        "title": "shipvoice-integration-discord added to PyPI"
       },
       "source": "pypi",
-      "summary": "C++ headers and CMake config for developing with pxr-usd-lux",
-      "title": "pxr-usd-lux-dev",
-      "url": "https://pypi.org/project/pxr-usd-lux-dev/"
+      "summary": "Discord for ShipVoice: a team hears its alerts in a Discord channel, through one webhook",
+      "title": "shipvoice-integration-discord",
+      "url": "https://pypi.org/project/shipvoice-integration-discord/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:semantic-agent",
+      "id": "pypi:shipvoice-integration-slack",
       "metadata": {
-        "package_name": "semantic-agent"
+        "package_name": "shipvoice-integration-slack"
       },
-      "published_at": "Mon, 21 Dec 2026 03:55:13 GMT",
+      "published_at": "Mon, 21 Dec 2026 14:29:04 GMT",
       "raw": {
-        "description": "Agents that work on OWL ontologies through a shared toolbox",
-        "guid": "https://pypi.org/project/semantic-agent/",
-        "link": "https://pypi.org/project/semantic-agent/",
-        "pubDate": "Mon, 21 Dec 2026 03:55:13 GMT",
-        "title": "semantic-agent added to PyPI"
+        "description": "Slack for ShipVoice: a team hears its alerts in a Slack channel, by bot token or incoming webhook",
+        "guid": "https://pypi.org/project/shipvoice-integration-slack/",
+        "link": "https://pypi.org/project/shipvoice-integration-slack/",
+        "pubDate": "Mon, 21 Dec 2026 14:29:04 GMT",
+        "title": "shipvoice-integration-slack added to PyPI"
       },
       "source": "pypi",
-      "summary": "Agents that work on OWL ontologies through a shared toolbox",
-      "title": "semantic-agent",
-      "url": "https://pypi.org/project/semantic-agent/"
+      "summary": "Slack for ShipVoice: a team hears its alerts in a Slack channel, by bot token or incoming webhook",
+      "title": "shipvoice-integration-slack",
+      "url": "https://pypi.org/project/shipvoice-integration-slack/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:event-spec-provider",
+      "id": "pypi:idemcore-smolagents",
       "metadata": {
-        "package_name": "event-spec-provider"
+        "package_name": "idemcore-smolagents"
       },
-      "published_at": "Mon, 21 Dec 2026 03:53:35 GMT",
+      "published_at": "Mon, 21 Dec 2026 14:28:42 GMT",
       "raw": {
-        "description": "event-spec server provider for the event-spec Python runtime: forwards every call to an event-spec server",
-        "guid": "https://pypi.org/project/event-spec-provider/",
-        "link": "https://pypi.org/project/event-spec-provider/",
-        "pubDate": "Mon, 21 Dec 2026 03:53:35 GMT",
-        "title": "event-spec-provider added to PyPI"
+        "author": "dev@idemcore.net",
+        "description": "smolagents Model provider for Idemcore deterministic inference with signed verifiable receipts.",
+        "guid": "https://pypi.org/project/idemcore-smolagents/",
+        "link": "https://pypi.org/project/idemcore-smolagents/",
+        "pubDate": "Mon, 21 Dec 2026 14:28:42 GMT",
+        "title": "idemcore-smolagents added to PyPI"
       },
       "source": "pypi",
-      "summary": "event-spec server provider for the event-spec Python runtime: forwards every call to an event-spec server",
-      "title": "event-spec-provider",
-      "url": "https://pypi.org/project/event-spec-provider/"
+      "summary": "smolagents Model provider for Idemcore deterministic inference with signed verifiable receipts.",
+      "title": "idemcore-smolagents",
+      "url": "https://pypi.org/project/idemcore-smolagents/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pristine-sdk",
+      "id": "pypi:idemcore-haystack",
       "metadata": {
-        "package_name": "pristine-sdk"
+        "package_name": "idemcore-haystack"
       },
-      "published_at": "Mon, 21 Dec 2026 03:51:31 GMT",
+      "published_at": "Mon, 21 Dec 2026 14:28:38 GMT",
       "raw": {
-        "author": "support@isaacus.com",
-        "description": "Generates Python and TypeScript SDKs from an OpenAPI spec and a config.",
-        "guid": "https://pypi.org/project/pristine-sdk/",
-        "link": "https://pypi.org/project/pristine-sdk/",
-        "pubDate": "Mon, 21 Dec 2026 03:51:31 GMT",
-        "title": "pristine-sdk added to PyPI"
+        "author": "dev@idemcore.net",
+        "description": "Haystack chat generator for the Idemcore API with signed, verifiable receipts.",
+        "guid": "https://pypi.org/project/idemcore-haystack/",
+        "link": "https://pypi.org/project/idemcore-haystack/",
+        "pubDate": "Mon, 21 Dec 2026 14:28:38 GMT",
+        "title": "idemcore-haystack added to PyPI"
       },
       "source": "pypi",
-      "summary": "Generates Python and TypeScript SDKs from an OpenAPI spec and a config.",
-      "title": "pristine-sdk",
-      "url": "https://pypi.org/project/pristine-sdk/"
+      "summary": "Haystack chat generator for the Idemcore API with signed, verifiable receipts.",
+      "title": "idemcore-haystack",
+      "url": "https://pypi.org/project/idemcore-haystack/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:event-spec-amplitude",
+      "id": "pypi:idemcore-lm-eval",
       "metadata": {
-        "package_name": "event-spec-amplitude"
+        "package_name": "idemcore-lm-eval"
       },
-      "published_at": "Mon, 21 Dec 2026 03:50:00 GMT",
+      "published_at": "Mon, 21 Dec 2026 14:28:34 GMT",
       "raw": {
-        "description": "Amplitude provider for the event-spec Python runtime",
-        "guid": "https://pypi.org/project/event-spec-amplitude/",
-        "link": "https://pypi.org/project/event-spec-amplitude/",
-        "pubDate": "Mon, 21 Dec 2026 03:50:00 GMT",
-        "title": "event-spec-amplitude added to PyPI"
+        "author": "dev@idemcore.net",
+        "description": "EleutherAI lm-evaluation-harness LM provider for Idemcore deterministic inference with signed verifiable receipts.",
+        "guid": "https://pypi.org/project/idemcore-lm-eval/",
+        "link": "https://pypi.org/project/idemcore-lm-eval/",
+        "pubDate": "Mon, 21 Dec 2026 14:28:34 GMT",
+        "title": "idemcore-lm-eval added to PyPI"
       },
       "source": "pypi",
-      "summary": "Amplitude provider for the event-spec Python runtime",
-      "title": "event-spec-amplitude",
-      "url": "https://pypi.org/project/event-spec-amplitude/"
+      "summary": "EleutherAI lm-evaluation-harness LM provider for Idemcore deterministic inference with signed verifiable receipts.",
+      "title": "idemcore-lm-eval",
+      "url": "https://pypi.org/project/idemcore-lm-eval/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50990032",
+      "metadata": {
+        "author": "jpiiv",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50990032",
+        "points": 2
+      },
+      "published_at": "2026-12-21T13:02:39Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "jpiiv"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Velo – a <em>Python</em>-like language that compiles to C"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://velolang.org/news/2026/introducing-velo/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_jpiiv",
+          "story_50990032"
+        ],
+        "author": "jpiiv",
+        "children": [
+          50990033
+        ],
+        "created_at": "2026-12-21T13:02:39Z",
+        "created_at_i": 1797858159,
+        "num_comments": 0,
+        "objectID": "50990032",
+        "points": 2,
+        "story_id": 50990032,
+        "title": "Velo – a Python-like language that compiles to C",
+        "updated_at": "2026-12-21T13:22:29Z",
+        "url": "https://velolang.org/news/2026/introducing-velo/"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Velo – a Python-like language that compiles to C",
+      "url": "https://velolang.org/news/2026/introducing-velo/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50986585",
+      "metadata": {
+        "author": "elharakimm",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50986585",
+        "points": 1
+      },
+      "published_at": "2026-12-21T06:24:57Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "elharakimm"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Show HN: <em>Python</em> utilities I built for daily use"
+          },
+          "url": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "https://<em>python</em>greatagain.com/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_elharakimm",
+          "story_50986585",
+          "show_hn"
+        ],
+        "author": "elharakimm",
+        "children": [
+          50986587,
+          50986619
+        ],
+        "created_at": "2026-12-21T06:24:57Z",
+        "created_at_i": 1797834297,
+        "num_comments": 0,
+        "objectID": "50986585",
+        "points": 1,
+        "story_id": 50986585,
+        "title": "Show HN: Python utilities I built for daily use",
+        "updated_at": "2026-12-21T08:09:27Z",
+        "url": "https://pythongreatagain.com/"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Show HN: Python utilities I built for daily use",
+      "url": "https://pythongreatagain.com/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50986373",
+      "metadata": {
+        "author": "pwython",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50986373",
+        "points": 1
+      },
+      "published_at": "2026-12-21T05:58:29Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "fullyHighlighted": true,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "<em>pwython</em>"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Thirteen Hours on a Silent Earth"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://octopus-os.si/experiments/silent-earth-autonomy/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_pwython",
+          "story_50986373"
+        ],
+        "author": "pwython",
+        "created_at": "2026-12-21T05:58:29Z",
+        "created_at_i": 1797832709,
+        "num_comments": 0,
+        "objectID": "50986373",
+        "points": 1,
+        "story_id": 50986373,
+        "title": "Thirteen Hours on a Silent Earth",
+        "updated_at": "2026-12-21T05:59:27Z",
+        "url": "https://octopus-os.si/experiments/silent-earth-autonomy/"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Thirteen Hours on a Silent Earth",
+      "url": "https://octopus-os.si/experiments/silent-earth-autonomy/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50986078",
+      "metadata": {
+        "author": "ubutler",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50986078",
+        "points": 2
+      },
+      "published_at": "2026-12-21T05:18:17Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "ubutler"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Hey HN,<p>What do you do when Anthropic buys your SDK generator for US$300 million, immediately kills it, and then bans you and all other competing AI companies from using the migration tool?<p>After Anthropic did exactly that and killed Stainless SDK in May, I decided to build our own in-house tool for keeping our SDKs alive without any breaking changes for customers.<p>It was a bit of a journey, but I ended up building something that solved more edge cases than Stainless did while running much faster, at least when hosted locally.<p>We call it Pristine SDK. Chuck in any arbitrary OpenAPI spec and you end up with pristine <em>Python</em> and TypeScript SDKs.<p>Pristine SDK works as a drop-in replacement for Stainless. Generated SDKs are backwards compatible, and we support all the same configurations as Stainless, making migration seamless. In fact, we're able to compile the libraries of Cloudflare, OpenAI, and others using Pristine SDK.<p>We're already using Pristine SDK in production to power the Isaacus <em>Python</em> and TypeScript SDKs.<p>Pristine SDK is free and open source. The only entity that can't use Pristine SDK is Anthropic.<p>Although Pristine SDK is licensed under MITNC-1.0 (MIT except Anthropic is banned from using it), you are perfectly free to license the SDKs Pristine generates however you want."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Pristine SDK – turn any OpenAPI spec into a pristine SDK"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/isaacus-dev/pristine-sdk"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_ubutler",
+          "story_50986078",
+          "show_hn"
+        ],
+        "author": "ubutler",
+        "children": [
+          50989643
+        ],
+        "created_at": "2026-12-21T05:18:17Z",
+        "created_at_i": 1797830297,
+        "num_comments": 0,
+        "objectID": "50986078",
+        "points": 2,
+        "story_id": 50986078,
+        "story_text": "Hey HN,<p>What do you do when Anthropic buys your SDK generator for US$300 million, immediately kills it, and then bans you and all other competing AI companies from using the migration tool?<p>After Anthropic did exactly that and killed Stainless SDK in May, I decided to build our own in-house tool for keeping our SDKs alive without any breaking changes for customers.<p>It was a bit of a journey, but I ended up building something that solved more edge cases than Stainless did while running much faster, at least when hosted locally.<p>We call it Pristine SDK. Chuck in any arbitrary OpenAPI spec and you end up with pristine Python and TypeScript SDKs.<p>Pristine SDK works as a drop-in replacement for Stainless. Generated SDKs are backwards compatible, and we support all the same configurations as Stainless, making migration seamless. In fact, we&#x27;re able to compile the libraries of Cloudflare, OpenAI, and others using Pristine SDK.<p>We&#x27;re already using Pristine SDK in production to power the Isaacus Python and TypeScript SDKs.<p>Pristine SDK is free and open source. The only entity that can&#x27;t use Pristine SDK is Anthropic.<p>Although Pristine SDK is licensed under MITNC-1.0 (MIT except Anthropic is banned from using it), you are perfectly free to license the SDKs Pristine generates however you want.",
+        "title": "Show HN: Pristine SDK – turn any OpenAPI spec into a pristine SDK",
+        "updated_at": "2026-12-21T12:27:14Z",
+        "url": "https://github.com/isaacus-dev/pristine-sdk"
+      },
+      "source": "hackernews",
+      "summary": "Hey HN,<p>What do you do when Anthropic buys your SDK generator for US$300 million, immediately kills it, and then bans you and all other competing AI companies from using the migration tool?<p>After Anthropic did exactly that and killed Stainless SDK in May, I decided to build our own in-house tool for keeping our SDKs alive without any breaking changes for customers.<p>It was a bit of a journey, but I ended up building something that solved more edge cases than Stainless did while running much faster, at least when hosted locally.<p>We call it Pristine SDK. Chuck in any arbitrary OpenAPI spec and you end up with pristine Python and TypeScript SDKs.<p>Pristine SDK works as a drop-in replacement for Stainless. Generated SDKs are backwards compatible, and we support all the same configurations as Stainless, making migration seamless. In fact, we&#x27;re able to compile the libraries of Cloudflare, OpenAI, and others using Pristine SDK.<p>We&#x27;re already using Pristine SDK in production to power the Isaacus Python and TypeScript SDKs.<p>Pristine SDK is free and open source. The only entity that can&#x27;t use Pristine SDK is Anthropic.<p>Although Pristine SDK is licensed under MITNC-1.0 (MIT except Anthropic is banned from using it), you are perfectly free to license the SDKs Pristine generates however you want.",
+      "title": "Show HN: Pristine SDK – turn any OpenAPI spec into a pristine SDK",
+      "url": "https://github.com/isaacus-dev/pristine-sdk"
     },
     {
       "analysis": {
@@ -458,9 +700,9 @@
       "id": "hackernews:50983558",
       "metadata": {
         "author": "bienestre",
-        "comments": 16,
+        "comments": 38,
         "hn_url": "https://news.ycombinator.com/item?id=50983558",
-        "points": 67
+        "points": 110
       },
       "published_at": "2026-12-21T00:30:04Z",
       "raw": {
@@ -488,28 +730,32 @@
           "story",
           "author_bienestre",
           "story_50983558",
-          "ask_hn",
-          "front_page"
+          "ask_hn"
         ],
         "author": "bienestre",
         "children": [
-          50984901,
+          50986592,
+          50984128,
+          50988542,
           50984217,
           50984301,
-          50984128,
+          50987953,
+          50984901,
+          50988751,
           50985114,
-          50985757,
-          50984734
+          50985966,
+          50984734,
+          50985757
         ],
         "created_at": "2026-12-21T00:30:04Z",
         "created_at_i": 1797813004,
-        "num_comments": 16,
+        "num_comments": 38,
         "objectID": "50983558",
-        "points": 67,
+        "points": 110,
         "story_id": 50983558,
         "story_text": "Windows NT 4.0&#x27;s AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn&#x27;t find this documented on standard Easter egg indexes.<p>See it in action (GIF): https:&#x2F;&#x2F;i.imgur.com&#x2F;lMyhlc7.gif<p>To trigger it, play an AVI file in MCI&#x27;s default playback window (e.g., mplay32.exe, File&gt;Open&gt;[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2:<p>click click ... click click click click ... click click<p>Clicks within a group must be under 300ms apart, and the two pauses must be between 500ms and 1500ms. This spells out &quot;AVI&quot; (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don&#x27;t matter.<p>The video stops, then the credits scroll up over a black background with rainbow-coloured text.<p>Tested on Windows NT 4.0 Build 1381, service pack 6.<p>mciavi32.dll 4.00, linked 1999-02-23, 90,896 bytes\nSHA-256 92f7c51a42b9c5b2dd478de6737c3d6093e96f4cec33653df50a629732c2c1c1\nResource MMSCR&#x2F;MMS is 1,100 bytes in the build I have\nArrays are at file offsets 0x108C0 &#x2F; 0x108E0\nClick check is at file offset 0xCB1E (VA 0x7641CB1E)<p>To test this on your own copy:<p>1. Locate the DLL. On an installed system, it&#x27;s %SystemRoot%\\system32\\MCIAVI32.DLL. On the install CD, it&#x27;s compressed as \\I386\\MCIAVI32.DL_ (use command &quot;expand MCIAVI32.DL_ mciavi32.dll&quot; to decompress).<p>2. Check the resource (no disassembler needed). The credits sit in a custom resource of type &quot;MMSCR&quot;, name &quot;MMS&quot;, XOR-encrypted with a running key, 0x80 | (i &amp; 0x7f). With Python and pefile (pip install pefile):<p><pre><code>   python -c &quot;import pefile,sys;p=pefile.PE(sys.argv[1]);t=[e for e in p.DIRECTORY_ENTRY_RESOURCE.entries if str(e.name)==&#x27;MMSCR&#x27;][0];l=t.directory.entries[0].directory.entries[0].data.struct;d=p.get_data(l.OffsetToData,l.Size);print(bytes(b^(128|i&amp;127) for i,b in enumerate(d)).split(b&#x27;@&#x27;)[0].decode(&#x27;latin1&#x27;))&quot; MCIAVI32.DLL\n\n   If you don&#x27;t have the pefile, extract it with a tool like Resource Hacker as MMS.bin instead and run:\n\n   python -c &quot;import sys;print(bytes(b^(128|i&amp;127) for i,b in enumerate(open(sys.argv[1],&#x27;rb&#x27;).read())).split(b&#x27;@&#x27;)[0].decode(&#x27;latin1&#x27;))&quot; MMS.bin\n</code></pre>\n3. The click gaps are defined in two arrays of seven DWORDs in .data. 300,1500,300,300,300,1500,300 (upper) and 0,500,0,0,0,500,0 (lower). The WM_LBUTTONDOWN case of the playback window&#x27;s procedure calls timeGetTime, checks the gap against both arrays, counts to 7, stops playback, and calls the routine that loads L&quot;MMSCR&quot;.<p>If anyone has seen this before, let me know in the comments.",
         "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
-        "updated_at": "2026-12-21T04:44:28Z"
+        "updated_at": "2026-12-21T14:36:28Z"
       },
       "source": "hackernews",
       "summary": "Windows NT 4.0&#x27;s AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn&#x27;t find this documented on standard Easter egg indexes.<p>See it in action (GIF): https:&#x2F;&#x2F;i.imgur.com&#x2F;lMyhlc7.gif<p>To trigger it, play an AVI file in MCI&#x27;s default playback window (e.g., mplay32.exe, File&gt;Open&gt;[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2:<p>click click ... click click click click ... click click<p>Clicks within a group must be under 300ms apart, and the two pauses must be between 500ms and 1500ms. This spells out &quot;AVI&quot; (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don&#x27;t matter.<p>The video stops, then the credits scroll up over a black background with rainbow-coloured text.<p>Tested on Windows NT 4.0 Build 1381, service pack 6.<p>mciavi32.dll 4.00, linked 1999-02-23, 90,896 bytes\nSHA-256 92f7c51a42b9c5b2dd478de6737c3d6093e96f4cec33653df50a629732c2c1c1\nResource MMSCR&#x2F;MMS is 1,100 bytes in the build I have\nArrays are at file offsets 0x108C0 &#x2F; 0x108E0\nClick check is at file offset 0xCB1E (VA 0x7641CB1E)<p>To test this on your own copy:<p>1. Locate the DLL. On an installed system, it&#x27;s %SystemRoot%\\system32\\MCIAVI32.DLL. On the install CD, it&#x27;s compressed as \\I386\\MCIAVI32.DL_ (use command &quot;expand MCIAVI32.DL_ mciavi32.dll&quot; to decompress).<p>2. Check the resource (no disassembler needed). The credits sit in a custom resource of type &quot;MMSCR&quot;, name &quot;MMS&quot;, XOR-encrypted with a running key, 0x80 | (i &amp; 0x7f). With Python and pefile (pip install pefile):<p><pre><code>   python -c &quot;import pefile,sys;p=pefile.PE(sys.argv[1]);t=[e for e in p.DIRECTORY_ENTRY_RESOURCE.entries if str(e.name)==&#x27;MMSCR&#x27;][0];l=t.directory.entries[0].directory.entries[0].data.struct;d=p.get_data(l.OffsetToData,l.Size);print(bytes(b^(128|i&amp;127) for i,b in enumerate(d)).split(b&#x27;@&#x27;)[0].decode(&#x27;latin1&#x27;))&quot; MCIAVI32.DLL\n\n   If you don&#x27;t have the pefile, extract it with a tool like Resource Hacker as MMS.bin instead and run:\n\n   python -c &quot;import sys;print(bytes(b^(128|i&amp;127) for i,b in enumerate(open(sys.argv[1],&#x27;rb&#x27;).read())).split(b&#x27;@&#x27;)[0].decode(&#x27;latin1&#x27;))&quot; MMS.bin\n</code></pre>\n3. The click gaps are defined in two arrays of seven DWORDs in .data. 300,1500,300,300,300,1500,300 (upper) and 0,500,0,0,0,500,0 (lower). The WM_LBUTTONDOWN case of the playback window&#x27;s procedure calls timeGetTime, checks the gap against both arrays, counts to 7, stops playback, and calls the routine that loads L&quot;MMSCR&quot;.<p>If anyone has seen this before, let me know in the comments.",
@@ -1416,249 +1662,6 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "hackernews:50953720",
-      "metadata": {
-        "author": "zziccardi",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50953720",
-        "points": 5
-      },
-      "published_at": "2026-12-18T16:41:10Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "zziccardi"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Current state: dual-backend transpiler targeting <em>Python</em> and Lua (zero-overhead interop). The idea was to quickly iterate on language semantics and see what felt right; once the spec was finalized I’d begin work on the native compiler.<p>I originally came up with the idea for Sapphire ~10 years ago when I was writing a lot of JS in Node. TypeScript hadn't yet become popular; ES6 was only just coming out. At that point Sapphire was a very different language – something like a mix of JS and <em>Python</em> (named args, default values, and other niceties from <em>Python</em>, plus fixing a lot of JS's pitfalls).<p>The more immediate impetus is my WIP tactical RPG, which I wrote in Lua with Love2D. This was great for initial experimentation, but as the game grew and I rewrote the engine repeatedly, there were obvious scaling issues: Mutable state everywhere, types/nullability enforced only by annotations, &amp; far too much time guarding against edge cases that shouldn’t be possible in the first place. This got me thinking about language design again.<p>These days I'm a professional SWE where I've written and read a lot of production C++, and like it quite a bit. Performance is a thing I think about all the time. Of course, C++ also has a large number of well-known footguns: UB, use-after-free, etc. I also immensely dislike large class hierarchies, virtual functions, and duck typing. Unsurprisingly, Sapphire has more recently taken on a good deal of Rust inspiration, but with some tweaks for the better I think.<p>Non-primitives pass by const reference by default (with `var` required for inout usage or mutating `self`), moves and expensive copies are explicit, and scope-bound exclusivity exists but without toilsome lifetime annotations.<p>I've intentionally kept some of the more ergonomic aspects of traditional OOP: There’s a `self` keyword and constructor syntax for enforcing invariants. Structural delegation exists in the form of syntax sugar for composition with auto-forwarding of fields/methods.<p>I also tried to stay true to some of the original ideas behind Sapphire: There are JS/Lua-style prototypes, but with CoW and mandatory upfront field declarations (no monkey-patching). Arenas are first-class and all prototypes must be allocated within them. They’re great for cyclical data structures (which Rust struggles with).<p>Perhaps more controversial is construction-contract encapsulation: Plain-data structs have a curly-brace initializer syntax and all fields are readable and writable (unless declared as constants). Structs that must protect their data use explicit constructors – writes outside the defining file require mutating methods (fields remain readable).<p>Proof this isn’t vaporware:<p>I’ve rewritten my entire game in Sapphire and used it to dogfood the compiler, ensuring various ideas made sense in nontrivial scenarios. The game is actually far more efficient now (&amp; much safer) than my handwritten Lua.<p>There’s a CLI, LSP server, and VSC extension, which provide clear errors + hints. The repo contains extensive sample code (incl. demos: a dungeon autobattler &amp; dialogue system), ~270 native Sapphire e2e tests that run across both backends, ~1600 unit tests, and benchmarks (LuaJIT is 4–11x faster than CPython in almost all cases).<p>Honest note on AI tools:<p>The language &amp; compiler pipeline design are fully mine. (I will upload a photo of my textbooks as needed.) I offloaded much of the grunt work to the machine.<p>Up until 6 months ago I was highly skeptical of LLMs. I’m still mourning the loss of our craft. But I’m a realist: This is something I always wanted to work on but was never feasible before.<p>Questions:<p>How do people feel about typed CoW prototypes in lexical arenas?<p>Is construction-contract encapsulation an acceptable tradeoff to avoid public/private everywhere?<p>Any other must-have features before I start working on the native compiler?<p>Thank you!"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Show HN: Sapphire, static language with arena-scoped prototypes (<em>Python</em>/Lua)"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://sapphire-lang.org/playground/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_zziccardi",
-          "story_50953720",
-          "show_hn"
-        ],
-        "author": "zziccardi",
-        "children": [
-          50954543,
-          50953787
-        ],
-        "created_at": "2026-12-18T16:41:10Z",
-        "created_at_i": 1797612070,
-        "num_comments": 1,
-        "objectID": "50953720",
-        "points": 5,
-        "story_id": 50953720,
-        "story_text": "Current state: dual-backend transpiler targeting Python and Lua (zero-overhead interop). The idea was to quickly iterate on language semantics and see what felt right; once the spec was finalized I’d begin work on the native compiler.<p>I originally came up with the idea for Sapphire ~10 years ago when I was writing a lot of JS in Node. TypeScript hadn&#x27;t yet become popular; ES6 was only just coming out. At that point Sapphire was a very different language – something like a mix of JS and Python (named args, default values, and other niceties from Python, plus fixing a lot of JS&#x27;s pitfalls).<p>The more immediate impetus is my WIP tactical RPG, which I wrote in Lua with Love2D. This was great for initial experimentation, but as the game grew and I rewrote the engine repeatedly, there were obvious scaling issues: Mutable state everywhere, types&#x2F;nullability enforced only by annotations, &amp; far too much time guarding against edge cases that shouldn’t be possible in the first place. This got me thinking about language design again.<p>These days I&#x27;m a professional SWE where I&#x27;ve written and read a lot of production C++, and like it quite a bit. Performance is a thing I think about all the time. Of course, C++ also has a large number of well-known footguns: UB, use-after-free, etc. I also immensely dislike large class hierarchies, virtual functions, and duck typing. Unsurprisingly, Sapphire has more recently taken on a good deal of Rust inspiration, but with some tweaks for the better I think.<p>Non-primitives pass by const reference by default (with `var` required for inout usage or mutating `self`), moves and expensive copies are explicit, and scope-bound exclusivity exists but without toilsome lifetime annotations.<p>I&#x27;ve intentionally kept some of the more ergonomic aspects of traditional OOP: There’s a `self` keyword and constructor syntax for enforcing invariants. Structural delegation exists in the form of syntax sugar for composition with auto-forwarding of fields&#x2F;methods.<p>I also tried to stay true to some of the original ideas behind Sapphire: There are JS&#x2F;Lua-style prototypes, but with CoW and mandatory upfront field declarations (no monkey-patching). Arenas are first-class and all prototypes must be allocated within them. They’re great for cyclical data structures (which Rust struggles with).<p>Perhaps more controversial is construction-contract encapsulation: Plain-data structs have a curly-brace initializer syntax and all fields are readable and writable (unless declared as constants). Structs that must protect their data use explicit constructors – writes outside the defining file require mutating methods (fields remain readable).<p>Proof this isn’t vaporware:<p>I’ve rewritten my entire game in Sapphire and used it to dogfood the compiler, ensuring various ideas made sense in nontrivial scenarios. The game is actually far more efficient now (&amp; much safer) than my handwritten Lua.<p>There’s a CLI, LSP server, and VSC extension, which provide clear errors + hints. The repo contains extensive sample code (incl. demos: a dungeon autobattler &amp; dialogue system), ~270 native Sapphire e2e tests that run across both backends, ~1600 unit tests, and benchmarks (LuaJIT is 4–11x faster than CPython in almost all cases).<p>Honest note on AI tools:<p>The language &amp; compiler pipeline design are fully mine. (I will upload a photo of my textbooks as needed.) I offloaded much of the grunt work to the machine.<p>Up until 6 months ago I was highly skeptical of LLMs. I’m still mourning the loss of our craft. But I’m a realist: This is something I always wanted to work on but was never feasible before.<p>Questions:<p>How do people feel about typed CoW prototypes in lexical arenas?<p>Is construction-contract encapsulation an acceptable tradeoff to avoid public&#x2F;private everywhere?<p>Any other must-have features before I start working on the native compiler?<p>Thank you!",
-        "title": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)",
-        "updated_at": "2026-12-18T22:53:03Z",
-        "url": "https://sapphire-lang.org/playground/"
-      },
-      "source": "hackernews",
-      "summary": "Current state: dual-backend transpiler targeting Python and Lua (zero-overhead interop). The idea was to quickly iterate on language semantics and see what felt right; once the spec was finalized I’d begin work on the native compiler.<p>I originally came up with the idea for Sapphire ~10 years ago when I was writing a lot of JS in Node. TypeScript hadn&#x27;t yet become popular; ES6 was only just coming out. At that point Sapphire was a very different language – something like a mix of JS and Python (named args, default values, and other niceties from Python, plus fixing a lot of JS&#x27;s pitfalls).<p>The more immediate impetus is my WIP tactical RPG, which I wrote in Lua with Love2D. This was great for initial experimentation, but as the game grew and I rewrote the engine repeatedly, there were obvious scaling issues: Mutable state everywhere, types&#x2F;nullability enforced only by annotations, &amp; far too much time guarding against edge cases that shouldn’t be possible in the first place. This got me thinking about language design again.<p>These days I&#x27;m a professional SWE where I&#x27;ve written and read a lot of production C++, and like it quite a bit. Performance is a thing I think about all the time. Of course, C++ also has a large number of well-known footguns: UB, use-after-free, etc. I also immensely dislike large class hierarchies, virtual functions, and duck typing. Unsurprisingly, Sapphire has more recently taken on a good deal of Rust inspiration, but with some tweaks for the better I think.<p>Non-primitives pass by const reference by default (with `var` required for inout usage or mutating `self`), moves and expensive copies are explicit, and scope-bound exclusivity exists but without toilsome lifetime annotations.<p>I&#x27;ve intentionally kept some of the more ergonomic aspects of traditional OOP: There’s a `self` keyword and constructor syntax for enforcing invariants. Structural delegation exists in the form of syntax sugar for composition with auto-forwarding of fields&#x2F;methods.<p>I also tried to stay true to some of the original ideas behind Sapphire: There are JS&#x2F;Lua-style prototypes, but with CoW and mandatory upfront field declarations (no monkey-patching). Arenas are first-class and all prototypes must be allocated within them. They’re great for cyclical data structures (which Rust struggles with).<p>Perhaps more controversial is construction-contract encapsulation: Plain-data structs have a curly-brace initializer syntax and all fields are readable and writable (unless declared as constants). Structs that must protect their data use explicit constructors – writes outside the defining file require mutating methods (fields remain readable).<p>Proof this isn’t vaporware:<p>I’ve rewritten my entire game in Sapphire and used it to dogfood the compiler, ensuring various ideas made sense in nontrivial scenarios. The game is actually far more efficient now (&amp; much safer) than my handwritten Lua.<p>There’s a CLI, LSP server, and VSC extension, which provide clear errors + hints. The repo contains extensive sample code (incl. demos: a dungeon autobattler &amp; dialogue system), ~270 native Sapphire e2e tests that run across both backends, ~1600 unit tests, and benchmarks (LuaJIT is 4–11x faster than CPython in almost all cases).<p>Honest note on AI tools:<p>The language &amp; compiler pipeline design are fully mine. (I will upload a photo of my textbooks as needed.) I offloaded much of the grunt work to the machine.<p>Up until 6 months ago I was highly skeptical of LLMs. I’m still mourning the loss of our craft. But I’m a realist: This is something I always wanted to work on but was never feasible before.<p>Questions:<p>How do people feel about typed CoW prototypes in lexical arenas?<p>Is construction-contract encapsulation an acceptable tradeoff to avoid public&#x2F;private everywhere?<p>Any other must-have features before I start working on the native compiler?<p>Thank you!",
-      "title": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)",
-      "url": "https://sapphire-lang.org/playground/"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50953621",
-      "metadata": {
-        "author": "jiamo",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50953621",
-        "points": 2
-      },
-      "published_at": "2026-12-18T16:35:22Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "jiamo"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "A native compiler for <em>Python</em> written in <em>Python</em>"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/allstoalls/pcc"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_jiamo",
-          "story_50953621"
-        ],
-        "author": "jiamo",
-        "created_at": "2026-12-18T16:35:22Z",
-        "created_at_i": 1797611722,
-        "num_comments": 0,
-        "objectID": "50953621",
-        "points": 2,
-        "story_id": 50953621,
-        "title": "A native compiler for Python written in Python",
-        "updated_at": "2026-12-18T16:50:04Z",
-        "url": "https://github.com/allstoalls/pcc"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "A native compiler for Python written in Python",
-      "url": "https://github.com/allstoalls/pcc"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50953161",
-      "metadata": {
-        "author": "erlich",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50953161",
-        "points": 1
-      },
-      "published_at": "2026-12-18T16:01:00Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "erlich"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Rewriting in Rust has become easy with AI. But compiles are slow.<p>Interpreted languages are being sped up with compilation. E.g. Typescript has several compilers in the works. <em>Python</em> has Mojo.<p>How is the future going to shake out in your opinion?"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Ask HN: Native rewrites or faster interpreted languages?"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_erlich",
-          "story_50953161",
-          "ask_hn"
-        ],
-        "author": "erlich",
-        "children": [
-          50953244
-        ],
-        "created_at": "2026-12-18T16:01:00Z",
-        "created_at_i": 1797609660,
-        "num_comments": 1,
-        "objectID": "50953161",
-        "points": 1,
-        "story_id": 50953161,
-        "story_text": "Rewriting in Rust has become easy with AI. But compiles are slow.<p>Interpreted languages are being sped up with compilation. E.g. Typescript has several compilers in the works. Python has Mojo.<p>How is the future going to shake out in your opinion?",
-        "title": "Ask HN: Native rewrites or faster interpreted languages?",
-        "updated_at": "2026-12-18T16:17:19Z"
-      },
-      "source": "hackernews",
-      "summary": "Rewriting in Rust has become easy with AI. But compiles are slow.<p>Interpreted languages are being sped up with compilation. E.g. Typescript has several compilers in the works. Python has Mojo.<p>How is the future going to shake out in your opinion?",
-      "title": "Ask HN: Native rewrites or faster interpreted languages?",
-      "url": "https://news.ycombinator.com/item?id=50953161"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50949132",
-      "metadata": {
-        "author": "fircelik",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50949132",
-        "points": 3
-      },
-      "published_at": "2026-12-18T09:42:45Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "fircelik"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Show HN: 6 languages (Go, Rust, <em>Python</em>, Java, .NET, Julia) on a messy pipeline"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/firfircelik/six-language-pipeline-bench"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_fircelik",
-          "story_50949132",
-          "show_hn"
-        ],
-        "author": "fircelik",
-        "children": [
-          50949138,
-          50949389
-        ],
-        "created_at": "2026-12-18T09:42:45Z",
-        "created_at_i": 1797586965,
-        "num_comments": 1,
-        "objectID": "50949132",
-        "points": 3,
-        "story_id": 50949132,
-        "title": "Show HN: 6 languages (Go, Rust, Python, Java, .NET, Julia) on a messy pipeline",
-        "updated_at": "2026-12-21T00:31:43Z",
-        "url": "https://github.com/firfircelik/six-language-pipeline-bench"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: 6 languages (Go, Rust, Python, Java, .NET, Julia) on a messy pipeline",
-      "url": "https://github.com/firfircelik/six-language-pipeline-bench"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
       "id": "github-marketplace:/marketplace/actions/datamodel-code-generator",
       "metadata": {
         "listing_type": "actions"
@@ -2165,7 +2168,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-21T04:54:11.156783+00:00",
+  "generated_at": "2026-12-21T14:45:38.667272+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
