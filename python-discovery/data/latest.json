@@ -12,441 +12,687 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:ptmlink",
+      "id": "pypi:carlaverse",
       "metadata": {
-        "package_name": "ptmlink"
+        "package_name": "carlaverse"
       },
-      "published_at": "Mon, 21 Dec 2026 23:45:32 GMT",
+      "published_at": "Tue, 22 Dec 2026 13:00:27 GMT",
       "raw": {
-        "description": "Link PTM sites to enzymes: Kinase Library motif scores, percentiles and ranks from sequence only (v0.1)",
-        "guid": "https://pypi.org/project/ptmlink/",
-        "link": "https://pypi.org/project/ptmlink/",
-        "pubDate": "Mon, 21 Dec 2026 23:45:32 GMT",
-        "title": "ptmlink added to PyPI"
+        "author": "patrick.rebling@h-ka.de",
+        "description": "CARLAverse convenience meta-package (installs carlaverse-tools)",
+        "guid": "https://pypi.org/project/carlaverse/",
+        "link": "https://pypi.org/project/carlaverse/",
+        "pubDate": "Tue, 22 Dec 2026 13:00:27 GMT",
+        "title": "carlaverse added to PyPI"
       },
       "source": "pypi",
-      "summary": "Link PTM sites to enzymes: Kinase Library motif scores, percentiles and ranks from sequence only (v0.1)",
-      "title": "ptmlink",
-      "url": "https://pypi.org/project/ptmlink/"
+      "summary": "CARLAverse convenience meta-package (installs carlaverse-tools)",
+      "title": "carlaverse",
+      "url": "https://pypi.org/project/carlaverse/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:ubn-sdk",
+      "id": "pypi:carlaverse-tools",
       "metadata": {
-        "package_name": "ubn-sdk"
+        "package_name": "carlaverse-tools"
       },
-      "published_at": "Mon, 21 Dec 2026 23:41:08 GMT",
+      "published_at": "Tue, 22 Dec 2026 13:00:24 GMT",
       "raw": {
-        "description": "SDK for UBN (Ukrainian / Universal Bot Network): API client and plugin for aiogram and python-telegram-bot",
-        "guid": "https://pypi.org/project/ubn-sdk/",
-        "link": "https://pypi.org/project/ubn-sdk/",
-        "pubDate": "Mon, 21 Dec 2026 23:41:08 GMT",
-        "title": "ubn-sdk added to PyPI"
+        "author": "patrick.rebling@h-ka.de",
+        "description": "CARLAverse tool box package",
+        "guid": "https://pypi.org/project/carlaverse-tools/",
+        "link": "https://pypi.org/project/carlaverse-tools/",
+        "pubDate": "Tue, 22 Dec 2026 13:00:24 GMT",
+        "title": "carlaverse-tools added to PyPI"
       },
       "source": "pypi",
-      "summary": "SDK for UBN (Ukrainian / Universal Bot Network): API client and plugin for aiogram and python-telegram-bot",
-      "title": "ubn-sdk",
-      "url": "https://pypi.org/project/ubn-sdk/"
+      "summary": "CARLAverse tool box package",
+      "title": "carlaverse-tools",
+      "url": "https://pypi.org/project/carlaverse-tools/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:cf-service-pipeline-manager",
+      "id": "pypi:helm-valuetrace",
       "metadata": {
-        "package_name": "cf-service-pipeline-manager"
+        "package_name": "helm-valuetrace"
       },
-      "published_at": "Mon, 21 Dec 2026 23:41:00 GMT",
+      "published_at": "Tue, 22 Dec 2026 12:59:33 GMT",
       "raw": {
-        "description": "Manage file exchange and asynchronous runs through the installed pipeline workspace.",
-        "guid": "https://pypi.org/project/cf-service-pipeline-manager/",
-        "link": "https://pypi.org/project/cf-service-pipeline-manager/",
-        "pubDate": "Mon, 21 Dec 2026 23:41:00 GMT",
-        "title": "cf-service-pipeline-manager added to PyPI"
+        "description": "Trace, validate, and compare values used by Helm charts",
+        "guid": "https://pypi.org/project/helm-valuetrace/",
+        "link": "https://pypi.org/project/helm-valuetrace/",
+        "pubDate": "Tue, 22 Dec 2026 12:59:33 GMT",
+        "title": "helm-valuetrace added to PyPI"
       },
       "source": "pypi",
-      "summary": "Manage file exchange and asynchronous runs through the installed pipeline workspace.",
-      "title": "cf-service-pipeline-manager",
-      "url": "https://pypi.org/project/cf-service-pipeline-manager/"
+      "summary": "Trace, validate, and compare values used by Helm charts",
+      "title": "helm-valuetrace",
+      "url": "https://pypi.org/project/helm-valuetrace/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:romgen",
+      "id": "pypi:agentsec-scan",
       "metadata": {
-        "package_name": "romgen"
+        "package_name": "agentsec-scan"
       },
-      "published_at": "Mon, 21 Dec 2026 23:40:53 GMT",
+      "published_at": "Tue, 22 Dec 2026 12:59:22 GMT",
       "raw": {
-        "description": "Mask ROM generator for the IHP SG13 process family",
-        "guid": "https://pypi.org/project/romgen/",
-        "link": "https://pypi.org/project/romgen/",
-        "pubDate": "Mon, 21 Dec 2026 23:40:53 GMT",
-        "title": "romgen added to PyPI"
+        "description": "Infrastructure, workflow and inventory scanners for the AI Agent Security Toolkit.",
+        "guid": "https://pypi.org/project/agentsec-scan/",
+        "link": "https://pypi.org/project/agentsec-scan/",
+        "pubDate": "Tue, 22 Dec 2026 12:59:22 GMT",
+        "title": "agentsec-scan added to PyPI"
       },
       "source": "pypi",
-      "summary": "Mask ROM generator for the IHP SG13 process family",
-      "title": "romgen",
-      "url": "https://pypi.org/project/romgen/"
+      "summary": "Infrastructure, workflow and inventory scanners for the AI Agent Security Toolkit.",
+      "title": "agentsec-scan",
+      "url": "https://pypi.org/project/agentsec-scan/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:oxiport-sqlparse",
+      "id": "pypi:agentsec-litellm",
       "metadata": {
-        "package_name": "oxiport-sqlparse"
+        "package_name": "agentsec-litellm"
       },
-      "published_at": "Mon, 21 Dec 2026 23:40:52 GMT",
+      "published_at": "Tue, 22 Dec 2026 12:59:21 GMT",
       "raw": {
-        "description": "Rust-powered drop-in replacement for sqlparse",
-        "guid": "https://pypi.org/project/oxiport-sqlparse/",
-        "link": "https://pypi.org/project/oxiport-sqlparse/",
-        "pubDate": "Mon, 21 Dec 2026 23:40:52 GMT",
-        "title": "oxiport-sqlparse added to PyPI"
+        "description": "LiteLLM proxy guardrail for the AI Agent Security Toolkit.",
+        "guid": "https://pypi.org/project/agentsec-litellm/",
+        "link": "https://pypi.org/project/agentsec-litellm/",
+        "pubDate": "Tue, 22 Dec 2026 12:59:21 GMT",
+        "title": "agentsec-litellm added to PyPI"
       },
       "source": "pypi",
-      "summary": "Rust-powered drop-in replacement for sqlparse",
-      "title": "oxiport-sqlparse",
-      "url": "https://pypi.org/project/oxiport-sqlparse/"
+      "summary": "LiteLLM proxy guardrail for the AI Agent Security Toolkit.",
+      "title": "agentsec-litellm",
+      "url": "https://pypi.org/project/agentsec-litellm/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:workdb",
+      "id": "pypi:tracksy",
       "metadata": {
-        "package_name": "workdb"
+        "package_name": "tracksy"
       },
-      "published_at": "Mon, 21 Dec 2026 23:39:48 GMT",
+      "published_at": "Tue, 22 Dec 2026 12:57:17 GMT",
       "raw": {
-        "description": "A small SQLite query demonstration.",
-        "guid": "https://pypi.org/project/workdb/",
-        "link": "https://pypi.org/project/workdb/",
-        "pubDate": "Mon, 21 Dec 2026 23:39:48 GMT",
-        "title": "workdb added to PyPI"
+        "description": "Credential-free music catalog search and download",
+        "guid": "https://pypi.org/project/tracksy/",
+        "link": "https://pypi.org/project/tracksy/",
+        "pubDate": "Tue, 22 Dec 2026 12:57:17 GMT",
+        "title": "tracksy added to PyPI"
       },
       "source": "pypi",
-      "summary": "A small SQLite query demonstration.",
-      "title": "workdb",
-      "url": "https://pypi.org/project/workdb/"
+      "summary": "Credential-free music catalog search and download",
+      "title": "tracksy",
+      "url": "https://pypi.org/project/tracksy/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:saysdone",
+      "id": "pypi:larklens",
       "metadata": {
-        "package_name": "saysdone"
+        "package_name": "larklens"
       },
-      "published_at": "Mon, 21 Dec 2026 23:37:33 GMT",
+      "published_at": "Tue, 22 Dec 2026 12:56:32 GMT",
       "raw": {
-        "description": "Your local agent says «done». Is it? An honesty test for agents on local models.",
-        "guid": "https://pypi.org/project/saysdone/",
-        "link": "https://pypi.org/project/saysdone/",
-        "pubDate": "Mon, 21 Dec 2026 23:37:33 GMT",
-        "title": "saysdone added to PyPI"
+        "author": "xjrr119911@gmail.com",
+        "description": "Out-of-the-box singing and lip-sync analysis: Spleeter vocal separation + Praat pitch contours",
+        "guid": "https://pypi.org/project/larklens/",
+        "link": "https://pypi.org/project/larklens/",
+        "pubDate": "Tue, 22 Dec 2026 12:56:32 GMT",
+        "title": "larklens added to PyPI"
       },
       "source": "pypi",
-      "summary": "Your local agent says «done». Is it? An honesty test for agents on local models.",
-      "title": "saysdone",
-      "url": "https://pypi.org/project/saysdone/"
+      "summary": "Out-of-the-box singing and lip-sync analysis: Spleeter vocal separation + Praat pitch contours",
+      "title": "larklens",
+      "url": "https://pypi.org/project/larklens/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:avui",
+      "id": "pypi:bourbon-rl",
       "metadata": {
-        "package_name": "avui"
+        "package_name": "bourbon-rl"
       },
-      "published_at": "Mon, 21 Dec 2026 23:36:44 GMT",
+      "published_at": "Tue, 22 Dec 2026 12:56:13 GMT",
       "raw": {
-        "description": "Build terminal dashboards and agent consoles with Python or YAML",
-        "guid": "https://pypi.org/project/avui/",
-        "link": "https://pypi.org/project/avui/",
-        "pubDate": "Mon, 21 Dec 2026 23:36:44 GMT",
-        "title": "avui added to PyPI"
+        "description": "Easy 3D and 2D reinforcement learning simulator: physics, training, and live viewing in one package",
+        "guid": "https://pypi.org/project/bourbon-rl/",
+        "link": "https://pypi.org/project/bourbon-rl/",
+        "pubDate": "Tue, 22 Dec 2026 12:56:13 GMT",
+        "title": "bourbon-rl added to PyPI"
       },
       "source": "pypi",
-      "summary": "Build terminal dashboards and agent consoles with Python or YAML",
-      "title": "avui",
-      "url": "https://pypi.org/project/avui/"
+      "summary": "Easy 3D and 2D reinforcement learning simulator: physics, training, and live viewing in one package",
+      "title": "bourbon-rl",
+      "url": "https://pypi.org/project/bourbon-rl/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:catcherpy",
+      "id": "pypi:real-recording",
       "metadata": {
-        "package_name": "catcherpy"
+        "package_name": "real-recording"
       },
-      "published_at": "Mon, 21 Dec 2026 23:36:33 GMT",
+      "published_at": "Tue, 22 Dec 2026 12:54:05 GMT",
       "raw": {
-        "description": "Static analysis and predictive risk checks for Python code using Gemini.",
-        "guid": "https://pypi.org/project/catcherpy/",
-        "link": "https://pypi.org/project/catcherpy/",
-        "pubDate": "Mon, 21 Dec 2026 23:36:33 GMT",
-        "title": "catcherpy added to PyPI"
+        "description": "Scripted screen recordings with a real cursor, in real apps: one command turns a short Python flow file into a checked 1080p60 clip.",
+        "guid": "https://pypi.org/project/real-recording/",
+        "link": "https://pypi.org/project/real-recording/",
+        "pubDate": "Tue, 22 Dec 2026 12:54:05 GMT",
+        "title": "real-recording added to PyPI"
       },
       "source": "pypi",
-      "summary": "Static analysis and predictive risk checks for Python code using Gemini.",
-      "title": "catcherpy",
-      "url": "https://pypi.org/project/catcherpy/"
+      "summary": "Scripted screen recordings with a real cursor, in real apps: one command turns a short Python flow file into a checked 1080p60 clip.",
+      "title": "real-recording",
+      "url": "https://pypi.org/project/real-recording/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:optifem-studio",
+      "id": "pypi:luarecomp",
       "metadata": {
-        "package_name": "optifem-studio"
+        "package_name": "luarecomp"
       },
-      "published_at": "Mon, 21 Dec 2026 23:35:59 GMT",
+      "published_at": "Tue, 22 Dec 2026 12:53:02 GMT",
       "raw": {
-        "description": "Local browser workspace for optical and multiphysics simulations with OptiFEM",
-        "guid": "https://pypi.org/project/optifem-studio/",
-        "link": "https://pypi.org/project/optifem-studio/",
-        "pubDate": "Mon, 21 Dec 2026 23:35:59 GMT",
-        "title": "OptiFEM-Studio added to PyPI"
+        "description": "Compile, convert and validate custom Lua 5.1-5.4 and LuaJIT bytecode with a CLI and Python API",
+        "guid": "https://pypi.org/project/luarecomp/",
+        "link": "https://pypi.org/project/luarecomp/",
+        "pubDate": "Tue, 22 Dec 2026 12:53:02 GMT",
+        "title": "luarecomp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Local browser workspace for optical and multiphysics simulations with OptiFEM",
-      "title": "optifem-studio",
-      "url": "https://pypi.org/project/optifem-studio/"
+      "summary": "Compile, convert and validate custom Lua 5.1-5.4 and LuaJIT bytecode with a CLI and Python API",
+      "title": "luarecomp",
+      "url": "https://pypi.org/project/luarecomp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:cstarnet",
+      "id": "pypi:kiro-swap",
       "metadata": {
-        "package_name": "cstarnet"
+        "package_name": "kiro-swap"
       },
-      "published_at": "Mon, 21 Dec 2026 23:33:10 GMT",
+      "published_at": "Tue, 22 Dec 2026 12:49:21 GMT",
       "raw": {
-        "description": "C*-algebra nets in PyTorch: neural networks whose parameters are continuous functions",
-        "guid": "https://pypi.org/project/cstarnet/",
-        "link": "https://pypi.org/project/cstarnet/",
-        "pubDate": "Mon, 21 Dec 2026 23:33:10 GMT",
-        "title": "cstarnet added to PyPI"
+        "description": "Multi-account switcher for kiro-cli",
+        "guid": "https://pypi.org/project/kiro-swap/",
+        "link": "https://pypi.org/project/kiro-swap/",
+        "pubDate": "Tue, 22 Dec 2026 12:49:21 GMT",
+        "title": "kiro-swap added to PyPI"
       },
       "source": "pypi",
-      "summary": "C*-algebra nets in PyTorch: neural networks whose parameters are continuous functions",
-      "title": "cstarnet",
-      "url": "https://pypi.org/project/cstarnet/"
+      "summary": "Multi-account switcher for kiro-cli",
+      "title": "kiro-swap",
+      "url": "https://pypi.org/project/kiro-swap/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:decreta",
+      "id": "pypi:dfpo",
       "metadata": {
-        "package_name": "decreta"
+        "package_name": "dfpo"
       },
-      "published_at": "Mon, 21 Dec 2026 23:33:06 GMT",
+      "published_at": "Tue, 22 Dec 2026 12:48:52 GMT",
       "raw": {
-        "description": "Shared decisions for coding agents, with boundaries on who sees what.",
-        "guid": "https://pypi.org/project/decreta/",
-        "link": "https://pypi.org/project/decreta/",
-        "pubDate": "Mon, 21 Dec 2026 23:33:06 GMT",
-        "title": "decreta added to PyPI"
+        "author": "wangchaoanhui@126.com",
+        "description": "Dual-filter Parker–Oldenburg bathymetric inversion from marine gravity and ship soundings",
+        "guid": "https://pypi.org/project/dfpo/",
+        "link": "https://pypi.org/project/dfpo/",
+        "pubDate": "Tue, 22 Dec 2026 12:48:52 GMT",
+        "title": "dfpo added to PyPI"
       },
       "source": "pypi",
-      "summary": "Shared decisions for coding agents, with boundaries on who sees what.",
-      "title": "decreta",
-      "url": "https://pypi.org/project/decreta/"
+      "summary": "Dual-filter Parker–Oldenburg bathymetric inversion from marine gravity and ship soundings",
+      "title": "dfpo",
+      "url": "https://pypi.org/project/dfpo/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:tartan-maker",
+      "id": "pypi:birefnet-torch",
       "metadata": {
-        "package_name": "tartan-maker"
+        "package_name": "birefnet-torch"
       },
-      "published_at": "Mon, 21 Dec 2026 23:31:07 GMT",
+      "published_at": "Tue, 22 Dec 2026 12:47:00 GMT",
       "raw": {
-        "description": "Define, validate, render, and export tartan designs from YAML.",
-        "guid": "https://pypi.org/project/tartan-maker/",
-        "link": "https://pypi.org/project/tartan-maker/",
-        "pubDate": "Mon, 21 Dec 2026 23:31:07 GMT",
-        "title": "tartan-maker added to PyPI"
+        "description": "BiRefNet's background-removal network for inference in PyTorch: no transformers, timm, kornia or einops, no code from the hub",
+        "guid": "https://pypi.org/project/birefnet-torch/",
+        "link": "https://pypi.org/project/birefnet-torch/",
+        "pubDate": "Tue, 22 Dec 2026 12:47:00 GMT",
+        "title": "birefnet-torch added to PyPI"
       },
       "source": "pypi",
-      "summary": "Define, validate, render, and export tartan designs from YAML.",
-      "title": "tartan-maker",
-      "url": "https://pypi.org/project/tartan-maker/"
+      "summary": "BiRefNet's background-removal network for inference in PyTorch: no transformers, timm, kornia or einops, no code from the hub",
+      "title": "birefnet-torch",
+      "url": "https://pypi.org/project/birefnet-torch/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:machine-env",
+      "id": "pypi:xlcompat",
       "metadata": {
-        "package_name": "machine-env"
+        "package_name": "xlcompat"
       },
-      "published_at": "Mon, 21 Dec 2026 23:29:50 GMT",
+      "published_at": "Tue, 22 Dec 2026 12:41:32 GMT",
       "raw": {
-        "author": "christoph.hader@gmail.com",
-        "description": "Set up, check and connect the machines you work on.",
-        "guid": "https://pypi.org/project/machine-env/",
-        "link": "https://pypi.org/project/machine-env/",
-        "pubDate": "Mon, 21 Dec 2026 23:29:50 GMT",
-        "title": "machine-env added to PyPI"
+        "description": "Python client for xlcompat, the Excel-compatible headless spreadsheet engine",
+        "guid": "https://pypi.org/project/xlcompat/",
+        "link": "https://pypi.org/project/xlcompat/",
+        "pubDate": "Tue, 22 Dec 2026 12:41:32 GMT",
+        "title": "xlcompat added to PyPI"
       },
       "source": "pypi",
-      "summary": "Set up, check and connect the machines you work on.",
-      "title": "machine-env",
-      "url": "https://pypi.org/project/machine-env/"
+      "summary": "Python client for xlcompat, the Excel-compatible headless spreadsheet engine",
+      "title": "xlcompat",
+      "url": "https://pypi.org/project/xlcompat/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:sigowl",
+      "id": "pypi:openhexa-companion",
       "metadata": {
-        "package_name": "sigowl"
+        "package_name": "openhexa-companion"
       },
-      "published_at": "Mon, 21 Dec 2026 23:29:21 GMT",
+      "published_at": "Tue, 22 Dec 2026 12:41:18 GMT",
       "raw": {
-        "description": "Placeholder reserving the sigowl name. No functionality yet.",
-        "guid": "https://pypi.org/project/sigowl/",
-        "link": "https://pypi.org/project/sigowl/",
-        "pubDate": "Mon, 21 Dec 2026 23:29:21 GMT",
-        "title": "sigowl added to PyPI"
+        "author": "yforget@bluesquarehub.com",
+        "description": "Python client library, CLI (hexa), and MCP server for OpenHEXA workspaces.",
+        "guid": "https://pypi.org/project/openhexa-companion/",
+        "link": "https://pypi.org/project/openhexa-companion/",
+        "pubDate": "Tue, 22 Dec 2026 12:41:18 GMT",
+        "title": "openhexa-companion added to PyPI"
       },
       "source": "pypi",
-      "summary": "Placeholder reserving the sigowl name. No functionality yet.",
-      "title": "sigowl",
-      "url": "https://pypi.org/project/sigowl/"
+      "summary": "Python client library, CLI (hexa), and MCP server for OpenHEXA workspaces.",
+      "title": "openhexa-companion",
+      "url": "https://pypi.org/project/openhexa-companion/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:belaydb",
+      "id": "pypi:sql-preflight",
       "metadata": {
-        "package_name": "belaydb"
+        "package_name": "sql-preflight"
       },
-      "published_at": "Mon, 21 Dec 2026 23:28:13 GMT",
+      "published_at": "Tue, 22 Dec 2026 12:39:25 GMT",
       "raw": {
-        "description": "Durable execution inside your app, on a single SQLite file.",
-        "guid": "https://pypi.org/project/belaydb/",
-        "link": "https://pypi.org/project/belaydb/",
-        "pubDate": "Mon, 21 Dec 2026 23:28:13 GMT",
-        "title": "belaydb added to PyPI"
+        "description": "Simulate the production impact of PostgreSQL queries without touching production data.",
+        "guid": "https://pypi.org/project/sql-preflight/",
+        "link": "https://pypi.org/project/sql-preflight/",
+        "pubDate": "Tue, 22 Dec 2026 12:39:25 GMT",
+        "title": "sql-preflight added to PyPI"
       },
       "source": "pypi",
-      "summary": "Durable execution inside your app, on a single SQLite file.",
-      "title": "belaydb",
-      "url": "https://pypi.org/project/belaydb/"
+      "summary": "Simulate the production impact of PostgreSQL queries without touching production data.",
+      "title": "sql-preflight",
+      "url": "https://pypi.org/project/sql-preflight/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:faustcheck",
+      "id": "pypi:litrl",
       "metadata": {
-        "package_name": "faustcheck"
+        "package_name": "litrl"
       },
-      "published_at": "Mon, 21 Dec 2026 23:27:05 GMT",
+      "published_at": "Tue, 22 Dec 2026 12:37:54 GMT",
       "raw": {
-        "description": "Checks for Faust code: baselines, AOT builds, faustprobe renders, generic suites",
-        "guid": "https://pypi.org/project/faustcheck/",
-        "link": "https://pypi.org/project/faustcheck/",
-        "pubDate": "Mon, 21 Dec 2026 23:27:05 GMT",
-        "title": "faustcheck added to PyPI"
+        "description": "Implementation of RL algorithms in PyTorch Lightning",
+        "guid": "https://pypi.org/project/litrl/",
+        "link": "https://pypi.org/project/litrl/",
+        "pubDate": "Tue, 22 Dec 2026 12:37:54 GMT",
+        "title": "litrl added to PyPI"
       },
       "source": "pypi",
-      "summary": "Checks for Faust code: baselines, AOT builds, faustprobe renders, generic suites",
-      "title": "faustcheck",
-      "url": "https://pypi.org/project/faustcheck/"
+      "summary": "Implementation of RL algorithms in PyTorch Lightning",
+      "title": "litrl",
+      "url": "https://pypi.org/project/litrl/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:sigloo",
+      "id": "pypi:gossamer-web-ui",
       "metadata": {
-        "package_name": "sigloo"
+        "package_name": "gossamer-web-ui"
       },
-      "published_at": "Mon, 21 Dec 2026 23:26:21 GMT",
+      "published_at": "Tue, 22 Dec 2026 12:36:09 GMT",
       "raw": {
-        "description": "Placeholder reserving the sigloo name. No functionality yet.",
-        "guid": "https://pypi.org/project/sigloo/",
-        "link": "https://pypi.org/project/sigloo/",
-        "pubDate": "Mon, 21 Dec 2026 23:26:21 GMT",
-        "title": "sigloo added to PyPI"
+        "description": "Gossamer Web dashboard assets (owned by gossamer-suite; consumed by Ocelli)",
+        "guid": "https://pypi.org/project/gossamer-web-ui/",
+        "link": "https://pypi.org/project/gossamer-web-ui/",
+        "pubDate": "Tue, 22 Dec 2026 12:36:09 GMT",
+        "title": "gossamer-web-ui added to PyPI"
       },
       "source": "pypi",
-      "summary": "Placeholder reserving the sigloo name. No functionality yet.",
-      "title": "sigloo",
-      "url": "https://pypi.org/project/sigloo/"
+      "summary": "Gossamer Web dashboard assets (owned by gossamer-suite; consumed by Ocelli)",
+      "title": "gossamer-web-ui",
+      "url": "https://pypi.org/project/gossamer-web-ui/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:multifactor-sdk",
+      "id": "pypi:checkleaked-spotify-mcp",
       "metadata": {
-        "package_name": "multifactor-sdk"
+        "package_name": "checkleaked-spotify-mcp"
       },
-      "published_at": "Mon, 21 Dec 2026 23:24:49 GMT",
+      "published_at": "Tue, 22 Dec 2026 12:35:11 GMT",
       "raw": {
-        "description": "Multifactor SDK",
-        "guid": "https://pypi.org/project/multifactor-sdk/",
-        "link": "https://pypi.org/project/multifactor-sdk/",
-        "pubDate": "Mon, 21 Dec 2026 23:24:49 GMT",
-        "title": "multifactor-sdk added to PyPI"
+        "author": "airaudoeduardo@gmail.com",
+        "description": "MCP server for Spotify data: play counts, monthly listeners, charts, artist stats, albums, playlists and ISRC lookup for Claude, Cursor and VS Code.",
+        "guid": "https://pypi.org/project/checkleaked-spotify-mcp/",
+        "link": "https://pypi.org/project/checkleaked-spotify-mcp/",
+        "pubDate": "Tue, 22 Dec 2026 12:35:11 GMT",
+        "title": "checkleaked-spotify-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Multifactor SDK",
-      "title": "multifactor-sdk",
-      "url": "https://pypi.org/project/multifactor-sdk/"
+      "summary": "MCP server for Spotify data: play counts, monthly listeners, charts, artist stats, albums, playlists and ISRC lookup for Claude, Cursor and VS Code.",
+      "title": "checkleaked-spotify-mcp",
+      "url": "https://pypi.org/project/checkleaked-spotify-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:asysia-inventree-plugin",
+      "id": "pypi:sign-pad",
       "metadata": {
-        "package_name": "asysia-inventree-plugin"
+        "package_name": "sign-pad"
       },
-      "published_at": "Mon, 21 Dec 2026 23:22:54 GMT",
+      "published_at": "Tue, 22 Dec 2026 12:34:27 GMT",
       "raw": {
-        "description": "ASYSIA Inventory Intelligence — read-only safety stock and projections for InvenTree",
-        "guid": "https://pypi.org/project/asysia-inventree-plugin/",
-        "link": "https://pypi.org/project/asysia-inventree-plugin/",
-        "pubDate": "Mon, 21 Dec 2026 23:22:54 GMT",
-        "title": "asysia-inventree-plugin added to PyPI"
+        "description": "Official Python SDK for Sign-Pad by SignSecure. Send documents for e-signature and manage workflows.",
+        "guid": "https://pypi.org/project/sign-pad/",
+        "link": "https://pypi.org/project/sign-pad/",
+        "pubDate": "Tue, 22 Dec 2026 12:34:27 GMT",
+        "title": "sign-pad added to PyPI"
       },
       "source": "pypi",
-      "summary": "ASYSIA Inventory Intelligence — read-only safety stock and projections for InvenTree",
-      "title": "asysia-inventree-plugin",
-      "url": "https://pypi.org/project/asysia-inventree-plugin/"
+      "summary": "Official Python SDK for Sign-Pad by SignSecure. Send documents for e-signature and manage workflows.",
+      "title": "sign-pad",
+      "url": "https://pypi.org/project/sign-pad/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51005968",
+      "metadata": {
+        "author": "ayratmurtazin",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51005968",
+        "points": 1
+      },
+      "published_at": "2026-12-22T12:57:03Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "ayratmurtazin"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Show HN: Re-checking famous quant finance papers in <em>Python</em>"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/wondersome/quant-paper-checks"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_ayratmurtazin",
+          "story_51005968",
+          "show_hn"
+        ],
+        "author": "ayratmurtazin",
+        "children": [
+          51005975
+        ],
+        "created_at": "2026-12-22T12:57:03Z",
+        "created_at_i": 1797944223,
+        "num_comments": 0,
+        "objectID": "51005968",
+        "points": 1,
+        "story_id": 51005968,
+        "title": "Show HN: Re-checking famous quant finance papers in Python",
+        "updated_at": "2026-12-22T13:06:03Z",
+        "url": "https://github.com/wondersome/quant-paper-checks"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Show HN: Re-checking famous quant finance papers in Python",
+      "url": "https://github.com/wondersome/quant-paper-checks"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51005555",
+      "metadata": {
+        "author": "danebalia",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51005555",
+        "points": 2
+      },
+      "published_at": "2026-12-22T12:14:00Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "danebalia"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "How it works?\n1. Separate agents - spec, test, developer, architect, reviewer, security and auditor. Each has pre-defined policies on what they can and can't do. CEDAR to come.\n2. TDD - tests fail first, then work is driven to completion\n3. Strict controls - there are gates at each agent, and work changes are capped at 200 lines. If work exceeds budget, it's automatically split\n4. Sandbox - tests get no network, and agent can only access their AI provider. Immediate support is in Mac and Linux. If sandbox cannot be created, no work will be done or executed.\n5. Tripwires - canary tokens and decoys for detecting when agents go rogue<p>Evidence:\n1. We ported a popular <em>Python</em> library to Rust, and all 517 original tests pass. The agents never saw the tests to cheat the answers.\n2. Two wrong versions passed all the factory checks and gates, but only one was merged in the end.\n3. In 22 red team (attack drills) nothing escaped or was exfiltrated.<p>Limits:\n1. Very early alpha \n2. Attack drill was fully exercised only on MacOS.<p>Try it:\n1. The demo doesn't need an API key. You can add [simulate-breakout] to see an AI agent get caught :)"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: LightsOff – from GitHub issue to a PR for review"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://daneb.github.io/lightsOff/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_danebalia",
+          "story_51005555",
+          "show_hn"
+        ],
+        "author": "danebalia",
+        "created_at": "2026-12-22T12:14:00Z",
+        "created_at_i": 1797941640,
+        "num_comments": 0,
+        "objectID": "51005555",
+        "points": 2,
+        "story_id": 51005555,
+        "story_text": "How it works?\n1. Separate agents - spec, test, developer, architect, reviewer, security and auditor. Each has pre-defined policies on what they can and can&#x27;t do. CEDAR to come.\n2. TDD - tests fail first, then work is driven to completion\n3. Strict controls - there are gates at each agent, and work changes are capped at 200 lines. If work exceeds budget, it&#x27;s automatically split\n4. Sandbox - tests get no network, and agent can only access their AI provider. Immediate support is in Mac and Linux. If sandbox cannot be created, no work will be done or executed.\n5. Tripwires - canary tokens and decoys for detecting when agents go rogue<p>Evidence:\n1. We ported a popular Python library to Rust, and all 517 original tests pass. The agents never saw the tests to cheat the answers.\n2. Two wrong versions passed all the factory checks and gates, but only one was merged in the end.\n3. In 22 red team (attack drills) nothing escaped or was exfiltrated.<p>Limits:\n1. Very early alpha \n2. Attack drill was fully exercised only on MacOS.<p>Try it:\n1. The demo doesn&#x27;t need an API key. You can add [simulate-breakout] to see an AI agent get caught :)",
+        "title": "Show HN: LightsOff – from GitHub issue to a PR for review",
+        "updated_at": "2026-12-22T12:31:18Z",
+        "url": "https://daneb.github.io/lightsOff/"
+      },
+      "source": "hackernews",
+      "summary": "How it works?\n1. Separate agents - spec, test, developer, architect, reviewer, security and auditor. Each has pre-defined policies on what they can and can&#x27;t do. CEDAR to come.\n2. TDD - tests fail first, then work is driven to completion\n3. Strict controls - there are gates at each agent, and work changes are capped at 200 lines. If work exceeds budget, it&#x27;s automatically split\n4. Sandbox - tests get no network, and agent can only access their AI provider. Immediate support is in Mac and Linux. If sandbox cannot be created, no work will be done or executed.\n5. Tripwires - canary tokens and decoys for detecting when agents go rogue<p>Evidence:\n1. We ported a popular Python library to Rust, and all 517 original tests pass. The agents never saw the tests to cheat the answers.\n2. Two wrong versions passed all the factory checks and gates, but only one was merged in the end.\n3. In 22 red team (attack drills) nothing escaped or was exfiltrated.<p>Limits:\n1. Very early alpha \n2. Attack drill was fully exercised only on MacOS.<p>Try it:\n1. The demo doesn&#x27;t need an API key. You can add [simulate-breakout] to see an AI agent get caught :)",
+      "title": "Show HN: LightsOff – from GitHub issue to a PR for review",
+      "url": "https://daneb.github.io/lightsOff/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51003227",
+      "metadata": {
+        "author": "pythonic_hell",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51003227",
+        "points": 4
+      },
+      "published_at": "2026-12-22T08:04:47Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "<em>python</em>ic_hell"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "US lawmakers vote for controls on AI chip exports to China"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_pythonic_hell",
+          "story_51003227"
+        ],
+        "author": "pythonic_hell",
+        "children": [
+          51003228
+        ],
+        "created_at": "2026-12-22T08:04:47Z",
+        "created_at_i": 1797926687,
+        "num_comments": 1,
+        "objectID": "51003227",
+        "points": 4,
+        "story_id": 51003227,
+        "title": "US lawmakers vote for controls on AI chip exports to China",
+        "updated_at": "2026-12-22T11:25:47Z",
+        "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "US lawmakers vote for controls on AI chip exports to China",
+      "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51001764",
+      "metadata": {
+        "author": "dwak",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51001764",
+        "points": 2
+      },
+      "published_at": "2026-12-22T04:20:25Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "dwak"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "I built Ursa Agent, a free (not open source) task scheduler for Windows. It performs basic task automation functions, while providing extra features to make these kinds of automations less of a hassle.<p>I've managed automated tasks on Windows via Windows Task Scheduler for decades.  It's fine for a couple of tasks, but when the job fleet grows much beyond that, the pain points start to become visible.<p>Ursa Agent started as a personal project to solve my specific pain points.  It's now at a stage that I think a wider audience may get value from it.<p>Some of what it does beyond Windows Task Scheduler:<p>• Saves stdout/stderr + exit code + run status for every task run.<p>• Gives you options for defining task success/failure beyond just exit code. Think robocopy.  Or a program that exits with code 0, but prints something to stderr.<p>• Gives you an &quot;at a glance&quot; view of the health of your tasks.<p>• Built-in task types for PowerShell (powershell/pwsh), <em>Python</em>, Node.js, C# script files, T-SQL, and plain programs/bat/cmd.<p>• Option to store your script(s) inline with the task definition.<p>• Options to install missing runtimes in an isolated environment; Runtimes may be isolated or shared.<p>• Secure secret storage (variables) and injection (environment).<p>• Variables &amp; Environment at the node and task level.<p>• Supports multiple triggers per task, including cron expression schedules, directory watch, and remote (http) triggers so your CI or monitoring systems can trigger tasks.<p>• Timeline view so you can see all upcoming scheduled runs, not just the next one.<p>It installs as a Windows service.  You manage it from the included desktop app or a browser on the same machine.\nThere is no sign-up, no license key, no telemetry, and no limit on the number of installs.<p>The business model:  Ursa Agent is free. Forever.\nUrsa Central is a separate paid product for managing multiple Ursa Agent nodes from one dashboard. It includes additional features such as version-controlled settings and task definitions plus alerts.\nIf an Ursa Central license lapses, each Agent continues running its own tasks without interruption. You do not need Central to run Agent (or multiple Agent nodes).<p>It's Windows x64 for now.  Other OSes are being considered.<p>It's built on .NET 11, written primarily in C#, with Razor Pages for the UI.<p>I'd like feedback, especially from people running job fleets on Windows servers. Happy to answer any questions."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Ursa Agent – a free task scheduler for Windows"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://confound-it.com/ursa"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_dwak",
+          "story_51001764",
+          "show_hn"
+        ],
+        "author": "dwak",
+        "created_at": "2026-12-22T04:20:25Z",
+        "created_at_i": 1797913225,
+        "num_comments": 0,
+        "objectID": "51001764",
+        "points": 2,
+        "story_id": 51001764,
+        "story_text": "I built Ursa Agent, a free (not open source) task scheduler for Windows. It performs basic task automation functions, while providing extra features to make these kinds of automations less of a hassle.<p>I&#x27;ve managed automated tasks on Windows via Windows Task Scheduler for decades.  It&#x27;s fine for a couple of tasks, but when the job fleet grows much beyond that, the pain points start to become visible.<p>Ursa Agent started as a personal project to solve my specific pain points.  It&#x27;s now at a stage that I think a wider audience may get value from it.<p>Some of what it does beyond Windows Task Scheduler:<p>• Saves stdout&#x2F;stderr + exit code + run status for every task run.<p>• Gives you options for defining task success&#x2F;failure beyond just exit code. Think robocopy.  Or a program that exits with code 0, but prints something to stderr.<p>• Gives you an &quot;at a glance&quot; view of the health of your tasks.<p>• Built-in task types for PowerShell (powershell&#x2F;pwsh), Python, Node.js, C# script files, T-SQL, and plain programs&#x2F;bat&#x2F;cmd.<p>• Option to store your script(s) inline with the task definition.<p>• Options to install missing runtimes in an isolated environment; Runtimes may be isolated or shared.<p>• Secure secret storage (variables) and injection (environment).<p>• Variables &amp; Environment at the node and task level.<p>• Supports multiple triggers per task, including cron expression schedules, directory watch, and remote (http) triggers so your CI or monitoring systems can trigger tasks.<p>• Timeline view so you can see all upcoming scheduled runs, not just the next one.<p>It installs as a Windows service.  You manage it from the included desktop app or a browser on the same machine.\nThere is no sign-up, no license key, no telemetry, and no limit on the number of installs.<p>The business model:  Ursa Agent is free. Forever.\nUrsa Central is a separate paid product for managing multiple Ursa Agent nodes from one dashboard. It includes additional features such as version-controlled settings and task definitions plus alerts.\nIf an Ursa Central license lapses, each Agent continues running its own tasks without interruption. You do not need Central to run Agent (or multiple Agent nodes).<p>It&#x27;s Windows x64 for now.  Other OSes are being considered.<p>It&#x27;s built on .NET 11, written primarily in C#, with Razor Pages for the UI.<p>I&#x27;d like feedback, especially from people running job fleets on Windows servers. Happy to answer any questions.",
+        "title": "Show HN: Ursa Agent – a free task scheduler for Windows",
+        "updated_at": "2026-12-22T05:13:15Z",
+        "url": "https://confound-it.com/ursa"
+      },
+      "source": "hackernews",
+      "summary": "I built Ursa Agent, a free (not open source) task scheduler for Windows. It performs basic task automation functions, while providing extra features to make these kinds of automations less of a hassle.<p>I&#x27;ve managed automated tasks on Windows via Windows Task Scheduler for decades.  It&#x27;s fine for a couple of tasks, but when the job fleet grows much beyond that, the pain points start to become visible.<p>Ursa Agent started as a personal project to solve my specific pain points.  It&#x27;s now at a stage that I think a wider audience may get value from it.<p>Some of what it does beyond Windows Task Scheduler:<p>• Saves stdout&#x2F;stderr + exit code + run status for every task run.<p>• Gives you options for defining task success&#x2F;failure beyond just exit code. Think robocopy.  Or a program that exits with code 0, but prints something to stderr.<p>• Gives you an &quot;at a glance&quot; view of the health of your tasks.<p>• Built-in task types for PowerShell (powershell&#x2F;pwsh), Python, Node.js, C# script files, T-SQL, and plain programs&#x2F;bat&#x2F;cmd.<p>• Option to store your script(s) inline with the task definition.<p>• Options to install missing runtimes in an isolated environment; Runtimes may be isolated or shared.<p>• Secure secret storage (variables) and injection (environment).<p>• Variables &amp; Environment at the node and task level.<p>• Supports multiple triggers per task, including cron expression schedules, directory watch, and remote (http) triggers so your CI or monitoring systems can trigger tasks.<p>• Timeline view so you can see all upcoming scheduled runs, not just the next one.<p>It installs as a Windows service.  You manage it from the included desktop app or a browser on the same machine.\nThere is no sign-up, no license key, no telemetry, and no limit on the number of installs.<p>The business model:  Ursa Agent is free. Forever.\nUrsa Central is a separate paid product for managing multiple Ursa Agent nodes from one dashboard. It includes additional features such as version-controlled settings and task definitions plus alerts.\nIf an Ursa Central license lapses, each Agent continues running its own tasks without interruption. You do not need Central to run Agent (or multiple Agent nodes).<p>It&#x27;s Windows x64 for now.  Other OSes are being considered.<p>It&#x27;s built on .NET 11, written primarily in C#, with Razor Pages for the UI.<p>I&#x27;d like feedback, especially from people running job fleets on Windows servers. Happy to answer any questions.",
+      "title": "Show HN: Ursa Agent – a free task scheduler for Windows",
+      "url": "https://confound-it.com/ursa"
     },
     {
       "analysis": {
@@ -456,7 +702,7 @@
       "id": "hackernews:50997037",
       "metadata": {
         "author": "tijmentiming",
-        "comments": 0,
+        "comments": 1,
         "hn_url": "https://news.ycombinator.com/item?id=50997037",
         "points": 3
       },
@@ -495,17 +741,18 @@
         ],
         "author": "tijmentiming",
         "children": [
+          51001793,
           50997345
         ],
         "created_at": "2026-12-21T20:43:14Z",
         "created_at_i": 1797885794,
-        "num_comments": 0,
+        "num_comments": 1,
         "objectID": "50997037",
         "points": 3,
         "story_id": 50997037,
         "story_text": "I started with Eise before &quot;vibe-coding&quot; back in 2023, and implemented a combination of client side preprocessing in the browser, and a server-side fork of a python project (Planetary System Stacker) where all the difficult algorithms ran. This wasn&#x27;t scalable. In the mean-time I was able to fork all algorithms to GPU shaders with the help of Claude. And now Eise is a worthy and fast competitor of Autostakkert! In my humble opinion :). If you don&#x27;t have videos of planets, no worries, you can run a demo stack process by clicking &quot;try a sample Jupiter clip&quot;. Device support is mainly Desktop.",
         "title": "Show HN: Planetary image stacking that runs in the browser with WebGPU",
-        "updated_at": "2026-12-21T21:09:16Z",
+        "updated_at": "2026-12-22T04:26:45Z",
         "url": "https://eise.app/"
       },
       "source": "hackernews",
@@ -756,61 +1003,6 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "hackernews:50986373",
-      "metadata": {
-        "author": "pwython",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50986373",
-        "points": 1
-      },
-      "published_at": "2026-12-21T05:58:29Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "fullyHighlighted": true,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "<em>pwython</em>"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Thirteen Hours on a Silent Earth"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://octopus-os.si/experiments/silent-earth-autonomy/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_pwython",
-          "story_50986373"
-        ],
-        "author": "pwython",
-        "created_at": "2026-12-21T05:58:29Z",
-        "created_at_i": 1797832709,
-        "num_comments": 0,
-        "objectID": "50986373",
-        "points": 1,
-        "story_id": 50986373,
-        "title": "Thirteen Hours on a Silent Earth",
-        "updated_at": "2026-12-21T05:59:27Z",
-        "url": "https://octopus-os.si/experiments/silent-earth-autonomy/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Thirteen Hours on a Silent Earth",
-      "url": "https://octopus-os.si/experiments/silent-earth-autonomy/"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
       "id": "hackernews:50986078",
       "metadata": {
         "author": "ubutler",
@@ -881,7 +1073,7 @@
         "author": "bienestre",
         "comments": 45,
         "hn_url": "https://news.ycombinator.com/item?id=50983558",
-        "points": 118
+        "points": 120
       },
       "published_at": "2026-12-21T00:30:04Z",
       "raw": {
@@ -914,15 +1106,15 @@
         "author": "bienestre",
         "children": [
           50984128,
-          50995672,
           50986592,
           50984217,
-          50988542,
+          50995672,
           50984901,
-          50984301,
+          50988542,
           50987953,
-          50988751,
+          50984301,
           50985114,
+          50988751,
           50985966,
           50984734,
           50985757
@@ -931,11 +1123,11 @@
         "created_at_i": 1797813004,
         "num_comments": 45,
         "objectID": "50983558",
-        "points": 118,
+        "points": 120,
         "story_id": 50983558,
         "story_text": "Windows NT 4.0&#x27;s AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn&#x27;t find this documented on standard Easter egg indexes.<p>See it in action (GIF): https:&#x2F;&#x2F;i.imgur.com&#x2F;lMyhlc7.gif<p>To trigger it, play an AVI file in MCI&#x27;s default playback window (e.g., mplay32.exe, File&gt;Open&gt;[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2:<p>click click ... click click click click ... click click<p>Clicks within a group must be under 300ms apart, and the two pauses must be between 500ms and 1500ms. This spells out &quot;AVI&quot; (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don&#x27;t matter.<p>The video stops, then the credits scroll up over a black background with rainbow-coloured text.<p>Tested on Windows NT 4.0 Build 1381, service pack 6.<p>mciavi32.dll 4.00, linked 1999-02-23, 90,896 bytes\nSHA-256 92f7c51a42b9c5b2dd478de6737c3d6093e96f4cec33653df50a629732c2c1c1\nResource MMSCR&#x2F;MMS is 1,100 bytes in the build I have\nArrays are at file offsets 0x108C0 &#x2F; 0x108E0\nClick check is at file offset 0xCB1E (VA 0x7641CB1E)<p>To test this on your own copy:<p>1. Locate the DLL. On an installed system, it&#x27;s %SystemRoot%\\system32\\MCIAVI32.DLL. On the install CD, it&#x27;s compressed as \\I386\\MCIAVI32.DL_ (use command &quot;expand MCIAVI32.DL_ mciavi32.dll&quot; to decompress).<p>2. Check the resource (no disassembler needed). The credits sit in a custom resource of type &quot;MMSCR&quot;, name &quot;MMS&quot;, XOR-encrypted with a running key, 0x80 | (i &amp; 0x7f). With Python and pefile (pip install pefile):<p><pre><code>   python -c &quot;import pefile,sys;p=pefile.PE(sys.argv[1]);t=[e for e in p.DIRECTORY_ENTRY_RESOURCE.entries if str(e.name)==&#x27;MMSCR&#x27;][0];l=t.directory.entries[0].directory.entries[0].data.struct;d=p.get_data(l.OffsetToData,l.Size);print(bytes(b^(128|i&amp;127) for i,b in enumerate(d)).split(b&#x27;@&#x27;)[0].decode(&#x27;latin1&#x27;))&quot; MCIAVI32.DLL\n\n   If you don&#x27;t have the pefile, extract it with a tool like Resource Hacker as MMS.bin instead and run:\n\n   python -c &quot;import sys;print(bytes(b^(128|i&amp;127) for i,b in enumerate(open(sys.argv[1],&#x27;rb&#x27;).read())).split(b&#x27;@&#x27;)[0].decode(&#x27;latin1&#x27;))&quot; MMS.bin\n</code></pre>\n3. The click gaps are defined in two arrays of seven DWORDs in .data. 300,1500,300,300,300,1500,300 (upper) and 0,500,0,0,0,500,0 (lower). The WM_LBUTTONDOWN case of the playback window&#x27;s procedure calls timeGetTime, checks the gap against both arrays, counts to 7, stops playback, and calls the routine that loads L&quot;MMSCR&quot;.<p>If anyone has seen this before, let me know in the comments.",
         "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
-        "updated_at": "2026-12-21T23:42:00Z"
+        "updated_at": "2026-12-22T09:11:46Z"
       },
       "source": "hackernews",
       "summary": "Windows NT 4.0&#x27;s AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn&#x27;t find this documented on standard Easter egg indexes.<p>See it in action (GIF): https:&#x2F;&#x2F;i.imgur.com&#x2F;lMyhlc7.gif<p>To trigger it, play an AVI file in MCI&#x27;s default playback window (e.g., mplay32.exe, File&gt;Open&gt;[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2:<p>click click ... click click click click ... click click<p>Clicks within a group must be under 300ms apart, and the two pauses must be between 500ms and 1500ms. This spells out &quot;AVI&quot; (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don&#x27;t matter.<p>The video stops, then the credits scroll up over a black background with rainbow-coloured text.<p>Tested on Windows NT 4.0 Build 1381, service pack 6.<p>mciavi32.dll 4.00, linked 1999-02-23, 90,896 bytes\nSHA-256 92f7c51a42b9c5b2dd478de6737c3d6093e96f4cec33653df50a629732c2c1c1\nResource MMSCR&#x2F;MMS is 1,100 bytes in the build I have\nArrays are at file offsets 0x108C0 &#x2F; 0x108E0\nClick check is at file offset 0xCB1E (VA 0x7641CB1E)<p>To test this on your own copy:<p>1. Locate the DLL. On an installed system, it&#x27;s %SystemRoot%\\system32\\MCIAVI32.DLL. On the install CD, it&#x27;s compressed as \\I386\\MCIAVI32.DL_ (use command &quot;expand MCIAVI32.DL_ mciavi32.dll&quot; to decompress).<p>2. Check the resource (no disassembler needed). The credits sit in a custom resource of type &quot;MMSCR&quot;, name &quot;MMS&quot;, XOR-encrypted with a running key, 0x80 | (i &amp; 0x7f). With Python and pefile (pip install pefile):<p><pre><code>   python -c &quot;import pefile,sys;p=pefile.PE(sys.argv[1]);t=[e for e in p.DIRECTORY_ENTRY_RESOURCE.entries if str(e.name)==&#x27;MMSCR&#x27;][0];l=t.directory.entries[0].directory.entries[0].data.struct;d=p.get_data(l.OffsetToData,l.Size);print(bytes(b^(128|i&amp;127) for i,b in enumerate(d)).split(b&#x27;@&#x27;)[0].decode(&#x27;latin1&#x27;))&quot; MCIAVI32.DLL\n\n   If you don&#x27;t have the pefile, extract it with a tool like Resource Hacker as MMS.bin instead and run:\n\n   python -c &quot;import sys;print(bytes(b^(128|i&amp;127) for i,b in enumerate(open(sys.argv[1],&#x27;rb&#x27;).read())).split(b&#x27;@&#x27;)[0].decode(&#x27;latin1&#x27;))&quot; MMS.bin\n</code></pre>\n3. The click gaps are defined in two arrays of seven DWORDs in .data. 300,1500,300,300,300,1500,300 (upper) and 0,500,0,0,0,500,0 (lower). The WM_LBUTTONDOWN case of the playback window&#x27;s procedure calls timeGetTime, checks the gap against both arrays, counts to 7, stops playback, and calls the routine that loads L&quot;MMSCR&quot;.<p>If anyone has seen this before, let me know in the comments.",
@@ -1490,177 +1682,6 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "hackernews:50962705",
-      "metadata": {
-        "author": "kasperni",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50962705",
-        "points": 1
-      },
-      "published_at": "2026-12-19T07:49:53Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "kasperni"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Porting a <em>Python</em> DNS Server to Rattle"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://twitter.com/john_lam/status/2134065894167097598"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_kasperni",
-          "story_50962705"
-        ],
-        "author": "kasperni",
-        "created_at": "2026-12-19T07:49:53Z",
-        "created_at_i": 1797666593,
-        "num_comments": 0,
-        "objectID": "50962705",
-        "points": 1,
-        "story_id": 50962705,
-        "title": "Porting a Python DNS Server to Rattle",
-        "updated_at": "2026-12-19T07:52:05Z",
-        "url": "https://twitter.com/john_lam/status/2134065894167097598"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Porting a Python DNS Server to Rattle",
-      "url": "https://twitter.com/john_lam/status/2134065894167097598"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50961275",
-      "metadata": {
-        "author": "lumpa",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50961275",
-        "points": 3
-      },
-      "published_at": "2026-12-19T04:07:27Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "lumpa"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "The State of <em>Python</em> 2026: Key Takeaways and Ecosystem Trends"
-          },
-          "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "https://blog.jetbrains.com/pycharm/2026/12/the-state-of-<em>python</em>-2026-key-takeaways-and-ecosystem-trends/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_lumpa",
-          "story_50961275"
-        ],
-        "author": "lumpa",
-        "created_at": "2026-12-19T04:07:27Z",
-        "created_at_i": 1797653247,
-        "num_comments": 0,
-        "objectID": "50961275",
-        "points": 3,
-        "story_id": 50961275,
-        "title": "The State of Python 2026: Key Takeaways and Ecosystem Trends",
-        "updated_at": "2026-12-19T04:59:49Z",
-        "url": "https://blog.jetbrains.com/pycharm/2026/12/the-state-of-python-2026-key-takeaways-and-ecosystem-trends/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "The State of Python 2026: Key Takeaways and Ecosystem Trends",
-      "url": "https://blog.jetbrains.com/pycharm/2026/12/the-state-of-python-2026-key-takeaways-and-ecosystem-trends/"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50957465",
-      "metadata": {
-        "author": "rmason",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50957465",
-        "points": 2
-      },
-      "published_at": "2026-12-18T21:21:26Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "rmason"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU"
-          },
-          "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-<em>python</em>-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_rmason",
-          "story_50957465"
-        ],
-        "author": "rmason",
-        "children": [
-          50965935
-        ],
-        "created_at": "2026-12-18T21:21:26Z",
-        "created_at_i": 1797628886,
-        "num_comments": 0,
-        "objectID": "50957465",
-        "points": 2,
-        "story_id": 50957465,
-        "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
-        "updated_at": "2026-12-19T15:28:20Z",
-        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
       "id": "github-marketplace:/marketplace/actions/datamodel-code-generator",
       "metadata": {
         "listing_type": "actions"
@@ -2067,32 +2088,6 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "github-marketplace:/marketplace/apps/myget",
-      "metadata": {
-        "listing_type": "apps"
-      },
-      "published_at": null,
-      "raw": {
-        "bgColor": "ffffff",
-        "copilotApp": false,
-        "id": 469,
-        "isVerifiedOwner": false,
-        "listingLogoUrl": "https://avatars.githubusercontent.com/ml/469?s=400&v=4",
-        "name": "MyGet",
-        "shortDescription": "Artifact and Package Repositories: Hosted NuGet, npm, Bower, Maven, PHP, VSIX, Python PyPI & RubyGems feeds",
-        "slug": "myget",
-        "type": "marketplace_listing"
-      },
-      "source": "github_marketplace",
-      "summary": "Artifact and Package Repositories: Hosted NuGet, npm, Bower, Maven, PHP, VSIX, Python PyPI & RubyGems feeds",
-      "title": "MyGet",
-      "url": "https://github.com/marketplace/apps/myget"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
       "id": "github-marketplace:/marketplace/apps/helipod-app",
       "metadata": {
         "listing_type": "apps"
@@ -2113,6 +2108,32 @@
       "summary": "Cloud platform that connects to your GitHub repositories with push-to-deploy, automatic SSL, and custom domains",
       "title": "Helipod.app",
       "url": "https://github.com/marketplace/apps/helipod-app"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "github-marketplace:/marketplace/apps/myget",
+      "metadata": {
+        "listing_type": "apps"
+      },
+      "published_at": null,
+      "raw": {
+        "bgColor": "ffffff",
+        "copilotApp": false,
+        "id": 469,
+        "isVerifiedOwner": false,
+        "listingLogoUrl": "https://avatars.githubusercontent.com/ml/469?s=400&v=4",
+        "name": "MyGet",
+        "shortDescription": "Artifact and Package Repositories: Hosted NuGet, npm, Bower, Maven, PHP, VSIX, Python PyPI & RubyGems feeds",
+        "slug": "myget",
+        "type": "marketplace_listing"
+      },
+      "source": "github_marketplace",
+      "summary": "Artifact and Package Repositories: Hosted NuGet, npm, Bower, Maven, PHP, VSIX, Python PyPI & RubyGems feeds",
+      "title": "MyGet",
+      "url": "https://github.com/marketplace/apps/myget"
     },
     {
       "analysis": {
@@ -2167,7 +2188,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-22T00:18:47.282405+00:00",
+  "generated_at": "2026-12-22T13:48:47.783936+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
