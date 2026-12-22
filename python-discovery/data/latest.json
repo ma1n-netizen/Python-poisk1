@@ -12,446 +12,573 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:carlaverse",
+      "id": "pypi:dex-connector-microsoft-todo",
       "metadata": {
-        "package_name": "carlaverse"
+        "package_name": "dex-connector-microsoft-todo"
       },
-      "published_at": "Tue, 22 Dec 2026 13:00:27 GMT",
+      "published_at": "Tue, 22 Dec 2026 22:30:52 GMT",
       "raw": {
-        "author": "patrick.rebling@h-ka.de",
-        "description": "CARLAverse convenience meta-package (installs carlaverse-tools)",
-        "guid": "https://pypi.org/project/carlaverse/",
-        "link": "https://pypi.org/project/carlaverse/",
-        "pubDate": "Tue, 22 Dec 2026 13:00:27 GMT",
-        "title": "carlaverse added to PyPI"
+        "description": "Microsoft To Do connector for Dex Flows",
+        "guid": "https://pypi.org/project/dex-connector-microsoft-todo/",
+        "link": "https://pypi.org/project/dex-connector-microsoft-todo/",
+        "pubDate": "Tue, 22 Dec 2026 22:30:52 GMT",
+        "title": "dex-connector-microsoft-todo added to PyPI"
       },
       "source": "pypi",
-      "summary": "CARLAverse convenience meta-package (installs carlaverse-tools)",
-      "title": "carlaverse",
-      "url": "https://pypi.org/project/carlaverse/"
+      "summary": "Microsoft To Do connector for Dex Flows",
+      "title": "dex-connector-microsoft-todo",
+      "url": "https://pypi.org/project/dex-connector-microsoft-todo/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:carlaverse-tools",
+      "id": "pypi:feelpp-cli",
       "metadata": {
-        "package_name": "carlaverse-tools"
+        "package_name": "feelpp-cli"
       },
-      "published_at": "Tue, 22 Dec 2026 13:00:24 GMT",
+      "published_at": "Tue, 22 Dec 2026 22:30:27 GMT",
       "raw": {
-        "author": "patrick.rebling@h-ka.de",
-        "description": "CARLAverse tool box package",
-        "guid": "https://pypi.org/project/carlaverse-tools/",
-        "link": "https://pypi.org/project/carlaverse-tools/",
-        "pubDate": "Tue, 22 Dec 2026 13:00:24 GMT",
-        "title": "carlaverse-tools added to PyPI"
+        "author": "christophe.prudhomme@feelpp.org",
+        "description": "Run Feel++ examples with native packages, Docker, Apptainer or Slurm",
+        "guid": "https://pypi.org/project/feelpp-cli/",
+        "link": "https://pypi.org/project/feelpp-cli/",
+        "pubDate": "Tue, 22 Dec 2026 22:30:27 GMT",
+        "title": "feelpp-cli added to PyPI"
       },
       "source": "pypi",
-      "summary": "CARLAverse tool box package",
-      "title": "carlaverse-tools",
-      "url": "https://pypi.org/project/carlaverse-tools/"
+      "summary": "Run Feel++ examples with native packages, Docker, Apptainer or Slurm",
+      "title": "feelpp-cli",
+      "url": "https://pypi.org/project/feelpp-cli/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:helm-valuetrace",
+      "id": "pypi:django-sysmon",
       "metadata": {
-        "package_name": "helm-valuetrace"
+        "package_name": "django-sysmon"
       },
-      "published_at": "Tue, 22 Dec 2026 12:59:33 GMT",
+      "published_at": "Tue, 22 Dec 2026 22:30:14 GMT",
       "raw": {
-        "description": "Trace, validate, and compare values used by Helm charts",
-        "guid": "https://pypi.org/project/helm-valuetrace/",
-        "link": "https://pypi.org/project/helm-valuetrace/",
-        "pubDate": "Tue, 22 Dec 2026 12:59:33 GMT",
-        "title": "helm-valuetrace added to PyPI"
+        "description": "A lightweight, live system monitoring dashboard for Django.",
+        "guid": "https://pypi.org/project/django-sysmon/",
+        "link": "https://pypi.org/project/django-sysmon/",
+        "pubDate": "Tue, 22 Dec 2026 22:30:14 GMT",
+        "title": "django-sysmon added to PyPI"
       },
       "source": "pypi",
-      "summary": "Trace, validate, and compare values used by Helm charts",
-      "title": "helm-valuetrace",
-      "url": "https://pypi.org/project/helm-valuetrace/"
+      "summary": "A lightweight, live system monitoring dashboard for Django.",
+      "title": "django-sysmon",
+      "url": "https://pypi.org/project/django-sysmon/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:agentsec-scan",
+      "id": "pypi:foundgine-codegen",
       "metadata": {
-        "package_name": "agentsec-scan"
+        "package_name": "foundgine-codegen"
       },
-      "published_at": "Tue, 22 Dec 2026 12:59:22 GMT",
+      "published_at": "Tue, 22 Dec 2026 22:29:52 GMT",
       "raw": {
-        "description": "Infrastructure, workflow and inventory scanners for the AI Agent Security Toolkit.",
-        "guid": "https://pypi.org/project/agentsec-scan/",
-        "link": "https://pypi.org/project/agentsec-scan/",
-        "pubDate": "Tue, 22 Dec 2026 12:59:22 GMT",
-        "title": "agentsec-scan added to PyPI"
+        "description": "Generate Foundgine solutions (C# and Java) from a YAML setup",
+        "guid": "https://pypi.org/project/foundgine-codegen/",
+        "link": "https://pypi.org/project/foundgine-codegen/",
+        "pubDate": "Tue, 22 Dec 2026 22:29:52 GMT",
+        "title": "foundgine-codegen added to PyPI"
       },
       "source": "pypi",
-      "summary": "Infrastructure, workflow and inventory scanners for the AI Agent Security Toolkit.",
-      "title": "agentsec-scan",
-      "url": "https://pypi.org/project/agentsec-scan/"
+      "summary": "Generate Foundgine solutions (C# and Java) from a YAML setup",
+      "title": "foundgine-codegen",
+      "url": "https://pypi.org/project/foundgine-codegen/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:agentsec-litellm",
+      "id": "pypi:algovoi-bubble-production",
       "metadata": {
-        "package_name": "agentsec-litellm"
+        "package_name": "algovoi-bubble-production"
       },
-      "published_at": "Tue, 22 Dec 2026 12:59:21 GMT",
+      "published_at": "Tue, 22 Dec 2026 22:27:11 GMT",
       "raw": {
-        "description": "LiteLLM proxy guardrail for the AI Agent Security Toolkit.",
-        "guid": "https://pypi.org/project/agentsec-litellm/",
-        "link": "https://pypi.org/project/agentsec-litellm/",
-        "pubDate": "Tue, 22 Dec 2026 12:59:21 GMT",
-        "title": "agentsec-litellm added to PyPI"
+        "description": "Additive post-v1 production control overlays for AlgoVoi Bubble",
+        "guid": "https://pypi.org/project/algovoi-bubble-production/",
+        "link": "https://pypi.org/project/algovoi-bubble-production/",
+        "pubDate": "Tue, 22 Dec 2026 22:27:11 GMT",
+        "title": "algovoi-bubble-production added to PyPI"
       },
       "source": "pypi",
-      "summary": "LiteLLM proxy guardrail for the AI Agent Security Toolkit.",
-      "title": "agentsec-litellm",
-      "url": "https://pypi.org/project/agentsec-litellm/"
+      "summary": "Additive post-v1 production control overlays for AlgoVoi Bubble",
+      "title": "algovoi-bubble-production",
+      "url": "https://pypi.org/project/algovoi-bubble-production/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:tracksy",
+      "id": "pypi:detaint",
       "metadata": {
-        "package_name": "tracksy"
+        "package_name": "detaint"
       },
-      "published_at": "Tue, 22 Dec 2026 12:57:17 GMT",
+      "published_at": "Tue, 22 Dec 2026 22:26:13 GMT",
       "raw": {
-        "description": "Credential-free music catalog search and download",
-        "guid": "https://pypi.org/project/tracksy/",
-        "link": "https://pypi.org/project/tracksy/",
-        "pubDate": "Tue, 22 Dec 2026 12:57:17 GMT",
-        "title": "tracksy added to PyPI"
+        "description": "Remove what poisoned inputs left behind in coding agents, and keep everything else.",
+        "guid": "https://pypi.org/project/detaint/",
+        "link": "https://pypi.org/project/detaint/",
+        "pubDate": "Tue, 22 Dec 2026 22:26:13 GMT",
+        "title": "detaint added to PyPI"
       },
       "source": "pypi",
-      "summary": "Credential-free music catalog search and download",
-      "title": "tracksy",
-      "url": "https://pypi.org/project/tracksy/"
+      "summary": "Remove what poisoned inputs left behind in coding agents, and keep everything else.",
+      "title": "detaint",
+      "url": "https://pypi.org/project/detaint/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:larklens",
+      "id": "pypi:uplift-compare",
       "metadata": {
-        "package_name": "larklens"
+        "package_name": "uplift-compare"
       },
-      "published_at": "Tue, 22 Dec 2026 12:56:32 GMT",
+      "published_at": "Tue, 22 Dec 2026 22:25:19 GMT",
       "raw": {
-        "author": "xjrr119911@gmail.com",
-        "description": "Out-of-the-box singing and lip-sync analysis: Spleeter vocal separation + Praat pitch contours",
-        "guid": "https://pypi.org/project/larklens/",
-        "link": "https://pypi.org/project/larklens/",
-        "pubDate": "Tue, 22 Dec 2026 12:56:32 GMT",
-        "title": "larklens added to PyPI"
+        "description": "Paired intervals and detectable differences for uplift models compared on one randomised test set",
+        "guid": "https://pypi.org/project/uplift-compare/",
+        "link": "https://pypi.org/project/uplift-compare/",
+        "pubDate": "Tue, 22 Dec 2026 22:25:19 GMT",
+        "title": "uplift-compare added to PyPI"
       },
       "source": "pypi",
-      "summary": "Out-of-the-box singing and lip-sync analysis: Spleeter vocal separation + Praat pitch contours",
-      "title": "larklens",
-      "url": "https://pypi.org/project/larklens/"
+      "summary": "Paired intervals and detectable differences for uplift models compared on one randomised test set",
+      "title": "uplift-compare",
+      "url": "https://pypi.org/project/uplift-compare/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:bourbon-rl",
+      "id": "pypi:ope-checks",
       "metadata": {
-        "package_name": "bourbon-rl"
+        "package_name": "ope-checks"
       },
-      "published_at": "Tue, 22 Dec 2026 12:56:13 GMT",
+      "published_at": "Tue, 22 Dec 2026 22:24:21 GMT",
       "raw": {
-        "description": "Easy 3D and 2D reinforcement learning simulator: physics, training, and live viewing in one package",
-        "guid": "https://pypi.org/project/bourbon-rl/",
-        "link": "https://pypi.org/project/bourbon-rl/",
-        "pubDate": "Tue, 22 Dec 2026 12:56:13 GMT",
-        "title": "bourbon-rl added to PyPI"
+        "description": "Block-bootstrap intervals for off-policy estimates, and a check of their coverage",
+        "guid": "https://pypi.org/project/ope-checks/",
+        "link": "https://pypi.org/project/ope-checks/",
+        "pubDate": "Tue, 22 Dec 2026 22:24:21 GMT",
+        "title": "ope-checks added to PyPI"
       },
       "source": "pypi",
-      "summary": "Easy 3D and 2D reinforcement learning simulator: physics, training, and live viewing in one package",
-      "title": "bourbon-rl",
-      "url": "https://pypi.org/project/bourbon-rl/"
+      "summary": "Block-bootstrap intervals for off-policy estimates, and a check of their coverage",
+      "title": "ope-checks",
+      "url": "https://pypi.org/project/ope-checks/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:real-recording",
+      "id": "pypi:push-lab-ope",
       "metadata": {
-        "package_name": "real-recording"
+        "package_name": "push-lab-ope"
       },
-      "published_at": "Tue, 22 Dec 2026 12:54:05 GMT",
+      "published_at": "Tue, 22 Dec 2026 22:24:19 GMT",
       "raw": {
-        "description": "Scripted screen recordings with a real cursor, in real apps: one command turns a short Python flow file into a checked 1080p60 clip.",
-        "guid": "https://pypi.org/project/real-recording/",
-        "link": "https://pypi.org/project/real-recording/",
-        "pubDate": "Tue, 22 Dec 2026 12:54:05 GMT",
-        "title": "real-recording added to PyPI"
+        "description": "Off-policy estimates with cluster bootstrap intervals for logged notification rounds",
+        "guid": "https://pypi.org/project/push-lab-ope/",
+        "link": "https://pypi.org/project/push-lab-ope/",
+        "pubDate": "Tue, 22 Dec 2026 22:24:19 GMT",
+        "title": "push-lab-ope added to PyPI"
       },
       "source": "pypi",
-      "summary": "Scripted screen recordings with a real cursor, in real apps: one command turns a short Python flow file into a checked 1080p60 clip.",
-      "title": "real-recording",
-      "url": "https://pypi.org/project/real-recording/"
+      "summary": "Off-policy estimates with cluster bootstrap intervals for logged notification rounds",
+      "title": "push-lab-ope",
+      "url": "https://pypi.org/project/push-lab-ope/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:luarecomp",
+      "id": "pypi:prompt-token-optimizer",
       "metadata": {
-        "package_name": "luarecomp"
+        "package_name": "prompt-token-optimizer"
       },
-      "published_at": "Tue, 22 Dec 2026 12:53:02 GMT",
+      "published_at": "Tue, 22 Dec 2026 22:24:16 GMT",
       "raw": {
-        "description": "Compile, convert and validate custom Lua 5.1-5.4 and LuaJIT bytecode with a CLI and Python API",
-        "guid": "https://pypi.org/project/luarecomp/",
-        "link": "https://pypi.org/project/luarecomp/",
-        "pubDate": "Tue, 22 Dec 2026 12:53:02 GMT",
-        "title": "luarecomp added to PyPI"
+        "description": "Reduce AI token usage without quality loss, humanize machine outputs, and track cost savings",
+        "guid": "https://pypi.org/project/prompt-token-optimizer/",
+        "link": "https://pypi.org/project/prompt-token-optimizer/",
+        "pubDate": "Tue, 22 Dec 2026 22:24:16 GMT",
+        "title": "prompt-token-optimizer added to PyPI"
       },
       "source": "pypi",
-      "summary": "Compile, convert and validate custom Lua 5.1-5.4 and LuaJIT bytecode with a CLI and Python API",
-      "title": "luarecomp",
-      "url": "https://pypi.org/project/luarecomp/"
+      "summary": "Reduce AI token usage without quality loss, humanize machine outputs, and track cost savings",
+      "title": "prompt-token-optimizer",
+      "url": "https://pypi.org/project/prompt-token-optimizer/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:kiro-swap",
+      "id": "pypi:airunsondata",
       "metadata": {
-        "package_name": "kiro-swap"
+        "package_name": "airunsondata"
       },
-      "published_at": "Tue, 22 Dec 2026 12:49:21 GMT",
+      "published_at": "Tue, 22 Dec 2026 22:18:11 GMT",
       "raw": {
-        "description": "Multi-account switcher for kiro-cli",
-        "guid": "https://pypi.org/project/kiro-swap/",
-        "link": "https://pypi.org/project/kiro-swap/",
-        "pubDate": "Tue, 22 Dec 2026 12:49:21 GMT",
-        "title": "kiro-swap added to PyPI"
+        "author": "hello@airunsondata.com",
+        "description": "The AI Runs on Data toolset: open-source tools for AI and data engineering.",
+        "guid": "https://pypi.org/project/airunsondata/",
+        "link": "https://pypi.org/project/airunsondata/",
+        "pubDate": "Tue, 22 Dec 2026 22:18:11 GMT",
+        "title": "airunsondata added to PyPI"
       },
       "source": "pypi",
-      "summary": "Multi-account switcher for kiro-cli",
-      "title": "kiro-swap",
-      "url": "https://pypi.org/project/kiro-swap/"
+      "summary": "The AI Runs on Data toolset: open-source tools for AI and data engineering.",
+      "title": "airunsondata",
+      "url": "https://pypi.org/project/airunsondata/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:dfpo",
+      "id": "pypi:deskline",
       "metadata": {
-        "package_name": "dfpo"
+        "package_name": "deskline"
       },
-      "published_at": "Tue, 22 Dec 2026 12:48:52 GMT",
+      "published_at": "Tue, 22 Dec 2026 22:16:39 GMT",
       "raw": {
-        "author": "wangchaoanhui@126.com",
-        "description": "Dual-filter Parker–Oldenburg bathymetric inversion from marine gravity and ship soundings",
-        "guid": "https://pypi.org/project/dfpo/",
-        "link": "https://pypi.org/project/dfpo/",
-        "pubDate": "Tue, 22 Dec 2026 12:48:52 GMT",
-        "title": "dfpo added to PyPI"
+        "author": "aidansowa@deskline.dev",
+        "description": "Python SDK for Deskline unified API: connectors, Vault, REST dispatch, MCP, custom fields, webhooks, and change feed.",
+        "guid": "https://pypi.org/project/deskline/",
+        "link": "https://pypi.org/project/deskline/",
+        "pubDate": "Tue, 22 Dec 2026 22:16:39 GMT",
+        "title": "deskline added to PyPI"
       },
       "source": "pypi",
-      "summary": "Dual-filter Parker–Oldenburg bathymetric inversion from marine gravity and ship soundings",
-      "title": "dfpo",
-      "url": "https://pypi.org/project/dfpo/"
+      "summary": "Python SDK for Deskline unified API: connectors, Vault, REST dispatch, MCP, custom fields, webhooks, and change feed.",
+      "title": "deskline",
+      "url": "https://pypi.org/project/deskline/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:birefnet-torch",
+      "id": "pypi:miracledb-client",
       "metadata": {
-        "package_name": "birefnet-torch"
+        "package_name": "miracledb-client"
       },
-      "published_at": "Tue, 22 Dec 2026 12:47:00 GMT",
+      "published_at": "Tue, 22 Dec 2026 22:15:10 GMT",
       "raw": {
-        "description": "BiRefNet's background-removal network for inference in PyTorch: no transformers, timm, kornia or einops, no code from the hub",
-        "guid": "https://pypi.org/project/birefnet-torch/",
-        "link": "https://pypi.org/project/birefnet-torch/",
-        "pubDate": "Tue, 22 Dec 2026 12:47:00 GMT",
-        "title": "birefnet-torch added to PyPI"
+        "description": "Official Python client (asyncio and sync) for MiracleDB, the SQL database that keeps every version of every row.",
+        "guid": "https://pypi.org/project/miracledb-client/",
+        "link": "https://pypi.org/project/miracledb-client/",
+        "pubDate": "Tue, 22 Dec 2026 22:15:10 GMT",
+        "title": "miracledb-client added to PyPI"
       },
       "source": "pypi",
-      "summary": "BiRefNet's background-removal network for inference in PyTorch: no transformers, timm, kornia or einops, no code from the hub",
-      "title": "birefnet-torch",
-      "url": "https://pypi.org/project/birefnet-torch/"
+      "summary": "Official Python client (asyncio and sync) for MiracleDB, the SQL database that keeps every version of every row.",
+      "title": "miracledb-client",
+      "url": "https://pypi.org/project/miracledb-client/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:xlcompat",
+      "id": "pypi:headron",
       "metadata": {
-        "package_name": "xlcompat"
+        "package_name": "headron"
       },
-      "published_at": "Tue, 22 Dec 2026 12:41:32 GMT",
+      "published_at": "Tue, 22 Dec 2026 22:14:13 GMT",
       "raw": {
-        "description": "Python client for xlcompat, the Excel-compatible headless spreadsheet engine",
-        "guid": "https://pypi.org/project/xlcompat/",
-        "link": "https://pypi.org/project/xlcompat/",
-        "pubDate": "Tue, 22 Dec 2026 12:41:32 GMT",
-        "title": "xlcompat added to PyPI"
+        "description": "Code verification for developers and AI agents. Select checks by file and record what passed, failed or never ran.",
+        "guid": "https://pypi.org/project/headron/",
+        "link": "https://pypi.org/project/headron/",
+        "pubDate": "Tue, 22 Dec 2026 22:14:13 GMT",
+        "title": "headron added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python client for xlcompat, the Excel-compatible headless spreadsheet engine",
-      "title": "xlcompat",
-      "url": "https://pypi.org/project/xlcompat/"
+      "summary": "Code verification for developers and AI agents. Select checks by file and record what passed, failed or never ran.",
+      "title": "headron",
+      "url": "https://pypi.org/project/headron/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:openhexa-companion",
+      "id": "pypi:views-markov",
       "metadata": {
-        "package_name": "openhexa-companion"
+        "package_name": "views-markov"
       },
-      "published_at": "Tue, 22 Dec 2026 12:41:18 GMT",
+      "published_at": "Tue, 22 Dec 2026 22:10:57 GMT",
       "raw": {
-        "author": "yforget@bluesquarehub.com",
-        "description": "Python client library, CLI (hexa), and MCP server for OpenHEXA workspaces.",
-        "guid": "https://pypi.org/project/openhexa-companion/",
-        "link": "https://pypi.org/project/openhexa-companion/",
-        "pubDate": "Tue, 22 Dec 2026 12:41:18 GMT",
-        "title": "openhexa-companion added to PyPI"
+        "author": "luuk.boekestein@pcr.uu.se",
+        "description": "A Markov-based prediction model for conflict forecasting",
+        "guid": "https://pypi.org/project/views-markov/",
+        "link": "https://pypi.org/project/views-markov/",
+        "pubDate": "Tue, 22 Dec 2026 22:10:57 GMT",
+        "title": "views-markov added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python client library, CLI (hexa), and MCP server for OpenHEXA workspaces.",
-      "title": "openhexa-companion",
-      "url": "https://pypi.org/project/openhexa-companion/"
+      "summary": "A Markov-based prediction model for conflict forecasting",
+      "title": "views-markov",
+      "url": "https://pypi.org/project/views-markov/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:sql-preflight",
+      "id": "pypi:vmafx",
       "metadata": {
-        "package_name": "sql-preflight"
+        "package_name": "vmafx"
       },
-      "published_at": "Tue, 22 Dec 2026 12:39:25 GMT",
+      "published_at": "Tue, 22 Dec 2026 22:10:11 GMT",
       "raw": {
-        "description": "Simulate the production impact of PostgreSQL queries without touching production data.",
-        "guid": "https://pypi.org/project/sql-preflight/",
-        "link": "https://pypi.org/project/sql-preflight/",
-        "pubDate": "Tue, 22 Dec 2026 12:39:25 GMT",
-        "title": "sql-preflight added to PyPI"
+        "author": "lusoris@pm.me",
+        "description": "ctypes binding for the VMAFx C API (standard library only).",
+        "guid": "https://pypi.org/project/vmafx/",
+        "link": "https://pypi.org/project/vmafx/",
+        "pubDate": "Tue, 22 Dec 2026 22:10:11 GMT",
+        "title": "vmafx added to PyPI"
       },
       "source": "pypi",
-      "summary": "Simulate the production impact of PostgreSQL queries without touching production data.",
-      "title": "sql-preflight",
-      "url": "https://pypi.org/project/sql-preflight/"
+      "summary": "ctypes binding for the VMAFx C API (standard library only).",
+      "title": "vmafx",
+      "url": "https://pypi.org/project/vmafx/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:litrl",
+      "id": "pypi:cardiopulse",
       "metadata": {
-        "package_name": "litrl"
+        "package_name": "cardiopulse"
       },
-      "published_at": "Tue, 22 Dec 2026 12:37:54 GMT",
+      "published_at": "Tue, 22 Dec 2026 22:10:07 GMT",
       "raw": {
-        "description": "Implementation of RL algorithms in PyTorch Lightning",
-        "guid": "https://pypi.org/project/litrl/",
-        "link": "https://pypi.org/project/litrl/",
-        "pubDate": "Tue, 22 Dec 2026 12:37:54 GMT",
-        "title": "litrl added to PyPI"
+        "description": "Fast pure-NumPy tabular ML ensemble with histogram subtraction, native NaN routing, auto preprocessing, Platt calibration, and exact additive explanations.",
+        "guid": "https://pypi.org/project/cardiopulse/",
+        "link": "https://pypi.org/project/cardiopulse/",
+        "pubDate": "Tue, 22 Dec 2026 22:10:07 GMT",
+        "title": "cardiopulse added to PyPI"
       },
       "source": "pypi",
-      "summary": "Implementation of RL algorithms in PyTorch Lightning",
-      "title": "litrl",
-      "url": "https://pypi.org/project/litrl/"
+      "summary": "Fast pure-NumPy tabular ML ensemble with histogram subtraction, native NaN routing, auto preprocessing, Platt calibration, and exact additive explanations.",
+      "title": "cardiopulse",
+      "url": "https://pypi.org/project/cardiopulse/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:gossamer-web-ui",
+      "id": "pypi:turk-ml",
       "metadata": {
-        "package_name": "gossamer-web-ui"
+        "package_name": "turk-ml"
       },
-      "published_at": "Tue, 22 Dec 2026 12:36:09 GMT",
+      "published_at": "Tue, 22 Dec 2026 22:09:59 GMT",
       "raw": {
-        "description": "Gossamer Web dashboard assets (owned by gossamer-suite; consumed by Ocelli)",
-        "guid": "https://pypi.org/project/gossamer-web-ui/",
-        "link": "https://pypi.org/project/gossamer-web-ui/",
-        "pubDate": "Tue, 22 Dec 2026 12:36:09 GMT",
-        "title": "gossamer-web-ui added to PyPI"
+        "author": "turkdilmodeli@gmail.com",
+        "description": "TÜRK: Türkçe yapay zeka dili — .turk betiklerini çalıştıran komut satırı aracı",
+        "guid": "https://pypi.org/project/turk-ml/",
+        "link": "https://pypi.org/project/turk-ml/",
+        "pubDate": "Tue, 22 Dec 2026 22:09:59 GMT",
+        "title": "turk-ml added to PyPI"
       },
       "source": "pypi",
-      "summary": "Gossamer Web dashboard assets (owned by gossamer-suite; consumed by Ocelli)",
-      "title": "gossamer-web-ui",
-      "url": "https://pypi.org/project/gossamer-web-ui/"
+      "summary": "TÜRK: Türkçe yapay zeka dili — .turk betiklerini çalıştıran komut satırı aracı",
+      "title": "turk-ml",
+      "url": "https://pypi.org/project/turk-ml/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:checkleaked-spotify-mcp",
+      "id": "pypi:nodejs-python-stdcli",
       "metadata": {
-        "package_name": "checkleaked-spotify-mcp"
+        "package_name": "nodejs-python-stdcli"
       },
-      "published_at": "Tue, 22 Dec 2026 12:35:11 GMT",
+      "published_at": "Tue, 22 Dec 2026 22:08:31 GMT",
       "raw": {
-        "author": "airaudoeduardo@gmail.com",
-        "description": "MCP server for Spotify data: play counts, monthly listeners, charts, artist stats, albums, playlists and ISRC lookup for Claude, Cursor and VS Code.",
-        "guid": "https://pypi.org/project/checkleaked-spotify-mcp/",
-        "link": "https://pypi.org/project/checkleaked-spotify-mcp/",
-        "pubDate": "Tue, 22 Dec 2026 12:35:11 GMT",
-        "title": "checkleaked-spotify-mcp added to PyPI"
+        "author": "howjnb@gmail.com",
+        "description": "A lightweight Python package offering the Node.js runtime via standalone CLI commands and modular library imports",
+        "guid": "https://pypi.org/project/nodejs-python-stdcli/",
+        "link": "https://pypi.org/project/nodejs-python-stdcli/",
+        "pubDate": "Tue, 22 Dec 2026 22:08:31 GMT",
+        "title": "nodejs-python-stdcli added to PyPI"
       },
       "source": "pypi",
-      "summary": "MCP server for Spotify data: play counts, monthly listeners, charts, artist stats, albums, playlists and ISRC lookup for Claude, Cursor and VS Code.",
-      "title": "checkleaked-spotify-mcp",
-      "url": "https://pypi.org/project/checkleaked-spotify-mcp/"
+      "summary": "A lightweight Python package offering the Node.js runtime via standalone CLI commands and modular library imports",
+      "title": "nodejs-python-stdcli",
+      "url": "https://pypi.org/project/nodejs-python-stdcli/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:sign-pad",
+      "id": "pypi:benchrep-leiden",
       "metadata": {
-        "package_name": "sign-pad"
+        "package_name": "benchrep-leiden"
       },
-      "published_at": "Tue, 22 Dec 2026 12:34:27 GMT",
+      "published_at": "Tue, 22 Dec 2026 22:03:35 GMT",
       "raw": {
-        "description": "Official Python SDK for Sign-Pad by SignSecure. Send documents for e-signature and manage workflows.",
-        "guid": "https://pypi.org/project/sign-pad/",
-        "link": "https://pypi.org/project/sign-pad/",
-        "pubDate": "Tue, 22 Dec 2026 12:34:27 GMT",
-        "title": "sign-pad added to PyPI"
+        "description": "Leiden clustering plugin for BenchRep.",
+        "guid": "https://pypi.org/project/benchrep-leiden/",
+        "link": "https://pypi.org/project/benchrep-leiden/",
+        "pubDate": "Tue, 22 Dec 2026 22:03:35 GMT",
+        "title": "benchrep-leiden added to PyPI"
       },
       "source": "pypi",
-      "summary": "Official Python SDK for Sign-Pad by SignSecure. Send documents for e-signature and manage workflows.",
-      "title": "sign-pad",
-      "url": "https://pypi.org/project/sign-pad/"
+      "summary": "Leiden clustering plugin for BenchRep.",
+      "title": "benchrep-leiden",
+      "url": "https://pypi.org/project/benchrep-leiden/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51014106",
+      "metadata": {
+        "author": "runningmike",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51014106",
+        "points": 3
+      },
+      "published_at": "2026-12-22T21:38:52Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "runningmike"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "The State of <em>Python</em> Security in 2026"
+          },
+          "url": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "https://nocomplexity.com/<em>python</em>-security-in-2026/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_runningmike",
+          "story_51014106"
+        ],
+        "author": "runningmike",
+        "children": [
+          51014228
+        ],
+        "created_at": "2026-12-22T21:38:52Z",
+        "created_at_i": 1797975532,
+        "num_comments": 0,
+        "objectID": "51014106",
+        "points": 3,
+        "story_id": 51014106,
+        "title": "The State of Python Security in 2026",
+        "updated_at": "2026-12-22T21:46:08Z",
+        "url": "https://nocomplexity.com/python-security-in-2026/"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "The State of Python Security in 2026",
+      "url": "https://nocomplexity.com/python-security-in-2026/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51007713",
+      "metadata": {
+        "author": "gijsbos",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51007713",
+        "points": 1
+      },
+      "published_at": "2026-12-22T15:04:03Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "gijsbos"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "I wanted to fill a digital photo frame with a selection of 20,000+ family photos. They sit in folders on an external drive. \nIn Finder this sucks: I'd select a few, preview the next ones, and my selection was gone.<p>So I had a small tool built for it. Space selects, Enter previews, and you can compare up to 12 photos side by side.<p>The selection survives previews, folder changes and restarts. It moves your picks into an &quot;uploads&quot; folder inside folder. Afterwards: just upload to your digital photo frame.<p>It's one <em>Python</em> file with no other dependencies. It runs a server on 127.0.0.1 and opens in your browser. \nThumbnails come from sips, which is built into macOS. Moves are renames, never overwrites, and the undo log is written before the first file moves.<p>This has saved me countless hours with getting my Aura Frame ready for Christmas."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Speed Pick Photos on a Mac"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/Gijs-Bos/photo-picker"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_gijsbos",
+          "story_51007713",
+          "show_hn"
+        ],
+        "author": "gijsbos",
+        "children": [
+          51008411
+        ],
+        "created_at": "2026-12-22T15:04:03Z",
+        "created_at_i": 1797951843,
+        "num_comments": 0,
+        "objectID": "51007713",
+        "points": 1,
+        "story_id": 51007713,
+        "story_text": "I wanted to fill a digital photo frame with a selection of 20,000+ family photos. They sit in folders on an external drive. \nIn Finder this sucks: I&#x27;d select a few, preview the next ones, and my selection was gone.<p>So I had a small tool built for it. Space selects, Enter previews, and you can compare up to 12 photos side by side.<p>The selection survives previews, folder changes and restarts. It moves your picks into an &quot;uploads&quot; folder inside folder. Afterwards: just upload to your digital photo frame.<p>It&#x27;s one Python file with no other dependencies. It runs a server on 127.0.0.1 and opens in your browser. \nThumbnails come from sips, which is built into macOS. Moves are renames, never overwrites, and the undo log is written before the first file moves.<p>This has saved me countless hours with getting my Aura Frame ready for Christmas.",
+        "title": "Show HN: Speed Pick Photos on a Mac",
+        "updated_at": "2026-12-22T15:46:48Z",
+        "url": "https://github.com/Gijs-Bos/photo-picker"
+      },
+      "source": "hackernews",
+      "summary": "I wanted to fill a digital photo frame with a selection of 20,000+ family photos. They sit in folders on an external drive. \nIn Finder this sucks: I&#x27;d select a few, preview the next ones, and my selection was gone.<p>So I had a small tool built for it. Space selects, Enter previews, and you can compare up to 12 photos side by side.<p>The selection survives previews, folder changes and restarts. It moves your picks into an &quot;uploads&quot; folder inside folder. Afterwards: just upload to your digital photo frame.<p>It&#x27;s one Python file with no other dependencies. It runs a server on 127.0.0.1 and opens in your browser. \nThumbnails come from sips, which is built into macOS. Moves are renames, never overwrites, and the undo log is written before the first file moves.<p>This has saved me countless hours with getting my Aura Frame ready for Christmas.",
+      "title": "Show HN: Speed Pick Photos on a Mac",
+      "url": "https://github.com/Gijs-Bos/photo-picker"
     },
     {
       "analysis": {
@@ -1071,9 +1198,9 @@
       "id": "hackernews:50983558",
       "metadata": {
         "author": "bienestre",
-        "comments": 45,
+        "comments": 48,
         "hn_url": "https://news.ycombinator.com/item?id=50983558",
-        "points": 120
+        "points": 121
       },
       "published_at": "2026-12-21T00:30:04Z",
       "raw": {
@@ -1108,10 +1235,10 @@
           50984128,
           50986592,
           50984217,
-          50995672,
           50984901,
-          50988542,
+          50995672,
           50987953,
+          50988542,
           50984301,
           50985114,
           50988751,
@@ -1121,13 +1248,13 @@
         ],
         "created_at": "2026-12-21T00:30:04Z",
         "created_at_i": 1797813004,
-        "num_comments": 45,
+        "num_comments": 48,
         "objectID": "50983558",
-        "points": 120,
+        "points": 121,
         "story_id": 50983558,
         "story_text": "Windows NT 4.0&#x27;s AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn&#x27;t find this documented on standard Easter egg indexes.<p>See it in action (GIF): https:&#x2F;&#x2F;i.imgur.com&#x2F;lMyhlc7.gif<p>To trigger it, play an AVI file in MCI&#x27;s default playback window (e.g., mplay32.exe, File&gt;Open&gt;[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2:<p>click click ... click click click click ... click click<p>Clicks within a group must be under 300ms apart, and the two pauses must be between 500ms and 1500ms. This spells out &quot;AVI&quot; (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don&#x27;t matter.<p>The video stops, then the credits scroll up over a black background with rainbow-coloured text.<p>Tested on Windows NT 4.0 Build 1381, service pack 6.<p>mciavi32.dll 4.00, linked 1999-02-23, 90,896 bytes\nSHA-256 92f7c51a42b9c5b2dd478de6737c3d6093e96f4cec33653df50a629732c2c1c1\nResource MMSCR&#x2F;MMS is 1,100 bytes in the build I have\nArrays are at file offsets 0x108C0 &#x2F; 0x108E0\nClick check is at file offset 0xCB1E (VA 0x7641CB1E)<p>To test this on your own copy:<p>1. Locate the DLL. On an installed system, it&#x27;s %SystemRoot%\\system32\\MCIAVI32.DLL. On the install CD, it&#x27;s compressed as \\I386\\MCIAVI32.DL_ (use command &quot;expand MCIAVI32.DL_ mciavi32.dll&quot; to decompress).<p>2. Check the resource (no disassembler needed). The credits sit in a custom resource of type &quot;MMSCR&quot;, name &quot;MMS&quot;, XOR-encrypted with a running key, 0x80 | (i &amp; 0x7f). With Python and pefile (pip install pefile):<p><pre><code>   python -c &quot;import pefile,sys;p=pefile.PE(sys.argv[1]);t=[e for e in p.DIRECTORY_ENTRY_RESOURCE.entries if str(e.name)==&#x27;MMSCR&#x27;][0];l=t.directory.entries[0].directory.entries[0].data.struct;d=p.get_data(l.OffsetToData,l.Size);print(bytes(b^(128|i&amp;127) for i,b in enumerate(d)).split(b&#x27;@&#x27;)[0].decode(&#x27;latin1&#x27;))&quot; MCIAVI32.DLL\n\n   If you don&#x27;t have the pefile, extract it with a tool like Resource Hacker as MMS.bin instead and run:\n\n   python -c &quot;import sys;print(bytes(b^(128|i&amp;127) for i,b in enumerate(open(sys.argv[1],&#x27;rb&#x27;).read())).split(b&#x27;@&#x27;)[0].decode(&#x27;latin1&#x27;))&quot; MMS.bin\n</code></pre>\n3. The click gaps are defined in two arrays of seven DWORDs in .data. 300,1500,300,300,300,1500,300 (upper) and 0,500,0,0,0,500,0 (lower). The WM_LBUTTONDOWN case of the playback window&#x27;s procedure calls timeGetTime, checks the gap against both arrays, counts to 7, stops playback, and calls the routine that loads L&quot;MMSCR&quot;.<p>If anyone has seen this before, let me know in the comments.",
         "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
-        "updated_at": "2026-12-22T09:11:46Z"
+        "updated_at": "2026-12-22T20:20:22Z"
       },
       "source": "hackernews",
       "summary": "Windows NT 4.0&#x27;s AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn&#x27;t find this documented on standard Easter egg indexes.<p>See it in action (GIF): https:&#x2F;&#x2F;i.imgur.com&#x2F;lMyhlc7.gif<p>To trigger it, play an AVI file in MCI&#x27;s default playback window (e.g., mplay32.exe, File&gt;Open&gt;[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2:<p>click click ... click click click click ... click click<p>Clicks within a group must be under 300ms apart, and the two pauses must be between 500ms and 1500ms. This spells out &quot;AVI&quot; (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don&#x27;t matter.<p>The video stops, then the credits scroll up over a black background with rainbow-coloured text.<p>Tested on Windows NT 4.0 Build 1381, service pack 6.<p>mciavi32.dll 4.00, linked 1999-02-23, 90,896 bytes\nSHA-256 92f7c51a42b9c5b2dd478de6737c3d6093e96f4cec33653df50a629732c2c1c1\nResource MMSCR&#x2F;MMS is 1,100 bytes in the build I have\nArrays are at file offsets 0x108C0 &#x2F; 0x108E0\nClick check is at file offset 0xCB1E (VA 0x7641CB1E)<p>To test this on your own copy:<p>1. Locate the DLL. On an installed system, it&#x27;s %SystemRoot%\\system32\\MCIAVI32.DLL. On the install CD, it&#x27;s compressed as \\I386\\MCIAVI32.DL_ (use command &quot;expand MCIAVI32.DL_ mciavi32.dll&quot; to decompress).<p>2. Check the resource (no disassembler needed). The credits sit in a custom resource of type &quot;MMSCR&quot;, name &quot;MMS&quot;, XOR-encrypted with a running key, 0x80 | (i &amp; 0x7f). With Python and pefile (pip install pefile):<p><pre><code>   python -c &quot;import pefile,sys;p=pefile.PE(sys.argv[1]);t=[e for e in p.DIRECTORY_ENTRY_RESOURCE.entries if str(e.name)==&#x27;MMSCR&#x27;][0];l=t.directory.entries[0].directory.entries[0].data.struct;d=p.get_data(l.OffsetToData,l.Size);print(bytes(b^(128|i&amp;127) for i,b in enumerate(d)).split(b&#x27;@&#x27;)[0].decode(&#x27;latin1&#x27;))&quot; MCIAVI32.DLL\n\n   If you don&#x27;t have the pefile, extract it with a tool like Resource Hacker as MMS.bin instead and run:\n\n   python -c &quot;import sys;print(bytes(b^(128|i&amp;127) for i,b in enumerate(open(sys.argv[1],&#x27;rb&#x27;).read())).split(b&#x27;@&#x27;)[0].decode(&#x27;latin1&#x27;))&quot; MMS.bin\n</code></pre>\n3. The click gaps are defined in two arrays of seven DWORDs in .data. 300,1500,300,300,300,1500,300 (upper) and 0,500,0,0,0,500,0 (lower). The WM_LBUTTONDOWN case of the playback window&#x27;s procedure calls timeGetTime, checks the gap against both arrays, counts to 7, stops playback, and calls the routine that loads L&quot;MMSCR&quot;.<p>If anyone has seen this before, let me know in the comments.",
@@ -1559,123 +1686,6 @@
       "summary": "",
       "title": "Python projects don't switch libraries. New ones pick FastAPI, httpx and Typer",
       "url": "https://py-code.org/blog/python-library-adoption-pypi/"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50966681",
-      "metadata": {
-        "author": "homouniversalis",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50966681",
-        "points": 1
-      },
-      "published_at": "2026-12-19T16:21:35Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "homouniversalis"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Zero-Dependency <em>Python</em> Verifier for MCP, Know-Your-Agent and EU CRA SBoM"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/David-Porto-Baraldes/Viveka_Web"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_homouniversalis",
-          "story_50966681"
-        ],
-        "author": "homouniversalis",
-        "children": [
-          50966708
-        ],
-        "created_at": "2026-12-19T16:21:35Z",
-        "created_at_i": 1797697295,
-        "num_comments": 0,
-        "objectID": "50966681",
-        "points": 1,
-        "story_id": 50966681,
-        "title": "Zero-Dependency Python Verifier for MCP, Know-Your-Agent and EU CRA SBoM",
-        "updated_at": "2026-12-19T16:32:37Z",
-        "url": "https://github.com/David-Porto-Baraldes/Viveka_Web"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Zero-Dependency Python Verifier for MCP, Know-Your-Agent and EU CRA SBoM",
-      "url": "https://github.com/David-Porto-Baraldes/Viveka_Web"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50962903",
-      "metadata": {
-        "author": "elazarev",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50962903",
-        "points": 2
-      },
-      "published_at": "2026-12-19T08:17:48Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "elazarev"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Show HN: Purgedcv - <em>Python</em> cross-validation for time series without leakage"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/eslazarev/purged-cross-validation"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_elazarev",
-          "story_50962903",
-          "show_hn"
-        ],
-        "author": "elazarev",
-        "children": [
-          50962904
-        ],
-        "created_at": "2026-12-19T08:17:48Z",
-        "created_at_i": 1797668268,
-        "num_comments": 1,
-        "objectID": "50962903",
-        "points": 2,
-        "story_id": 50962903,
-        "title": "Show HN: Purgedcv - Python cross-validation for time series without leakage",
-        "updated_at": "2026-12-19T08:27:05Z",
-        "url": "https://github.com/eslazarev/purged-cross-validation"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: Purgedcv - Python cross-validation for time series without leakage",
-      "url": "https://github.com/eslazarev/purged-cross-validation"
     },
     {
       "analysis": {
@@ -2188,7 +2198,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-22T13:48:47.783936+00:00",
+  "generated_at": "2026-12-22T22:55:59.446224+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
