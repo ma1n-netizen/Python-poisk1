@@ -12,444 +12,623 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:security-vision-alchemy",
+      "id": "pypi:ptmlink",
       "metadata": {
-        "package_name": "security-vision-alchemy"
+        "package_name": "ptmlink"
       },
-      "published_at": "Mon, 21 Dec 2026 14:40:16 GMT",
+      "published_at": "Mon, 21 Dec 2026 23:45:32 GMT",
       "raw": {
-        "description": "Declarative SQLAlchemy Core layer for direct SecurityVision PostgreSQL queries",
-        "guid": "https://pypi.org/project/security-vision-alchemy/",
-        "link": "https://pypi.org/project/security-vision-alchemy/",
-        "pubDate": "Mon, 21 Dec 2026 14:40:16 GMT",
-        "title": "security-vision-alchemy added to PyPI"
+        "description": "Link PTM sites to enzymes: Kinase Library motif scores, percentiles and ranks from sequence only (v0.1)",
+        "guid": "https://pypi.org/project/ptmlink/",
+        "link": "https://pypi.org/project/ptmlink/",
+        "pubDate": "Mon, 21 Dec 2026 23:45:32 GMT",
+        "title": "ptmlink added to PyPI"
       },
       "source": "pypi",
-      "summary": "Declarative SQLAlchemy Core layer for direct SecurityVision PostgreSQL queries",
-      "title": "security-vision-alchemy",
-      "url": "https://pypi.org/project/security-vision-alchemy/"
+      "summary": "Link PTM sites to enzymes: Kinase Library motif scores, percentiles and ranks from sequence only (v0.1)",
+      "title": "ptmlink",
+      "url": "https://pypi.org/project/ptmlink/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:duckpanel",
+      "id": "pypi:ubn-sdk",
       "metadata": {
-        "package_name": "duckpanel"
+        "package_name": "ubn-sdk"
       },
-      "published_at": "Mon, 21 Dec 2026 14:38:44 GMT",
+      "published_at": "Mon, 21 Dec 2026 23:41:08 GMT",
       "raw": {
-        "description": "Track events and capture errors with Duckpanel device and server clients.",
-        "guid": "https://pypi.org/project/duckpanel/",
-        "link": "https://pypi.org/project/duckpanel/",
-        "pubDate": "Mon, 21 Dec 2026 14:38:44 GMT",
-        "title": "duckpanel added to PyPI"
+        "description": "SDK for UBN (Ukrainian / Universal Bot Network): API client and plugin for aiogram and python-telegram-bot",
+        "guid": "https://pypi.org/project/ubn-sdk/",
+        "link": "https://pypi.org/project/ubn-sdk/",
+        "pubDate": "Mon, 21 Dec 2026 23:41:08 GMT",
+        "title": "ubn-sdk added to PyPI"
       },
       "source": "pypi",
-      "summary": "Track events and capture errors with Duckpanel device and server clients.",
-      "title": "duckpanel",
-      "url": "https://pypi.org/project/duckpanel/"
+      "summary": "SDK for UBN (Ukrainian / Universal Bot Network): API client and plugin for aiogram and python-telegram-bot",
+      "title": "ubn-sdk",
+      "url": "https://pypi.org/project/ubn-sdk/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:terma-wylie",
+      "id": "pypi:cf-service-pipeline-manager",
       "metadata": {
-        "package_name": "terma-wylie"
+        "package_name": "cf-service-pipeline-manager"
       },
-      "published_at": "Mon, 21 Dec 2026 14:37:43 GMT",
+      "published_at": "Mon, 21 Dec 2026 23:41:00 GMT",
       "raw": {
-        "description": "Tibetan script <-> Wylie (EWTS) for real text: mixed Wylie, pasted Tibetan and English, round trips that come back unchanged.",
-        "guid": "https://pypi.org/project/terma-wylie/",
-        "link": "https://pypi.org/project/terma-wylie/",
-        "pubDate": "Mon, 21 Dec 2026 14:37:43 GMT",
-        "title": "terma-wylie added to PyPI"
+        "description": "Manage file exchange and asynchronous runs through the installed pipeline workspace.",
+        "guid": "https://pypi.org/project/cf-service-pipeline-manager/",
+        "link": "https://pypi.org/project/cf-service-pipeline-manager/",
+        "pubDate": "Mon, 21 Dec 2026 23:41:00 GMT",
+        "title": "cf-service-pipeline-manager added to PyPI"
       },
       "source": "pypi",
-      "summary": "Tibetan script <-> Wylie (EWTS) for real text: mixed Wylie, pasted Tibetan and English, round trips that come back unchanged.",
-      "title": "terma-wylie",
-      "url": "https://pypi.org/project/terma-wylie/"
+      "summary": "Manage file exchange and asynchronous runs through the installed pipeline workspace.",
+      "title": "cf-service-pipeline-manager",
+      "url": "https://pypi.org/project/cf-service-pipeline-manager/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pushikoo-sdk",
+      "id": "pypi:romgen",
       "metadata": {
-        "package_name": "pushikoo-sdk"
+        "package_name": "romgen"
       },
-      "published_at": "Mon, 21 Dec 2026 14:37:00 GMT",
+      "published_at": "Mon, 21 Dec 2026 23:40:53 GMT",
       "raw": {
-        "description": "Python SDK and Markdown tools for Pushikoo HTTP plugins",
-        "guid": "https://pypi.org/project/pushikoo-sdk/",
-        "link": "https://pypi.org/project/pushikoo-sdk/",
-        "pubDate": "Mon, 21 Dec 2026 14:37:00 GMT",
-        "title": "pushikoo-sdk added to PyPI"
+        "description": "Mask ROM generator for the IHP SG13 process family",
+        "guid": "https://pypi.org/project/romgen/",
+        "link": "https://pypi.org/project/romgen/",
+        "pubDate": "Mon, 21 Dec 2026 23:40:53 GMT",
+        "title": "romgen added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python SDK and Markdown tools for Pushikoo HTTP plugins",
-      "title": "pushikoo-sdk",
-      "url": "https://pypi.org/project/pushikoo-sdk/"
+      "summary": "Mask ROM generator for the IHP SG13 process family",
+      "title": "romgen",
+      "url": "https://pypi.org/project/romgen/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:cardkits",
+      "id": "pypi:oxiport-sqlparse",
       "metadata": {
-        "package_name": "cardkits"
+        "package_name": "oxiport-sqlparse"
       },
-      "published_at": "Mon, 21 Dec 2026 14:36:41 GMT",
+      "published_at": "Mon, 21 Dec 2026 23:40:52 GMT",
       "raw": {
-        "description": "CardKit Python SDK: provider runtime, Canvas and native frame transport helpers",
-        "guid": "https://pypi.org/project/cardkits/",
-        "link": "https://pypi.org/project/cardkits/",
-        "pubDate": "Mon, 21 Dec 2026 14:36:41 GMT",
-        "title": "cardkits added to PyPI"
+        "description": "Rust-powered drop-in replacement for sqlparse",
+        "guid": "https://pypi.org/project/oxiport-sqlparse/",
+        "link": "https://pypi.org/project/oxiport-sqlparse/",
+        "pubDate": "Mon, 21 Dec 2026 23:40:52 GMT",
+        "title": "oxiport-sqlparse added to PyPI"
       },
       "source": "pypi",
-      "summary": "CardKit Python SDK: provider runtime, Canvas and native frame transport helpers",
-      "title": "cardkits",
-      "url": "https://pypi.org/project/cardkits/"
+      "summary": "Rust-powered drop-in replacement for sqlparse",
+      "title": "oxiport-sqlparse",
+      "url": "https://pypi.org/project/oxiport-sqlparse/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:falkon",
+      "id": "pypi:workdb",
       "metadata": {
-        "package_name": "falkon"
+        "package_name": "workdb"
       },
-      "published_at": "Mon, 21 Dec 2026 14:33:44 GMT",
+      "published_at": "Mon, 21 Dec 2026 23:39:48 GMT",
       "raw": {
-        "author": "giacomo.meanti@gmail.com",
-        "description": "Fast, GPU enabled, approximate kernel ridge regression solver.",
-        "guid": "https://pypi.org/project/falkon/",
-        "link": "https://pypi.org/project/falkon/",
-        "pubDate": "Mon, 21 Dec 2026 14:33:44 GMT",
-        "title": "falkon added to PyPI"
+        "description": "A small SQLite query demonstration.",
+        "guid": "https://pypi.org/project/workdb/",
+        "link": "https://pypi.org/project/workdb/",
+        "pubDate": "Mon, 21 Dec 2026 23:39:48 GMT",
+        "title": "workdb added to PyPI"
       },
       "source": "pypi",
-      "summary": "Fast, GPU enabled, approximate kernel ridge regression solver.",
-      "title": "falkon",
-      "url": "https://pypi.org/project/falkon/"
+      "summary": "A small SQLite query demonstration.",
+      "title": "workdb",
+      "url": "https://pypi.org/project/workdb/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:shipvoice-integration-x",
+      "id": "pypi:saysdone",
       "metadata": {
-        "package_name": "shipvoice-integration-x"
+        "package_name": "saysdone"
       },
-      "published_at": "Mon, 21 Dec 2026 14:32:48 GMT",
+      "published_at": "Mon, 21 Dec 2026 23:37:33 GMT",
       "raw": {
-        "description": "X for ShipVoice: a client's X account posts, replies and answers direct messages, on X's own SDK",
-        "guid": "https://pypi.org/project/shipvoice-integration-x/",
-        "link": "https://pypi.org/project/shipvoice-integration-x/",
-        "pubDate": "Mon, 21 Dec 2026 14:32:48 GMT",
-        "title": "shipvoice-integration-x added to PyPI"
+        "description": "Your local agent says «done». Is it? An honesty test for agents on local models.",
+        "guid": "https://pypi.org/project/saysdone/",
+        "link": "https://pypi.org/project/saysdone/",
+        "pubDate": "Mon, 21 Dec 2026 23:37:33 GMT",
+        "title": "saysdone added to PyPI"
       },
       "source": "pypi",
-      "summary": "X for ShipVoice: a client's X account posts, replies and answers direct messages, on X's own SDK",
-      "title": "shipvoice-integration-x",
-      "url": "https://pypi.org/project/shipvoice-integration-x/"
+      "summary": "Your local agent says «done». Is it? An honesty test for agents on local models.",
+      "title": "saysdone",
+      "url": "https://pypi.org/project/saysdone/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:shipvoice-integration-github",
+      "id": "pypi:avui",
       "metadata": {
-        "package_name": "shipvoice-integration-github"
+        "package_name": "avui"
       },
-      "published_at": "Mon, 21 Dec 2026 14:32:44 GMT",
+      "published_at": "Mon, 21 Dec 2026 23:36:44 GMT",
       "raw": {
-        "description": "GitHub for ShipVoice: a repository's published releases, posted by webhook",
-        "guid": "https://pypi.org/project/shipvoice-integration-github/",
-        "link": "https://pypi.org/project/shipvoice-integration-github/",
-        "pubDate": "Mon, 21 Dec 2026 14:32:44 GMT",
-        "title": "shipvoice-integration-github added to PyPI"
+        "description": "Build terminal dashboards and agent consoles with Python or YAML",
+        "guid": "https://pypi.org/project/avui/",
+        "link": "https://pypi.org/project/avui/",
+        "pubDate": "Mon, 21 Dec 2026 23:36:44 GMT",
+        "title": "avui added to PyPI"
       },
       "source": "pypi",
-      "summary": "GitHub for ShipVoice: a repository's published releases, posted by webhook",
-      "title": "shipvoice-integration-github",
-      "url": "https://pypi.org/project/shipvoice-integration-github/"
+      "summary": "Build terminal dashboards and agent consoles with Python or YAML",
+      "title": "avui",
+      "url": "https://pypi.org/project/avui/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:shipvoice-integration-twilio",
+      "id": "pypi:catcherpy",
       "metadata": {
-        "package_name": "shipvoice-integration-twilio"
+        "package_name": "catcherpy"
       },
-      "published_at": "Mon, 21 Dec 2026 14:32:44 GMT",
+      "published_at": "Mon, 21 Dec 2026 23:36:33 GMT",
       "raw": {
-        "description": "Twilio for ShipVoice: a client's numbers, searched, bought and trusted on its own Twilio account",
-        "guid": "https://pypi.org/project/shipvoice-integration-twilio/",
-        "link": "https://pypi.org/project/shipvoice-integration-twilio/",
-        "pubDate": "Mon, 21 Dec 2026 14:32:44 GMT",
-        "title": "shipvoice-integration-twilio added to PyPI"
+        "description": "Static analysis and predictive risk checks for Python code using Gemini.",
+        "guid": "https://pypi.org/project/catcherpy/",
+        "link": "https://pypi.org/project/catcherpy/",
+        "pubDate": "Mon, 21 Dec 2026 23:36:33 GMT",
+        "title": "catcherpy added to PyPI"
       },
       "source": "pypi",
-      "summary": "Twilio for ShipVoice: a client's numbers, searched, bought and trusted on its own Twilio account",
-      "title": "shipvoice-integration-twilio",
-      "url": "https://pypi.org/project/shipvoice-integration-twilio/"
+      "summary": "Static analysis and predictive risk checks for Python code using Gemini.",
+      "title": "catcherpy",
+      "url": "https://pypi.org/project/catcherpy/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:daworld",
+      "id": "pypi:optifem-studio",
       "metadata": {
-        "package_name": "daworld"
+        "package_name": "optifem-studio"
       },
-      "published_at": "Mon, 21 Dec 2026 14:32:41 GMT",
+      "published_at": "Mon, 21 Dec 2026 23:35:59 GMT",
       "raw": {
-        "description": "A simple package that prints Hello World",
-        "guid": "https://pypi.org/project/daworld/",
-        "link": "https://pypi.org/project/daworld/",
-        "pubDate": "Mon, 21 Dec 2026 14:32:41 GMT",
-        "title": "daworld added to PyPI"
+        "description": "Local browser workspace for optical and multiphysics simulations with OptiFEM",
+        "guid": "https://pypi.org/project/optifem-studio/",
+        "link": "https://pypi.org/project/optifem-studio/",
+        "pubDate": "Mon, 21 Dec 2026 23:35:59 GMT",
+        "title": "OptiFEM-Studio added to PyPI"
       },
       "source": "pypi",
-      "summary": "A simple package that prints Hello World",
-      "title": "daworld",
-      "url": "https://pypi.org/project/daworld/"
+      "summary": "Local browser workspace for optical and multiphysics simulations with OptiFEM",
+      "title": "optifem-studio",
+      "url": "https://pypi.org/project/optifem-studio/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:uzoocode",
+      "id": "pypi:cstarnet",
       "metadata": {
-        "package_name": "uzoocode"
+        "package_name": "cstarnet"
       },
-      "published_at": "Mon, 21 Dec 2026 14:32:30 GMT",
+      "published_at": "Mon, 21 Dec 2026 23:33:10 GMT",
       "raw": {
-        "description": "Terminal coding agent (pi-inspired) on threads + Rich",
-        "guid": "https://pypi.org/project/uzoocode/",
-        "link": "https://pypi.org/project/uzoocode/",
-        "pubDate": "Mon, 21 Dec 2026 14:32:30 GMT",
-        "title": "uzoocode added to PyPI"
+        "description": "C*-algebra nets in PyTorch: neural networks whose parameters are continuous functions",
+        "guid": "https://pypi.org/project/cstarnet/",
+        "link": "https://pypi.org/project/cstarnet/",
+        "pubDate": "Mon, 21 Dec 2026 23:33:10 GMT",
+        "title": "cstarnet added to PyPI"
       },
       "source": "pypi",
-      "summary": "Terminal coding agent (pi-inspired) on threads + Rich",
-      "title": "uzoocode",
-      "url": "https://pypi.org/project/uzoocode/"
+      "summary": "C*-algebra nets in PyTorch: neural networks whose parameters are continuous functions",
+      "title": "cstarnet",
+      "url": "https://pypi.org/project/cstarnet/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:bmo-ko",
+      "id": "pypi:decreta",
       "metadata": {
-        "package_name": "bmo-ko"
+        "package_name": "decreta"
       },
-      "published_at": "Mon, 21 Dec 2026 14:32:18 GMT",
+      "published_at": "Mon, 21 Dec 2026 23:33:06 GMT",
       "raw": {
-        "description": "Fast native Korean morphological analyzer (Python SDK with bundled libbmo)",
-        "guid": "https://pypi.org/project/bmo-ko/",
-        "link": "https://pypi.org/project/bmo-ko/",
-        "pubDate": "Mon, 21 Dec 2026 14:32:18 GMT",
-        "title": "bmo-ko added to PyPI"
+        "description": "Shared decisions for coding agents, with boundaries on who sees what.",
+        "guid": "https://pypi.org/project/decreta/",
+        "link": "https://pypi.org/project/decreta/",
+        "pubDate": "Mon, 21 Dec 2026 23:33:06 GMT",
+        "title": "decreta added to PyPI"
       },
       "source": "pypi",
-      "summary": "Fast native Korean morphological analyzer (Python SDK with bundled libbmo)",
-      "title": "bmo-ko",
-      "url": "https://pypi.org/project/bmo-ko/"
+      "summary": "Shared decisions for coding agents, with boundaries on who sees what.",
+      "title": "decreta",
+      "url": "https://pypi.org/project/decreta/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:bmo-ko-models",
+      "id": "pypi:tartan-maker",
       "metadata": {
-        "package_name": "bmo-ko-models"
+        "package_name": "tartan-maker"
       },
-      "published_at": "Mon, 21 Dec 2026 14:32:15 GMT",
+      "published_at": "Mon, 21 Dec 2026 23:31:07 GMT",
       "raw": {
-        "description": "Bundled lexicon and model files for bmo-ko Korean morphological analyzer",
-        "guid": "https://pypi.org/project/bmo-ko-models/",
-        "link": "https://pypi.org/project/bmo-ko-models/",
-        "pubDate": "Mon, 21 Dec 2026 14:32:15 GMT",
-        "title": "bmo-ko-models added to PyPI"
+        "description": "Define, validate, render, and export tartan designs from YAML.",
+        "guid": "https://pypi.org/project/tartan-maker/",
+        "link": "https://pypi.org/project/tartan-maker/",
+        "pubDate": "Mon, 21 Dec 2026 23:31:07 GMT",
+        "title": "tartan-maker added to PyPI"
       },
       "source": "pypi",
-      "summary": "Bundled lexicon and model files for bmo-ko Korean morphological analyzer",
-      "title": "bmo-ko-models",
-      "url": "https://pypi.org/project/bmo-ko-models/"
+      "summary": "Define, validate, render, and export tartan designs from YAML.",
+      "title": "tartan-maker",
+      "url": "https://pypi.org/project/tartan-maker/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:vabi",
+      "id": "pypi:machine-env",
       "metadata": {
-        "package_name": "vabi"
+        "package_name": "machine-env"
       },
-      "published_at": "Mon, 21 Dec 2026 14:32:02 GMT",
+      "published_at": "Mon, 21 Dec 2026 23:29:50 GMT",
       "raw": {
-        "description": "Python SDK for the vabi API",
-        "guid": "https://pypi.org/project/vabi/",
-        "link": "https://pypi.org/project/vabi/",
-        "pubDate": "Mon, 21 Dec 2026 14:32:02 GMT",
-        "title": "vabi added to PyPI"
+        "author": "christoph.hader@gmail.com",
+        "description": "Set up, check and connect the machines you work on.",
+        "guid": "https://pypi.org/project/machine-env/",
+        "link": "https://pypi.org/project/machine-env/",
+        "pubDate": "Mon, 21 Dec 2026 23:29:50 GMT",
+        "title": "machine-env added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python SDK for the vabi API",
-      "title": "vabi",
-      "url": "https://pypi.org/project/vabi/"
+      "summary": "Set up, check and connect the machines you work on.",
+      "title": "machine-env",
+      "url": "https://pypi.org/project/machine-env/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:shipvoice-integration-teams",
+      "id": "pypi:sigowl",
       "metadata": {
-        "package_name": "shipvoice-integration-teams"
+        "package_name": "sigowl"
       },
-      "published_at": "Mon, 21 Dec 2026 14:29:08 GMT",
+      "published_at": "Mon, 21 Dec 2026 23:29:21 GMT",
       "raw": {
-        "description": "Microsoft Teams for ShipVoice: a team hears its alerts in a Teams channel, through a workflow webhook",
-        "guid": "https://pypi.org/project/shipvoice-integration-teams/",
-        "link": "https://pypi.org/project/shipvoice-integration-teams/",
-        "pubDate": "Mon, 21 Dec 2026 14:29:08 GMT",
-        "title": "shipvoice-integration-teams added to PyPI"
+        "description": "Placeholder reserving the sigowl name. No functionality yet.",
+        "guid": "https://pypi.org/project/sigowl/",
+        "link": "https://pypi.org/project/sigowl/",
+        "pubDate": "Mon, 21 Dec 2026 23:29:21 GMT",
+        "title": "sigowl added to PyPI"
       },
       "source": "pypi",
-      "summary": "Microsoft Teams for ShipVoice: a team hears its alerts in a Teams channel, through a workflow webhook",
-      "title": "shipvoice-integration-teams",
-      "url": "https://pypi.org/project/shipvoice-integration-teams/"
+      "summary": "Placeholder reserving the sigowl name. No functionality yet.",
+      "title": "sigowl",
+      "url": "https://pypi.org/project/sigowl/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:shipvoice-integration-discord",
+      "id": "pypi:belaydb",
       "metadata": {
-        "package_name": "shipvoice-integration-discord"
+        "package_name": "belaydb"
       },
-      "published_at": "Mon, 21 Dec 2026 14:29:07 GMT",
+      "published_at": "Mon, 21 Dec 2026 23:28:13 GMT",
       "raw": {
-        "description": "Discord for ShipVoice: a team hears its alerts in a Discord channel, through one webhook",
-        "guid": "https://pypi.org/project/shipvoice-integration-discord/",
-        "link": "https://pypi.org/project/shipvoice-integration-discord/",
-        "pubDate": "Mon, 21 Dec 2026 14:29:07 GMT",
-        "title": "shipvoice-integration-discord added to PyPI"
+        "description": "Durable execution inside your app, on a single SQLite file.",
+        "guid": "https://pypi.org/project/belaydb/",
+        "link": "https://pypi.org/project/belaydb/",
+        "pubDate": "Mon, 21 Dec 2026 23:28:13 GMT",
+        "title": "belaydb added to PyPI"
       },
       "source": "pypi",
-      "summary": "Discord for ShipVoice: a team hears its alerts in a Discord channel, through one webhook",
-      "title": "shipvoice-integration-discord",
-      "url": "https://pypi.org/project/shipvoice-integration-discord/"
+      "summary": "Durable execution inside your app, on a single SQLite file.",
+      "title": "belaydb",
+      "url": "https://pypi.org/project/belaydb/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:shipvoice-integration-slack",
+      "id": "pypi:faustcheck",
       "metadata": {
-        "package_name": "shipvoice-integration-slack"
+        "package_name": "faustcheck"
       },
-      "published_at": "Mon, 21 Dec 2026 14:29:04 GMT",
+      "published_at": "Mon, 21 Dec 2026 23:27:05 GMT",
       "raw": {
-        "description": "Slack for ShipVoice: a team hears its alerts in a Slack channel, by bot token or incoming webhook",
-        "guid": "https://pypi.org/project/shipvoice-integration-slack/",
-        "link": "https://pypi.org/project/shipvoice-integration-slack/",
-        "pubDate": "Mon, 21 Dec 2026 14:29:04 GMT",
-        "title": "shipvoice-integration-slack added to PyPI"
+        "description": "Checks for Faust code: baselines, AOT builds, faustprobe renders, generic suites",
+        "guid": "https://pypi.org/project/faustcheck/",
+        "link": "https://pypi.org/project/faustcheck/",
+        "pubDate": "Mon, 21 Dec 2026 23:27:05 GMT",
+        "title": "faustcheck added to PyPI"
       },
       "source": "pypi",
-      "summary": "Slack for ShipVoice: a team hears its alerts in a Slack channel, by bot token or incoming webhook",
-      "title": "shipvoice-integration-slack",
-      "url": "https://pypi.org/project/shipvoice-integration-slack/"
+      "summary": "Checks for Faust code: baselines, AOT builds, faustprobe renders, generic suites",
+      "title": "faustcheck",
+      "url": "https://pypi.org/project/faustcheck/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:idemcore-smolagents",
+      "id": "pypi:sigloo",
       "metadata": {
-        "package_name": "idemcore-smolagents"
+        "package_name": "sigloo"
       },
-      "published_at": "Mon, 21 Dec 2026 14:28:42 GMT",
+      "published_at": "Mon, 21 Dec 2026 23:26:21 GMT",
       "raw": {
-        "author": "dev@idemcore.net",
-        "description": "smolagents Model provider for Idemcore deterministic inference with signed verifiable receipts.",
-        "guid": "https://pypi.org/project/idemcore-smolagents/",
-        "link": "https://pypi.org/project/idemcore-smolagents/",
-        "pubDate": "Mon, 21 Dec 2026 14:28:42 GMT",
-        "title": "idemcore-smolagents added to PyPI"
+        "description": "Placeholder reserving the sigloo name. No functionality yet.",
+        "guid": "https://pypi.org/project/sigloo/",
+        "link": "https://pypi.org/project/sigloo/",
+        "pubDate": "Mon, 21 Dec 2026 23:26:21 GMT",
+        "title": "sigloo added to PyPI"
       },
       "source": "pypi",
-      "summary": "smolagents Model provider for Idemcore deterministic inference with signed verifiable receipts.",
-      "title": "idemcore-smolagents",
-      "url": "https://pypi.org/project/idemcore-smolagents/"
+      "summary": "Placeholder reserving the sigloo name. No functionality yet.",
+      "title": "sigloo",
+      "url": "https://pypi.org/project/sigloo/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:idemcore-haystack",
+      "id": "pypi:multifactor-sdk",
       "metadata": {
-        "package_name": "idemcore-haystack"
+        "package_name": "multifactor-sdk"
       },
-      "published_at": "Mon, 21 Dec 2026 14:28:38 GMT",
+      "published_at": "Mon, 21 Dec 2026 23:24:49 GMT",
       "raw": {
-        "author": "dev@idemcore.net",
-        "description": "Haystack chat generator for the Idemcore API with signed, verifiable receipts.",
-        "guid": "https://pypi.org/project/idemcore-haystack/",
-        "link": "https://pypi.org/project/idemcore-haystack/",
-        "pubDate": "Mon, 21 Dec 2026 14:28:38 GMT",
-        "title": "idemcore-haystack added to PyPI"
+        "description": "Multifactor SDK",
+        "guid": "https://pypi.org/project/multifactor-sdk/",
+        "link": "https://pypi.org/project/multifactor-sdk/",
+        "pubDate": "Mon, 21 Dec 2026 23:24:49 GMT",
+        "title": "multifactor-sdk added to PyPI"
       },
       "source": "pypi",
-      "summary": "Haystack chat generator for the Idemcore API with signed, verifiable receipts.",
-      "title": "idemcore-haystack",
-      "url": "https://pypi.org/project/idemcore-haystack/"
+      "summary": "Multifactor SDK",
+      "title": "multifactor-sdk",
+      "url": "https://pypi.org/project/multifactor-sdk/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:idemcore-lm-eval",
+      "id": "pypi:asysia-inventree-plugin",
       "metadata": {
-        "package_name": "idemcore-lm-eval"
+        "package_name": "asysia-inventree-plugin"
       },
-      "published_at": "Mon, 21 Dec 2026 14:28:34 GMT",
+      "published_at": "Mon, 21 Dec 2026 23:22:54 GMT",
       "raw": {
-        "author": "dev@idemcore.net",
-        "description": "EleutherAI lm-evaluation-harness LM provider for Idemcore deterministic inference with signed verifiable receipts.",
-        "guid": "https://pypi.org/project/idemcore-lm-eval/",
-        "link": "https://pypi.org/project/idemcore-lm-eval/",
-        "pubDate": "Mon, 21 Dec 2026 14:28:34 GMT",
-        "title": "idemcore-lm-eval added to PyPI"
+        "description": "ASYSIA Inventory Intelligence — read-only safety stock and projections for InvenTree",
+        "guid": "https://pypi.org/project/asysia-inventree-plugin/",
+        "link": "https://pypi.org/project/asysia-inventree-plugin/",
+        "pubDate": "Mon, 21 Dec 2026 23:22:54 GMT",
+        "title": "asysia-inventree-plugin added to PyPI"
       },
       "source": "pypi",
-      "summary": "EleutherAI lm-evaluation-harness LM provider for Idemcore deterministic inference with signed verifiable receipts.",
-      "title": "idemcore-lm-eval",
-      "url": "https://pypi.org/project/idemcore-lm-eval/"
+      "summary": "ASYSIA Inventory Intelligence — read-only safety stock and projections for InvenTree",
+      "title": "asysia-inventree-plugin",
+      "url": "https://pypi.org/project/asysia-inventree-plugin/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50997037",
+      "metadata": {
+        "author": "tijmentiming",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50997037",
+        "points": 3
+      },
+      "published_at": "2026-12-21T20:43:14Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "tijmentiming"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "I started with Eise before &quot;vibe-coding&quot; back in 2023, and implemented a combination of client side preprocessing in the browser, and a server-side fork of a <em>python</em> project (Planetary System Stacker) where all the difficult algorithms ran. This wasn't scalable. In the mean-time I was able to fork all algorithms to GPU shaders with the help of Claude. And now Eise is a worthy and fast competitor of Autostakkert! In my humble opinion :). If you don't have videos of planets, no worries, you can run a demo stack process by clicking &quot;try a sample Jupiter clip&quot;. Device support is mainly Desktop."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Planetary image stacking that runs in the browser with WebGPU"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://eise.app/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_tijmentiming",
+          "story_50997037",
+          "show_hn"
+        ],
+        "author": "tijmentiming",
+        "children": [
+          50997345
+        ],
+        "created_at": "2026-12-21T20:43:14Z",
+        "created_at_i": 1797885794,
+        "num_comments": 0,
+        "objectID": "50997037",
+        "points": 3,
+        "story_id": 50997037,
+        "story_text": "I started with Eise before &quot;vibe-coding&quot; back in 2023, and implemented a combination of client side preprocessing in the browser, and a server-side fork of a python project (Planetary System Stacker) where all the difficult algorithms ran. This wasn&#x27;t scalable. In the mean-time I was able to fork all algorithms to GPU shaders with the help of Claude. And now Eise is a worthy and fast competitor of Autostakkert! In my humble opinion :). If you don&#x27;t have videos of planets, no worries, you can run a demo stack process by clicking &quot;try a sample Jupiter clip&quot;. Device support is mainly Desktop.",
+        "title": "Show HN: Planetary image stacking that runs in the browser with WebGPU",
+        "updated_at": "2026-12-21T21:09:16Z",
+        "url": "https://eise.app/"
+      },
+      "source": "hackernews",
+      "summary": "I started with Eise before &quot;vibe-coding&quot; back in 2023, and implemented a combination of client side preprocessing in the browser, and a server-side fork of a python project (Planetary System Stacker) where all the difficult algorithms ran. This wasn&#x27;t scalable. In the mean-time I was able to fork all algorithms to GPU shaders with the help of Claude. And now Eise is a worthy and fast competitor of Autostakkert! In my humble opinion :). If you don&#x27;t have videos of planets, no worries, you can run a demo stack process by clicking &quot;try a sample Jupiter clip&quot;. Device support is mainly Desktop.",
+      "title": "Show HN: Planetary image stacking that runs in the browser with WebGPU",
+      "url": "https://eise.app/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50996404",
+      "metadata": {
+        "author": "adamboulton",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50996404",
+        "points": 1
+      },
+      "published_at": "2026-12-21T20:08:22Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "adamboulton"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Tesla Owner API – OpenAPI 3.0.3 Spec and <em>Python</em> CLI (Unofficial)"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/AdamBoulton/tesla-owner-api"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_adamboulton",
+          "story_50996404"
+        ],
+        "author": "adamboulton",
+        "children": [
+          50996587
+        ],
+        "created_at": "2026-12-21T20:08:22Z",
+        "created_at_i": 1797883702,
+        "num_comments": 0,
+        "objectID": "50996404",
+        "points": 1,
+        "story_id": 50996404,
+        "title": "Tesla Owner API – OpenAPI 3.0.3 Spec and Python CLI (Unofficial)",
+        "updated_at": "2026-12-21T20:18:16Z",
+        "url": "https://github.com/AdamBoulton/tesla-owner-api"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Tesla Owner API – OpenAPI 3.0.3 Spec and Python CLI (Unofficial)",
+      "url": "https://github.com/AdamBoulton/tesla-owner-api"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:50995513",
+      "metadata": {
+        "author": "axiospoint",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50995513",
+        "points": 1
+      },
+      "published_at": "2026-12-21T19:25:45Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "axiospoint"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Show HN: Splytters – Embedding-based adversarial train/test splits in <em>Python</em>"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://splytters.com/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_axiospoint",
+          "story_50995513",
+          "show_hn"
+        ],
+        "author": "axiospoint",
+        "children": [
+          50995523
+        ],
+        "created_at": "2026-12-21T19:25:45Z",
+        "created_at_i": 1797881145,
+        "num_comments": 0,
+        "objectID": "50995513",
+        "points": 1,
+        "story_id": 50995513,
+        "title": "Show HN: Splytters – Embedding-based adversarial train/test splits in Python",
+        "updated_at": "2026-12-21T19:39:00Z",
+        "url": "https://splytters.com/"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Show HN: Splytters – Embedding-based adversarial train/test splits in Python",
+      "url": "https://splytters.com/"
     },
     {
       "analysis": {
@@ -700,9 +879,9 @@
       "id": "hackernews:50983558",
       "metadata": {
         "author": "bienestre",
-        "comments": 38,
+        "comments": 45,
         "hn_url": "https://news.ycombinator.com/item?id=50983558",
-        "points": 110
+        "points": 118
       },
       "published_at": "2026-12-21T00:30:04Z",
       "raw": {
@@ -734,13 +913,14 @@
         ],
         "author": "bienestre",
         "children": [
-          50986592,
           50984128,
-          50988542,
+          50995672,
+          50986592,
           50984217,
+          50988542,
+          50984901,
           50984301,
           50987953,
-          50984901,
           50988751,
           50985114,
           50985966,
@@ -749,13 +929,13 @@
         ],
         "created_at": "2026-12-21T00:30:04Z",
         "created_at_i": 1797813004,
-        "num_comments": 38,
+        "num_comments": 45,
         "objectID": "50983558",
-        "points": 110,
+        "points": 118,
         "story_id": 50983558,
         "story_text": "Windows NT 4.0&#x27;s AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn&#x27;t find this documented on standard Easter egg indexes.<p>See it in action (GIF): https:&#x2F;&#x2F;i.imgur.com&#x2F;lMyhlc7.gif<p>To trigger it, play an AVI file in MCI&#x27;s default playback window (e.g., mplay32.exe, File&gt;Open&gt;[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2:<p>click click ... click click click click ... click click<p>Clicks within a group must be under 300ms apart, and the two pauses must be between 500ms and 1500ms. This spells out &quot;AVI&quot; (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don&#x27;t matter.<p>The video stops, then the credits scroll up over a black background with rainbow-coloured text.<p>Tested on Windows NT 4.0 Build 1381, service pack 6.<p>mciavi32.dll 4.00, linked 1999-02-23, 90,896 bytes\nSHA-256 92f7c51a42b9c5b2dd478de6737c3d6093e96f4cec33653df50a629732c2c1c1\nResource MMSCR&#x2F;MMS is 1,100 bytes in the build I have\nArrays are at file offsets 0x108C0 &#x2F; 0x108E0\nClick check is at file offset 0xCB1E (VA 0x7641CB1E)<p>To test this on your own copy:<p>1. Locate the DLL. On an installed system, it&#x27;s %SystemRoot%\\system32\\MCIAVI32.DLL. On the install CD, it&#x27;s compressed as \\I386\\MCIAVI32.DL_ (use command &quot;expand MCIAVI32.DL_ mciavi32.dll&quot; to decompress).<p>2. Check the resource (no disassembler needed). The credits sit in a custom resource of type &quot;MMSCR&quot;, name &quot;MMS&quot;, XOR-encrypted with a running key, 0x80 | (i &amp; 0x7f). With Python and pefile (pip install pefile):<p><pre><code>   python -c &quot;import pefile,sys;p=pefile.PE(sys.argv[1]);t=[e for e in p.DIRECTORY_ENTRY_RESOURCE.entries if str(e.name)==&#x27;MMSCR&#x27;][0];l=t.directory.entries[0].directory.entries[0].data.struct;d=p.get_data(l.OffsetToData,l.Size);print(bytes(b^(128|i&amp;127) for i,b in enumerate(d)).split(b&#x27;@&#x27;)[0].decode(&#x27;latin1&#x27;))&quot; MCIAVI32.DLL\n\n   If you don&#x27;t have the pefile, extract it with a tool like Resource Hacker as MMS.bin instead and run:\n\n   python -c &quot;import sys;print(bytes(b^(128|i&amp;127) for i,b in enumerate(open(sys.argv[1],&#x27;rb&#x27;).read())).split(b&#x27;@&#x27;)[0].decode(&#x27;latin1&#x27;))&quot; MMS.bin\n</code></pre>\n3. The click gaps are defined in two arrays of seven DWORDs in .data. 300,1500,300,300,300,1500,300 (upper) and 0,500,0,0,0,500,0 (lower). The WM_LBUTTONDOWN case of the playback window&#x27;s procedure calls timeGetTime, checks the gap against both arrays, counts to 7, stops playback, and calls the routine that loads L&quot;MMSCR&quot;.<p>If anyone has seen this before, let me know in the comments.",
         "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
-        "updated_at": "2026-12-21T14:36:28Z"
+        "updated_at": "2026-12-21T23:42:00Z"
       },
       "source": "hackernews",
       "summary": "Windows NT 4.0&#x27;s AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn&#x27;t find this documented on standard Easter egg indexes.<p>See it in action (GIF): https:&#x2F;&#x2F;i.imgur.com&#x2F;lMyhlc7.gif<p>To trigger it, play an AVI file in MCI&#x27;s default playback window (e.g., mplay32.exe, File&gt;Open&gt;[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2:<p>click click ... click click click click ... click click<p>Clicks within a group must be under 300ms apart, and the two pauses must be between 500ms and 1500ms. This spells out &quot;AVI&quot; (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don&#x27;t matter.<p>The video stops, then the credits scroll up over a black background with rainbow-coloured text.<p>Tested on Windows NT 4.0 Build 1381, service pack 6.<p>mciavi32.dll 4.00, linked 1999-02-23, 90,896 bytes\nSHA-256 92f7c51a42b9c5b2dd478de6737c3d6093e96f4cec33653df50a629732c2c1c1\nResource MMSCR&#x2F;MMS is 1,100 bytes in the build I have\nArrays are at file offsets 0x108C0 &#x2F; 0x108E0\nClick check is at file offset 0xCB1E (VA 0x7641CB1E)<p>To test this on your own copy:<p>1. Locate the DLL. On an installed system, it&#x27;s %SystemRoot%\\system32\\MCIAVI32.DLL. On the install CD, it&#x27;s compressed as \\I386\\MCIAVI32.DL_ (use command &quot;expand MCIAVI32.DL_ mciavi32.dll&quot; to decompress).<p>2. Check the resource (no disassembler needed). The credits sit in a custom resource of type &quot;MMSCR&quot;, name &quot;MMS&quot;, XOR-encrypted with a running key, 0x80 | (i &amp; 0x7f). With Python and pefile (pip install pefile):<p><pre><code>   python -c &quot;import pefile,sys;p=pefile.PE(sys.argv[1]);t=[e for e in p.DIRECTORY_ENTRY_RESOURCE.entries if str(e.name)==&#x27;MMSCR&#x27;][0];l=t.directory.entries[0].directory.entries[0].data.struct;d=p.get_data(l.OffsetToData,l.Size);print(bytes(b^(128|i&amp;127) for i,b in enumerate(d)).split(b&#x27;@&#x27;)[0].decode(&#x27;latin1&#x27;))&quot; MCIAVI32.DLL\n\n   If you don&#x27;t have the pefile, extract it with a tool like Resource Hacker as MMS.bin instead and run:\n\n   python -c &quot;import sys;print(bytes(b^(128|i&amp;127) for i,b in enumerate(open(sys.argv[1],&#x27;rb&#x27;).read())).split(b&#x27;@&#x27;)[0].decode(&#x27;latin1&#x27;))&quot; MMS.bin\n</code></pre>\n3. The click gaps are defined in two arrays of seven DWORDs in .data. 300,1500,300,300,300,1500,300 (upper) and 0,500,0,0,0,500,0 (lower). The WM_LBUTTONDOWN case of the playback window&#x27;s procedure calls timeGetTime, checks the gap against both arrays, counts to 7, stops playback, and calls the routine that loads L&quot;MMSCR&quot;.<p>If anyone has seen this before, let me know in the comments.",
@@ -938,7 +1118,7 @@
         "story_id": 50972402,
         "story_text": "Kex is a programming language written in rust thats where it gets the real speed you can scale and make apps in seconds with Kex with its minnimal syntax and simple structure and a fast package manager and compiler its a dream for developers who want to change and stop using bloated packages or programming languages to make a simple app you can do in minutes with Kex programming language.<p>Check it out at www.github.com&#x2F;obsidian-technologies&#x2F;kex",
         "title": "New programming language that beats Python and C",
-        "updated_at": "2026-12-20T22:12:12Z"
+        "updated_at": "2026-12-21T18:33:00Z"
       },
       "source": "hackernews",
       "summary": "Kex is a programming language written in rust thats where it gets the real speed you can scale and make apps in seconds with Kex with its minnimal syntax and simple structure and a fast package manager and compiler its a dream for developers who want to change and stop using bloated packages or programming languages to make a simple app you can do in minutes with Kex programming language.<p>Check it out at www.github.com&#x2F;obsidian-technologies&#x2F;kex",
@@ -1481,187 +1661,6 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "hackernews:50956806",
-      "metadata": {
-        "author": "grandimam",
-        "comments": 6,
-        "hn_url": "https://news.ycombinator.com/item?id=50956806",
-        "points": 2
-      },
-      "published_at": "2026-12-18T20:20:20Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "grandimam"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "I wouldn’t be surprised if OpenAI releases a new programming language.<p>We went from <em>Python</em> to Rust to Rust."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Ask HN: How long till OpenAI releases their own programming language"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_grandimam",
-          "story_50956806",
-          "ask_hn"
-        ],
-        "author": "grandimam",
-        "children": [
-          50956945,
-          50956844,
-          50956887,
-          50956943,
-          50957998,
-          50956932
-        ],
-        "created_at": "2026-12-18T20:20:20Z",
-        "created_at_i": 1797625220,
-        "num_comments": 6,
-        "objectID": "50956806",
-        "points": 2,
-        "story_id": 50956806,
-        "story_text": "I wouldn’t be surprised if OpenAI releases a new programming language.<p>We went from Python to Rust to Rust.",
-        "title": "Ask HN: How long till OpenAI releases their own programming language",
-        "updated_at": "2026-12-19T17:41:27Z"
-      },
-      "source": "hackernews",
-      "summary": "I wouldn’t be surprised if OpenAI releases a new programming language.<p>We went from Python to Rust to Rust.",
-      "title": "Ask HN: How long till OpenAI releases their own programming language",
-      "url": "https://news.ycombinator.com/item?id=50956806"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50956499",
-      "metadata": {
-        "author": "martibravo",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50956499",
-        "points": 1
-      },
-      "published_at": "2026-12-18T19:55:05Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "martibravo"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Hey HN,<p>I've been building laros, a multi-entity memory (hitting 97% on MEME, about to release) with Claude. It was all good and beautiful until I dived into the code and found out what most seasoned devs discover at some point: Claude lies. Bluffs. Invents its own rules and conventions and follows them to unimaginable ends. We've all seen the stories on the net.<p>The design and architecture of the project was in AGENTS.md, ARCHITECTURE.md, docs/core.md and so on. Claude kept appending, changing, modifying, misinterpreting and maliciously complying with the specs.<p>Until I got fed up. I ended up building a little language and toolchain called Canon.<p>Write one spec, check it until it's correct and let Canon generate types, enums, interfaces, validators, immutable state transitions, decision tables, business rules and action handlers/dispatchers, basically a lot of your implementation. And it's a single-file binary.<p>You can also model existing code with it and find bugs. One of my first findings was in Turf, a JS geospatial lib. Wrote by hand the spec (canon is human-readable, mostly).<p>law nested_segments [pure]<p><pre><code>   because &quot;Two segments starting at zero on the same ray are always nested.&quot;\n</code></pre>\n{<p><pre><code>  for any a: Length, b: Length:\n\n    not overlaps(a, b)\n</code></pre>\n}<p>Its docs say that if one geometry sits entirely inside another, they shouldn't count as overlapping.<p>booleanContains(long, short) // true<p>booleanOverlap(long, short)  // also true<p>Canon gave me a counterexample in &lt;.5s. Reproduced the bug in Node and reported it upstream.<p>A Hydrogen agent with Canon found bugs as quickly in date-fns, es-toolkit and <em>Python</em>'s limits, used by SlowAPI and Flask-Limiter.<p>Supported targets are TypeScript and <em>Python</em>, but you can write a plugin for any language.<p>WIP: Rust. Alloy verification. Lean as target.<p>I've also been dogfooding it on Canon itself, which has been interesting, to say the least.<p>It's MIT licensed and there's a browser playground if you want to mess around without installing anything.<p><a href=\"https://laros.systems/canon/#playground\" rel=\"nofollow\">https://laros.systems/canon/#playground</a>"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: I built a spec language and used it to find bugs in know libraries"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/laros-labs/canon"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_martibravo",
-          "story_50956499",
-          "show_hn"
-        ],
-        "author": "martibravo",
-        "created_at": "2026-12-18T19:55:05Z",
-        "created_at_i": 1797623705,
-        "num_comments": 0,
-        "objectID": "50956499",
-        "points": 1,
-        "story_id": 50956499,
-        "story_text": "Hey HN,<p>I&#x27;ve been building laros, a multi-entity memory (hitting 97% on MEME, about to release) with Claude. It was all good and beautiful until I dived into the code and found out what most seasoned devs discover at some point: Claude lies. Bluffs. Invents its own rules and conventions and follows them to unimaginable ends. We&#x27;ve all seen the stories on the net.<p>The design and architecture of the project was in AGENTS.md, ARCHITECTURE.md, docs&#x2F;core.md and so on. Claude kept appending, changing, modifying, misinterpreting and maliciously complying with the specs.<p>Until I got fed up. I ended up building a little language and toolchain called Canon.<p>Write one spec, check it until it&#x27;s correct and let Canon generate types, enums, interfaces, validators, immutable state transitions, decision tables, business rules and action handlers&#x2F;dispatchers, basically a lot of your implementation. And it&#x27;s a single-file binary.<p>You can also model existing code with it and find bugs. One of my first findings was in Turf, a JS geospatial lib. Wrote by hand the spec (canon is human-readable, mostly).<p>law nested_segments [pure]<p><pre><code>   because &quot;Two segments starting at zero on the same ray are always nested.&quot;\n</code></pre>\n{<p><pre><code>  for any a: Length, b: Length:\n\n    not overlaps(a, b)\n</code></pre>\n}<p>Its docs say that if one geometry sits entirely inside another, they shouldn&#x27;t count as overlapping.<p>booleanContains(long, short) &#x2F;&#x2F; true<p>booleanOverlap(long, short)  &#x2F;&#x2F; also true<p>Canon gave me a counterexample in &lt;.5s. Reproduced the bug in Node and reported it upstream.<p>A Hydrogen agent with Canon found bugs as quickly in date-fns, es-toolkit and Python&#x27;s limits, used by SlowAPI and Flask-Limiter.<p>Supported targets are TypeScript and Python, but you can write a plugin for any language.<p>WIP: Rust. Alloy verification. Lean as target.<p>I&#x27;ve also been dogfooding it on Canon itself, which has been interesting, to say the least.<p>It&#x27;s MIT licensed and there&#x27;s a browser playground if you want to mess around without installing anything.<p><a href=\"https:&#x2F;&#x2F;laros.systems&#x2F;canon&#x2F;#playground\" rel=\"nofollow\">https:&#x2F;&#x2F;laros.systems&#x2F;canon&#x2F;#playground</a>",
-        "title": "Show HN: I built a spec language and used it to find bugs in know libraries",
-        "updated_at": "2026-12-18T19:59:03Z",
-        "url": "https://github.com/laros-labs/canon"
-      },
-      "source": "hackernews",
-      "summary": "Hey HN,<p>I&#x27;ve been building laros, a multi-entity memory (hitting 97% on MEME, about to release) with Claude. It was all good and beautiful until I dived into the code and found out what most seasoned devs discover at some point: Claude lies. Bluffs. Invents its own rules and conventions and follows them to unimaginable ends. We&#x27;ve all seen the stories on the net.<p>The design and architecture of the project was in AGENTS.md, ARCHITECTURE.md, docs&#x2F;core.md and so on. Claude kept appending, changing, modifying, misinterpreting and maliciously complying with the specs.<p>Until I got fed up. I ended up building a little language and toolchain called Canon.<p>Write one spec, check it until it&#x27;s correct and let Canon generate types, enums, interfaces, validators, immutable state transitions, decision tables, business rules and action handlers&#x2F;dispatchers, basically a lot of your implementation. And it&#x27;s a single-file binary.<p>You can also model existing code with it and find bugs. One of my first findings was in Turf, a JS geospatial lib. Wrote by hand the spec (canon is human-readable, mostly).<p>law nested_segments [pure]<p><pre><code>   because &quot;Two segments starting at zero on the same ray are always nested.&quot;\n</code></pre>\n{<p><pre><code>  for any a: Length, b: Length:\n\n    not overlaps(a, b)\n</code></pre>\n}<p>Its docs say that if one geometry sits entirely inside another, they shouldn&#x27;t count as overlapping.<p>booleanContains(long, short) &#x2F;&#x2F; true<p>booleanOverlap(long, short)  &#x2F;&#x2F; also true<p>Canon gave me a counterexample in &lt;.5s. Reproduced the bug in Node and reported it upstream.<p>A Hydrogen agent with Canon found bugs as quickly in date-fns, es-toolkit and Python&#x27;s limits, used by SlowAPI and Flask-Limiter.<p>Supported targets are TypeScript and Python, but you can write a plugin for any language.<p>WIP: Rust. Alloy verification. Lean as target.<p>I&#x27;ve also been dogfooding it on Canon itself, which has been interesting, to say the least.<p>It&#x27;s MIT licensed and there&#x27;s a browser playground if you want to mess around without installing anything.<p><a href=\"https:&#x2F;&#x2F;laros.systems&#x2F;canon&#x2F;#playground\" rel=\"nofollow\">https:&#x2F;&#x2F;laros.systems&#x2F;canon&#x2F;#playground</a>",
-      "title": "Show HN: I built a spec language and used it to find bugs in know libraries",
-      "url": "https://github.com/laros-labs/canon"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50954011",
-      "metadata": {
-        "author": "jwilk",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50954011",
-        "points": 3
-      },
-      "published_at": "2026-12-18T16:58:37Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "jwilk"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Late-bound argument defaults for <em>Python</em>"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://lwn.net/SubscriberLink/1112333/434d7877151d3014/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_jwilk",
-          "story_50954011"
-        ],
-        "author": "jwilk",
-        "created_at": "2026-12-18T16:58:37Z",
-        "created_at_i": 1797613117,
-        "num_comments": 0,
-        "objectID": "50954011",
-        "points": 3,
-        "story_id": 50954011,
-        "title": "Late-bound argument defaults for Python",
-        "updated_at": "2026-12-20T14:14:10Z",
-        "url": "https://lwn.net/SubscriberLink/1112333/434d7877151d3014/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Late-bound argument defaults for Python",
-      "url": "https://lwn.net/SubscriberLink/1112333/434d7877151d3014/"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
       "id": "github-marketplace:/marketplace/actions/datamodel-code-generator",
       "metadata": {
         "listing_type": "actions"
@@ -2168,7 +2167,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-21T14:45:38.667272+00:00",
+  "generated_at": "2026-12-22T00:18:47.282405+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
