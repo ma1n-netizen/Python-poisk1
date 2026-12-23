@@ -12,442 +12,500 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:tye-mcp",
+      "id": "pypi:python-pidtuner",
       "metadata": {
-        "package_name": "tye-mcp"
+        "package_name": "python-pidtuner"
       },
-      "published_at": "Wed, 23 Dec 2026 13:19:34 GMT",
+      "published_at": "Wed, 23 Dec 2026 22:35:09 GMT",
       "raw": {
-        "description": "Design solid CAD parts with ty\\e and save STEP files (MCP server)",
-        "guid": "https://pypi.org/project/tye-mcp/",
-        "link": "https://pypi.org/project/tye-mcp/",
-        "pubDate": "Wed, 23 Dec 2026 13:19:34 GMT",
-        "title": "tye-mcp added to PyPI"
+        "description": "PI, PID and PIDF tuning by published methods",
+        "guid": "https://pypi.org/project/python-pidtuner/",
+        "link": "https://pypi.org/project/python-pidtuner/",
+        "pubDate": "Wed, 23 Dec 2026 22:35:09 GMT",
+        "title": "python-pidtuner added to PyPI"
       },
       "source": "pypi",
-      "summary": "Design solid CAD parts with ty\\e and save STEP files (MCP server)",
-      "title": "tye-mcp",
-      "url": "https://pypi.org/project/tye-mcp/"
+      "summary": "PI, PID and PIDF tuning by published methods",
+      "title": "python-pidtuner",
+      "url": "https://pypi.org/project/python-pidtuner/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:first-passage",
+      "id": "pypi:benchpress-ai",
       "metadata": {
-        "package_name": "first-passage"
+        "package_name": "benchpress-ai"
       },
-      "published_at": "Wed, 23 Dec 2026 13:17:03 GMT",
+      "published_at": "Wed, 23 Dec 2026 22:34:26 GMT",
       "raw": {
-        "description": "First-passage times of stochastic differential equations, without step-size bias",
-        "guid": "https://pypi.org/project/first-passage/",
-        "link": "https://pypi.org/project/first-passage/",
-        "pubDate": "Wed, 23 Dec 2026 13:17:03 GMT",
-        "title": "first-passage added to PyPI"
+        "description": "Local-first CLI regression runner for AI prompts, JSON schemas, and agent tool calls.",
+        "guid": "https://pypi.org/project/benchpress-ai/",
+        "link": "https://pypi.org/project/benchpress-ai/",
+        "pubDate": "Wed, 23 Dec 2026 22:34:26 GMT",
+        "title": "benchpress-ai added to PyPI"
       },
       "source": "pypi",
-      "summary": "First-passage times of stochastic differential equations, without step-size bias",
-      "title": "first-passage",
-      "url": "https://pypi.org/project/first-passage/"
+      "summary": "Local-first CLI regression runner for AI prompts, JSON schemas, and agent tool calls.",
+      "title": "benchpress-ai",
+      "url": "https://pypi.org/project/benchpress-ai/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:erispulse-ocadapter",
+      "id": "pypi:sciers",
       "metadata": {
-        "package_name": "erispulse-ocadapter"
+        "package_name": "sciers"
       },
-      "published_at": "Wed, 23 Dec 2026 13:16:27 GMT",
+      "published_at": "Wed, 23 Dec 2026 22:30:38 GMT",
       "raw": {
-        "description": "ErisPulse 旧聊（OldChat / oc）适配器：接入 oc.mcl0.cn 开放网关",
-        "guid": "https://pypi.org/project/erispulse-ocadapter/",
-        "link": "https://pypi.org/project/erispulse-ocadapter/",
-        "pubDate": "Wed, 23 Dec 2026 13:16:27 GMT",
-        "title": "ErisPulse-OcAdapter added to PyPI"
+        "description": "SciPy for Python, written in Rust on top of numers.Array",
+        "guid": "https://pypi.org/project/sciers/",
+        "link": "https://pypi.org/project/sciers/",
+        "pubDate": "Wed, 23 Dec 2026 22:30:38 GMT",
+        "title": "sciers added to PyPI"
       },
       "source": "pypi",
-      "summary": "ErisPulse 旧聊（OldChat / oc）适配器：接入 oc.mcl0.cn 开放网关",
-      "title": "erispulse-ocadapter",
-      "url": "https://pypi.org/project/erispulse-ocadapter/"
+      "summary": "SciPy for Python, written in Rust on top of numers.Array",
+      "title": "sciers",
+      "url": "https://pypi.org/project/sciers/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:xevyocode",
+      "id": "pypi:darnit-amber",
       "metadata": {
-        "package_name": "xevyocode"
+        "package_name": "darnit-amber"
       },
-      "published_at": "Wed, 23 Dec 2026 13:16:25 GMT",
+      "published_at": "Wed, 23 Dec 2026 22:30:37 GMT",
       "raw": {
-        "description": "xevyocode: Xevyo's coding agent for the terminal",
-        "guid": "https://pypi.org/project/xevyocode/",
-        "link": "https://pypi.org/project/xevyocode/",
-        "pubDate": "Wed, 23 Dec 2026 13:16:25 GMT",
-        "title": "xevyocode added to PyPI"
+        "author": "info@kusari.dev",
+        "description": "Scientific reproducibility checks plugin for darnit",
+        "guid": "https://pypi.org/project/darnit-amber/",
+        "link": "https://pypi.org/project/darnit-amber/",
+        "pubDate": "Wed, 23 Dec 2026 22:30:37 GMT",
+        "title": "darnit-amber added to PyPI"
       },
       "source": "pypi",
-      "summary": "xevyocode: Xevyo's coding agent for the terminal",
-      "title": "xevyocode",
-      "url": "https://pypi.org/project/xevyocode/"
+      "summary": "Scientific reproducibility checks plugin for darnit",
+      "title": "darnit-amber",
+      "url": "https://pypi.org/project/darnit-amber/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:outagedna",
+      "id": "pypi:spendcomb",
       "metadata": {
-        "package_name": "outagedna"
+        "package_name": "spendcomb"
       },
-      "published_at": "Wed, 23 Dec 2026 13:15:13 GMT",
+      "published_at": "Wed, 23 Dec 2026 22:30:17 GMT",
       "raw": {
-        "description": "Pre-deployment reliability analysis for Kubernetes and Istio: detects cascading failure risks.",
-        "guid": "https://pypi.org/project/outagedna/",
-        "link": "https://pypi.org/project/outagedna/",
-        "pubDate": "Wed, 23 Dec 2026 13:15:13 GMT",
-        "title": "outagedna added to PyPI"
+        "description": "Reserved name for the spendcomb project. Placeholder release; no functionality yet. https://spendcomb.combsmith.com",
+        "guid": "https://pypi.org/project/spendcomb/",
+        "link": "https://pypi.org/project/spendcomb/",
+        "pubDate": "Wed, 23 Dec 2026 22:30:17 GMT",
+        "title": "spendcomb added to PyPI"
       },
       "source": "pypi",
-      "summary": "Pre-deployment reliability analysis for Kubernetes and Istio: detects cascading failure risks.",
-      "title": "outagedna",
-      "url": "https://pypi.org/project/outagedna/"
+      "summary": "Reserved name for the spendcomb project. Placeholder release; no functionality yet. https://spendcomb.combsmith.com",
+      "title": "spendcomb",
+      "url": "https://pypi.org/project/spendcomb/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:nyknyc",
+      "id": "pypi:ai-guardlens",
       "metadata": {
-        "package_name": "nyknyc"
+        "package_name": "ai-guardlens"
       },
-      "published_at": "Wed, 23 Dec 2026 13:14:50 GMT",
+      "published_at": "Wed, 23 Dec 2026 22:29:31 GMT",
       "raw": {
-        "description": "NYKNYC agent wallets for Python: an AI agent's own small wallet, fees paid by its owner (testnets)",
-        "guid": "https://pypi.org/project/nyknyc/",
-        "link": "https://pypi.org/project/nyknyc/",
-        "pubDate": "Wed, 23 Dec 2026 13:14:50 GMT",
-        "title": "nyknyc added to PyPI"
+        "description": "Replay AI conversations and gate releases with testable policies",
+        "guid": "https://pypi.org/project/ai-guardlens/",
+        "link": "https://pypi.org/project/ai-guardlens/",
+        "pubDate": "Wed, 23 Dec 2026 22:29:31 GMT",
+        "title": "ai-guardlens added to PyPI"
       },
       "source": "pypi",
-      "summary": "NYKNYC agent wallets for Python: an AI agent's own small wallet, fees paid by its owner (testnets)",
-      "title": "nyknyc",
-      "url": "https://pypi.org/project/nyknyc/"
+      "summary": "Replay AI conversations and gate releases with testable policies",
+      "title": "ai-guardlens",
+      "url": "https://pypi.org/project/ai-guardlens/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:deepseek-deepcode",
+      "id": "pypi:golden-tape",
       "metadata": {
-        "package_name": "deepseek-deepcode"
+        "package_name": "golden-tape"
       },
-      "published_at": "Wed, 23 Dec 2026 13:14:38 GMT",
+      "published_at": "Wed, 23 Dec 2026 22:29:01 GMT",
       "raw": {
-        "description": "Python SDK for deepcode — the DeepSeek terminal coding agent. Bundles the zero-dependency Node 24 CLI.",
-        "guid": "https://pypi.org/project/deepseek-deepcode/",
-        "link": "https://pypi.org/project/deepseek-deepcode/",
-        "pubDate": "Wed, 23 Dec 2026 13:14:38 GMT",
-        "title": "deepseek-deepcode added to PyPI"
+        "description": "Build guard: knows what your app depends on and stops commits that would silently break or expose it",
+        "guid": "https://pypi.org/project/golden-tape/",
+        "link": "https://pypi.org/project/golden-tape/",
+        "pubDate": "Wed, 23 Dec 2026 22:29:01 GMT",
+        "title": "golden-tape added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python SDK for deepcode — the DeepSeek terminal coding agent. Bundles the zero-dependency Node 24 CLI.",
-      "title": "deepseek-deepcode",
-      "url": "https://pypi.org/project/deepseek-deepcode/"
+      "summary": "Build guard: knows what your app depends on and stops commits that would silently break or expose it",
+      "title": "golden-tape",
+      "url": "https://pypi.org/project/golden-tape/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:silkrein-schematic",
+      "id": "pypi:cloudalbumsync",
       "metadata": {
-        "package_name": "silkrein-schematic"
+        "package_name": "cloudalbumsync"
       },
-      "published_at": "Wed, 23 Dec 2026 13:14:08 GMT",
+      "published_at": "Wed, 23 Dec 2026 22:27:05 GMT",
       "raw": {
-        "description": "SilkRein: the schematic engine: sch, sch_gd and the trace solver (pre-release; not installable from PyPI yet).",
-        "guid": "https://pypi.org/project/silkrein-schematic/",
-        "link": "https://pypi.org/project/silkrein-schematic/",
-        "pubDate": "Wed, 23 Dec 2026 13:14:08 GMT",
-        "title": "silkrein-schematic added to PyPI"
+        "description": "Reserved name for the cloudalbumsync project. Placeholder release; no functionality yet. https://cloudalbumsync.combsmith.com",
+        "guid": "https://pypi.org/project/cloudalbumsync/",
+        "link": "https://pypi.org/project/cloudalbumsync/",
+        "pubDate": "Wed, 23 Dec 2026 22:27:05 GMT",
+        "title": "cloudalbumsync added to PyPI"
       },
       "source": "pypi",
-      "summary": "SilkRein: the schematic engine: sch, sch_gd and the trace solver (pre-release; not installable from PyPI yet).",
-      "title": "silkrein-schematic",
-      "url": "https://pypi.org/project/silkrein-schematic/"
+      "summary": "Reserved name for the cloudalbumsync project. Placeholder release; no functionality yet. https://cloudalbumsync.combsmith.com",
+      "title": "cloudalbumsync",
+      "url": "https://pypi.org/project/cloudalbumsync/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:inflectrs",
+      "id": "pypi:lyot",
       "metadata": {
-        "package_name": "inflectrs"
+        "package_name": "lyot"
       },
-      "published_at": "Wed, 23 Dec 2026 13:14:03 GMT",
+      "published_at": "Wed, 23 Dec 2026 22:19:07 GMT",
       "raw": {
-        "description": "A Rust port of the inflection library (Ruby on Rails inflector for Python)",
-        "guid": "https://pypi.org/project/inflectrs/",
-        "link": "https://pypi.org/project/inflectrs/",
-        "pubDate": "Wed, 23 Dec 2026 13:14:03 GMT",
-        "title": "inflectrs added to PyPI"
+        "description": "Let agents filter large JSON responses, measure token costs and share reviewed rules.",
+        "guid": "https://pypi.org/project/lyot/",
+        "link": "https://pypi.org/project/lyot/",
+        "pubDate": "Wed, 23 Dec 2026 22:19:07 GMT",
+        "title": "lyot added to PyPI"
       },
       "source": "pypi",
-      "summary": "A Rust port of the inflection library (Ruby on Rails inflector for Python)",
-      "title": "inflectrs",
-      "url": "https://pypi.org/project/inflectrs/"
+      "summary": "Let agents filter large JSON responses, measure token costs and share reviewed rules.",
+      "title": "lyot",
+      "url": "https://pypi.org/project/lyot/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:fastscan",
+      "id": "pypi:subhue",
       "metadata": {
-        "package_name": "fastscan"
+        "package_name": "subhue"
       },
-      "published_at": "Wed, 23 Dec 2026 13:11:59 GMT",
+      "published_at": "Wed, 23 Dec 2026 22:18:28 GMT",
       "raw": {
-        "description": "Sub-second fuzzy text deduplication, Type-3 code clone detection, and billion-pair binary/Tanimoto similarity search (drop-in for datasketch, SemHash, text-dedup, FPSim2)",
-        "guid": "https://pypi.org/project/fastscan/",
-        "link": "https://pypi.org/project/fastscan/",
-        "pubDate": "Wed, 23 Dec 2026 13:11:59 GMT",
-        "title": "fastscan added to PyPI"
+        "description": "Multi-engine ASR subtitle production and burn-in CLI",
+        "guid": "https://pypi.org/project/subhue/",
+        "link": "https://pypi.org/project/subhue/",
+        "pubDate": "Wed, 23 Dec 2026 22:18:28 GMT",
+        "title": "subhue added to PyPI"
       },
       "source": "pypi",
-      "summary": "Sub-second fuzzy text deduplication, Type-3 code clone detection, and billion-pair binary/Tanimoto similarity search (drop-in for datasketch, SemHash, text-dedup, FPSim2)",
-      "title": "fastscan",
-      "url": "https://pypi.org/project/fastscan/"
+      "summary": "Multi-engine ASR subtitle production and burn-in CLI",
+      "title": "subhue",
+      "url": "https://pypi.org/project/subhue/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:vojtechhojda-register",
+      "id": "pypi:dynagram",
       "metadata": {
-        "package_name": "vojtechhojda-register"
+        "package_name": "dynagram"
       },
-      "published_at": "Wed, 23 Dec 2026 13:11:19 GMT",
+      "published_at": "Wed, 23 Dec 2026 22:17:15 GMT",
       "raw": {
-        "description": "A fast CLI tool for saving and running custom terminal shortcuts using a colon separator.",
-        "guid": "https://pypi.org/project/vojtechhojda-register/",
-        "link": "https://pypi.org/project/vojtechhojda-register/",
-        "pubDate": "Wed, 23 Dec 2026 13:11:19 GMT",
-        "title": "vojtechhojda-register added to PyPI"
+        "description": "Local, zero-context-rot, hot-swappable .dgram knowledge cartridges with 4-way claim verification (Yes / No / Both / Unknown), conflict detection, and bi-temporal resolution.",
+        "guid": "https://pypi.org/project/dynagram/",
+        "link": "https://pypi.org/project/dynagram/",
+        "pubDate": "Wed, 23 Dec 2026 22:17:15 GMT",
+        "title": "dynagram added to PyPI"
       },
       "source": "pypi",
-      "summary": "A fast CLI tool for saving and running custom terminal shortcuts using a colon separator.",
-      "title": "vojtechhojda-register",
-      "url": "https://pypi.org/project/vojtechhojda-register/"
+      "summary": "Local, zero-context-rot, hot-swappable .dgram knowledge cartridges with 4-way claim verification (Yes / No / Both / Unknown), conflict detection, and bi-temporal resolution.",
+      "title": "dynagram",
+      "url": "https://pypi.org/project/dynagram/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:replaydeck",
+      "id": "pypi:evermatter-core",
       "metadata": {
-        "package_name": "replaydeck"
+        "package_name": "evermatter-core"
       },
-      "published_at": "Wed, 23 Dec 2026 13:09:34 GMT",
+      "published_at": "Wed, 23 Dec 2026 22:16:33 GMT",
       "raw": {
-        "description": "Record LLM and agent runs into plain JSONL files, replay them offline, and diff where behavior diverged.",
-        "guid": "https://pypi.org/project/replaydeck/",
-        "link": "https://pypi.org/project/replaydeck/",
-        "pubDate": "Wed, 23 Dec 2026 13:09:34 GMT",
-        "title": "replaydeck added to PyPI"
+        "description": "Optional native read engine for the Evermatter service of the same version",
+        "guid": "https://pypi.org/project/evermatter-core/",
+        "link": "https://pypi.org/project/evermatter-core/",
+        "pubDate": "Wed, 23 Dec 2026 22:16:33 GMT",
+        "title": "evermatter-core added to PyPI"
       },
       "source": "pypi",
-      "summary": "Record LLM and agent runs into plain JSONL files, replay them offline, and diff where behavior diverged.",
-      "title": "replaydeck",
-      "url": "https://pypi.org/project/replaydeck/"
+      "summary": "Optional native read engine for the Evermatter service of the same version",
+      "title": "evermatter-core",
+      "url": "https://pypi.org/project/evermatter-core/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:archivey-legacy-formats",
+      "id": "pypi:gpux-ssh",
       "metadata": {
-        "package_name": "archivey-legacy-formats"
+        "package_name": "gpux-ssh"
       },
-      "published_at": "Wed, 23 Dec 2026 13:09:26 GMT",
+      "published_at": "Wed, 23 Dec 2026 22:13:45 GMT",
       "raw": {
-        "description": "Old archive formats for archivey. Placeholder: the first release comes with archivey's next minor version",
-        "guid": "https://pypi.org/project/archivey-legacy-formats/",
-        "link": "https://pypi.org/project/archivey-legacy-formats/",
-        "pubDate": "Wed, 23 Dec 2026 13:09:26 GMT",
-        "title": "archivey-legacy-formats added to PyPI"
+        "description": "Run PyTorch jobs on NVIDIA and AMD GPUs behind an SSH jump host, from one config file",
+        "guid": "https://pypi.org/project/gpux-ssh/",
+        "link": "https://pypi.org/project/gpux-ssh/",
+        "pubDate": "Wed, 23 Dec 2026 22:13:45 GMT",
+        "title": "gpux-ssh added to PyPI"
       },
       "source": "pypi",
-      "summary": "Old archive formats for archivey. Placeholder: the first release comes with archivey's next minor version",
-      "title": "archivey-legacy-formats",
-      "url": "https://pypi.org/project/archivey-legacy-formats/"
+      "summary": "Run PyTorch jobs on NVIDIA and AMD GPUs behind an SSH jump host, from one config file",
+      "title": "gpux-ssh",
+      "url": "https://pypi.org/project/gpux-ssh/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:archivey-dmg",
+      "id": "pypi:reachy-mini-safeshell",
       "metadata": {
-        "package_name": "archivey-dmg"
+        "package_name": "reachy-mini-safeshell"
       },
-      "published_at": "Wed, 23 Dec 2026 13:09:25 GMT",
+      "published_at": "Wed, 23 Dec 2026 22:12:54 GMT",
       "raw": {
-        "description": "Apple disk images for archivey. Placeholder: the first release comes with archivey's next minor version",
-        "guid": "https://pypi.org/project/archivey-dmg/",
-        "link": "https://pypi.org/project/archivey-dmg/",
-        "pubDate": "Wed, 23 Dec 2026 13:09:25 GMT",
-        "title": "archivey-dmg added to PyPI"
+        "description": "Community project, not affiliated with or endorsed by Pollen Robotics. Keeps Reachy Mini's head and Stewart rods off its body shell: filters moves and live head targets against a convex model of the shell, in Rust.",
+        "guid": "https://pypi.org/project/reachy-mini-safeshell/",
+        "link": "https://pypi.org/project/reachy-mini-safeshell/",
+        "pubDate": "Wed, 23 Dec 2026 22:12:54 GMT",
+        "title": "reachy-mini-safeshell added to PyPI"
       },
       "source": "pypi",
-      "summary": "Apple disk images for archivey. Placeholder: the first release comes with archivey's next minor version",
-      "title": "archivey-dmg",
-      "url": "https://pypi.org/project/archivey-dmg/"
+      "summary": "Community project, not affiliated with or endorsed by Pollen Robotics. Keeps Reachy Mini's head and Stewart rods off its body shell: filters moves and live head targets against a convex model of the shell, in Rust.",
+      "title": "reachy-mini-safeshell",
+      "url": "https://pypi.org/project/reachy-mini-safeshell/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:archivey-disk-images",
+      "id": "pypi:qdantic",
       "metadata": {
-        "package_name": "archivey-disk-images"
+        "package_name": "qdantic"
       },
-      "published_at": "Wed, 23 Dec 2026 13:09:24 GMT",
+      "published_at": "Wed, 23 Dec 2026 22:12:22 GMT",
       "raw": {
-        "description": "Disc image formats for archivey. Placeholder: the first release comes with archivey's next minor version",
-        "guid": "https://pypi.org/project/archivey-disk-images/",
-        "link": "https://pypi.org/project/archivey-disk-images/",
-        "pubDate": "Wed, 23 Dec 2026 13:09:24 GMT",
-        "title": "archivey-disk-images added to PyPI"
+        "description": "Qt forms generated from Pydantic models",
+        "guid": "https://pypi.org/project/qdantic/",
+        "link": "https://pypi.org/project/qdantic/",
+        "pubDate": "Wed, 23 Dec 2026 22:12:22 GMT",
+        "title": "qdantic added to PyPI"
       },
       "source": "pypi",
-      "summary": "Disc image formats for archivey. Placeholder: the first release comes with archivey's next minor version",
-      "title": "archivey-disk-images",
-      "url": "https://pypi.org/project/archivey-disk-images/"
+      "summary": "Qt forms generated from Pydantic models",
+      "title": "qdantic",
+      "url": "https://pypi.org/project/qdantic/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:archivey-compressors",
+      "id": "pypi:synclith",
       "metadata": {
-        "package_name": "archivey-compressors"
+        "package_name": "synclith"
       },
-      "published_at": "Wed, 23 Dec 2026 13:09:23 GMT",
+      "published_at": "Wed, 23 Dec 2026 22:12:14 GMT",
       "raw": {
-        "description": "More compression formats for archivey. Placeholder: the first release comes with archivey's next minor version",
-        "guid": "https://pypi.org/project/archivey-compressors/",
-        "link": "https://pypi.org/project/archivey-compressors/",
-        "pubDate": "Wed, 23 Dec 2026 13:09:23 GMT",
-        "title": "archivey-compressors added to PyPI"
+        "description": "Reference data, always in sync. Versioning, freshness checks and push notifications for reference data in Python web applications.",
+        "guid": "https://pypi.org/project/synclith/",
+        "link": "https://pypi.org/project/synclith/",
+        "pubDate": "Wed, 23 Dec 2026 22:12:14 GMT",
+        "title": "synclith added to PyPI"
       },
       "source": "pypi",
-      "summary": "More compression formats for archivey. Placeholder: the first release comes with archivey's next minor version",
-      "title": "archivey-compressors",
-      "url": "https://pypi.org/project/archivey-compressors/"
+      "summary": "Reference data, always in sync. Versioning, freshness checks and push notifications for reference data in Python web applications.",
+      "title": "synclith",
+      "url": "https://pypi.org/project/synclith/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:composeui-hpc",
+      "id": "pypi:mayur-splitguard",
       "metadata": {
-        "package_name": "composeui-hpc"
+        "package_name": "mayur-splitguard"
       },
-      "published_at": "Wed, 23 Dec 2026 13:08:01 GMT",
+      "published_at": "Wed, 23 Dec 2026 22:10:04 GMT",
       "raw": {
-        "author": "50993404+ehmoussi@users.noreply.github.com",
-        "description": "Send long computations to a server, and get the results back later",
-        "guid": "https://pypi.org/project/composeui-hpc/",
-        "link": "https://pypi.org/project/composeui-hpc/",
-        "pubDate": "Wed, 23 Dec 2026 13:08:01 GMT",
-        "title": "composeui-hpc added to PyPI"
+        "description": "Check machine learning dataset splits for overlap and temporal leakage",
+        "guid": "https://pypi.org/project/mayur-splitguard/",
+        "link": "https://pypi.org/project/mayur-splitguard/",
+        "pubDate": "Wed, 23 Dec 2026 22:10:04 GMT",
+        "title": "mayur-splitguard added to PyPI"
       },
       "source": "pypi",
-      "summary": "Send long computations to a server, and get the results back later",
-      "title": "composeui-hpc",
-      "url": "https://pypi.org/project/composeui-hpc/"
+      "summary": "Check machine learning dataset splits for overlap and temporal leakage",
+      "title": "mayur-splitguard",
+      "url": "https://pypi.org/project/mayur-splitguard/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:yuvrajbansal30-tracelens",
+      "id": "pypi:headacheless-local-preview",
       "metadata": {
-        "package_name": "yuvrajbansal30-tracelens"
+        "package_name": "headacheless-local-preview"
       },
-      "published_at": "Wed, 23 Dec 2026 13:07:27 GMT",
+      "published_at": "Wed, 23 Dec 2026 22:09:21 GMT",
       "raw": {
-        "description": "Trace your AI app's model calls, tokens, costs and errors in TraceLens, with automatic tracing for OpenAI.",
-        "guid": "https://pypi.org/project/yuvrajbansal30-tracelens/",
-        "link": "https://pypi.org/project/yuvrajbansal30-tracelens/",
-        "pubDate": "Wed, 23 Dec 2026 13:07:27 GMT",
-        "title": "yuvrajbansal30-tracelens added to PyPI"
+        "description": "Local synthetic CSV workflow and verified result preview",
+        "guid": "https://pypi.org/project/headacheless-local-preview/",
+        "link": "https://pypi.org/project/headacheless-local-preview/",
+        "pubDate": "Wed, 23 Dec 2026 22:09:21 GMT",
+        "title": "headacheless-local-preview added to PyPI"
       },
       "source": "pypi",
-      "summary": "Trace your AI app's model calls, tokens, costs and errors in TraceLens, with automatic tracing for OpenAI.",
-      "title": "yuvrajbansal30-tracelens",
-      "url": "https://pypi.org/project/yuvrajbansal30-tracelens/"
+      "summary": "Local synthetic CSV workflow and verified result preview",
+      "title": "headacheless-local-preview",
+      "url": "https://pypi.org/project/headacheless-local-preview/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:orange-gualbe-green",
+      "id": "pypi:youtube-transcript-api-suprsonic",
       "metadata": {
-        "package_name": "orange-gualbe-green"
+        "package_name": "youtube-transcript-api-suprsonic"
       },
-      "published_at": "Wed, 23 Dec 2026 13:06:44 GMT",
+      "published_at": "Wed, 23 Dec 2026 22:06:31 GMT",
       "raw": {
-        "author": "gualbe@gmail.com",
-        "description": "Recomendación de algoritmos de aprendizaje automático con meta-aprendizaje y medida de su tiempo, energía y CO₂, para Orange Data Mining",
-        "guid": "https://pypi.org/project/orange-gualbe-green/",
-        "link": "https://pypi.org/project/orange-gualbe-green/",
-        "pubDate": "Wed, 23 Dec 2026 13:06:44 GMT",
-        "title": "orange-gualbe-green added to PyPI"
+        "author": "support@suprsonic.ai",
+        "description": "Drop-in youtube-transcript-api replacement that works on AWS, GCP, Vercel, Docker and GitHub Actions without proxies or cookies, powered by Suprsonic ($2/1,000, 0 when a video has no captions).",
+        "guid": "https://pypi.org/project/youtube-transcript-api-suprsonic/",
+        "link": "https://pypi.org/project/youtube-transcript-api-suprsonic/",
+        "pubDate": "Wed, 23 Dec 2026 22:06:31 GMT",
+        "title": "youtube-transcript-api-suprsonic added to PyPI"
       },
       "source": "pypi",
-      "summary": "Recomendación de algoritmos de aprendizaje automático con meta-aprendizaje y medida de su tiempo, energía y CO₂, para Orange Data Mining",
-      "title": "orange-gualbe-green",
-      "url": "https://pypi.org/project/orange-gualbe-green/"
+      "summary": "Drop-in youtube-transcript-api replacement that works on AWS, GCP, Vercel, Docker and GitHub Actions without proxies or cookies, powered by Suprsonic ($2/1,000, 0 when a video has no captions).",
+      "title": "youtube-transcript-api-suprsonic",
+      "url": "https://pypi.org/project/youtube-transcript-api-suprsonic/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:driftfix-check",
+      "id": "pypi:iplore",
       "metadata": {
-        "package_name": "driftfix-check"
+        "package_name": "iplore"
       },
-      "published_at": "Wed, 23 Dec 2026 13:06:19 GMT",
+      "published_at": "Wed, 23 Dec 2026 22:05:01 GMT",
       "raw": {
-        "description": "Detect silent web scraper drift, classify failure causes, and prune/redact HTML locally.",
-        "guid": "https://pypi.org/project/driftfix-check/",
-        "link": "https://pypi.org/project/driftfix-check/",
-        "pubDate": "Wed, 23 Dec 2026 13:06:19 GMT",
-        "title": "driftfix-check added to PyPI"
+        "description": "IP lookup offline from one file or online by API: geolocation, ASN, VPN, proxy, Tor",
+        "guid": "https://pypi.org/project/iplore/",
+        "link": "https://pypi.org/project/iplore/",
+        "pubDate": "Wed, 23 Dec 2026 22:05:01 GMT",
+        "title": "iplore added to PyPI"
       },
       "source": "pypi",
-      "summary": "Detect silent web scraper drift, classify failure causes, and prune/redact HTML locally.",
-      "title": "driftfix-check",
-      "url": "https://pypi.org/project/driftfix-check/"
+      "summary": "IP lookup offline from one file or online by API: geolocation, ASN, VPN, proxy, Tor",
+      "title": "iplore",
+      "url": "https://pypi.org/project/iplore/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51027990",
+      "metadata": {
+        "author": "arthurffht",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51027990",
+        "points": 1
+      },
+      "published_at": "2026-12-23T19:50:04Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "arthurffht"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Irpf-local – Offline, zero-dep <em>Python</em> workbench for Brazilian IRPF"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/arthurffht/irpf-local"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_arthurffht",
+          "story_51027990"
+        ],
+        "author": "arthurffht",
+        "children": [
+          51027995
+        ],
+        "created_at": "2026-12-23T19:50:04Z",
+        "created_at_i": 1798055404,
+        "num_comments": 0,
+        "objectID": "51027990",
+        "points": 1,
+        "story_id": 51027990,
+        "title": "Irpf-local – Offline, zero-dep Python workbench for Brazilian IRPF",
+        "updated_at": "2026-12-23T19:51:57Z",
+        "url": "https://github.com/arthurffht/irpf-local"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Irpf-local – Offline, zero-dep Python workbench for Brazilian IRPF",
+      "url": "https://github.com/arthurffht/irpf-local"
     },
     {
       "analysis": {
@@ -459,7 +517,7 @@
         "author": "ParzivalHack",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=51021839",
-        "points": 4
+        "points": 5
       },
       "published_at": "2026-12-23T12:00:13Z",
       "raw": {
@@ -499,11 +557,11 @@
         "created_at_i": 1798027213,
         "num_comments": 0,
         "objectID": "51021839",
-        "points": 4,
+        "points": 5,
         "story_id": 51021839,
         "story_text": "Hey HN, today i wanted to share a tool i made, called VideoShell.<p>Ever reproduced a bug for a colleague, or recorded a PoC video for a vulnerability report, and after ten tries you realized you weren&#x27;t even recording your screen? Or you messed up the last command you typed, and had to restart the whole video from the beginning? Yeah lol...<p>That&#x27;s why i created VideoShell, an open source Python CLI tool (and library), that records your terminal session (locally, of course) while you work, and then turns it into an MP4 video, with your exact commands being typed live, followed by their verbatim outputs. No screen recording needed, your commands never get run again, and if you get a notification from an app halfway through, you wont have to restart everything from scratch :)<p>Here&#x27;s pretty much how it works:<p><pre><code>  videoshell start\n  (do your thing)\n  videoshell stop\n  videoshell --generate --title &quot;My PoC&quot;\n</code></pre>\nAnd from that same recording, you can also:<p>- pick between 6 terminal themes (macOS, Windows, Debian, Ubuntu, Kali and Arch)\n- set a custom title and title color\n- speed up the replay, and cut long pauses in between commands\n- mask sensitive stuff with --redact, and your paths with --hide-path (still, rewatch every video before posting it, you never know xD)<p>It&#x27;s great for PoC videos, bug and vulnerability reports, tutorials, documentation and courses.<p>You can get it with a simple &quot;pip install videoshell&quot; on Windows and Linux (on macOS, you can install it from source for now, still super easy, i promise).<p>So if that sounds like something that would help, give it a try, let me know if anything breaks, and ofc feel free to open a PR anytime (also any star on GitHub is much appreciated) :))",
         "title": "Show HN: VideoShell – turn your terminal session into an MP4 video",
-        "updated_at": "2026-12-23T13:12:54Z",
+        "updated_at": "2026-12-23T13:39:25Z",
         "url": "https://github.com/ParzivalHack/VideoShell"
       },
       "source": "hackernews",
@@ -584,9 +642,9 @@
       "id": "hackernews:51017780",
       "metadata": {
         "author": "zachgray",
-        "comments": 6,
+        "comments": 9,
         "hn_url": "https://news.ycombinator.com/item?id=51017780",
-        "points": 10
+        "points": 11
       },
       "published_at": "2026-12-23T03:00:31Z",
       "raw": {
@@ -623,21 +681,23 @@
         ],
         "author": "zachgray",
         "children": [
+          51026723,
           51018819,
-          51020811,
           51018532,
-          51017872,
-          51017992
+          51020811,
+          51023135,
+          51017992,
+          51017872
         ],
         "created_at": "2026-12-23T03:00:31Z",
         "created_at_i": 1797994831,
-        "num_comments": 6,
+        "num_comments": 9,
         "objectID": "51017780",
-        "points": 10,
+        "points": 11,
         "story_id": 51017780,
         "story_text": "If you&#x27;re interested in the lore:<p>I was inspired by Microsoft&#x27;s findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I&#x27;d take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn&#x27;t necessarily ideal, so I first replaced it with a single &quot;code mode&quot; tool via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding&#x2F;relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you&#x27;ve just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from OSS projects, and found that peered instances reliably complete the task faster and with less input&#x2F;output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this tool to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!",
         "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
-        "updated_at": "2026-12-23T11:45:23Z",
+        "updated_at": "2026-12-23T21:37:25Z",
         "url": "https://github.com/zachgrayio/freehands"
       },
       "source": "hackernews",
@@ -1445,7 +1505,7 @@
         "story_id": 50983558,
         "story_text": "Windows NT 4.0&#x27;s AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn&#x27;t find this documented on standard Easter egg indexes.<p>See it in action (GIF): https:&#x2F;&#x2F;i.imgur.com&#x2F;lMyhlc7.gif<p>To trigger it, play an AVI file in MCI&#x27;s default playback window (e.g., mplay32.exe, File&gt;Open&gt;[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2:<p>click click ... click click click click ... click click<p>Clicks within a group must be under 300ms apart, and the two pauses must be between 500ms and 1500ms. This spells out &quot;AVI&quot; (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don&#x27;t matter.<p>The video stops, then the credits scroll up over a black background with rainbow-coloured text.<p>Tested on Windows NT 4.0 Build 1381, service pack 6.<p>mciavi32.dll 4.00, linked 1999-02-23, 90,896 bytes\nSHA-256 92f7c51a42b9c5b2dd478de6737c3d6093e96f4cec33653df50a629732c2c1c1\nResource MMSCR&#x2F;MMS is 1,100 bytes in the build I have\nArrays are at file offsets 0x108C0 &#x2F; 0x108E0\nClick check is at file offset 0xCB1E (VA 0x7641CB1E)<p>To test this on your own copy:<p>1. Locate the DLL. On an installed system, it&#x27;s %SystemRoot%\\system32\\MCIAVI32.DLL. On the install CD, it&#x27;s compressed as \\I386\\MCIAVI32.DL_ (use command &quot;expand MCIAVI32.DL_ mciavi32.dll&quot; to decompress).<p>2. Check the resource (no disassembler needed). The credits sit in a custom resource of type &quot;MMSCR&quot;, name &quot;MMS&quot;, XOR-encrypted with a running key, 0x80 | (i &amp; 0x7f). With Python and pefile (pip install pefile):<p><pre><code>   python -c &quot;import pefile,sys;p=pefile.PE(sys.argv[1]);t=[e for e in p.DIRECTORY_ENTRY_RESOURCE.entries if str(e.name)==&#x27;MMSCR&#x27;][0];l=t.directory.entries[0].directory.entries[0].data.struct;d=p.get_data(l.OffsetToData,l.Size);print(bytes(b^(128|i&amp;127) for i,b in enumerate(d)).split(b&#x27;@&#x27;)[0].decode(&#x27;latin1&#x27;))&quot; MCIAVI32.DLL\n\n   If you don&#x27;t have the pefile, extract it with a tool like Resource Hacker as MMS.bin instead and run:\n\n   python -c &quot;import sys;print(bytes(b^(128|i&amp;127) for i,b in enumerate(open(sys.argv[1],&#x27;rb&#x27;).read())).split(b&#x27;@&#x27;)[0].decode(&#x27;latin1&#x27;))&quot; MMS.bin\n</code></pre>\n3. The click gaps are defined in two arrays of seven DWORDs in .data. 300,1500,300,300,300,1500,300 (upper) and 0,500,0,0,0,500,0 (lower). The WM_LBUTTONDOWN case of the playback window&#x27;s procedure calls timeGetTime, checks the gap against both arrays, counts to 7, stops playback, and calls the routine that loads L&quot;MMSCR&quot;.<p>If anyone has seen this before, let me know in the comments.",
         "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
-        "updated_at": "2026-12-23T08:49:54Z"
+        "updated_at": "2026-12-23T16:19:41Z"
       },
       "source": "hackernews",
       "summary": "Windows NT 4.0&#x27;s AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn&#x27;t find this documented on standard Easter egg indexes.<p>See it in action (GIF): https:&#x2F;&#x2F;i.imgur.com&#x2F;lMyhlc7.gif<p>To trigger it, play an AVI file in MCI&#x27;s default playback window (e.g., mplay32.exe, File&gt;Open&gt;[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2:<p>click click ... click click click click ... click click<p>Clicks within a group must be under 300ms apart, and the two pauses must be between 500ms and 1500ms. This spells out &quot;AVI&quot; (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don&#x27;t matter.<p>The video stops, then the credits scroll up over a black background with rainbow-coloured text.<p>Tested on Windows NT 4.0 Build 1381, service pack 6.<p>mciavi32.dll 4.00, linked 1999-02-23, 90,896 bytes\nSHA-256 92f7c51a42b9c5b2dd478de6737c3d6093e96f4cec33653df50a629732c2c1c1\nResource MMSCR&#x2F;MMS is 1,100 bytes in the build I have\nArrays are at file offsets 0x108C0 &#x2F; 0x108E0\nClick check is at file offset 0xCB1E (VA 0x7641CB1E)<p>To test this on your own copy:<p>1. Locate the DLL. On an installed system, it&#x27;s %SystemRoot%\\system32\\MCIAVI32.DLL. On the install CD, it&#x27;s compressed as \\I386\\MCIAVI32.DL_ (use command &quot;expand MCIAVI32.DL_ mciavi32.dll&quot; to decompress).<p>2. Check the resource (no disassembler needed). The credits sit in a custom resource of type &quot;MMSCR&quot;, name &quot;MMS&quot;, XOR-encrypted with a running key, 0x80 | (i &amp; 0x7f). With Python and pefile (pip install pefile):<p><pre><code>   python -c &quot;import pefile,sys;p=pefile.PE(sys.argv[1]);t=[e for e in p.DIRECTORY_ENTRY_RESOURCE.entries if str(e.name)==&#x27;MMSCR&#x27;][0];l=t.directory.entries[0].directory.entries[0].data.struct;d=p.get_data(l.OffsetToData,l.Size);print(bytes(b^(128|i&amp;127) for i,b in enumerate(d)).split(b&#x27;@&#x27;)[0].decode(&#x27;latin1&#x27;))&quot; MCIAVI32.DLL\n\n   If you don&#x27;t have the pefile, extract it with a tool like Resource Hacker as MMS.bin instead and run:\n\n   python -c &quot;import sys;print(bytes(b^(128|i&amp;127) for i,b in enumerate(open(sys.argv[1],&#x27;rb&#x27;).read())).split(b&#x27;@&#x27;)[0].decode(&#x27;latin1&#x27;))&quot; MMS.bin\n</code></pre>\n3. The click gaps are defined in two arrays of seven DWORDs in .data. 300,1500,300,300,300,1500,300 (upper) and 0,500,0,0,0,500,0 (lower). The WM_LBUTTONDOWN case of the playback window&#x27;s procedure calls timeGetTime, checks the gap against both arrays, counts to 7, stops playback, and calls the routine that loads L&quot;MMSCR&quot;.<p>If anyone has seen this before, let me know in the comments.",
@@ -1634,71 +1694,6 @@
       "summary": "Kex is a programming language written in rust thats where it gets the real speed you can scale and make apps in seconds with Kex with its minnimal syntax and simple structure and a fast package manager and compiler its a dream for developers who want to change and stop using bloated packages or programming languages to make a simple app you can do in minutes with Kex programming language.<p>Check it out at www.github.com&#x2F;obsidian-technologies&#x2F;kex",
       "title": "New programming language that beats Python and C",
       "url": "https://news.ycombinator.com/item?id=50972402"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50969626",
-      "metadata": {
-        "author": "jpiech",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50969626",
-        "points": 2
-      },
-      "published_at": "2026-12-19T20:16:01Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "jpiech"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "GS-Base provides fast native editing of CSV, text, Excel, xBase, SQLite and MySQL data, including files of 4 GB and larger, opening and saving them directly without format conversion, while keeping all data in RAM.<p>Features added since the previous post:<p>* Comparing tables in many formats (up to 256 million rows in total), with timestamped, browsable reports and hyperlinks to the differences found for easy, instant editing.<p>* Generating disk and folder listings, and monitoring file changes with a searchable modification history.<p>* Finding duplicate files and similar photos, music and video files using EXIF and multimedia tags (e.g., MP3/MP4) and playing filtered MP3 lists.<p>* Mass renaming, copying and deleting of files based on filtered file listings.<p>* Significantly improved performance. You can edit CSV/text files natively. For example, a 5 GB file can be loaded into RAM, have its column data types parsed, and be displayed as a fully browsable table in under a minute on an old, low-end PC with an HDD and 16 GB of RAM.<p>* New, larger scalable icons - you can switch between 24×24 and 16×16.<p>* Redesigned toolbars; improved full dark mode for windows, controls, and dialog boxes.<p>Plus all the previous fast database and spreadsheet functions:\nduplicate detection, distinct values and counts, full-text and fuzzy searches, find-as-you-type queries, quartile analysis, random sampling, calculated fields and one-click statistical breakdowns. You can visualize trends with unlimited sparklines. You can analyze, query, calculate, merge and join datasets of up to 256 million rows, and summarize them with pivot tables that offer a wide range of pivot functions, while still running efficiently on older PCs.<p>No programming is needed, but you can extend GS-Base with <em>Python</em> integration and scripting."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: GS-Base – high-performance data management tool with minimal footprint"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://citadel5.com/gs-base.html"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_jpiech",
-          "story_50969626",
-          "show_hn"
-        ],
-        "author": "jpiech",
-        "children": [
-          50972781
-        ],
-        "created_at": "2026-12-19T20:16:01Z",
-        "created_at_i": 1797711361,
-        "num_comments": 0,
-        "objectID": "50969626",
-        "points": 2,
-        "story_id": 50969626,
-        "story_text": "GS-Base provides fast native editing of CSV, text, Excel, xBase, SQLite and MySQL data, including files of 4 GB and larger, opening and saving them directly without format conversion, while keeping all data in RAM.<p>Features added since the previous post:<p>* Comparing tables in many formats (up to 256 million rows in total), with timestamped, browsable reports and hyperlinks to the differences found for easy, instant editing.<p>* Generating disk and folder listings, and monitoring file changes with a searchable modification history.<p>* Finding duplicate files and similar photos, music and video files using EXIF and multimedia tags (e.g., MP3&#x2F;MP4) and playing filtered MP3 lists.<p>* Mass renaming, copying and deleting of files based on filtered file listings.<p>* Significantly improved performance. You can edit CSV&#x2F;text files natively. For example, a 5 GB file can be loaded into RAM, have its column data types parsed, and be displayed as a fully browsable table in under a minute on an old, low-end PC with an HDD and 16 GB of RAM.<p>* New, larger scalable icons - you can switch between 24×24 and 16×16.<p>* Redesigned toolbars; improved full dark mode for windows, controls, and dialog boxes.<p>Plus all the previous fast database and spreadsheet functions:\nduplicate detection, distinct values and counts, full-text and fuzzy searches, find-as-you-type queries, quartile analysis, random sampling, calculated fields and one-click statistical breakdowns. You can visualize trends with unlimited sparklines. You can analyze, query, calculate, merge and join datasets of up to 256 million rows, and summarize them with pivot tables that offer a wide range of pivot functions, while still running efficiently on older PCs.<p>No programming is needed, but you can extend GS-Base with Python integration and scripting.",
-        "title": "Show HN: GS-Base – high-performance data management tool with minimal footprint",
-        "updated_at": "2026-12-20T02:33:07Z",
-        "url": "https://citadel5.com/gs-base.html"
-      },
-      "source": "hackernews",
-      "summary": "GS-Base provides fast native editing of CSV, text, Excel, xBase, SQLite and MySQL data, including files of 4 GB and larger, opening and saving them directly without format conversion, while keeping all data in RAM.<p>Features added since the previous post:<p>* Comparing tables in many formats (up to 256 million rows in total), with timestamped, browsable reports and hyperlinks to the differences found for easy, instant editing.<p>* Generating disk and folder listings, and monitoring file changes with a searchable modification history.<p>* Finding duplicate files and similar photos, music and video files using EXIF and multimedia tags (e.g., MP3&#x2F;MP4) and playing filtered MP3 lists.<p>* Mass renaming, copying and deleting of files based on filtered file listings.<p>* Significantly improved performance. You can edit CSV&#x2F;text files natively. For example, a 5 GB file can be loaded into RAM, have its column data types parsed, and be displayed as a fully browsable table in under a minute on an old, low-end PC with an HDD and 16 GB of RAM.<p>* New, larger scalable icons - you can switch between 24×24 and 16×16.<p>* Redesigned toolbars; improved full dark mode for windows, controls, and dialog boxes.<p>Plus all the previous fast database and spreadsheet functions:\nduplicate detection, distinct values and counts, full-text and fuzzy searches, find-as-you-type queries, quartile analysis, random sampling, calculated fields and one-click statistical breakdowns. You can visualize trends with unlimited sparklines. You can analyze, query, calculate, merge and join datasets of up to 256 million rows, and summarize them with pivot tables that offer a wide range of pivot functions, while still running efficiently on older PCs.<p>No programming is needed, but you can extend GS-Base with Python integration and scripting.",
-      "title": "Show HN: GS-Base – high-performance data management tool with minimal footprint",
-      "url": "https://citadel5.com/gs-base.html"
     },
     {
       "analysis": {
@@ -2085,32 +2080,6 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "github-marketplace:/marketplace/apps/codeflash-ai",
-      "metadata": {
-        "listing_type": "apps"
-      },
-      "published_at": null,
-      "raw": {
-        "bgColor": "373a3d",
-        "copilotApp": false,
-        "id": 18205,
-        "isVerifiedOwner": false,
-        "listingLogoUrl": "https://avatars.githubusercontent.com/ml/18205?s=400&v=4",
-        "name": "CodeFlash AI",
-        "shortDescription": "Optimize the performance of your Python code automatically with AI",
-        "slug": "codeflash-ai",
-        "type": "marketplace_listing"
-      },
-      "source": "github_marketplace",
-      "summary": "Optimize the performance of your Python code automatically with AI",
-      "title": "CodeFlash AI",
-      "url": "https://github.com/marketplace/apps/codeflash-ai"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
       "id": "github-marketplace:/marketplace/apps/helipod-app",
       "metadata": {
         "listing_type": "apps"
@@ -2157,6 +2126,32 @@
       "summary": "Artifact and Package Repositories: Hosted NuGet, npm, Bower, Maven, PHP, VSIX, Python PyPI & RubyGems feeds",
       "title": "MyGet",
       "url": "https://github.com/marketplace/apps/myget"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "github-marketplace:/marketplace/apps/codeflash-ai",
+      "metadata": {
+        "listing_type": "apps"
+      },
+      "published_at": null,
+      "raw": {
+        "bgColor": "373a3d",
+        "copilotApp": false,
+        "id": 18205,
+        "isVerifiedOwner": false,
+        "listingLogoUrl": "https://avatars.githubusercontent.com/ml/18205?s=400&v=4",
+        "name": "CodeFlash AI",
+        "shortDescription": "Optimize the performance of your Python code automatically with AI",
+        "slug": "codeflash-ai",
+        "type": "marketplace_listing"
+      },
+      "source": "github_marketplace",
+      "summary": "Optimize the performance of your Python code automatically with AI",
+      "title": "CodeFlash AI",
+      "url": "https://github.com/marketplace/apps/codeflash-ai"
     },
     {
       "analysis": {
@@ -2211,7 +2206,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-23T13:29:08.505103+00:00",
+  "generated_at": "2026-12-23T22:46:33.778529+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
