@@ -12,447 +12,577 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:dex-connector-microsoft-todo",
+      "id": "pypi:pflang",
       "metadata": {
-        "package_name": "dex-connector-microsoft-todo"
+        "package_name": "pflang"
       },
-      "published_at": "Tue, 22 Dec 2026 22:30:52 GMT",
+      "published_at": "Wed, 23 Dec 2026 05:20:18 GMT",
       "raw": {
-        "description": "Microsoft To Do connector for Dex Flows",
-        "guid": "https://pypi.org/project/dex-connector-microsoft-todo/",
-        "link": "https://pypi.org/project/dex-connector-microsoft-todo/",
-        "pubDate": "Tue, 22 Dec 2026 22:30:52 GMT",
-        "title": "dex-connector-microsoft-todo added to PyPI"
+        "description": "Python Frontend Language compiler, typed AST and evaluator",
+        "guid": "https://pypi.org/project/pflang/",
+        "link": "https://pypi.org/project/pflang/",
+        "pubDate": "Wed, 23 Dec 2026 05:20:18 GMT",
+        "title": "pflang added to PyPI"
       },
       "source": "pypi",
-      "summary": "Microsoft To Do connector for Dex Flows",
-      "title": "dex-connector-microsoft-todo",
-      "url": "https://pypi.org/project/dex-connector-microsoft-todo/"
+      "summary": "Python Frontend Language compiler, typed AST and evaluator",
+      "title": "pflang",
+      "url": "https://pypi.org/project/pflang/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:feelpp-cli",
+      "id": "pypi:jsonxml",
       "metadata": {
-        "package_name": "feelpp-cli"
+        "package_name": "jsonxml"
       },
-      "published_at": "Tue, 22 Dec 2026 22:30:27 GMT",
+      "published_at": "Wed, 23 Dec 2026 05:18:40 GMT",
       "raw": {
-        "author": "christophe.prudhomme@feelpp.org",
-        "description": "Run Feel++ examples with native packages, Docker, Apptainer or Slurm",
-        "guid": "https://pypi.org/project/feelpp-cli/",
-        "link": "https://pypi.org/project/feelpp-cli/",
-        "pubDate": "Tue, 22 Dec 2026 22:30:27 GMT",
-        "title": "feelpp-cli added to PyPI"
+        "description": "Ordered XML ↔ JSON, XSD 1.1 validation and JSON Schema generation in Rust",
+        "guid": "https://pypi.org/project/jsonxml/",
+        "link": "https://pypi.org/project/jsonxml/",
+        "pubDate": "Wed, 23 Dec 2026 05:18:40 GMT",
+        "title": "jsonxml added to PyPI"
       },
       "source": "pypi",
-      "summary": "Run Feel++ examples with native packages, Docker, Apptainer or Slurm",
-      "title": "feelpp-cli",
-      "url": "https://pypi.org/project/feelpp-cli/"
+      "summary": "Ordered XML ↔ JSON, XSD 1.1 validation and JSON Schema generation in Rust",
+      "title": "jsonxml",
+      "url": "https://pypi.org/project/jsonxml/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:django-sysmon",
+      "id": "pypi:pd-detector",
       "metadata": {
-        "package_name": "django-sysmon"
+        "package_name": "pd-detector"
       },
-      "published_at": "Tue, 22 Dec 2026 22:30:14 GMT",
+      "published_at": "Wed, 23 Dec 2026 05:17:10 GMT",
       "raw": {
-        "description": "A lightweight, live system monitoring dashboard for Django.",
-        "guid": "https://pypi.org/project/django-sysmon/",
-        "link": "https://pypi.org/project/django-sysmon/",
-        "pubDate": "Tue, 22 Dec 2026 22:30:14 GMT",
-        "title": "django-sysmon added to PyPI"
+        "description": "Поиск чувствительных данных в тексте: документы, банковские карты, секреты, ФИО и адреса",
+        "guid": "https://pypi.org/project/pd-detector/",
+        "link": "https://pypi.org/project/pd-detector/",
+        "pubDate": "Wed, 23 Dec 2026 05:17:10 GMT",
+        "title": "pd-detector added to PyPI"
       },
       "source": "pypi",
-      "summary": "A lightweight, live system monitoring dashboard for Django.",
-      "title": "django-sysmon",
-      "url": "https://pypi.org/project/django-sysmon/"
+      "summary": "Поиск чувствительных данных в тексте: документы, банковские карты, секреты, ФИО и адреса",
+      "title": "pd-detector",
+      "url": "https://pypi.org/project/pd-detector/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:foundgine-codegen",
+      "id": "pypi:osa-canary-qwen",
       "metadata": {
-        "package_name": "foundgine-codegen"
+        "package_name": "osa-canary-qwen"
       },
-      "published_at": "Tue, 22 Dec 2026 22:29:52 GMT",
+      "published_at": "Wed, 23 Dec 2026 05:13:45 GMT",
       "raw": {
-        "description": "Generate Foundgine solutions (C# and Java) from a YAML setup",
-        "guid": "https://pypi.org/project/foundgine-codegen/",
-        "link": "https://pypi.org/project/foundgine-codegen/",
-        "pubDate": "Tue, 22 Dec 2026 22:29:52 GMT",
-        "title": "foundgine-codegen added to PyPI"
+        "description": "Canary-Qwen 2.5B (NVIDIA NeMo, English ASR) engine extension for OpenSpeechAPI",
+        "guid": "https://pypi.org/project/osa-canary-qwen/",
+        "link": "https://pypi.org/project/osa-canary-qwen/",
+        "pubDate": "Wed, 23 Dec 2026 05:13:45 GMT",
+        "title": "osa-canary-qwen added to PyPI"
       },
       "source": "pypi",
-      "summary": "Generate Foundgine solutions (C# and Java) from a YAML setup",
-      "title": "foundgine-codegen",
-      "url": "https://pypi.org/project/foundgine-codegen/"
+      "summary": "Canary-Qwen 2.5B (NVIDIA NeMo, English ASR) engine extension for OpenSpeechAPI",
+      "title": "osa-canary-qwen",
+      "url": "https://pypi.org/project/osa-canary-qwen/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:algovoi-bubble-production",
+      "id": "pypi:osa-phi4-multimodal",
       "metadata": {
-        "package_name": "algovoi-bubble-production"
+        "package_name": "osa-phi4-multimodal"
       },
-      "published_at": "Tue, 22 Dec 2026 22:27:11 GMT",
+      "published_at": "Wed, 23 Dec 2026 05:13:30 GMT",
       "raw": {
-        "description": "Additive post-v1 production control overlays for AlgoVoi Bubble",
-        "guid": "https://pypi.org/project/algovoi-bubble-production/",
-        "link": "https://pypi.org/project/algovoi-bubble-production/",
-        "pubDate": "Tue, 22 Dec 2026 22:27:11 GMT",
-        "title": "algovoi-bubble-production added to PyPI"
+        "description": "Phi-4-multimodal (Microsoft multimodal LLM, audio to text) engine extension for OpenSpeechAPI",
+        "guid": "https://pypi.org/project/osa-phi4-multimodal/",
+        "link": "https://pypi.org/project/osa-phi4-multimodal/",
+        "pubDate": "Wed, 23 Dec 2026 05:13:30 GMT",
+        "title": "osa-phi4-multimodal added to PyPI"
       },
       "source": "pypi",
-      "summary": "Additive post-v1 production control overlays for AlgoVoi Bubble",
-      "title": "algovoi-bubble-production",
-      "url": "https://pypi.org/project/algovoi-bubble-production/"
+      "summary": "Phi-4-multimodal (Microsoft multimodal LLM, audio to text) engine extension for OpenSpeechAPI",
+      "title": "osa-phi4-multimodal",
+      "url": "https://pypi.org/project/osa-phi4-multimodal/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:detaint",
+      "id": "pypi:osa-voxtral",
       "metadata": {
-        "package_name": "detaint"
+        "package_name": "osa-voxtral"
       },
-      "published_at": "Tue, 22 Dec 2026 22:26:13 GMT",
+      "published_at": "Wed, 23 Dec 2026 05:13:19 GMT",
       "raw": {
-        "description": "Remove what poisoned inputs left behind in coding agents, and keep everything else.",
-        "guid": "https://pypi.org/project/detaint/",
-        "link": "https://pypi.org/project/detaint/",
-        "pubDate": "Tue, 22 Dec 2026 22:26:13 GMT",
-        "title": "detaint added to PyPI"
+        "description": "Voxtral (Mistral audio LLM: transcription + understanding) engine extension for OpenSpeechAPI",
+        "guid": "https://pypi.org/project/osa-voxtral/",
+        "link": "https://pypi.org/project/osa-voxtral/",
+        "pubDate": "Wed, 23 Dec 2026 05:13:19 GMT",
+        "title": "osa-voxtral added to PyPI"
       },
       "source": "pypi",
-      "summary": "Remove what poisoned inputs left behind in coding agents, and keep everything else.",
-      "title": "detaint",
-      "url": "https://pypi.org/project/detaint/"
+      "summary": "Voxtral (Mistral audio LLM: transcription + understanding) engine extension for OpenSpeechAPI",
+      "title": "osa-voxtral",
+      "url": "https://pypi.org/project/osa-voxtral/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:uplift-compare",
+      "id": "pypi:human-approved-firewall-vrr",
       "metadata": {
-        "package_name": "uplift-compare"
+        "package_name": "human-approved-firewall-vrr"
       },
-      "published_at": "Tue, 22 Dec 2026 22:25:19 GMT",
+      "published_at": "Wed, 23 Dec 2026 05:12:03 GMT",
       "raw": {
-        "description": "Paired intervals and detectable differences for uplift models compared on one randomised test set",
-        "guid": "https://pypi.org/project/uplift-compare/",
-        "link": "https://pypi.org/project/uplift-compare/",
-        "pubDate": "Tue, 22 Dec 2026 22:25:19 GMT",
-        "title": "uplift-compare added to PyPI"
+        "description": "Make sure an AI agent executes only the exact action a human approved - fingerprint, approve, verify, consume, audit.",
+        "guid": "https://pypi.org/project/human-approved-firewall-vrr/",
+        "link": "https://pypi.org/project/human-approved-firewall-vrr/",
+        "pubDate": "Wed, 23 Dec 2026 05:12:03 GMT",
+        "title": "human-approved-firewall-vrr added to PyPI"
       },
       "source": "pypi",
-      "summary": "Paired intervals and detectable differences for uplift models compared on one randomised test set",
-      "title": "uplift-compare",
-      "url": "https://pypi.org/project/uplift-compare/"
+      "summary": "Make sure an AI agent executes only the exact action a human approved - fingerprint, approve, verify, consume, audit.",
+      "title": "human-approved-firewall-vrr",
+      "url": "https://pypi.org/project/human-approved-firewall-vrr/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:ope-checks",
+      "id": "pypi:spelllog",
       "metadata": {
-        "package_name": "ope-checks"
+        "package_name": "spelllog"
       },
-      "published_at": "Tue, 22 Dec 2026 22:24:21 GMT",
+      "published_at": "Wed, 23 Dec 2026 05:11:30 GMT",
       "raw": {
-        "description": "Block-bootstrap intervals for off-policy estimates, and a check of their coverage",
-        "guid": "https://pypi.org/project/ope-checks/",
-        "link": "https://pypi.org/project/ope-checks/",
-        "pubDate": "Tue, 22 Dec 2026 22:24:21 GMT",
-        "title": "ope-checks added to PyPI"
+        "description": "SpellLog's Python API: tasks, versions, publishes, reviews and events for pipeline scripts",
+        "guid": "https://pypi.org/project/spelllog/",
+        "link": "https://pypi.org/project/spelllog/",
+        "pubDate": "Wed, 23 Dec 2026 05:11:30 GMT",
+        "title": "spelllog added to PyPI"
       },
       "source": "pypi",
-      "summary": "Block-bootstrap intervals for off-policy estimates, and a check of their coverage",
-      "title": "ope-checks",
-      "url": "https://pypi.org/project/ope-checks/"
+      "summary": "SpellLog's Python API: tasks, versions, publishes, reviews and events for pipeline scripts",
+      "title": "spelllog",
+      "url": "https://pypi.org/project/spelllog/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:push-lab-ope",
+      "id": "pypi:serverside-pivot-apps",
       "metadata": {
-        "package_name": "push-lab-ope"
+        "package_name": "serverside-pivot-apps"
       },
-      "published_at": "Tue, 22 Dec 2026 22:24:19 GMT",
+      "published_at": "Wed, 23 Dec 2026 05:09:25 GMT",
       "raw": {
-        "description": "Off-policy estimates with cluster bootstrap intervals for logged notification rounds",
-        "guid": "https://pypi.org/project/push-lab-ope/",
-        "link": "https://pypi.org/project/push-lab-ope/",
-        "pubDate": "Tue, 22 Dec 2026 22:24:19 GMT",
-        "title": "push-lab-ope added to PyPI"
+        "description": "Turn a CSV, Parquet or Excel file into a checked, interactive pivot dashboard",
+        "guid": "https://pypi.org/project/serverside-pivot-apps/",
+        "link": "https://pypi.org/project/serverside-pivot-apps/",
+        "pubDate": "Wed, 23 Dec 2026 05:09:25 GMT",
+        "title": "serverside-pivot-apps added to PyPI"
       },
       "source": "pypi",
-      "summary": "Off-policy estimates with cluster bootstrap intervals for logged notification rounds",
-      "title": "push-lab-ope",
-      "url": "https://pypi.org/project/push-lab-ope/"
+      "summary": "Turn a CSV, Parquet or Excel file into a checked, interactive pivot dashboard",
+      "title": "serverside-pivot-apps",
+      "url": "https://pypi.org/project/serverside-pivot-apps/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:prompt-token-optimizer",
+      "id": "pypi:einsumpp",
       "metadata": {
-        "package_name": "prompt-token-optimizer"
+        "package_name": "einsumpp"
       },
-      "published_at": "Tue, 22 Dec 2026 22:24:16 GMT",
+      "published_at": "Wed, 23 Dec 2026 05:08:21 GMT",
       "raw": {
-        "description": "Reduce AI token usage without quality loss, humanize machine outputs, and track cost savings",
-        "guid": "https://pypi.org/project/prompt-token-optimizer/",
-        "link": "https://pypi.org/project/prompt-token-optimizer/",
-        "pubDate": "Tue, 22 Dec 2026 22:24:16 GMT",
-        "title": "prompt-token-optimizer added to PyPI"
+        "author": "info@intertwiner.ai",
+        "description": "einsum++, a just-in-time compiler for einsum expressions in PyTorch. This page only explains how to install it.",
+        "guid": "https://pypi.org/project/einsumpp/",
+        "link": "https://pypi.org/project/einsumpp/",
+        "pubDate": "Wed, 23 Dec 2026 05:08:21 GMT",
+        "title": "einsumpp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Reduce AI token usage without quality loss, humanize machine outputs, and track cost savings",
-      "title": "prompt-token-optimizer",
-      "url": "https://pypi.org/project/prompt-token-optimizer/"
+      "summary": "einsum++, a just-in-time compiler for einsum expressions in PyTorch. This page only explains how to install it.",
+      "title": "einsumpp",
+      "url": "https://pypi.org/project/einsumpp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:airunsondata",
+      "id": "pypi:mana-workspace",
       "metadata": {
-        "package_name": "airunsondata"
+        "package_name": "mana-workspace"
       },
-      "published_at": "Tue, 22 Dec 2026 22:18:11 GMT",
+      "published_at": "Wed, 23 Dec 2026 05:07:07 GMT",
       "raw": {
-        "author": "hello@airunsondata.com",
-        "description": "The AI Runs on Data toolset: open-source tools for AI and data engineering.",
-        "guid": "https://pypi.org/project/airunsondata/",
-        "link": "https://pypi.org/project/airunsondata/",
-        "pubDate": "Tue, 22 Dec 2026 22:18:11 GMT",
-        "title": "airunsondata added to PyPI"
+        "description": "Mana for personal AI agents and SSD-backed local model inference",
+        "guid": "https://pypi.org/project/mana-workspace/",
+        "link": "https://pypi.org/project/mana-workspace/",
+        "pubDate": "Wed, 23 Dec 2026 05:07:07 GMT",
+        "title": "mana-workspace added to PyPI"
       },
       "source": "pypi",
-      "summary": "The AI Runs on Data toolset: open-source tools for AI and data engineering.",
-      "title": "airunsondata",
-      "url": "https://pypi.org/project/airunsondata/"
+      "summary": "Mana for personal AI agents and SSD-backed local model inference",
+      "title": "mana-workspace",
+      "url": "https://pypi.org/project/mana-workspace/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:deskline",
+      "id": "pypi:mana-engine",
       "metadata": {
-        "package_name": "deskline"
+        "package_name": "mana-engine"
       },
-      "published_at": "Tue, 22 Dec 2026 22:16:39 GMT",
+      "published_at": "Wed, 23 Dec 2026 05:03:37 GMT",
       "raw": {
-        "author": "aidansowa@deskline.dev",
-        "description": "Python SDK for Deskline unified API: connectors, Vault, REST dispatch, MCP, custom fields, webhooks, and change feed.",
-        "guid": "https://pypi.org/project/deskline/",
-        "link": "https://pypi.org/project/deskline/",
-        "pubDate": "Tue, 22 Dec 2026 22:16:39 GMT",
-        "title": "deskline added to PyPI"
+        "description": "Mana Engine: SSD-backed local inference for mixture-of-experts models",
+        "guid": "https://pypi.org/project/mana-engine/",
+        "link": "https://pypi.org/project/mana-engine/",
+        "pubDate": "Wed, 23 Dec 2026 05:03:37 GMT",
+        "title": "mana-engine added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python SDK for Deskline unified API: connectors, Vault, REST dispatch, MCP, custom fields, webhooks, and change feed.",
-      "title": "deskline",
-      "url": "https://pypi.org/project/deskline/"
+      "summary": "Mana Engine: SSD-backed local inference for mixture-of-experts models",
+      "title": "mana-engine",
+      "url": "https://pypi.org/project/mana-engine/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:miracledb-client",
+      "id": "pypi:vitrobert",
       "metadata": {
-        "package_name": "miracledb-client"
+        "package_name": "vitrobert"
       },
-      "published_at": "Tue, 22 Dec 2026 22:15:10 GMT",
+      "published_at": "Wed, 23 Dec 2026 05:01:54 GMT",
       "raw": {
-        "description": "Official Python client (asyncio and sync) for MiracleDB, the SQL database that keeps every version of every row.",
-        "guid": "https://pypi.org/project/miracledb-client/",
-        "link": "https://pypi.org/project/miracledb-client/",
-        "pubDate": "Tue, 22 Dec 2026 22:15:10 GMT",
-        "title": "miracledb-client added to PyPI"
+        "author": "arslan.masood@aalto.fi",
+        "description": "VitroBERT: Biologically informed molecular BERT representations pretrained on large-scale in vitro assays for DILI and toxicity modeling.",
+        "guid": "https://pypi.org/project/vitrobert/",
+        "link": "https://pypi.org/project/vitrobert/",
+        "pubDate": "Wed, 23 Dec 2026 05:01:54 GMT",
+        "title": "vitrobert added to PyPI"
       },
       "source": "pypi",
-      "summary": "Official Python client (asyncio and sync) for MiracleDB, the SQL database that keeps every version of every row.",
-      "title": "miracledb-client",
-      "url": "https://pypi.org/project/miracledb-client/"
+      "summary": "VitroBERT: Biologically informed molecular BERT representations pretrained on large-scale in vitro assays for DILI and toxicity modeling.",
+      "title": "vitrobert",
+      "url": "https://pypi.org/project/vitrobert/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:headron",
+      "id": "pypi:mplplots",
       "metadata": {
-        "package_name": "headron"
+        "package_name": "mplplots"
       },
-      "published_at": "Tue, 22 Dec 2026 22:14:13 GMT",
+      "published_at": "Wed, 23 Dec 2026 04:50:49 GMT",
       "raw": {
-        "description": "Code verification for developers and AI agents. Select checks by file and record what passed, failed or never ran.",
-        "guid": "https://pypi.org/project/headron/",
-        "link": "https://pypi.org/project/headron/",
-        "pubDate": "Tue, 22 Dec 2026 22:14:13 GMT",
-        "title": "headron added to PyPI"
+        "author": "zhaoyangli@stanford.edu",
+        "description": "Matplotlib styles, layouts in inches, and reproducible export for publication figures",
+        "guid": "https://pypi.org/project/mplplots/",
+        "link": "https://pypi.org/project/mplplots/",
+        "pubDate": "Wed, 23 Dec 2026 04:50:49 GMT",
+        "title": "mplplots added to PyPI"
       },
       "source": "pypi",
-      "summary": "Code verification for developers and AI agents. Select checks by file and record what passed, failed or never ran.",
-      "title": "headron",
-      "url": "https://pypi.org/project/headron/"
+      "summary": "Matplotlib styles, layouts in inches, and reproducible export for publication figures",
+      "title": "mplplots",
+      "url": "https://pypi.org/project/mplplots/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:views-markov",
+      "id": "pypi:sgcc",
       "metadata": {
-        "package_name": "views-markov"
+        "package_name": "sgcc"
       },
-      "published_at": "Tue, 22 Dec 2026 22:10:57 GMT",
+      "published_at": "Wed, 23 Dec 2026 04:47:20 GMT",
       "raw": {
-        "author": "luuk.boekestein@pcr.uu.se",
-        "description": "A Markov-based prediction model for conflict forecasting",
-        "guid": "https://pypi.org/project/views-markov/",
-        "link": "https://pypi.org/project/views-markov/",
-        "pubDate": "Tue, 22 Dec 2026 22:10:57 GMT",
-        "title": "views-markov added to PyPI"
+        "author": "45612704+tddschn@users.noreply.github.com",
+        "description": "Add your description here",
+        "guid": "https://pypi.org/project/sgcc/",
+        "link": "https://pypi.org/project/sgcc/",
+        "pubDate": "Wed, 23 Dec 2026 04:47:20 GMT",
+        "title": "sgcc added to PyPI"
       },
       "source": "pypi",
-      "summary": "A Markov-based prediction model for conflict forecasting",
-      "title": "views-markov",
-      "url": "https://pypi.org/project/views-markov/"
+      "summary": "Add your description here",
+      "title": "sgcc",
+      "url": "https://pypi.org/project/sgcc/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:vmafx",
+      "id": "pypi:sonare",
       "metadata": {
-        "package_name": "vmafx"
+        "package_name": "sonare"
       },
-      "published_at": "Tue, 22 Dec 2026 22:10:11 GMT",
+      "published_at": "Wed, 23 Dec 2026 04:40:24 GMT",
       "raw": {
-        "author": "lusoris@pm.me",
-        "description": "ctypes binding for the VMAFx C API (standard library only).",
-        "guid": "https://pypi.org/project/vmafx/",
-        "link": "https://pypi.org/project/vmafx/",
-        "pubDate": "Tue, 22 Dec 2026 22:10:11 GMT",
-        "title": "vmafx added to PyPI"
+        "description": "Desktop SIP softphone with call diagnostics",
+        "guid": "https://pypi.org/project/sonare/",
+        "link": "https://pypi.org/project/sonare/",
+        "pubDate": "Wed, 23 Dec 2026 04:40:24 GMT",
+        "title": "sonare added to PyPI"
       },
       "source": "pypi",
-      "summary": "ctypes binding for the VMAFx C API (standard library only).",
-      "title": "vmafx",
-      "url": "https://pypi.org/project/vmafx/"
+      "summary": "Desktop SIP softphone with call diagnostics",
+      "title": "sonare",
+      "url": "https://pypi.org/project/sonare/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:cardiopulse",
+      "id": "pypi:sparse-epi-cens",
       "metadata": {
-        "package_name": "cardiopulse"
+        "package_name": "sparse-epi-cens"
       },
-      "published_at": "Tue, 22 Dec 2026 22:10:07 GMT",
+      "published_at": "Wed, 23 Dec 2026 04:39:08 GMT",
       "raw": {
-        "description": "Fast pure-NumPy tabular ML ensemble with histogram subtraction, native NaN routing, auto preprocessing, Platt calibration, and exact additive explanations.",
-        "guid": "https://pypi.org/project/cardiopulse/",
-        "link": "https://pypi.org/project/cardiopulse/",
-        "pubDate": "Tue, 22 Dec 2026 22:10:07 GMT",
-        "title": "cardiopulse added to PyPI"
+        "description": "Strictly convex multi-layer Boolean-lattice epistasis inference under left-censoring and double-sided saturation",
+        "guid": "https://pypi.org/project/sparse-epi-cens/",
+        "link": "https://pypi.org/project/sparse-epi-cens/",
+        "pubDate": "Wed, 23 Dec 2026 04:39:08 GMT",
+        "title": "sparse-epi-cens added to PyPI"
       },
       "source": "pypi",
-      "summary": "Fast pure-NumPy tabular ML ensemble with histogram subtraction, native NaN routing, auto preprocessing, Platt calibration, and exact additive explanations.",
-      "title": "cardiopulse",
-      "url": "https://pypi.org/project/cardiopulse/"
+      "summary": "Strictly convex multi-layer Boolean-lattice epistasis inference under left-censoring and double-sided saturation",
+      "title": "sparse-epi-cens",
+      "url": "https://pypi.org/project/sparse-epi-cens/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:turk-ml",
+      "id": "pypi:wisen-heatmapguard",
       "metadata": {
-        "package_name": "turk-ml"
+        "package_name": "wisen-heatmapguard"
       },
-      "published_at": "Tue, 22 Dec 2026 22:09:59 GMT",
+      "published_at": "Wed, 23 Dec 2026 04:37:25 GMT",
       "raw": {
-        "author": "turkdilmodeli@gmail.com",
-        "description": "TÜRK: Türkçe yapay zeka dili — .turk betiklerini çalıştıran komut satırı aracı",
-        "guid": "https://pypi.org/project/turk-ml/",
-        "link": "https://pypi.org/project/turk-ml/",
-        "pubDate": "Tue, 22 Dec 2026 22:09:59 GMT",
-        "title": "turk-ml added to PyPI"
+        "description": "Catch inconsistent heatmap color scales before they mislead.",
+        "guid": "https://pypi.org/project/wisen-heatmapguard/",
+        "link": "https://pypi.org/project/wisen-heatmapguard/",
+        "pubDate": "Wed, 23 Dec 2026 04:37:25 GMT",
+        "title": "wisen-heatmapguard added to PyPI"
       },
       "source": "pypi",
-      "summary": "TÜRK: Türkçe yapay zeka dili — .turk betiklerini çalıştıran komut satırı aracı",
-      "title": "turk-ml",
-      "url": "https://pypi.org/project/turk-ml/"
+      "summary": "Catch inconsistent heatmap color scales before they mislead.",
+      "title": "wisen-heatmapguard",
+      "url": "https://pypi.org/project/wisen-heatmapguard/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:nodejs-python-stdcli",
+      "id": "pypi:memcanary",
       "metadata": {
-        "package_name": "nodejs-python-stdcli"
+        "package_name": "memcanary"
       },
-      "published_at": "Tue, 22 Dec 2026 22:08:31 GMT",
+      "published_at": "Wed, 23 Dec 2026 04:37:04 GMT",
       "raw": {
-        "author": "howjnb@gmail.com",
-        "description": "A lightweight Python package offering the Node.js runtime via standalone CLI commands and modular library imports",
-        "guid": "https://pypi.org/project/nodejs-python-stdcli/",
-        "link": "https://pypi.org/project/nodejs-python-stdcli/",
-        "pubDate": "Tue, 22 Dec 2026 22:08:31 GMT",
-        "title": "nodejs-python-stdcli added to PyPI"
+        "description": "Cross-principal memory-leakage test harness for AI agents",
+        "guid": "https://pypi.org/project/memcanary/",
+        "link": "https://pypi.org/project/memcanary/",
+        "pubDate": "Wed, 23 Dec 2026 04:37:04 GMT",
+        "title": "memcanary added to PyPI"
       },
       "source": "pypi",
-      "summary": "A lightweight Python package offering the Node.js runtime via standalone CLI commands and modular library imports",
-      "title": "nodejs-python-stdcli",
-      "url": "https://pypi.org/project/nodejs-python-stdcli/"
+      "summary": "Cross-principal memory-leakage test harness for AI agents",
+      "title": "memcanary",
+      "url": "https://pypi.org/project/memcanary/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:benchrep-leiden",
+      "id": "pypi:beanie-core",
       "metadata": {
-        "package_name": "benchrep-leiden"
+        "package_name": "beanie-core"
       },
-      "published_at": "Tue, 22 Dec 2026 22:03:35 GMT",
+      "published_at": "Wed, 23 Dec 2026 04:33:16 GMT",
       "raw": {
-        "description": "Leiden clustering plugin for BenchRep.",
-        "guid": "https://pypi.org/project/benchrep-leiden/",
-        "link": "https://pypi.org/project/benchrep-leiden/",
-        "pubDate": "Tue, 22 Dec 2026 22:03:35 GMT",
-        "title": "benchrep-leiden added to PyPI"
+        "author": "roman@beanie.one",
+        "description": "Native accelerator for Beanie (document encoding)",
+        "guid": "https://pypi.org/project/beanie-core/",
+        "link": "https://pypi.org/project/beanie-core/",
+        "pubDate": "Wed, 23 Dec 2026 04:33:16 GMT",
+        "title": "beanie-core added to PyPI"
       },
       "source": "pypi",
-      "summary": "Leiden clustering plugin for BenchRep.",
-      "title": "benchrep-leiden",
-      "url": "https://pypi.org/project/benchrep-leiden/"
+      "summary": "Native accelerator for Beanie (document encoding)",
+      "title": "beanie-core",
+      "url": "https://pypi.org/project/beanie-core/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51018192",
+      "metadata": {
+        "author": "sottol",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51018192",
+        "points": 1
+      },
+      "published_at": "2026-12-23T04:00:49Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "sottol"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "PCB/DC uses <em>Python</em> code to describe a PCB design - components, connections, placement constraints and electrical requirements. The framework will then take this spec, place, route and generate a Kicad PCB. A C++ engine is used to place and routes the board, KiCad then independently checks the result, there are also various check and validation helpers built in. By using &quot;normal&quot; code, you do get readable diffs, reusable circuits and repeatable checks.<p>The goal is to allow novices (like me!) to use agents to design PCBs, guiding them and giving the agent a better chance of producing a succesful board - not just one that looks plausible. It's probably still a good idea to double-check the output but it seems to work ok for low/medium-complexity boards for me. It seems to work better for me than having an agent use/write Kicad stand-alone.<p>Just for show (definitely not production ready), I've had a few agents generate a few designs in ./examples from single prompts, if you're interested. These are definitely not professional-grade boards but with a few iterations you should be able to produce working prototypes.<p>To try it, clone the repo, build the C++ backend and set up a <em>python</em> venv.<p>There's still plenty of rough edges. I'd love to read feedback if you have any."
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Show HN: PCB/DC – <em>Python</em>-to-KiCad PCB compiler with automatic placement, routing"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/thingsapart/pcbdc"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_sottol",
+          "story_51018192",
+          "show_hn"
+        ],
+        "author": "sottol",
+        "created_at": "2026-12-23T04:00:49Z",
+        "created_at_i": 1797998449,
+        "num_comments": 0,
+        "objectID": "51018192",
+        "points": 1,
+        "story_id": 51018192,
+        "story_text": "PCB&#x2F;DC uses Python code to describe a PCB design - components, connections, placement constraints and electrical requirements. The framework will then take this spec, place, route and generate a Kicad PCB. A C++ engine is used to place and routes the board, KiCad then independently checks the result, there are also various check and validation helpers built in. By using &quot;normal&quot; code, you do get readable diffs, reusable circuits and repeatable checks.<p>The goal is to allow novices (like me!) to use agents to design PCBs, guiding them and giving the agent a better chance of producing a succesful board - not just one that looks plausible. It&#x27;s probably still a good idea to double-check the output but it seems to work ok for low&#x2F;medium-complexity boards for me. It seems to work better for me than having an agent use&#x2F;write Kicad stand-alone.<p>Just for show (definitely not production ready), I&#x27;ve had a few agents generate a few designs in .&#x2F;examples from single prompts, if you&#x27;re interested. These are definitely not professional-grade boards but with a few iterations you should be able to produce working prototypes.<p>To try it, clone the repo, build the C++ backend and set up a python venv.<p>There&#x27;s still plenty of rough edges. I&#x27;d love to read feedback if you have any.",
+        "title": "Show HN: PCB/DC – Python-to-KiCad PCB compiler with automatic placement, routing",
+        "updated_at": "2026-12-23T04:05:23Z",
+        "url": "https://github.com/thingsapart/pcbdc"
+      },
+      "source": "hackernews",
+      "summary": "PCB&#x2F;DC uses Python code to describe a PCB design - components, connections, placement constraints and electrical requirements. The framework will then take this spec, place, route and generate a Kicad PCB. A C++ engine is used to place and routes the board, KiCad then independently checks the result, there are also various check and validation helpers built in. By using &quot;normal&quot; code, you do get readable diffs, reusable circuits and repeatable checks.<p>The goal is to allow novices (like me!) to use agents to design PCBs, guiding them and giving the agent a better chance of producing a succesful board - not just one that looks plausible. It&#x27;s probably still a good idea to double-check the output but it seems to work ok for low&#x2F;medium-complexity boards for me. It seems to work better for me than having an agent use&#x2F;write Kicad stand-alone.<p>Just for show (definitely not production ready), I&#x27;ve had a few agents generate a few designs in .&#x2F;examples from single prompts, if you&#x27;re interested. These are definitely not professional-grade boards but with a few iterations you should be able to produce working prototypes.<p>To try it, clone the repo, build the C++ backend and set up a python venv.<p>There&#x27;s still plenty of rough edges. I&#x27;d love to read feedback if you have any.",
+      "title": "Show HN: PCB/DC – Python-to-KiCad PCB compiler with automatic placement, routing",
+      "url": "https://github.com/thingsapart/pcbdc"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51017780",
+      "metadata": {
+        "author": "zachgray",
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=51017780",
+        "points": 8
+      },
+      "published_at": "2026-12-23T03:00:31Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "zachgray"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "If you're interested in the lore:<p>I was inspired by Microsoft's findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is <em>Python</em> + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I'd take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn't necessarily ideal, so I first replaced it with a single &quot;code mode&quot; tool via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding/relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you've just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from OSS projects, and found that peered instances reliably complete the task faster and with less input/output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this tool to implement the entire project after bootstrapping with a throwaway <em>python</em> prototype. There may be some rough edges, especially in documents.<p>Happy holidays!"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/zachgrayio/freehands"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_zachgray",
+          "story_51017780",
+          "show_hn"
+        ],
+        "author": "zachgray",
+        "children": [
+          51018532,
+          51017872,
+          51017992
+        ],
+        "created_at": "2026-12-23T03:00:31Z",
+        "created_at_i": 1797994831,
+        "num_comments": 3,
+        "objectID": "51017780",
+        "points": 8,
+        "story_id": 51017780,
+        "story_text": "If you&#x27;re interested in the lore:<p>I was inspired by Microsoft&#x27;s findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I&#x27;d take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn&#x27;t necessarily ideal, so I first replaced it with a single &quot;code mode&quot; tool via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding&#x2F;relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you&#x27;ve just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from OSS projects, and found that peered instances reliably complete the task faster and with less input&#x2F;output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this tool to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!",
+        "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
+        "updated_at": "2026-12-23T05:20:09Z",
+        "url": "https://github.com/zachgrayio/freehands"
+      },
+      "source": "hackernews",
+      "summary": "If you&#x27;re interested in the lore:<p>I was inspired by Microsoft&#x27;s findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I&#x27;d take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn&#x27;t necessarily ideal, so I first replaced it with a single &quot;code mode&quot; tool via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding&#x2F;relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you&#x27;ve just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from OSS projects, and found that peered instances reliably complete the task faster and with less input&#x2F;output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this tool to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!",
+      "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
+      "url": "https://github.com/zachgrayio/freehands"
     },
     {
       "analysis": {
@@ -1200,7 +1330,7 @@
         "author": "bienestre",
         "comments": 48,
         "hn_url": "https://news.ycombinator.com/item?id=50983558",
-        "points": 121
+        "points": 122
       },
       "published_at": "2026-12-21T00:30:04Z",
       "raw": {
@@ -1236,9 +1366,9 @@
           50986592,
           50984217,
           50984901,
-          50995672,
           50987953,
           50988542,
+          50995672,
           50984301,
           50985114,
           50988751,
@@ -1250,11 +1380,11 @@
         "created_at_i": 1797813004,
         "num_comments": 48,
         "objectID": "50983558",
-        "points": 121,
+        "points": 122,
         "story_id": 50983558,
         "story_text": "Windows NT 4.0&#x27;s AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn&#x27;t find this documented on standard Easter egg indexes.<p>See it in action (GIF): https:&#x2F;&#x2F;i.imgur.com&#x2F;lMyhlc7.gif<p>To trigger it, play an AVI file in MCI&#x27;s default playback window (e.g., mplay32.exe, File&gt;Open&gt;[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2:<p>click click ... click click click click ... click click<p>Clicks within a group must be under 300ms apart, and the two pauses must be between 500ms and 1500ms. This spells out &quot;AVI&quot; (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don&#x27;t matter.<p>The video stops, then the credits scroll up over a black background with rainbow-coloured text.<p>Tested on Windows NT 4.0 Build 1381, service pack 6.<p>mciavi32.dll 4.00, linked 1999-02-23, 90,896 bytes\nSHA-256 92f7c51a42b9c5b2dd478de6737c3d6093e96f4cec33653df50a629732c2c1c1\nResource MMSCR&#x2F;MMS is 1,100 bytes in the build I have\nArrays are at file offsets 0x108C0 &#x2F; 0x108E0\nClick check is at file offset 0xCB1E (VA 0x7641CB1E)<p>To test this on your own copy:<p>1. Locate the DLL. On an installed system, it&#x27;s %SystemRoot%\\system32\\MCIAVI32.DLL. On the install CD, it&#x27;s compressed as \\I386\\MCIAVI32.DL_ (use command &quot;expand MCIAVI32.DL_ mciavi32.dll&quot; to decompress).<p>2. Check the resource (no disassembler needed). The credits sit in a custom resource of type &quot;MMSCR&quot;, name &quot;MMS&quot;, XOR-encrypted with a running key, 0x80 | (i &amp; 0x7f). With Python and pefile (pip install pefile):<p><pre><code>   python -c &quot;import pefile,sys;p=pefile.PE(sys.argv[1]);t=[e for e in p.DIRECTORY_ENTRY_RESOURCE.entries if str(e.name)==&#x27;MMSCR&#x27;][0];l=t.directory.entries[0].directory.entries[0].data.struct;d=p.get_data(l.OffsetToData,l.Size);print(bytes(b^(128|i&amp;127) for i,b in enumerate(d)).split(b&#x27;@&#x27;)[0].decode(&#x27;latin1&#x27;))&quot; MCIAVI32.DLL\n\n   If you don&#x27;t have the pefile, extract it with a tool like Resource Hacker as MMS.bin instead and run:\n\n   python -c &quot;import sys;print(bytes(b^(128|i&amp;127) for i,b in enumerate(open(sys.argv[1],&#x27;rb&#x27;).read())).split(b&#x27;@&#x27;)[0].decode(&#x27;latin1&#x27;))&quot; MMS.bin\n</code></pre>\n3. The click gaps are defined in two arrays of seven DWORDs in .data. 300,1500,300,300,300,1500,300 (upper) and 0,500,0,0,0,500,0 (lower). The WM_LBUTTONDOWN case of the playback window&#x27;s procedure calls timeGetTime, checks the gap against both arrays, counts to 7, stops playback, and calls the routine that loads L&quot;MMSCR&quot;.<p>If anyone has seen this before, let me know in the comments.",
         "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
-        "updated_at": "2026-12-22T20:20:22Z"
+        "updated_at": "2026-12-23T04:51:22Z"
       },
       "source": "hackernews",
       "summary": "Windows NT 4.0&#x27;s AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn&#x27;t find this documented on standard Easter egg indexes.<p>See it in action (GIF): https:&#x2F;&#x2F;i.imgur.com&#x2F;lMyhlc7.gif<p>To trigger it, play an AVI file in MCI&#x27;s default playback window (e.g., mplay32.exe, File&gt;Open&gt;[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2:<p>click click ... click click click click ... click click<p>Clicks within a group must be under 300ms apart, and the two pauses must be between 500ms and 1500ms. This spells out &quot;AVI&quot; (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don&#x27;t matter.<p>The video stops, then the credits scroll up over a black background with rainbow-coloured text.<p>Tested on Windows NT 4.0 Build 1381, service pack 6.<p>mciavi32.dll 4.00, linked 1999-02-23, 90,896 bytes\nSHA-256 92f7c51a42b9c5b2dd478de6737c3d6093e96f4cec33653df50a629732c2c1c1\nResource MMSCR&#x2F;MMS is 1,100 bytes in the build I have\nArrays are at file offsets 0x108C0 &#x2F; 0x108E0\nClick check is at file offset 0xCB1E (VA 0x7641CB1E)<p>To test this on your own copy:<p>1. Locate the DLL. On an installed system, it&#x27;s %SystemRoot%\\system32\\MCIAVI32.DLL. On the install CD, it&#x27;s compressed as \\I386\\MCIAVI32.DL_ (use command &quot;expand MCIAVI32.DL_ mciavi32.dll&quot; to decompress).<p>2. Check the resource (no disassembler needed). The credits sit in a custom resource of type &quot;MMSCR&quot;, name &quot;MMS&quot;, XOR-encrypted with a running key, 0x80 | (i &amp; 0x7f). With Python and pefile (pip install pefile):<p><pre><code>   python -c &quot;import pefile,sys;p=pefile.PE(sys.argv[1]);t=[e for e in p.DIRECTORY_ENTRY_RESOURCE.entries if str(e.name)==&#x27;MMSCR&#x27;][0];l=t.directory.entries[0].directory.entries[0].data.struct;d=p.get_data(l.OffsetToData,l.Size);print(bytes(b^(128|i&amp;127) for i,b in enumerate(d)).split(b&#x27;@&#x27;)[0].decode(&#x27;latin1&#x27;))&quot; MCIAVI32.DLL\n\n   If you don&#x27;t have the pefile, extract it with a tool like Resource Hacker as MMS.bin instead and run:\n\n   python -c &quot;import sys;print(bytes(b^(128|i&amp;127) for i,b in enumerate(open(sys.argv[1],&#x27;rb&#x27;).read())).split(b&#x27;@&#x27;)[0].decode(&#x27;latin1&#x27;))&quot; MMS.bin\n</code></pre>\n3. The click gaps are defined in two arrays of seven DWORDs in .data. 300,1500,300,300,300,1500,300 (upper) and 0,500,0,0,0,500,0 (lower). The WM_LBUTTONDOWN case of the playback window&#x27;s procedure calls timeGetTime, checks the gap against both arrays, counts to 7, stops playback, and calls the routine that loads L&quot;MMSCR&quot;.<p>If anyone has seen this before, let me know in the comments.",
@@ -1570,122 +1700,6 @@
       "summary": "Hey HN! I built CrabPad as a lightweight, local-first alternative to setting up Python + Jupyter + evcxr just to learn and experiment with Rust.<p>Would love feedback on the visualizer heuristics, compiler error UX, or what would make this more useful for learning Rust!",
       "title": "Show HN: CrabPad – A local-first Rust notebook with a live Stack/Heap visualizer",
       "url": "https://github.com/sumant1122/crabpad"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50969392",
-      "metadata": {
-        "author": "rbanffy",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50969392",
-        "points": 2
-      },
-      "published_at": "2026-12-19T19:57:42Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "rbanffy"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Securing <em>Python</em> projects from supply-chain attacks"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://astral.sh/blog/securing-from-supply-chain-attacks"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_rbanffy",
-          "story_50969392"
-        ],
-        "author": "rbanffy",
-        "created_at": "2026-12-19T19:57:42Z",
-        "created_at_i": 1797710262,
-        "num_comments": 0,
-        "objectID": "50969392",
-        "points": 2,
-        "story_id": 50969392,
-        "title": "Securing Python projects from supply-chain attacks",
-        "updated_at": "2026-12-19T20:35:10Z",
-        "url": "https://astral.sh/blog/securing-from-supply-chain-attacks"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Securing Python projects from supply-chain attacks",
-      "url": "https://astral.sh/blog/securing-from-supply-chain-attacks"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50969244",
-      "metadata": {
-        "author": "rbanffy",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50969244",
-        "points": 1
-      },
-      "published_at": "2026-12-19T19:46:29Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "rbanffy"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "<em>Python</em> projects don't switch libraries. New ones pick FastAPI, httpx and Typer"
-          },
-          "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "https://py-code.org/blog/<em>python</em>-library-adoption-pypi/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_rbanffy",
-          "story_50969244"
-        ],
-        "author": "rbanffy",
-        "children": [
-          50969644
-        ],
-        "created_at": "2026-12-19T19:46:29Z",
-        "created_at_i": 1797709589,
-        "num_comments": 1,
-        "objectID": "50969244",
-        "points": 1,
-        "story_id": 50969244,
-        "title": "Python projects don't switch libraries. New ones pick FastAPI, httpx and Typer",
-        "updated_at": "2026-12-19T20:18:24Z",
-        "url": "https://py-code.org/blog/python-library-adoption-pypi/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Python projects don't switch libraries. New ones pick FastAPI, httpx and Typer",
-      "url": "https://py-code.org/blog/python-library-adoption-pypi/"
     },
     {
       "analysis": {
@@ -2198,7 +2212,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-22T22:55:59.446224+00:00",
+  "generated_at": "2026-12-23T05:32:12.005810+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
