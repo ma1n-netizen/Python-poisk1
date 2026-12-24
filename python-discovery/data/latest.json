@@ -12,447 +12,687 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:tabheal",
+      "id": "pypi:nopacs",
       "metadata": {
-        "package_name": "tabheal"
+        "package_name": "nopacs"
       },
-      "published_at": "Thu, 24 Dec 2026 13:25:45 GMT",
+      "published_at": "Thu, 24 Dec 2026 22:26:37 GMT",
       "raw": {
-        "description": "Dirty tabular sanitizer and schema healer with deterministic .heal.json replay",
-        "guid": "https://pypi.org/project/tabheal/",
-        "link": "https://pypi.org/project/tabheal/",
-        "pubDate": "Thu, 24 Dec 2026 13:25:45 GMT",
-        "title": "tabheal added to PyPI"
+        "description": "Python client for the nopacs medical imaging archive's API",
+        "guid": "https://pypi.org/project/nopacs/",
+        "link": "https://pypi.org/project/nopacs/",
+        "pubDate": "Thu, 24 Dec 2026 22:26:37 GMT",
+        "title": "nopacs added to PyPI"
       },
       "source": "pypi",
-      "summary": "Dirty tabular sanitizer and schema healer with deterministic .heal.json replay",
-      "title": "tabheal",
-      "url": "https://pypi.org/project/tabheal/"
+      "summary": "Python client for the nopacs medical imaging archive's API",
+      "title": "nopacs",
+      "url": "https://pypi.org/project/nopacs/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:ogp-pilot",
+      "id": "pypi:idialab-ai",
       "metadata": {
-        "package_name": "ogp-pilot"
+        "package_name": "idialab-ai"
       },
-      "published_at": "Thu, 24 Dec 2026 13:25:17 GMT",
+      "published_at": "Thu, 24 Dec 2026 22:25:49 GMT",
       "raw": {
-        "author": "riteofrenaissance@proton.me",
-        "description": "Operational Geometry Preservation — v1.3-minimal pilot (learned Bures metric and CPTP contraction)",
-        "guid": "https://pypi.org/project/ogp-pilot/",
-        "link": "https://pypi.org/project/ogp-pilot/",
-        "pubDate": "Thu, 24 Dec 2026 13:25:17 GMT",
-        "title": "ogp-pilot added to PyPI"
+        "description": "AI engine for the idialab SaaS: design, listing, mockups and mockup prompts.",
+        "guid": "https://pypi.org/project/idialab-ai/",
+        "link": "https://pypi.org/project/idialab-ai/",
+        "pubDate": "Thu, 24 Dec 2026 22:25:49 GMT",
+        "title": "idialab-ai added to PyPI"
       },
       "source": "pypi",
-      "summary": "Operational Geometry Preservation — v1.3-minimal pilot (learned Bures metric and CPTP contraction)",
-      "title": "ogp-pilot",
-      "url": "https://pypi.org/project/ogp-pilot/"
+      "summary": "AI engine for the idialab SaaS: design, listing, mockups and mockup prompts.",
+      "title": "idialab-ai",
+      "url": "https://pypi.org/project/idialab-ai/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:osiris-exo",
+      "id": "pypi:machine-use",
       "metadata": {
-        "package_name": "osiris-exo"
+        "package_name": "machine-use"
       },
-      "published_at": "Thu, 24 Dec 2026 13:24:34 GMT",
+      "published_at": "Thu, 24 Dec 2026 22:20:12 GMT",
       "raw": {
-        "description": "Light-curve and radial-velocity fits in JAX with a juliet-like front end",
-        "guid": "https://pypi.org/project/osiris-exo/",
-        "link": "https://pypi.org/project/osiris-exo/",
-        "pubDate": "Thu, 24 Dec 2026 13:24:34 GMT",
-        "title": "osiris-exo added to PyPI"
+        "description": "Machine use: AI agents operating physical machines they weren't built or programmed for.",
+        "guid": "https://pypi.org/project/machine-use/",
+        "link": "https://pypi.org/project/machine-use/",
+        "pubDate": "Thu, 24 Dec 2026 22:20:12 GMT",
+        "title": "machine-use added to PyPI"
       },
       "source": "pypi",
-      "summary": "Light-curve and radial-velocity fits in JAX with a juliet-like front end",
-      "title": "osiris-exo",
-      "url": "https://pypi.org/project/osiris-exo/"
+      "summary": "Machine use: AI agents operating physical machines they weren't built or programmed for.",
+      "title": "machine-use",
+      "url": "https://pypi.org/project/machine-use/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:mapts",
+      "id": "pypi:benefitpredict-native",
       "metadata": {
-        "package_name": "mapts"
+        "package_name": "benefitpredict-native"
       },
-      "published_at": "Thu, 24 Dec 2026 13:23:17 GMT",
+      "published_at": "Thu, 24 Dec 2026 22:15:09 GMT",
       "raw": {
-        "description": "Smooth pan and zoom over very large time series: M4-downsampled windows from Parquet via DuckDB.",
-        "guid": "https://pypi.org/project/mapts/",
-        "link": "https://pypi.org/project/mapts/",
-        "pubDate": "Thu, 24 Dec 2026 13:23:17 GMT",
-        "title": "mapts added to PyPI"
+        "description": "Optional local calculation engine for the BenefitPredict Python reader",
+        "guid": "https://pypi.org/project/benefitpredict-native/",
+        "link": "https://pypi.org/project/benefitpredict-native/",
+        "pubDate": "Thu, 24 Dec 2026 22:15:09 GMT",
+        "title": "benefitpredict-native added to PyPI"
       },
       "source": "pypi",
-      "summary": "Smooth pan and zoom over very large time series: M4-downsampled windows from Parquet via DuckDB.",
-      "title": "mapts",
-      "url": "https://pypi.org/project/mapts/"
+      "summary": "Optional local calculation engine for the BenefitPredict Python reader",
+      "title": "benefitpredict-native",
+      "url": "https://pypi.org/project/benefitpredict-native/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:devman",
+      "id": "pypi:tiktokapi-suprsonic",
       "metadata": {
-        "package_name": "devman"
+        "package_name": "tiktokapi-suprsonic"
       },
-      "published_at": "Thu, 24 Dec 2026 13:21:44 GMT",
+      "published_at": "Thu, 24 Dec 2026 22:10:41 GMT",
       "raw": {
-        "author": "contact@ferrisoft.com",
-        "description": "The same library as devman-sdk, under the short name.",
-        "guid": "https://pypi.org/project/devman/",
-        "link": "https://pypi.org/project/devman/",
-        "pubDate": "Thu, 24 Dec 2026 13:21:44 GMT",
-        "title": "devman added to PyPI"
+        "author": "support@suprsonic.ai",
+        "description": "Cloud-ready Python TikTok video, captions, profile, and transcription client without Playwright, Chromium, ms_token, cookies, or residential proxies.",
+        "guid": "https://pypi.org/project/tiktokapi-suprsonic/",
+        "link": "https://pypi.org/project/tiktokapi-suprsonic/",
+        "pubDate": "Thu, 24 Dec 2026 22:10:41 GMT",
+        "title": "tiktokapi-suprsonic added to PyPI"
       },
       "source": "pypi",
-      "summary": "The same library as devman-sdk, under the short name.",
-      "title": "devman",
-      "url": "https://pypi.org/project/devman/"
+      "summary": "Cloud-ready Python TikTok video, captions, profile, and transcription client without Playwright, Chromium, ms_token, cookies, or residential proxies.",
+      "title": "tiktokapi-suprsonic",
+      "url": "https://pypi.org/project/tiktokapi-suprsonic/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:k-mimic-meds",
+      "id": "pypi:systole-client",
       "metadata": {
-        "package_name": "k-mimic-meds"
+        "package_name": "systole-client"
       },
-      "published_at": "Thu, 24 Dec 2026 13:21:16 GMT",
+      "published_at": "Thu, 24 Dec 2026 22:09:03 GMT",
       "raw": {
-        "author": "r.p.vandewater@gmail.com",
-        "description": "An ETL to extract the (Synthetic) K-MIMIC Korean ICU dataset into the MEDS format.",
-        "guid": "https://pypi.org/project/k-mimic-meds/",
-        "link": "https://pypi.org/project/k-mimic-meds/",
-        "pubDate": "Thu, 24 Dec 2026 13:21:16 GMT",
-        "title": "K-MIMIC-MEDS added to PyPI"
+        "description": "Python client and worker for the Systole background job server",
+        "guid": "https://pypi.org/project/systole-client/",
+        "link": "https://pypi.org/project/systole-client/",
+        "pubDate": "Thu, 24 Dec 2026 22:09:03 GMT",
+        "title": "systole-client added to PyPI"
       },
       "source": "pypi",
-      "summary": "An ETL to extract the (Synthetic) K-MIMIC Korean ICU dataset into the MEDS format.",
-      "title": "k-mimic-meds",
-      "url": "https://pypi.org/project/k-mimic-meds/"
+      "summary": "Python client and worker for the Systole background job server",
+      "title": "systole-client",
+      "url": "https://pypi.org/project/systole-client/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:packgo",
+      "id": "pypi:recondo",
       "metadata": {
-        "package_name": "packgo"
+        "package_name": "recondo"
       },
-      "published_at": "Thu, 24 Dec 2026 13:21:05 GMT",
+      "published_at": "Thu, 24 Dec 2026 22:06:44 GMT",
       "raw": {
-        "description": "Build a self-contained Windows application from a Python project",
-        "guid": "https://pypi.org/project/packgo/",
-        "link": "https://pypi.org/project/packgo/",
-        "pubDate": "Thu, 24 Dec 2026 13:21:05 GMT",
-        "title": "packgo added to PyPI"
+        "description": "A cache for bytes that never change, on local disk or shared memory, with Arrow entries read through a memory map.",
+        "guid": "https://pypi.org/project/recondo/",
+        "link": "https://pypi.org/project/recondo/",
+        "pubDate": "Thu, 24 Dec 2026 22:06:44 GMT",
+        "title": "recondo added to PyPI"
       },
       "source": "pypi",
-      "summary": "Build a self-contained Windows application from a Python project",
-      "title": "packgo",
-      "url": "https://pypi.org/project/packgo/"
+      "summary": "A cache for bytes that never change, on local disk or shared memory, with Arrow entries read through a memory map.",
+      "title": "recondo",
+      "url": "https://pypi.org/project/recondo/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:reminder-cli",
+      "id": "pypi:litellm-saver",
       "metadata": {
-        "package_name": "reminder-cli"
+        "package_name": "litellm-saver"
       },
-      "published_at": "Thu, 24 Dec 2026 13:20:10 GMT",
+      "published_at": "Thu, 24 Dec 2026 22:02:00 GMT",
       "raw": {
-        "description": "Python wrapper for the reminder overdue-check CLI",
-        "guid": "https://pypi.org/project/reminder-cli/",
-        "link": "https://pypi.org/project/reminder-cli/",
-        "pubDate": "Thu, 24 Dec 2026 13:20:10 GMT",
-        "title": "reminder-cli added to PyPI"
+        "description": "Cuts the bill of a LiteLLM proxy by itself and shows how much it saved: prompt caching only when it pays, flex prices for calls that can wait, and cheaper models only after they pass trials on your own work.",
+        "guid": "https://pypi.org/project/litellm-saver/",
+        "link": "https://pypi.org/project/litellm-saver/",
+        "pubDate": "Thu, 24 Dec 2026 22:02:00 GMT",
+        "title": "litellm-saver added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python wrapper for the reminder overdue-check CLI",
-      "title": "reminder-cli",
-      "url": "https://pypi.org/project/reminder-cli/"
+      "summary": "Cuts the bill of a LiteLLM proxy by itself and shows how much it saved: prompt caching only when it pays, flex prices for calls that can wait, and cheaper models only after they pass trials on your own work.",
+      "title": "litellm-saver",
+      "url": "https://pypi.org/project/litellm-saver/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:silkrein-analysis",
+      "id": "pypi:packed-arena",
       "metadata": {
-        "package_name": "silkrein-analysis"
+        "package_name": "packed-arena"
       },
-      "published_at": "Thu, 24 Dec 2026 13:20:06 GMT",
+      "published_at": "Thu, 24 Dec 2026 22:00:37 GMT",
       "raw": {
-        "description": "SilkRein: PDN, impedance, IBIS, SPICE, thermal, reliability and traceability (pre-release; not installable from PyPI yet).",
-        "guid": "https://pypi.org/project/silkrein-analysis/",
-        "link": "https://pypi.org/project/silkrein-analysis/",
-        "pubDate": "Thu, 24 Dec 2026 13:20:06 GMT",
-        "title": "silkrein-analysis added to PyPI"
+        "description": "Bounded packed expression arenas and structural rewrites",
+        "guid": "https://pypi.org/project/packed-arena/",
+        "link": "https://pypi.org/project/packed-arena/",
+        "pubDate": "Thu, 24 Dec 2026 22:00:37 GMT",
+        "title": "packed-arena added to PyPI"
       },
       "source": "pypi",
-      "summary": "SilkRein: PDN, impedance, IBIS, SPICE, thermal, reliability and traceability (pre-release; not installable from PyPI yet).",
-      "title": "silkrein-analysis",
-      "url": "https://pypi.org/project/silkrein-analysis/"
+      "summary": "Bounded packed expression arenas and structural rewrites",
+      "title": "packed-arena",
+      "url": "https://pypi.org/project/packed-arena/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:devman-sdk",
+      "id": "pypi:bridrail-fintech",
       "metadata": {
-        "package_name": "devman-sdk"
+        "package_name": "bridrail-fintech"
       },
-      "published_at": "Thu, 24 Dec 2026 13:20:04 GMT",
+      "published_at": "Thu, 24 Dec 2026 22:00:01 GMT",
       "raw": {
-        "author": "contact@ferrisoft.com",
-        "description": "The library of Devman for Python. This early version finds the Devman project your program runs in.",
-        "guid": "https://pypi.org/project/devman-sdk/",
-        "link": "https://pypi.org/project/devman-sdk/",
-        "pubDate": "Thu, 24 Dec 2026 13:20:04 GMT",
-        "title": "devman-sdk added to PyPI"
+        "description": "Payments in the Middle East from Python: a typed client for your own Bridrail gateway (mada, KNET, Apple Pay, Tabby and 17 providers)",
+        "guid": "https://pypi.org/project/bridrail-fintech/",
+        "link": "https://pypi.org/project/bridrail-fintech/",
+        "pubDate": "Thu, 24 Dec 2026 22:00:01 GMT",
+        "title": "bridrail-fintech added to PyPI"
       },
       "source": "pypi",
-      "summary": "The library of Devman for Python. This early version finds the Devman project your program runs in.",
-      "title": "devman-sdk",
-      "url": "https://pypi.org/project/devman-sdk/"
+      "summary": "Payments in the Middle East from Python: a typed client for your own Bridrail gateway (mada, KNET, Apple Pay, Tabby and 17 providers)",
+      "title": "bridrail-fintech",
+      "url": "https://pypi.org/project/bridrail-fintech/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:zawenpay",
+      "id": "pypi:dtxpy",
       "metadata": {
-        "package_name": "zawenpay"
+        "package_name": "dtxpy"
       },
-      "published_at": "Thu, 24 Dec 2026 13:19:45 GMT",
+      "published_at": "Thu, 24 Dec 2026 21:59:19 GMT",
       "raw": {
-        "description": "SDK serveur Python pour l'API ZawenPay : paiements, webhooks signés, aucune dépendance.",
-        "guid": "https://pypi.org/project/zawenpay/",
-        "link": "https://pypi.org/project/zawenpay/",
-        "pubDate": "Thu, 24 Dec 2026 13:19:45 GMT",
-        "title": "zawenpay added to PyPI"
+        "description": "High-speed unified messaging SDK for Telegram, Bale, Soroush+, and Rubika",
+        "guid": "https://pypi.org/project/dtxpy/",
+        "link": "https://pypi.org/project/dtxpy/",
+        "pubDate": "Thu, 24 Dec 2026 21:59:19 GMT",
+        "title": "dtxpy added to PyPI"
       },
       "source": "pypi",
-      "summary": "SDK serveur Python pour l'API ZawenPay : paiements, webhooks signés, aucune dépendance.",
-      "title": "zawenpay",
-      "url": "https://pypi.org/project/zawenpay/"
+      "summary": "High-speed unified messaging SDK for Telegram, Bale, Soroush+, and Rubika",
+      "title": "dtxpy",
+      "url": "https://pypi.org/project/dtxpy/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:fark-variants",
+      "id": "pypi:rodlift-mcp",
       "metadata": {
-        "package_name": "fark-variants"
+        "package_name": "rodlift-mcp"
       },
-      "published_at": "Thu, 24 Dec 2026 13:17:05 GMT",
+      "published_at": "Thu, 24 Dec 2026 21:57:48 GMT",
       "raw": {
-        "author": "aslansatary@gmail.com",
-        "description": "On-device isoform-aware AlphaFold DB v6 structural variant & AlphaMissense pathogenicity microscope with pLDDT IDR gating, Kabsch isoform diffing, 3D spatial hotspot clustering, SIFTS literature annotations, and nishan/shebeke bridging.",
-        "guid": "https://pypi.org/project/fark-variants/",
-        "link": "https://pypi.org/project/fark-variants/",
-        "pubDate": "Thu, 24 Dec 2026 13:17:05 GMT",
-        "title": "fark-variants added to PyPI"
+        "description": "The server of rodlift for AI assistants: sucker-rod pumping, multiphase well flow and black-oil fluid properties as tools of the Model Context Protocol.",
+        "guid": "https://pypi.org/project/rodlift-mcp/",
+        "link": "https://pypi.org/project/rodlift-mcp/",
+        "pubDate": "Thu, 24 Dec 2026 21:57:48 GMT",
+        "title": "rodlift-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "On-device isoform-aware AlphaFold DB v6 structural variant & AlphaMissense pathogenicity microscope with pLDDT IDR gating, Kabsch isoform diffing, 3D spatial hotspot clustering, SIFTS literature annotations, and nishan/shebeke bridging.",
-      "title": "fark-variants",
-      "url": "https://pypi.org/project/fark-variants/"
+      "summary": "The server of rodlift for AI assistants: sucker-rod pumping, multiphase well flow and black-oil fluid properties as tools of the Model Context Protocol.",
+      "title": "rodlift-mcp",
+      "url": "https://pypi.org/project/rodlift-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:lipi-data-turbo",
+      "id": "pypi:django-cotizaciones",
       "metadata": {
-        "package_name": "lipi-data-turbo"
+        "package_name": "django-cotizaciones"
       },
-      "published_at": "Thu, 24 Dec 2026 13:17:00 GMT",
+      "published_at": "Thu, 24 Dec 2026 21:56:45 GMT",
       "raw": {
-        "description": "Gen 4 Flagship offline cross-language retrieval & reasoning engine: Hybrid BM25 + NumPy LSA/SVD + RRF, Entity Knowledge Graph, Multi-Table Auto-JOIN, Multi-Hop Planner, and Conflict Verifier.",
-        "guid": "https://pypi.org/project/lipi-data-turbo/",
-        "link": "https://pypi.org/project/lipi-data-turbo/",
-        "pubDate": "Thu, 24 Dec 2026 13:17:00 GMT",
-        "title": "lipi-data-turbo added to PyPI"
+        "description": "Cotizaciones para Django: numeración por empresa, impuestos, estados y documento imprimible.",
+        "guid": "https://pypi.org/project/django-cotizaciones/",
+        "link": "https://pypi.org/project/django-cotizaciones/",
+        "pubDate": "Thu, 24 Dec 2026 21:56:45 GMT",
+        "title": "django-cotizaciones added to PyPI"
       },
       "source": "pypi",
-      "summary": "Gen 4 Flagship offline cross-language retrieval & reasoning engine: Hybrid BM25 + NumPy LSA/SVD + RRF, Entity Knowledge Graph, Multi-Table Auto-JOIN, Multi-Hop Planner, and Conflict Verifier.",
-      "title": "lipi-data-turbo",
-      "url": "https://pypi.org/project/lipi-data-turbo/"
+      "summary": "Cotizaciones para Django: numeración por empresa, impuestos, estados y documento imprimible.",
+      "title": "django-cotizaciones",
+      "url": "https://pypi.org/project/django-cotizaciones/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:kestrel-code-sdk",
+      "id": "pypi:molic",
       "metadata": {
-        "package_name": "kestrel-code-sdk"
+        "package_name": "molic"
       },
-      "published_at": "Thu, 24 Dec 2026 13:16:33 GMT",
+      "published_at": "Thu, 24 Dec 2026 21:55:34 GMT",
       "raw": {
-        "description": "Official Python SDK for Kestrel — universal Rust coding agent harness with Code Mode, Skills, Plugins, and bidirectional custom host tools",
-        "guid": "https://pypi.org/project/kestrel-code-sdk/",
-        "link": "https://pypi.org/project/kestrel-code-sdk/",
-        "pubDate": "Thu, 24 Dec 2026 13:16:33 GMT",
-        "title": "kestrel-code-sdk added to PyPI"
+        "author": "kammmran@tutamail.com",
+        "description": "Lightweight, AI-friendly chemistry data format: read, write, validate and convert molecules, proteins and spectra (PDB, CML, SDF, SMILES, XYZ)",
+        "guid": "https://pypi.org/project/molic/",
+        "link": "https://pypi.org/project/molic/",
+        "pubDate": "Thu, 24 Dec 2026 21:55:34 GMT",
+        "title": "molic added to PyPI"
       },
       "source": "pypi",
-      "summary": "Official Python SDK for Kestrel — universal Rust coding agent harness with Code Mode, Skills, Plugins, and bidirectional custom host tools",
-      "title": "kestrel-code-sdk",
-      "url": "https://pypi.org/project/kestrel-code-sdk/"
+      "summary": "Lightweight, AI-friendly chemistry data format: read, write, validate and convert molecules, proteins and spectra (PDB, CML, SDF, SMILES, XYZ)",
+      "title": "molic",
+      "url": "https://pypi.org/project/molic/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:splitclip",
+      "id": "pypi:omnibus-engine",
       "metadata": {
-        "package_name": "splitclip"
+        "package_name": "omnibus-engine"
       },
-      "published_at": "Thu, 24 Dec 2026 13:16:20 GMT",
+      "published_at": "Thu, 24 Dec 2026 21:50:11 GMT",
       "raw": {
-        "description": "Turn long videos into 9:16 clips with bilingual subtitles, from one JSON file. No libass, no GPU, no cloud.",
-        "guid": "https://pypi.org/project/splitclip/",
-        "link": "https://pypi.org/project/splitclip/",
-        "pubDate": "Thu, 24 Dec 2026 13:16:20 GMT",
-        "title": "splitclip added to PyPI"
+        "description": "Omnibus — Governed multi-tier Knowledge Graph, hierarchical skill override plane, Bell-LaPadula MLS lattice, and local Obsidian vault harvester.",
+        "guid": "https://pypi.org/project/omnibus-engine/",
+        "link": "https://pypi.org/project/omnibus-engine/",
+        "pubDate": "Thu, 24 Dec 2026 21:50:11 GMT",
+        "title": "omnibus-engine added to PyPI"
       },
       "source": "pypi",
-      "summary": "Turn long videos into 9:16 clips with bilingual subtitles, from one JSON file. No libass, no GPU, no cloud.",
-      "title": "splitclip",
-      "url": "https://pypi.org/project/splitclip/"
+      "summary": "Omnibus — Governed multi-tier Knowledge Graph, hierarchical skill override plane, Bell-LaPadula MLS lattice, and local Obsidian vault harvester.",
+      "title": "omnibus-engine",
+      "url": "https://pypi.org/project/omnibus-engine/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:lean-proof-atlas",
+      "id": "pypi:navig-tasks",
       "metadata": {
-        "package_name": "lean-proof-atlas"
+        "package_name": "navig-tasks"
       },
-      "published_at": "Thu, 24 Dec 2026 13:14:58 GMT",
+      "published_at": "Thu, 24 Dec 2026 21:49:19 GMT",
       "raw": {
-        "description": "Standalone manuscript and Lean evidence reader for ProofAtlas/2 projects",
-        "guid": "https://pypi.org/project/lean-proof-atlas/",
-        "link": "https://pypi.org/project/lean-proof-atlas/",
-        "pubDate": "Thu, 24 Dec 2026 13:14:58 GMT",
-        "title": "lean-proof-atlas added to PyPI"
+        "author": "opensource@navig.run",
+        "description": "navig-tasks: project-scoped tasks, triggers, actions and a Telegram review loop for NAVIG.",
+        "guid": "https://pypi.org/project/navig-tasks/",
+        "link": "https://pypi.org/project/navig-tasks/",
+        "pubDate": "Thu, 24 Dec 2026 21:49:19 GMT",
+        "title": "navig-tasks added to PyPI"
       },
       "source": "pypi",
-      "summary": "Standalone manuscript and Lean evidence reader for ProofAtlas/2 projects",
-      "title": "lean-proof-atlas",
-      "url": "https://pypi.org/project/lean-proof-atlas/"
+      "summary": "navig-tasks: project-scoped tasks, triggers, actions and a Telegram review loop for NAVIG.",
+      "title": "navig-tasks",
+      "url": "https://pypi.org/project/navig-tasks/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:physresearch",
+      "id": "pypi:navig-signing",
       "metadata": {
-        "package_name": "physresearch"
+        "package_name": "navig-signing"
       },
-      "published_at": "Thu, 24 Dec 2026 13:14:35 GMT",
+      "published_at": "Thu, 24 Dec 2026 21:49:14 GMT",
       "raw": {
-        "author": "mankrit.singh.physics@gmail.com",
-        "description": "A research framework for physics and mathematics, centred on differential equations: simulation and plotting, neural and classical solvers, LaTeX and tensor-notation input, complex geometry, inverse fitting, equation discovery and cross-validation",
-        "guid": "https://pypi.org/project/physresearch/",
-        "link": "https://pypi.org/project/physresearch/",
-        "pubDate": "Thu, 24 Dec 2026 13:14:35 GMT",
-        "title": "physresearch added to PyPI"
+        "description": "NAVIG signing — drive a project's Windows signing policy, verifier and release gate from NAVIG (read-only by default).",
+        "guid": "https://pypi.org/project/navig-signing/",
+        "link": "https://pypi.org/project/navig-signing/",
+        "pubDate": "Thu, 24 Dec 2026 21:49:14 GMT",
+        "title": "navig-signing added to PyPI"
       },
       "source": "pypi",
-      "summary": "A research framework for physics and mathematics, centred on differential equations: simulation and plotting, neural and classical solvers, LaTeX and tensor-notation input, complex geometry, inverse fitting, equation discovery and cross-validation",
-      "title": "physresearch",
-      "url": "https://pypi.org/project/physresearch/"
+      "summary": "NAVIG signing — drive a project's Windows signing policy, verifier and release gate from NAVIG (read-only by default).",
+      "title": "navig-signing",
+      "url": "https://pypi.org/project/navig-signing/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:curust",
+      "id": "pypi:navig-router",
       "metadata": {
-        "package_name": "curust"
+        "package_name": "navig-router"
       },
-      "published_at": "Thu, 24 Dec 2026 13:13:03 GMT",
+      "published_at": "Thu, 24 Dec 2026 21:49:09 GMT",
       "raw": {
-        "description": "Hybrid Rust and NVIDIA CUDA compute library with NumPy buffer protocol interop (prebuilt wheels are CPU-only; build from source for CUDA).",
-        "guid": "https://pypi.org/project/curust/",
-        "link": "https://pypi.org/project/curust/",
-        "pubDate": "Thu, 24 Dec 2026 13:13:03 GMT",
-        "title": "curust added to PyPI"
+        "author": "opensource@navig.run",
+        "description": "NAVIG Router: one native OpenAI- and Anthropic-compatible LLM endpoint over every provider you already have keys for — aliases, fallbacks, retries, cost and latency accounting.",
+        "guid": "https://pypi.org/project/navig-router/",
+        "link": "https://pypi.org/project/navig-router/",
+        "pubDate": "Thu, 24 Dec 2026 21:49:09 GMT",
+        "title": "navig-router added to PyPI"
       },
       "source": "pypi",
-      "summary": "Hybrid Rust and NVIDIA CUDA compute library with NumPy buffer protocol interop (prebuilt wheels are CPU-only; build from source for CUDA).",
-      "title": "curust",
-      "url": "https://pypi.org/project/curust/"
+      "summary": "NAVIG Router: one native OpenAI- and Anthropic-compatible LLM endpoint over every provider you already have keys for — aliases, fallbacks, retries, cost and latency accounting.",
+      "title": "navig-router",
+      "url": "https://pypi.org/project/navig-router/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:litecodegraph",
+      "id": "pypi:navig-r2",
       "metadata": {
-        "package_name": "litecodegraph"
+        "package_name": "navig-r2"
       },
-      "published_at": "Thu, 24 Dec 2026 13:12:57 GMT",
+      "published_at": "Thu, 24 Dec 2026 21:49:05 GMT",
       "raw": {
-        "author": "ravindu.nethsarara@gmail.com",
-        "description": "Local, zero-cloud code-graph indexer for AI agents. tree-sitter + SQLite + FTS5.",
-        "guid": "https://pypi.org/project/litecodegraph/",
-        "link": "https://pypi.org/project/litecodegraph/",
-        "pubDate": "Thu, 24 Dec 2026 13:12:57 GMT",
-        "title": "litecodegraph added to PyPI"
+        "description": "NAVIG R2 — read and write single objects in a Cloudflare R2 bucket over its S3 endpoint, with vault credentials (read-only by default).",
+        "guid": "https://pypi.org/project/navig-r2/",
+        "link": "https://pypi.org/project/navig-r2/",
+        "pubDate": "Thu, 24 Dec 2026 21:49:05 GMT",
+        "title": "navig-r2 added to PyPI"
       },
       "source": "pypi",
-      "summary": "Local, zero-cloud code-graph indexer for AI agents. tree-sitter + SQLite + FTS5.",
-      "title": "litecodegraph",
-      "url": "https://pypi.org/project/litecodegraph/"
+      "summary": "NAVIG R2 — read and write single objects in a Cloudflare R2 bucket over its S3 endpoint, with vault credentials (read-only by default).",
+      "title": "navig-r2",
+      "url": "https://pypi.org/project/navig-r2/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:webhand",
+      "id": "pypi:adalflow-runtime",
       "metadata": {
-        "package_name": "webhand"
+        "package_name": "adalflow-runtime"
       },
-      "published_at": "Thu, 24 Dec 2026 13:10:11 GMT",
+      "published_at": "Thu, 24 Dec 2026 21:48:52 GMT",
       "raw": {
-        "description": "Control your own Chrome or Edge from Python, with small tools or with tasks in words for a local AI model.",
-        "guid": "https://pypi.org/project/webhand/",
-        "link": "https://pypi.org/project/webhand/",
-        "pubDate": "Thu, 24 Dec 2026 13:10:11 GMT",
-        "title": "webhand added to PyPI"
+        "description": "Runtime metadata for AdalFlow",
+        "guid": "https://pypi.org/project/adalflow-runtime/",
+        "link": "https://pypi.org/project/adalflow-runtime/",
+        "pubDate": "Thu, 24 Dec 2026 21:48:52 GMT",
+        "title": "adalflow-runtime added to PyPI"
       },
       "source": "pypi",
-      "summary": "Control your own Chrome or Edge from Python, with small tools or with tasks in words for a local AI model.",
-      "title": "webhand",
-      "url": "https://pypi.org/project/webhand/"
+      "summary": "Runtime metadata for AdalFlow",
+      "title": "adalflow-runtime",
+      "url": "https://pypi.org/project/adalflow-runtime/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51043226",
+      "metadata": {
+        "author": "OnlyMortal",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51043226",
+        "points": 2
+      },
+      "published_at": "2026-12-24T21:51:19Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "OnlyMortal"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "For the last few years I've been working on developing a custom SMB server which works with Time Machine on the Mac. It is not a Fuse FS nor uses Samba. You do not need to manually create a sparse bundle...<p>Being unemployed for a year has given me the time to actually get it done.<p>Development is on Debian and Mac with VSCode. Engine is C++20 using Boost ASIO and coroutines. Lots of gtest and <em>Python</em> testing for mounts.<p>I've released the Windows version (30 day free trial) and a Mac version is in TestFlight (will also be 30 day free trial).<p>The Windows version provides two shares, one that is straight to disk and another that uses Rabin deduplication to compress a backup on the fly. Macs on the Lan can connect to it using Windows credentials (including AD). The compressing share can also be mounted as a network drive on Windows to create a compressing &quot;network&quot; drive. Works with a couple of C++ services and a C# UI to manage the services.<p>The Mac version is similar though doesn't do direct storage (no point) and is localhost only. So, TM sees it as a SMB server and it gives you the same Rabin deduplication and compression as the Windows version. UI is Obj-C++ with the C++ engine.<p>You can get some more info here if it interests you: <a href=\"https://www.objective-apps.com\" rel=\"nofollow\">https://www.objective-apps.com</a><p>I'm the author. Let me know what you think of it."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Windows as a Time Machine Server"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://apps.microsoft.com/detail/9n57sjns06nz?hl=en-US&gl=US"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_OnlyMortal",
+          "story_51043226",
+          "show_hn"
+        ],
+        "author": "OnlyMortal",
+        "created_at": "2026-12-24T21:51:19Z",
+        "created_at_i": 1798149079,
+        "num_comments": 0,
+        "objectID": "51043226",
+        "points": 2,
+        "story_id": 51043226,
+        "story_text": "For the last few years I&#x27;ve been working on developing a custom SMB server which works with Time Machine on the Mac. It is not a Fuse FS nor uses Samba. You do not need to manually create a sparse bundle...<p>Being unemployed for a year has given me the time to actually get it done.<p>Development is on Debian and Mac with VSCode. Engine is C++20 using Boost ASIO and coroutines. Lots of gtest and Python testing for mounts.<p>I&#x27;ve released the Windows version (30 day free trial) and a Mac version is in TestFlight (will also be 30 day free trial).<p>The Windows version provides two shares, one that is straight to disk and another that uses Rabin deduplication to compress a backup on the fly. Macs on the Lan can connect to it using Windows credentials (including AD). The compressing share can also be mounted as a network drive on Windows to create a compressing &quot;network&quot; drive. Works with a couple of C++ services and a C# UI to manage the services.<p>The Mac version is similar though doesn&#x27;t do direct storage (no point) and is localhost only. So, TM sees it as a SMB server and it gives you the same Rabin deduplication and compression as the Windows version. UI is Obj-C++ with the C++ engine.<p>You can get some more info here if it interests you: <a href=\"https:&#x2F;&#x2F;www.objective-apps.com\" rel=\"nofollow\">https:&#x2F;&#x2F;www.objective-apps.com</a><p>I&#x27;m the author. Let me know what you think of it.",
+        "title": "Show HN: Windows as a Time Machine Server",
+        "updated_at": "2026-12-24T22:12:46Z",
+        "url": "https://apps.microsoft.com/detail/9n57sjns06nz?hl=en-US&gl=US"
+      },
+      "source": "hackernews",
+      "summary": "For the last few years I&#x27;ve been working on developing a custom SMB server which works with Time Machine on the Mac. It is not a Fuse FS nor uses Samba. You do not need to manually create a sparse bundle...<p>Being unemployed for a year has given me the time to actually get it done.<p>Development is on Debian and Mac with VSCode. Engine is C++20 using Boost ASIO and coroutines. Lots of gtest and Python testing for mounts.<p>I&#x27;ve released the Windows version (30 day free trial) and a Mac version is in TestFlight (will also be 30 day free trial).<p>The Windows version provides two shares, one that is straight to disk and another that uses Rabin deduplication to compress a backup on the fly. Macs on the Lan can connect to it using Windows credentials (including AD). The compressing share can also be mounted as a network drive on Windows to create a compressing &quot;network&quot; drive. Works with a couple of C++ services and a C# UI to manage the services.<p>The Mac version is similar though doesn&#x27;t do direct storage (no point) and is localhost only. So, TM sees it as a SMB server and it gives you the same Rabin deduplication and compression as the Windows version. UI is Obj-C++ with the C++ engine.<p>You can get some more info here if it interests you: <a href=\"https:&#x2F;&#x2F;www.objective-apps.com\" rel=\"nofollow\">https:&#x2F;&#x2F;www.objective-apps.com</a><p>I&#x27;m the author. Let me know what you think of it.",
+      "title": "Show HN: Windows as a Time Machine Server",
+      "url": "https://apps.microsoft.com/detail/9n57sjns06nz?hl=en-US&gl=US"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51043195",
+      "metadata": {
+        "author": "gigatexal",
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=51043195",
+        "points": 2
+      },
+      "published_at": "2026-12-24T21:47:17Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "gigatexal"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "I see interesting new languages springing up on the HN front page from time to time.<p>They’re novel. They’re interesting. But I think who cares? Claude’s frontier models can write <em>Python</em> better than I could. It can write 100 languages better than I can. I find no point in learning new languages instead I’m trying to move up the abstraction level to be more useful.<p>Are you all learning new languages? Still excited by them?"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Ask HN: Do new languages matter in this age of LLMs?"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_gigatexal",
+          "story_51043195",
+          "ask_hn"
+        ],
+        "author": "gigatexal",
+        "children": [
+          51043595,
+          51043386,
+          51043260
+        ],
+        "created_at": "2026-12-24T21:47:17Z",
+        "created_at_i": 1798148837,
+        "num_comments": 3,
+        "objectID": "51043195",
+        "points": 2,
+        "story_id": 51043195,
+        "story_text": "I see interesting new languages springing up on the HN front page from time to time.<p>They’re novel. They’re interesting. But I think who cares? Claude’s frontier models can write Python better than I could. It can write 100 languages better than I can. I find no point in learning new languages instead I’m trying to move up the abstraction level to be more useful.<p>Are you all learning new languages? Still excited by them?",
+        "title": "Ask HN: Do new languages matter in this age of LLMs?",
+        "updated_at": "2026-12-24T22:29:16Z"
+      },
+      "source": "hackernews",
+      "summary": "I see interesting new languages springing up on the HN front page from time to time.<p>They’re novel. They’re interesting. But I think who cares? Claude’s frontier models can write Python better than I could. It can write 100 languages better than I can. I find no point in learning new languages instead I’m trying to move up the abstraction level to be more useful.<p>Are you all learning new languages? Still excited by them?",
+      "title": "Ask HN: Do new languages matter in this age of LLMs?",
+      "url": "https://news.ycombinator.com/item?id=51043195"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51039163",
+      "metadata": {
+        "author": "qtqtqt",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51039163",
+        "points": 1
+      },
+      "published_at": "2026-12-24T15:56:23Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "qtqtqt"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "CPython: Stable ABI for Free-Threaded Builds"
+          },
+          "url": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "https://blog.<em>python</em>.org/2026/12/abi3t/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_qtqtqt",
+          "story_51039163"
+        ],
+        "author": "qtqtqt",
+        "created_at": "2026-12-24T15:56:23Z",
+        "created_at_i": 1798127783,
+        "num_comments": 0,
+        "objectID": "51039163",
+        "points": 1,
+        "story_id": 51039163,
+        "title": "CPython: Stable ABI for Free-Threaded Builds",
+        "updated_at": "2026-12-24T16:00:16Z",
+        "url": "https://blog.python.org/2026/12/abi3t/"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "CPython: Stable ABI for Free-Threaded Builds",
+      "url": "https://blog.python.org/2026/12/abi3t/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51038332",
+      "metadata": {
+        "author": "mamba99",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51038332",
+        "points": 1
+      },
+      "published_at": "2026-12-24T14:50:03Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "mamba99"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "I wrote the same small JSON API three times and checked that all three\nreturn byte-identical responses.<p>The result I didn't expect: in its own code, assembly uses about 5x less\nCPU than Rust and 80x less than <em>Python</em>. But Rust and assembly serve the\nsame ~27k requests/sec, because over 98% of the assembly server's CPU\ntime is spent in the kernel, and loopback networking saturates first.<p>Caveats are in the README: the assembly server is a kqueue event loop\nwith JSON prepared at build time, the others use a thread per\nconnection, and client and server share one machine."
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Show HN: The Same HTTP API in <em>Python</em>, Rust and ARM64 Assembly, Benchmarked"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/ayoubighissou99/AssemblyAPI"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_mamba99",
+          "story_51038332",
+          "show_hn"
+        ],
+        "author": "mamba99",
+        "created_at": "2026-12-24T14:50:03Z",
+        "created_at_i": 1798123803,
+        "num_comments": 0,
+        "objectID": "51038332",
+        "points": 1,
+        "story_id": 51038332,
+        "story_text": "I wrote the same small JSON API three times and checked that all three\nreturn byte-identical responses.<p>The result I didn&#x27;t expect: in its own code, assembly uses about 5x less\nCPU than Rust and 80x less than Python. But Rust and assembly serve the\nsame ~27k requests&#x2F;sec, because over 98% of the assembly server&#x27;s CPU\ntime is spent in the kernel, and loopback networking saturates first.<p>Caveats are in the README: the assembly server is a kqueue event loop\nwith JSON prepared at build time, the others use a thread per\nconnection, and client and server share one machine.",
+        "title": "Show HN: The Same HTTP API in Python, Rust and ARM64 Assembly, Benchmarked",
+        "updated_at": "2026-12-24T14:51:59Z",
+        "url": "https://github.com/ayoubighissou99/AssemblyAPI"
+      },
+      "source": "hackernews",
+      "summary": "I wrote the same small JSON API three times and checked that all three\nreturn byte-identical responses.<p>The result I didn&#x27;t expect: in its own code, assembly uses about 5x less\nCPU than Rust and 80x less than Python. But Rust and assembly serve the\nsame ~27k requests&#x2F;sec, because over 98% of the assembly server&#x27;s CPU\ntime is spent in the kernel, and loopback networking saturates first.<p>Caveats are in the README: the assembly server is a kqueue event loop\nwith JSON prepared at build time, the others use a thread per\nconnection, and client and server share one machine.",
+      "title": "Show HN: The Same HTTP API in Python, Rust and ARM64 Assembly, Benchmarked",
+      "url": "https://github.com/ayoubighissou99/AssemblyAPI"
     },
     {
       "analysis": {
@@ -464,7 +704,7 @@
         "author": "doenertello",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=51035585",
-        "points": 1
+        "points": 2
       },
       "published_at": "2026-12-24T10:11:18Z",
       "raw": {
@@ -500,15 +740,18 @@
           "show_hn"
         ],
         "author": "doenertello",
+        "children": [
+          51039664
+        ],
         "created_at": "2026-12-24T10:11:18Z",
         "created_at_i": 1798107078,
         "num_comments": 0,
         "objectID": "51035585",
-        "points": 1,
+        "points": 2,
         "story_id": 51035585,
         "story_text": "This framework (py315+, pg18+) is my attempt at an ORM built for reviewable code — especially when working with coding agents. As soon as a database steps into an application, typing and testing often suffer. My personal take is that test coverage is an illusion once database interactions are involved.<p>By closing all raw SQL escape hatches, we can introduce strict end-to-end typing and structural SQL AST branch coverage (pytest --pgdorm-sql-cov), which guarantees us that each possible branch in our queries is tested. So no more &quot;oopsies&quot;.<p>Those features come with a full focus on PostgreSQL, which allows us to apply optimizations towards single network round trips to avoid the classic &quot;chatty&quot; database interactions. This laser focus allows us to outperform existing multi-database frameworks (without resorting to raw SQL), as the performance bottleneck has never been building the query: <a href=\"https:&#x2F;&#x2F;pgdorm.wergstatt.eu&#x2F;benchmarks&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;pgdorm.wergstatt.eu&#x2F;benchmarks&#x2F;</a><p>At the same time, the framework puts on stable guardrails, in order to use a consistent style in modeling, which allows us to write elegant Python syntax (hopefully without restricting the feature space).<p>I&#x27;d be honored if you could give it a test ride. My hope is that the coverage tool proves insightful even if just on an isolated branch of your projects. Any feedback here or in the issue tracker is heavily appreciated on my end.<p>Otherwise, it&#x27;s the classic tailored, genie-based framework. I felt like all the necessary building blocks exist and it was time to bring them together into a cohesive framework that also takes care of migrations. Let&#x27;s see if I&#x27;ve managed to learn from the massive amount of existing frameworks to condense them into something useful for some of us.<p>Merry Christmas ^_^",
         "title": "Show HN: Pgdorm – An ORM that closes the SQL testing gap",
-        "updated_at": "2026-12-24T10:13:57Z",
+        "updated_at": "2026-12-24T16:35:59Z",
         "url": "https://pgdorm.wergstatt.eu/"
       },
       "source": "hackernews",
@@ -584,7 +827,7 @@
         "author": "sfraise",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=51031704",
-        "points": 4
+        "points": 5
       },
       "published_at": "2026-12-24T01:26:40Z",
       "raw": {
@@ -619,11 +862,11 @@
         "created_at_i": 1798075600,
         "num_comments": 0,
         "objectID": "51031704",
-        "points": 4,
+        "points": 5,
         "story_id": 51031704,
         "story_text": "That brings me down to if anyone remembers Aaron Swartz?<p>Have you ever heard of RSS or web.py?<p>If Python is really your main stack, web.py might be familiar.<p>Even though it wasn&#x27;t his initial project going into that first YC batch, Aaron jumped into a little thing called Reddit that you might have heard of.  Even that was contentious for him and again, if you know you know.<p>If you read this far then I leave the rest of Aaron&#x27;s history up for you to research and learn.  It&#x27;s really something you should discover on your own but I&#x27;ll warn you, it may change how you think a little bit.<p>So why do I even bring him or the start of YC up now?  The world has moved on, we&#x27;ve evolved right?  Ghosts are ghost and should be left in the past no?<p>Think about why this platform here is called &quot;hacker news&quot; and what a &quot;hacker&quot; actually is.<p>Just like I watched the evolution of this entire industry since the 80&#x27;s, I watched the evolution of YC since batch one.<p>I watched it change hands to Sam and then I watched it change hands to Michael.  I watched lightning in a bottle quickly get replaced with politics and &quot;culture&quot; over building something people want and how to build a company around that.<p>I don&#x27;t want to talk out of school here but I remember a time Ron Conway was stumping for a mayor candidate to startup founders and that never sat right with me, regardless of if he was right or wrong.  I&#x27;ll even say that I&#x27;m dealing with my own H1B issue with a developer right now, still doesn&#x27;t sit right with me!  Focusing on company culture before you&#x27;ve even gotten to a point where you have a real solvent company with real users and revenue is wrong, that&#x27;s just not what any of this was about.  THEN dangle funding in front of hungry founders just trying to get off the ground with the &quot;insinuation&quot; that you should believe what I believe and agree with what I think as a carrot.  Nobody ever said &quot;you can&#x27;t get funded if you don&#x27;t agree&quot;, they didn&#x27;t have to, it was just implied.  That&#x27;s bullshit and not what any of this was supposed to be about!<p>It just gets worse from there, internal politics along with external politics.  Right against left, me against you, him against her, us against them.  Wrong think (again if you know you know) and just who cares?  What does any of it have to do with building something cool that people want to use and trying to build a company around it?  It&#x27;s stupid.<p>What does any of it have to do with Aaron Swartz?  Why even open up old wounds like that?<p>Because what would Arron Swartz think today?  What was the point of any of it?  That&#x27;s why.<p>For most of you this will make no sense and go straight over your heads and that&#x27;s fine.  I highly recommend learning some history though because you&#x27;re standing on the shoulders of giants and martyrs.  And I mean in the literal sense.  What a loss with Aaron, what could have been?<p>If this lands on one person though that knows, what are we doing here?  What have we done?  How do we fix it?",
         "title": "Anyone Remember How YC Started and Aaron Swartz? Part 3",
-        "updated_at": "2026-12-24T03:45:41Z"
+        "updated_at": "2026-12-24T14:22:29Z"
       },
       "source": "hackernews",
       "summary": "That brings me down to if anyone remembers Aaron Swartz?<p>Have you ever heard of RSS or web.py?<p>If Python is really your main stack, web.py might be familiar.<p>Even though it wasn&#x27;t his initial project going into that first YC batch, Aaron jumped into a little thing called Reddit that you might have heard of.  Even that was contentious for him and again, if you know you know.<p>If you read this far then I leave the rest of Aaron&#x27;s history up for you to research and learn.  It&#x27;s really something you should discover on your own but I&#x27;ll warn you, it may change how you think a little bit.<p>So why do I even bring him or the start of YC up now?  The world has moved on, we&#x27;ve evolved right?  Ghosts are ghost and should be left in the past no?<p>Think about why this platform here is called &quot;hacker news&quot; and what a &quot;hacker&quot; actually is.<p>Just like I watched the evolution of this entire industry since the 80&#x27;s, I watched the evolution of YC since batch one.<p>I watched it change hands to Sam and then I watched it change hands to Michael.  I watched lightning in a bottle quickly get replaced with politics and &quot;culture&quot; over building something people want and how to build a company around that.<p>I don&#x27;t want to talk out of school here but I remember a time Ron Conway was stumping for a mayor candidate to startup founders and that never sat right with me, regardless of if he was right or wrong.  I&#x27;ll even say that I&#x27;m dealing with my own H1B issue with a developer right now, still doesn&#x27;t sit right with me!  Focusing on company culture before you&#x27;ve even gotten to a point where you have a real solvent company with real users and revenue is wrong, that&#x27;s just not what any of this was about.  THEN dangle funding in front of hungry founders just trying to get off the ground with the &quot;insinuation&quot; that you should believe what I believe and agree with what I think as a carrot.  Nobody ever said &quot;you can&#x27;t get funded if you don&#x27;t agree&quot;, they didn&#x27;t have to, it was just implied.  That&#x27;s bullshit and not what any of this was supposed to be about!<p>It just gets worse from there, internal politics along with external politics.  Right against left, me against you, him against her, us against them.  Wrong think (again if you know you know) and just who cares?  What does any of it have to do with building something cool that people want to use and trying to build a company around it?  It&#x27;s stupid.<p>What does any of it have to do with Aaron Swartz?  Why even open up old wounds like that?<p>Because what would Arron Swartz think today?  What was the point of any of it?  That&#x27;s why.<p>For most of you this will make no sense and go straight over your heads and that&#x27;s fine.  I highly recommend learning some history though because you&#x27;re standing on the shoulders of giants and martyrs.  And I mean in the literal sense.  What a loss with Aaron, what could have been?<p>If this lands on one person though that knows, what are we doing here?  What have we done?  How do we fix it?",
@@ -1448,244 +1691,6 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "hackernews:50996404",
-      "metadata": {
-        "author": "adamboulton",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50996404",
-        "points": 1
-      },
-      "published_at": "2026-12-21T20:08:22Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "adamboulton"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Tesla Owner API – OpenAPI 3.0.3 Spec and <em>Python</em> CLI (Unofficial)"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/AdamBoulton/tesla-owner-api"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_adamboulton",
-          "story_50996404"
-        ],
-        "author": "adamboulton",
-        "children": [
-          50996587
-        ],
-        "created_at": "2026-12-21T20:08:22Z",
-        "created_at_i": 1797883702,
-        "num_comments": 0,
-        "objectID": "50996404",
-        "points": 1,
-        "story_id": 50996404,
-        "title": "Tesla Owner API – OpenAPI 3.0.3 Spec and Python CLI (Unofficial)",
-        "updated_at": "2026-12-21T20:18:16Z",
-        "url": "https://github.com/AdamBoulton/tesla-owner-api"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Tesla Owner API – OpenAPI 3.0.3 Spec and Python CLI (Unofficial)",
-      "url": "https://github.com/AdamBoulton/tesla-owner-api"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50995513",
-      "metadata": {
-        "author": "axiospoint",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50995513",
-        "points": 1
-      },
-      "published_at": "2026-12-21T19:25:45Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "axiospoint"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Show HN: Splytters – Embedding-based adversarial train/test splits in <em>Python</em>"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://splytters.com/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_axiospoint",
-          "story_50995513",
-          "show_hn"
-        ],
-        "author": "axiospoint",
-        "children": [
-          50995523
-        ],
-        "created_at": "2026-12-21T19:25:45Z",
-        "created_at_i": 1797881145,
-        "num_comments": 0,
-        "objectID": "50995513",
-        "points": 1,
-        "story_id": 50995513,
-        "title": "Show HN: Splytters – Embedding-based adversarial train/test splits in Python",
-        "updated_at": "2026-12-21T19:39:00Z",
-        "url": "https://splytters.com/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: Splytters – Embedding-based adversarial train/test splits in Python",
-      "url": "https://splytters.com/"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50990032",
-      "metadata": {
-        "author": "jpiiv",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50990032",
-        "points": 2
-      },
-      "published_at": "2026-12-21T13:02:39Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "jpiiv"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Velo – a <em>Python</em>-like language that compiles to C"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://velolang.org/news/2026/introducing-velo/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_jpiiv",
-          "story_50990032"
-        ],
-        "author": "jpiiv",
-        "children": [
-          50990033
-        ],
-        "created_at": "2026-12-21T13:02:39Z",
-        "created_at_i": 1797858159,
-        "num_comments": 0,
-        "objectID": "50990032",
-        "points": 2,
-        "story_id": 50990032,
-        "title": "Velo – a Python-like language that compiles to C",
-        "updated_at": "2026-12-21T13:22:29Z",
-        "url": "https://velolang.org/news/2026/introducing-velo/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Velo – a Python-like language that compiles to C",
-      "url": "https://velolang.org/news/2026/introducing-velo/"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50986585",
-      "metadata": {
-        "author": "elharakimm",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50986585",
-        "points": 1
-      },
-      "published_at": "2026-12-21T06:24:57Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "elharakimm"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Show HN: <em>Python</em> utilities I built for daily use"
-          },
-          "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "https://<em>python</em>greatagain.com/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_elharakimm",
-          "story_50986585",
-          "show_hn"
-        ],
-        "author": "elharakimm",
-        "children": [
-          50986587,
-          50986619
-        ],
-        "created_at": "2026-12-21T06:24:57Z",
-        "created_at_i": 1797834297,
-        "num_comments": 0,
-        "objectID": "50986585",
-        "points": 1,
-        "story_id": 50986585,
-        "title": "Show HN: Python utilities I built for daily use",
-        "updated_at": "2026-12-21T08:09:27Z",
-        "url": "https://pythongreatagain.com/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: Python utilities I built for daily use",
-      "url": "https://pythongreatagain.com/"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
       "id": "github-marketplace:/marketplace/actions/datamodel-code-generator",
       "metadata": {
         "listing_type": "actions"
@@ -2192,7 +2197,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-24T13:36:43.854099+00:00",
+  "generated_at": "2026-12-24T22:42:01.745621+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
