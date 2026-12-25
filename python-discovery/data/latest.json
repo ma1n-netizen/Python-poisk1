@@ -12,449 +12,680 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:karu-admin",
+      "id": "pypi:ellmender-numexpr",
       "metadata": {
-        "package_name": "karu-admin"
+        "package_name": "ellmender-numexpr"
       },
-      "published_at": "Fri, 25 Dec 2026 13:21:50 GMT",
+      "published_at": "Fri, 25 Dec 2026 22:30:55 GMT",
       "raw": {
-        "author": "antosubash@live.com",
-        "description": "An admin panel for Karu apps",
-        "guid": "https://pypi.org/project/karu-admin/",
-        "link": "https://pypi.org/project/karu-admin/",
-        "pubDate": "Fri, 25 Dec 2026 13:21:50 GMT",
-        "title": "karu-admin added to PyPI"
+        "author": "blosc@blosc.org",
+        "description": "Unofficial ellmender fork of NumExpr, the fast numerical expression evaluator for NumPy",
+        "guid": "https://pypi.org/project/ellmender-numexpr/",
+        "link": "https://pypi.org/project/ellmender-numexpr/",
+        "pubDate": "Fri, 25 Dec 2026 22:30:55 GMT",
+        "title": "ellmender-numexpr added to PyPI"
       },
       "source": "pypi",
-      "summary": "An admin panel for Karu apps",
-      "title": "karu-admin",
-      "url": "https://pypi.org/project/karu-admin/"
+      "summary": "Unofficial ellmender fork of NumExpr, the fast numerical expression evaluator for NumPy",
+      "title": "ellmender-numexpr",
+      "url": "https://pypi.org/project/ellmender-numexpr/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:travel-offer-travelpayouts-co-il-http-imp-local",
+      "id": "pypi:needsfile",
       "metadata": {
-        "package_name": "travel-offer-travelpayouts-co-il-http-imp-local"
+        "package_name": "needsfile"
       },
-      "published_at": "Fri, 25 Dec 2026 13:17:51 GMT",
+      "published_at": "Fri, 25 Dec 2026 22:27:59 GMT",
       "raw": {
-        "author": "info@circlez.ai",
-        "description": "PyPI travel-offer-travelpayouts-co-il-http-imp-local Python Package owned by Circlez.ai",
-        "guid": "https://pypi.org/project/travel-offer-travelpayouts-co-il-http-imp-local/",
-        "link": "https://pypi.org/project/travel-offer-travelpayouts-co-il-http-imp-local/",
-        "pubDate": "Fri, 25 Dec 2026 13:17:51 GMT",
-        "title": "travel-offer-travelpayouts-co-il-http-imp-local added to PyPI"
+        "description": "Declare what your app needs. Let anyone run it anywhere. Validates needsfile.yaml.",
+        "guid": "https://pypi.org/project/needsfile/",
+        "link": "https://pypi.org/project/needsfile/",
+        "pubDate": "Fri, 25 Dec 2026 22:27:59 GMT",
+        "title": "needsfile added to PyPI"
       },
       "source": "pypi",
-      "summary": "PyPI travel-offer-travelpayouts-co-il-http-imp-local Python Package owned by Circlez.ai",
-      "title": "travel-offer-travelpayouts-co-il-http-imp-local",
-      "url": "https://pypi.org/project/travel-offer-travelpayouts-co-il-http-imp-local/"
+      "summary": "Declare what your app needs. Let anyone run it anywhere. Validates needsfile.yaml.",
+      "title": "needsfile",
+      "url": "https://pypi.org/project/needsfile/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:event-spec-rudderstack",
+      "id": "pypi:django-vanilla-cookieconsent",
       "metadata": {
-        "package_name": "event-spec-rudderstack"
+        "package_name": "django-vanilla-cookieconsent"
       },
-      "published_at": "Fri, 25 Dec 2026 13:17:08 GMT",
+      "published_at": "Fri, 25 Dec 2026 22:26:36 GMT",
       "raw": {
-        "description": "RudderStack provider for the event-spec Python runtime: analytics calls to a RudderStack data plane's HTTP API, with batching and retries",
-        "guid": "https://pypi.org/project/event-spec-rudderstack/",
-        "link": "https://pypi.org/project/event-spec-rudderstack/",
-        "pubDate": "Fri, 25 Dec 2026 13:17:08 GMT",
-        "title": "event-spec-rudderstack added to PyPI"
+        "author": "maarten@youreal.eu",
+        "description": "Cookie consent banner for Django with Google Consent Mode v2, built on vanilla-cookieconsent",
+        "guid": "https://pypi.org/project/django-vanilla-cookieconsent/",
+        "link": "https://pypi.org/project/django-vanilla-cookieconsent/",
+        "pubDate": "Fri, 25 Dec 2026 22:26:36 GMT",
+        "title": "django-vanilla-cookieconsent added to PyPI"
       },
       "source": "pypi",
-      "summary": "RudderStack provider for the event-spec Python runtime: analytics calls to a RudderStack data plane's HTTP API, with batching and retries",
-      "title": "event-spec-rudderstack",
-      "url": "https://pypi.org/project/event-spec-rudderstack/"
+      "summary": "Cookie consent banner for Django with Google Consent Mode v2, built on vanilla-cookieconsent",
+      "title": "django-vanilla-cookieconsent",
+      "url": "https://pypi.org/project/django-vanilla-cookieconsent/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:ents-mcp",
+      "id": "pypi:spinalml",
       "metadata": {
-        "package_name": "ents-mcp"
+        "package_name": "spinalml"
       },
-      "published_at": "Fri, 25 Dec 2026 13:17:01 GMT",
+      "published_at": "Fri, 25 Dec 2026 22:25:01 GMT",
       "raw": {
-        "author": "kouki.sergey@gmail.com",
-        "description": "MCP server for enTS: statistics of English texts as tools for LLM agents",
-        "guid": "https://pypi.org/project/ents-mcp/",
-        "link": "https://pypi.org/project/ents-mcp/",
-        "pubDate": "Fri, 25 Dec 2026 13:17:01 GMT",
-        "title": "ents-mcp added to PyPI"
+        "description": "Lightweight Python runtime for running SpinalML FPGA accelerators.",
+        "guid": "https://pypi.org/project/spinalml/",
+        "link": "https://pypi.org/project/spinalml/",
+        "pubDate": "Fri, 25 Dec 2026 22:25:01 GMT",
+        "title": "spinalml added to PyPI"
       },
       "source": "pypi",
-      "summary": "MCP server for enTS: statistics of English texts as tools for LLM agents",
-      "title": "ents-mcp",
-      "url": "https://pypi.org/project/ents-mcp/"
+      "summary": "Lightweight Python runtime for running SpinalML FPGA accelerators.",
+      "title": "spinalml",
+      "url": "https://pypi.org/project/spinalml/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:hdk-utils",
+      "id": "pypi:subnetz",
       "metadata": {
-        "package_name": "hdk-utils"
+        "package_name": "subnetz"
       },
-      "published_at": "Fri, 25 Dec 2026 13:16:55 GMT",
+      "published_at": "Fri, 25 Dec 2026 22:21:25 GMT",
       "raw": {
-        "description": "一个用于学习 Python 公共库构建和发布的示例工程",
-        "guid": "https://pypi.org/project/hdk-utils/",
-        "link": "https://pypi.org/project/hdk-utils/",
-        "pubDate": "Fri, 25 Dec 2026 13:16:55 GMT",
-        "title": "hdk-utils added to PyPI"
+        "description": "Learn IPv4 addressing and subnetting by moving the bits yourself: desktop app and command line",
+        "guid": "https://pypi.org/project/subnetz/",
+        "link": "https://pypi.org/project/subnetz/",
+        "pubDate": "Fri, 25 Dec 2026 22:21:25 GMT",
+        "title": "subnetz added to PyPI"
       },
       "source": "pypi",
-      "summary": "一个用于学习 Python 公共库构建和发布的示例工程",
-      "title": "hdk-utils",
-      "url": "https://pypi.org/project/hdk-utils/"
+      "summary": "Learn IPv4 addressing and subnetting by moving the bits yourself: desktop app and command line",
+      "title": "subnetz",
+      "url": "https://pypi.org/project/subnetz/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:azdo-mcp-server",
+      "id": "pypi:slop-sleuth",
       "metadata": {
-        "package_name": "azdo-mcp-server"
+        "package_name": "slop-sleuth"
       },
-      "published_at": "Fri, 25 Dec 2026 13:16:50 GMT",
+      "published_at": "Fri, 25 Dec 2026 22:20:53 GMT",
       "raw": {
-        "description": "MCP server for on-premises Azure DevOps — browse repositories, pull requests, work items, and wikis.",
-        "guid": "https://pypi.org/project/azdo-mcp-server/",
-        "link": "https://pypi.org/project/azdo-mcp-server/",
-        "pubDate": "Fri, 25 Dec 2026 13:16:50 GMT",
-        "title": "azdo-mcp-server added to PyPI"
+        "description": "Rule-based prose linter for formulaic AI writing patterns.",
+        "guid": "https://pypi.org/project/slop-sleuth/",
+        "link": "https://pypi.org/project/slop-sleuth/",
+        "pubDate": "Fri, 25 Dec 2026 22:20:53 GMT",
+        "title": "slop-sleuth added to PyPI"
       },
       "source": "pypi",
-      "summary": "MCP server for on-premises Azure DevOps — browse repositories, pull requests, work items, and wikis.",
-      "title": "azdo-mcp-server",
-      "url": "https://pypi.org/project/azdo-mcp-server/"
+      "summary": "Rule-based prose linter for formulaic AI writing patterns.",
+      "title": "slop-sleuth",
+      "url": "https://pypi.org/project/slop-sleuth/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:01010101",
+      "id": "pypi:pqc-vault",
       "metadata": {
-        "package_name": "01010101"
+        "package_name": "pqc-vault"
       },
-      "published_at": "Fri, 25 Dec 2026 13:16:48 GMT",
+      "published_at": "Fri, 25 Dec 2026 22:20:25 GMT",
       "raw": {
-        "description": "Thin public-surface client for 01010101.ai agent memory tools and offline receipt verification.",
-        "guid": "https://pypi.org/project/01010101/",
-        "link": "https://pypi.org/project/01010101/",
-        "pubDate": "Fri, 25 Dec 2026 13:16:48 GMT",
-        "title": "01010101 added to PyPI"
+        "description": "Hybrid post-quantum encryption (X25519 + ML-KEM-768) and signatures (Ed25519 + ML-DSA-65) for Python.",
+        "guid": "https://pypi.org/project/pqc-vault/",
+        "link": "https://pypi.org/project/pqc-vault/",
+        "pubDate": "Fri, 25 Dec 2026 22:20:25 GMT",
+        "title": "pqc-vault added to PyPI"
       },
       "source": "pypi",
-      "summary": "Thin public-surface client for 01010101.ai agent memory tools and offline receipt verification.",
-      "title": "01010101",
-      "url": "https://pypi.org/project/01010101/"
+      "summary": "Hybrid post-quantum encryption (X25519 + ML-KEM-768) and signatures (Ed25519 + ML-DSA-65) for Python.",
+      "title": "pqc-vault",
+      "url": "https://pypi.org/project/pqc-vault/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:eisencut",
+      "id": "pypi:recura",
       "metadata": {
-        "package_name": "eisencut"
+        "package_name": "recura"
       },
-      "published_at": "Fri, 25 Dec 2026 13:13:39 GMT",
+      "published_at": "Fri, 25 Dec 2026 22:18:23 GMT",
       "raw": {
-        "author": "mahdaoui592@gmail.com",
-        "description": "A video editor that Claude can direct: it hears the song, reads the footage, invents a style, cuts on the music and renders on your GPU, with a full timeline editor.",
-        "guid": "https://pypi.org/project/eisencut/",
-        "link": "https://pypi.org/project/eisencut/",
-        "pubDate": "Fri, 25 Dec 2026 13:13:39 GMT",
-        "title": "eisencut added to PyPI"
+        "description": "Open-source decision and compliance layer for failed payments. Never sends a message or moves money.",
+        "guid": "https://pypi.org/project/recura/",
+        "link": "https://pypi.org/project/recura/",
+        "pubDate": "Fri, 25 Dec 2026 22:18:23 GMT",
+        "title": "recura added to PyPI"
       },
       "source": "pypi",
-      "summary": "A video editor that Claude can direct: it hears the song, reads the footage, invents a style, cuts on the music and renders on your GPU, with a full timeline editor.",
-      "title": "eisencut",
-      "url": "https://pypi.org/project/eisencut/"
+      "summary": "Open-source decision and compliance layer for failed payments. Never sends a message or moves money.",
+      "title": "recura",
+      "url": "https://pypi.org/project/recura/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:inter-agent-sanitization-proxy",
+      "id": "pypi:bibctl",
       "metadata": {
-        "package_name": "inter-agent-sanitization-proxy"
+        "package_name": "bibctl"
       },
-      "published_at": "Fri, 25 Dec 2026 13:13:35 GMT",
+      "published_at": "Fri, 25 Dec 2026 22:13:00 GMT",
       "raw": {
-        "description": "Inspect-only, LLM-classified security checks for messages exchanged between autonomous agents.",
-        "guid": "https://pypi.org/project/inter-agent-sanitization-proxy/",
-        "link": "https://pypi.org/project/inter-agent-sanitization-proxy/",
-        "pubDate": "Fri, 25 Dec 2026 13:13:35 GMT",
-        "title": "inter-agent-sanitization-proxy added to PyPI"
+        "description": "Command-line tool and MCP server for a BibDesk-style library: one .bib file and a folder of PDFs",
+        "guid": "https://pypi.org/project/bibctl/",
+        "link": "https://pypi.org/project/bibctl/",
+        "pubDate": "Fri, 25 Dec 2026 22:13:00 GMT",
+        "title": "bibctl added to PyPI"
       },
       "source": "pypi",
-      "summary": "Inspect-only, LLM-classified security checks for messages exchanged between autonomous agents.",
-      "title": "inter-agent-sanitization-proxy",
-      "url": "https://pypi.org/project/inter-agent-sanitization-proxy/"
+      "summary": "Command-line tool and MCP server for a BibDesk-style library: one .bib file and a folder of PDFs",
+      "title": "bibctl",
+      "url": "https://pypi.org/project/bibctl/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:rsnews",
+      "id": "pypi:trpy-cevirici",
       "metadata": {
-        "package_name": "rsnews"
+        "package_name": "trpy-cevirici"
       },
-      "published_at": "Fri, 25 Dec 2026 13:12:34 GMT",
+      "published_at": "Fri, 25 Dec 2026 22:12:42 GMT",
       "raw": {
-        "author": "arajitpaul2010@gmail.com",
-        "description": "Python wrapper for the rsnews pure-Rust news toolkit (binary bundled per-platform)",
-        "guid": "https://pypi.org/project/rsnews/",
-        "link": "https://pypi.org/project/rsnews/",
-        "pubDate": "Fri, 25 Dec 2026 13:12:34 GMT",
-        "title": "rsnews added to PyPI"
+        "description": "Orijinal Python komutlarını engellemeden Türkçe + Python karışık kod çalıştıran ve çeviren kütüphane",
+        "guid": "https://pypi.org/project/trpy-cevirici/",
+        "link": "https://pypi.org/project/trpy-cevirici/",
+        "pubDate": "Fri, 25 Dec 2026 22:12:42 GMT",
+        "title": "trpy-cevirici added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python wrapper for the rsnews pure-Rust news toolkit (binary bundled per-platform)",
-      "title": "rsnews",
-      "url": "https://pypi.org/project/rsnews/"
+      "summary": "Orijinal Python komutlarını engellemeden Türkçe + Python karışık kod çalıştıran ve çeviren kütüphane",
+      "title": "trpy-cevirici",
+      "url": "https://pypi.org/project/trpy-cevirici/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:nocose-cli",
+      "id": "pypi:contentforge",
       "metadata": {
-        "package_name": "nocose-cli"
+        "package_name": "contentforge"
       },
-      "published_at": "Fri, 25 Dec 2026 13:11:30 GMT",
+      "published_at": "Fri, 25 Dec 2026 22:12:09 GMT",
       "raw": {
-        "description": "Command-line client for Nocose: upload recordings and read generated notes.",
-        "guid": "https://pypi.org/project/nocose-cli/",
-        "link": "https://pypi.org/project/nocose-cli/",
-        "pubDate": "Fri, 25 Dec 2026 13:11:30 GMT",
-        "title": "nocose-cli added to PyPI"
+        "description": "An extensible, provider-agnostic article generation engine.",
+        "guid": "https://pypi.org/project/contentforge/",
+        "link": "https://pypi.org/project/contentforge/",
+        "pubDate": "Fri, 25 Dec 2026 22:12:09 GMT",
+        "title": "contentforge added to PyPI"
       },
       "source": "pypi",
-      "summary": "Command-line client for Nocose: upload recordings and read generated notes.",
-      "title": "nocose-cli",
-      "url": "https://pypi.org/project/nocose-cli/"
+      "summary": "An extensible, provider-agnostic article generation engine.",
+      "title": "contentforge",
+      "url": "https://pypi.org/project/contentforge/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:agenttrial",
+      "id": "pypi:engkit",
       "metadata": {
-        "package_name": "agenttrial"
+        "package_name": "engkit"
       },
-      "published_at": "Fri, 25 Dec 2026 13:11:23 GMT",
+      "published_at": "Fri, 25 Dec 2026 22:10:10 GMT",
       "raw": {
-        "description": "Controlled, reproducible, longitudinal A/B experiment runner for AI coding setups.",
-        "guid": "https://pypi.org/project/agenttrial/",
-        "link": "https://pypi.org/project/agenttrial/",
-        "pubDate": "Fri, 25 Dec 2026 13:11:23 GMT",
-        "title": "agenttrial added to PyPI"
+        "description": "Run engineering calculations on the server from Python.",
+        "guid": "https://pypi.org/project/engkit/",
+        "link": "https://pypi.org/project/engkit/",
+        "pubDate": "Fri, 25 Dec 2026 22:10:10 GMT",
+        "title": "engkit added to PyPI"
       },
       "source": "pypi",
-      "summary": "Controlled, reproducible, longitudinal A/B experiment runner for AI coding setups.",
-      "title": "agenttrial",
-      "url": "https://pypi.org/project/agenttrial/"
+      "summary": "Run engineering calculations on the server from Python.",
+      "title": "engkit",
+      "url": "https://pypi.org/project/engkit/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:roboforge-studio",
+      "id": "pypi:loveezz-protocol",
       "metadata": {
-        "package_name": "roboforge-studio"
+        "package_name": "loveezz-protocol"
       },
-      "published_at": "Fri, 25 Dec 2026 13:06:24 GMT",
+      "published_at": "Fri, 25 Dec 2026 22:06:07 GMT",
       "raw": {
-        "description": "AI-assisted parametric robot CAD: photo or description to a real B-rep model, exported to URDF, SDF, MJCF and STEP",
-        "guid": "https://pypi.org/project/roboforge-studio/",
-        "link": "https://pypi.org/project/roboforge-studio/",
-        "pubDate": "Fri, 25 Dec 2026 13:06:24 GMT",
-        "title": "roboforge-studio added to PyPI"
+        "description": "Локальная панель PostgreSQL с автоматическим CRUD API и Swagger",
+        "guid": "https://pypi.org/project/loveezz-protocol/",
+        "link": "https://pypi.org/project/loveezz-protocol/",
+        "pubDate": "Fri, 25 Dec 2026 22:06:07 GMT",
+        "title": "loveezz-protocol added to PyPI"
       },
       "source": "pypi",
-      "summary": "AI-assisted parametric robot CAD: photo or description to a real B-rep model, exported to URDF, SDF, MJCF and STEP",
-      "title": "roboforge-studio",
-      "url": "https://pypi.org/project/roboforge-studio/"
+      "summary": "Локальная панель PostgreSQL с автоматическим CRUD API и Swagger",
+      "title": "loveezz-protocol",
+      "url": "https://pypi.org/project/loveezz-protocol/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:rawsel",
+      "id": "pypi:dbguard-cli",
       "metadata": {
-        "package_name": "rawsel"
+        "package_name": "dbguard-cli"
       },
-      "published_at": "Fri, 25 Dec 2026 13:04:12 GMT",
+      "published_at": "Fri, 25 Dec 2026 22:05:01 GMT",
       "raw": {
-        "author": "oboki@kakao.com",
-        "description": "Photo culling in the browser: pick JPGs and move the matching RAW files with them",
-        "guid": "https://pypi.org/project/rawsel/",
-        "link": "https://pypi.org/project/rawsel/",
-        "pubDate": "Fri, 25 Dec 2026 13:04:12 GMT",
-        "title": "rawsel added to PyPI"
+        "description": "Catch dangerous Alembic database migrations before production.",
+        "guid": "https://pypi.org/project/dbguard-cli/",
+        "link": "https://pypi.org/project/dbguard-cli/",
+        "pubDate": "Fri, 25 Dec 2026 22:05:01 GMT",
+        "title": "dbguard-cli added to PyPI"
       },
       "source": "pypi",
-      "summary": "Photo culling in the browser: pick JPGs and move the matching RAW files with them",
-      "title": "rawsel",
-      "url": "https://pypi.org/project/rawsel/"
+      "summary": "Catch dangerous Alembic database migrations before production.",
+      "title": "dbguard-cli",
+      "url": "https://pypi.org/project/dbguard-cli/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:dftracer-utils-native",
+      "id": "pypi:atagba-adugbo-bj",
       "metadata": {
-        "package_name": "dftracer-utils-native"
+        "package_name": "atagba-adugbo-bj"
       },
-      "published_at": "Fri, 25 Dec 2026 13:03:57 GMT",
+      "published_at": "Fri, 25 Dec 2026 22:03:46 GMT",
       "raw": {
-        "author": "raydreww@gmail.com, hariharandev1@llnl.gov",
-        "description": "Libraries, tools and headers of dftracer-utils",
-        "guid": "https://pypi.org/project/dftracer-utils-native/",
-        "link": "https://pypi.org/project/dftracer-utils-native/",
-        "pubDate": "Fri, 25 Dec 2026 13:03:57 GMT",
-        "title": "dftracer-utils-native added to PyPI"
+        "author": "atagba.com@gmail.com",
+        "description": "Données Adugbo Bénin : découpage administratif jusqu'au village, positions, contours.",
+        "guid": "https://pypi.org/project/atagba-adugbo-bj/",
+        "link": "https://pypi.org/project/atagba-adugbo-bj/",
+        "pubDate": "Fri, 25 Dec 2026 22:03:46 GMT",
+        "title": "atagba-adugbo-bj added to PyPI"
       },
       "source": "pypi",
-      "summary": "Libraries, tools and headers of dftracer-utils",
-      "title": "dftracer-utils-native",
-      "url": "https://pypi.org/project/dftracer-utils-native/"
+      "summary": "Données Adugbo Bénin : découpage administratif jusqu'au village, positions, contours.",
+      "title": "atagba-adugbo-bj",
+      "url": "https://pypi.org/project/atagba-adugbo-bj/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pyedel",
+      "id": "pypi:siteline",
       "metadata": {
-        "package_name": "pyedel"
+        "package_name": "siteline"
       },
-      "published_at": "Fri, 25 Dec 2026 13:02:14 GMT",
+      "published_at": "Fri, 25 Dec 2026 22:03:30 GMT",
       "raw": {
-        "author": "shosseinib@ut.ac.ir",
-        "description": "A target-agnostic Python library for ensemble learning over ensemble docking.",
-        "guid": "https://pypi.org/project/pyedel/",
-        "link": "https://pypi.org/project/pyedel/",
-        "pubDate": "Fri, 25 Dec 2026 13:02:14 GMT",
-        "title": "pyedel added to PyPI"
+        "author": "25094255+slatecipher@users.noreply.github.com",
+        "description": "A third-party, typed Python client for UniFi's APIs, Network, Protect and Site Manager, with AI tools and an MCP server",
+        "guid": "https://pypi.org/project/siteline/",
+        "link": "https://pypi.org/project/siteline/",
+        "pubDate": "Fri, 25 Dec 2026 22:03:30 GMT",
+        "title": "siteline added to PyPI"
       },
       "source": "pypi",
-      "summary": "A target-agnostic Python library for ensemble learning over ensemble docking.",
-      "title": "pyedel",
-      "url": "https://pypi.org/project/pyedel/"
+      "summary": "A third-party, typed Python client for UniFi's APIs, Network, Protect and Site Manager, with AI tools and an MCP server",
+      "title": "siteline",
+      "url": "https://pypi.org/project/siteline/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:popcornnn-chatvault-mcp",
+      "id": "pypi:versenco-vcoin",
       "metadata": {
-        "package_name": "popcornnn-chatvault-mcp"
+        "package_name": "versenco-vcoin"
       },
-      "published_at": "Fri, 25 Dec 2026 13:02:12 GMT",
+      "published_at": "Fri, 25 Dec 2026 22:03:24 GMT",
       "raw": {
-        "description": "ChatVault MCP: local-first Weixin 4.x MCP server & SQLCipher 4 decryptor for macOS & Windows with real-time sync, hybrid search, multi-account isolation, and guarded iLink send.",
-        "guid": "https://pypi.org/project/popcornnn-chatvault-mcp/",
-        "link": "https://pypi.org/project/popcornnn-chatvault-mcp/",
-        "pubDate": "Fri, 25 Dec 2026 13:02:12 GMT",
-        "title": "popcornnn-chatvault-mcp added to PyPI"
+        "description": "vCoin server client for Versenco Python apps",
+        "guid": "https://pypi.org/project/versenco-vcoin/",
+        "link": "https://pypi.org/project/versenco-vcoin/",
+        "pubDate": "Fri, 25 Dec 2026 22:03:24 GMT",
+        "title": "versenco-vcoin added to PyPI"
       },
       "source": "pypi",
-      "summary": "ChatVault MCP: local-first Weixin 4.x MCP server & SQLCipher 4 decryptor for macOS & Windows with real-time sync, hybrid search, multi-account isolation, and guarded iLink send.",
-      "title": "popcornnn-chatvault-mcp",
-      "url": "https://pypi.org/project/popcornnn-chatvault-mcp/"
+      "summary": "vCoin server client for Versenco Python apps",
+      "title": "versenco-vcoin",
+      "url": "https://pypi.org/project/versenco-vcoin/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:trialstone",
+      "id": "pypi:eri-lang",
       "metadata": {
-        "package_name": "trialstone"
+        "package_name": "eri-lang"
       },
-      "published_at": "Fri, 25 Dec 2026 12:59:49 GMT",
+      "published_at": "Fri, 25 Dec 2026 22:03:21 GMT",
       "raw": {
-        "description": "Placeholder for Trialstone, a touchstone for AI agents: record, replay and regression-test agent runs. Not usable yet.",
-        "guid": "https://pypi.org/project/trialstone/",
-        "link": "https://pypi.org/project/trialstone/",
-        "pubDate": "Fri, 25 Dec 2026 12:59:49 GMT",
-        "title": "trialstone added to PyPI"
+        "description": "Eri — a programming language for the AI era: vows, grants, examples, and sealed receipt testimony in every program. (Formerly named Ola; renamed 2026-12-21.)",
+        "guid": "https://pypi.org/project/eri-lang/",
+        "link": "https://pypi.org/project/eri-lang/",
+        "pubDate": "Fri, 25 Dec 2026 22:03:21 GMT",
+        "title": "eri-lang added to PyPI"
       },
       "source": "pypi",
-      "summary": "Placeholder for Trialstone, a touchstone for AI agents: record, replay and regression-test agent runs. Not usable yet.",
-      "title": "trialstone",
-      "url": "https://pypi.org/project/trialstone/"
+      "summary": "Eri — a programming language for the AI era: vows, grants, examples, and sealed receipt testimony in every program. (Formerly named Ola; renamed 2026-12-21.)",
+      "title": "eri-lang",
+      "url": "https://pypi.org/project/eri-lang/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:taskchain-p2p",
+      "id": "pypi:atagba-adugbo",
       "metadata": {
-        "package_name": "taskchain-p2p"
+        "package_name": "atagba-adugbo"
       },
-      "published_at": "Fri, 25 Dec 2026 12:57:22 GMT",
+      "published_at": "Fri, 25 Dec 2026 22:01:01 GMT",
       "raw": {
-        "description": "A local-first, peer-to-peer task manager",
-        "guid": "https://pypi.org/project/taskchain-p2p/",
-        "link": "https://pypi.org/project/taskchain-p2p/",
-        "pubDate": "Fri, 25 Dec 2026 12:57:22 GMT",
-        "title": "taskchain-p2p added to PyPI"
+        "author": "atagba.com@gmail.com",
+        "description": "Découpage administratif jusqu'au village : navigation, recherche tolérante aux fautes, GPS vers lieu, rattachement de noms, adresses.",
+        "guid": "https://pypi.org/project/atagba-adugbo/",
+        "link": "https://pypi.org/project/atagba-adugbo/",
+        "pubDate": "Fri, 25 Dec 2026 22:01:01 GMT",
+        "title": "atagba-adugbo added to PyPI"
       },
       "source": "pypi",
-      "summary": "A local-first, peer-to-peer task manager",
-      "title": "taskchain-p2p",
-      "url": "https://pypi.org/project/taskchain-p2p/"
+      "summary": "Découpage administratif jusqu'au village : navigation, recherche tolérante aux fautes, GPS vers lieu, rattachement de noms, adresses.",
+      "title": "atagba-adugbo",
+      "url": "https://pypi.org/project/atagba-adugbo/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:nomos-verify",
+      "id": "pypi:talgir",
       "metadata": {
-        "package_name": "nomos-verify"
+        "package_name": "talgir"
       },
-      "published_at": "Fri, 25 Dec 2026 12:56:55 GMT",
+      "published_at": "Fri, 25 Dec 2026 21:58:26 GMT",
       "raw": {
-        "author": "zhaoxinghua09@gmail.com",
-        "description": "A reader for AI-agent action receipts, and the five-value verdict that decides whether a record is still usable today.",
-        "guid": "https://pypi.org/project/nomos-verify/",
-        "link": "https://pypi.org/project/nomos-verify/",
-        "pubDate": "Fri, 25 Dec 2026 12:56:55 GMT",
-        "title": "nomos-verify added to PyPI"
+        "author": "igor@talgir.com",
+        "description": "A Python library for diagnosing and certifying numerical precision in tensor computations.",
+        "guid": "https://pypi.org/project/talgir/",
+        "link": "https://pypi.org/project/talgir/",
+        "pubDate": "Fri, 25 Dec 2026 21:58:26 GMT",
+        "title": "talgir added to PyPI"
       },
       "source": "pypi",
-      "summary": "A reader for AI-agent action receipts, and the five-value verdict that decides whether a record is still usable today.",
-      "title": "nomos-verify",
-      "url": "https://pypi.org/project/nomos-verify/"
+      "summary": "A Python library for diagnosing and certifying numerical precision in tensor computations.",
+      "title": "talgir",
+      "url": "https://pypi.org/project/talgir/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51054189",
+      "metadata": {
+        "author": "theanonymousone",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51054189",
+        "points": 3
+      },
+      "published_at": "2026-12-25T21:33:11Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "theanonymousone"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Fairlearn: A <em>Python</em> package to assess and improve fairness of ML models"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/fairlearn/fairlearn"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_theanonymousone",
+          "story_51054189"
+        ],
+        "author": "theanonymousone",
+        "created_at": "2026-12-25T21:33:11Z",
+        "created_at_i": 1798234391,
+        "num_comments": 0,
+        "objectID": "51054189",
+        "points": 3,
+        "story_id": 51054189,
+        "title": "Fairlearn: A Python package to assess and improve fairness of ML models",
+        "updated_at": "2026-12-25T22:02:02Z",
+        "url": "https://github.com/fairlearn/fairlearn"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Fairlearn: A Python package to assess and improve fairness of ML models",
+      "url": "https://github.com/fairlearn/fairlearn"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51052350",
+      "metadata": {
+        "author": "_samizdat",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51052350",
+        "points": 2
+      },
+      "published_at": "2026-12-25T18:30:45Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "_samizdat"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "PlotDevice 2.0: A <em>Python</em>-based 2D graphics language for the Mac"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://plotdevice.io"
+          }
+        },
+        "_tags": [
+          "story",
+          "author__samizdat",
+          "story_51052350"
+        ],
+        "author": "_samizdat",
+        "children": [
+          51052351
+        ],
+        "created_at": "2026-12-25T18:30:45Z",
+        "created_at_i": 1798223445,
+        "num_comments": 1,
+        "objectID": "51052350",
+        "points": 2,
+        "story_id": 51052350,
+        "title": "PlotDevice 2.0: A Python-based 2D graphics language for the Mac",
+        "updated_at": "2026-12-25T18:33:48Z",
+        "url": "https://plotdevice.io"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "PlotDevice 2.0: A Python-based 2D graphics language for the Mac",
+      "url": "https://plotdevice.io"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51051134",
+      "metadata": {
+        "author": "sheremetyev",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51051134",
+        "points": 2
+      },
+      "published_at": "2026-12-25T16:37:16Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "sheremetyev"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "~30 tokens/s, 128K context, sustained performance on hours-long tasks (e.g. refactoring code, building simple chess engine etc) - using ~10GB of unified memory on M3+<p>I've been experimenting with local models this year, trying to get them work well on real tasks on a &quot;typical&quot; laptop - and with quantised Qwen4-35B-A3B it's finally here, approximately at the level of Opus a year ago. I've added support for local model to VisualJJ app, alongside Claude and Codex, to make it easy to try<p>VisualJJ is an app for version control UI (Jujutsu), that now integrates agent harness (Fx) and inference engine (Splash) - no additional tools needed. Install from <a href=\"https://www.visualjj.com\" rel=\"nofollow\">https://www.visualjj.com</a> and click &quot;Download&quot; to get model files from HuggingFace (UD-IQ2_XXS quantisation, ~25GB) - and start coding<p>A few things that make Qwen4 usable on long multi-step tasks in the app:<p>1) agent process runs inside sandbox (Seatbelt, deny by default, with access allowed to working copy and tools like <em>Python</em>, Node) - it cannot access or delete files in home folder accidentally<p>2) agent runs without permission prompts - no need to approve actions<p>3) agent can create and amend commits, but only in their own subtree - cannot mess up the rest of repository<p>4) model and harness are tuned to keep stable progress across context compactions<p>As the result, one can give agent a non-trivial task to complete and leave it running unattended for an hour or two - until task is done, in a series of small commits where it makes sense.<p>VisualJJ is not open-source but free for personal use. Hope this is useful for those who want to try local coding on low-memory Macs."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Coding with local model on 16GB MacBook (Qwen4 in VisualJJ)"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_sheremetyev",
+          "story_51051134",
+          "show_hn"
+        ],
+        "author": "sheremetyev",
+        "created_at": "2026-12-25T16:37:16Z",
+        "created_at_i": 1798216636,
+        "num_comments": 0,
+        "objectID": "51051134",
+        "points": 2,
+        "story_id": 51051134,
+        "story_text": "~30 tokens&#x2F;s, 128K context, sustained performance on hours-long tasks (e.g. refactoring code, building simple chess engine etc) - using ~10GB of unified memory on M3+<p>I&#x27;ve been experimenting with local models this year, trying to get them work well on real tasks on a &quot;typical&quot; laptop - and with quantised Qwen4-35B-A3B it&#x27;s finally here, approximately at the level of Opus a year ago. I&#x27;ve added support for local model to VisualJJ app, alongside Claude and Codex, to make it easy to try<p>VisualJJ is an app for version control UI (Jujutsu), that now integrates agent harness (Fx) and inference engine (Splash) - no additional tools needed. Install from <a href=\"https:&#x2F;&#x2F;www.visualjj.com\" rel=\"nofollow\">https:&#x2F;&#x2F;www.visualjj.com</a> and click &quot;Download&quot; to get model files from HuggingFace (UD-IQ2_XXS quantisation, ~25GB) - and start coding<p>A few things that make Qwen4 usable on long multi-step tasks in the app:<p>1) agent process runs inside sandbox (Seatbelt, deny by default, with access allowed to working copy and tools like Python, Node) - it cannot access or delete files in home folder accidentally<p>2) agent runs without permission prompts - no need to approve actions<p>3) agent can create and amend commits, but only in their own subtree - cannot mess up the rest of repository<p>4) model and harness are tuned to keep stable progress across context compactions<p>As the result, one can give agent a non-trivial task to complete and leave it running unattended for an hour or two - until task is done, in a series of small commits where it makes sense.<p>VisualJJ is not open-source but free for personal use. Hope this is useful for those who want to try local coding on low-memory Macs.",
+        "title": "Show HN: Coding with local model on 16GB MacBook (Qwen4 in VisualJJ)",
+        "updated_at": "2026-12-25T18:17:31Z"
+      },
+      "source": "hackernews",
+      "summary": "~30 tokens&#x2F;s, 128K context, sustained performance on hours-long tasks (e.g. refactoring code, building simple chess engine etc) - using ~10GB of unified memory on M3+<p>I&#x27;ve been experimenting with local models this year, trying to get them work well on real tasks on a &quot;typical&quot; laptop - and with quantised Qwen4-35B-A3B it&#x27;s finally here, approximately at the level of Opus a year ago. I&#x27;ve added support for local model to VisualJJ app, alongside Claude and Codex, to make it easy to try<p>VisualJJ is an app for version control UI (Jujutsu), that now integrates agent harness (Fx) and inference engine (Splash) - no additional tools needed. Install from <a href=\"https:&#x2F;&#x2F;www.visualjj.com\" rel=\"nofollow\">https:&#x2F;&#x2F;www.visualjj.com</a> and click &quot;Download&quot; to get model files from HuggingFace (UD-IQ2_XXS quantisation, ~25GB) - and start coding<p>A few things that make Qwen4 usable on long multi-step tasks in the app:<p>1) agent process runs inside sandbox (Seatbelt, deny by default, with access allowed to working copy and tools like Python, Node) - it cannot access or delete files in home folder accidentally<p>2) agent runs without permission prompts - no need to approve actions<p>3) agent can create and amend commits, but only in their own subtree - cannot mess up the rest of repository<p>4) model and harness are tuned to keep stable progress across context compactions<p>As the result, one can give agent a non-trivial task to complete and leave it running unattended for an hour or two - until task is done, in a series of small commits where it makes sense.<p>VisualJJ is not open-source but free for personal use. Hope this is useful for those who want to try local coding on low-memory Macs.",
+      "title": "Show HN: Coding with local model on 16GB MacBook (Qwen4 in VisualJJ)",
+      "url": "https://news.ycombinator.com/item?id=51051134"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51050695",
+      "metadata": {
+        "author": "gemma76",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51050695",
+        "points": 2
+      },
+      "published_at": "2026-12-25T15:52:58Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "gemma76"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Your personal offline alternative to streaming platforms.\n Built with <em>Python</em> and vanilla JavaScript.\n Zero-copy folder scanning, multi-season playback and watch history.\n- Free and open-source under the MIT license."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: NightStream"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/imacul/Nigthstream"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_gemma76",
+          "story_51050695",
+          "show_hn"
+        ],
+        "author": "gemma76",
+        "children": [
+          51051125
+        ],
+        "created_at": "2026-12-25T15:52:58Z",
+        "created_at_i": 1798213978,
+        "num_comments": 0,
+        "objectID": "51050695",
+        "points": 2,
+        "story_id": 51050695,
+        "story_text": "Your personal offline alternative to streaming platforms.\n Built with Python and vanilla JavaScript.\n Zero-copy folder scanning, multi-season playback and watch history.\n- Free and open-source under the MIT license.",
+        "title": "Show HN: NightStream",
+        "updated_at": "2026-12-25T16:36:48Z",
+        "url": "https://github.com/imacul/Nigthstream"
+      },
+      "source": "hackernews",
+      "summary": "Your personal offline alternative to streaming platforms.\n Built with Python and vanilla JavaScript.\n Zero-copy folder scanning, multi-season playback and watch history.\n- Free and open-source under the MIT license.",
+      "title": "Show HN: NightStream",
+      "url": "https://github.com/imacul/Nigthstream"
     },
     {
       "analysis": {
@@ -506,7 +737,8 @@
         ],
         "author": "i2y",
         "children": [
-          51048646
+          51048646,
+          51050818
         ],
         "created_at": "2026-12-25T11:23:02Z",
         "created_at_i": 1798197782,
@@ -516,7 +748,7 @@
         "story_id": 51048380,
         "story_text": "I wanted to run Python inside Go programs, to sandbox LLM-written code and to extend Go apps, without cgo or a separate Python install.<p>Orochi is a Python 3.15 interpreter in Go, largely translated from CPython&#x27;s C code. The bytecode VM is different: it is register-based, with no JIT. Most of the standard library works. There is also a compiler that turns a Python program into a single executable.<p>I built it with AI. The output is compared with real CPython, and most of CPython&#x27;s own tests pass, but not all.<p>On pyperformance it is about as fast as CPython 3.15 on average. With the compiler, 27 small programs run about 5x faster than CPython on average.<p>C extensions don&#x27;t load, so NumPy and pandas don&#x27;t work. But pydantic-core is ported to Go and built in, so FastAPI works.<p>For hostile code, use OS-level isolation as well as the sandbox.<p>Code: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;i2y&#x2F;orochi\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;i2y&#x2F;orochi</a>\nDocs: <a href=\"https:&#x2F;&#x2F;i2y.github.io&#x2F;orochi&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;i2y.github.io&#x2F;orochi&#x2F;</a>",
         "title": "Show HN: Orochi – Python 3.15 in pure Go, with a sandbox and an AOT compiler",
-        "updated_at": "2026-12-25T12:04:00Z",
+        "updated_at": "2026-12-25T16:05:03Z",
         "url": "https://i2y.github.io/orochi/"
       },
       "source": "hackernews",
@@ -662,7 +894,7 @@
       "id": "hackernews:51043195",
       "metadata": {
         "author": "gigatexal",
-        "comments": 7,
+        "comments": 8,
         "hn_url": "https://news.ycombinator.com/item?id=51043195",
         "points": 5
       },
@@ -696,22 +928,24 @@
         ],
         "author": "gigatexal",
         "children": [
+          51050619,
           51043386,
-          51047201,
           51043260,
           51043595,
+          51047201,
           51046875,
-          51044129
+          51044129,
+          51050851
         ],
         "created_at": "2026-12-24T21:47:17Z",
         "created_at_i": 1798148837,
-        "num_comments": 7,
+        "num_comments": 8,
         "objectID": "51043195",
         "points": 5,
         "story_id": 51043195,
         "story_text": "I see interesting new languages springing up on the HN front page from time to time.<p>They’re novel. They’re interesting. But I think who cares? Claude’s frontier models can write Python better than I could. It can write 100 languages better than I can. I find no point in learning new languages instead I’m trying to move up the abstraction level to be more useful.<p>Are you all learning new languages? Still excited by them?",
         "title": "Ask HN: Do new languages matter in this age of LLMs?",
-        "updated_at": "2026-12-25T10:07:45Z"
+        "updated_at": "2026-12-25T16:08:16Z"
       },
       "source": "hackernews",
       "summary": "I see interesting new languages springing up on the HN front page from time to time.<p>They’re novel. They’re interesting. But I think who cares? Claude’s frontier models can write Python better than I could. It can write 100 languages better than I can. I find no point in learning new languages instead I’m trying to move up the abstraction level to be more useful.<p>Are you all learning new languages? Still excited by them?",
@@ -1470,250 +1704,6 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "hackernews:51007713",
-      "metadata": {
-        "author": "gijsbos",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51007713",
-        "points": 1
-      },
-      "published_at": "2026-12-22T15:04:03Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "gijsbos"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "I wanted to fill a digital photo frame with a selection of 20,000+ family photos. They sit in folders on an external drive. \nIn Finder this sucks: I'd select a few, preview the next ones, and my selection was gone.<p>So I had a small tool built for it. Space selects, Enter previews, and you can compare up to 12 photos side by side.<p>The selection survives previews, folder changes and restarts. It moves your picks into an &quot;uploads&quot; folder inside folder. Afterwards: just upload to your digital photo frame.<p>It's one <em>Python</em> file with no other dependencies. It runs a server on 127.0.0.1 and opens in your browser. \nThumbnails come from sips, which is built into macOS. Moves are renames, never overwrites, and the undo log is written before the first file moves.<p>This has saved me countless hours with getting my Aura Frame ready for Christmas."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Speed Pick Photos on a Mac"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/Gijs-Bos/photo-picker"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_gijsbos",
-          "story_51007713",
-          "show_hn"
-        ],
-        "author": "gijsbos",
-        "children": [
-          51008411
-        ],
-        "created_at": "2026-12-22T15:04:03Z",
-        "created_at_i": 1797951843,
-        "num_comments": 0,
-        "objectID": "51007713",
-        "points": 1,
-        "story_id": 51007713,
-        "story_text": "I wanted to fill a digital photo frame with a selection of 20,000+ family photos. They sit in folders on an external drive. \nIn Finder this sucks: I&#x27;d select a few, preview the next ones, and my selection was gone.<p>So I had a small tool built for it. Space selects, Enter previews, and you can compare up to 12 photos side by side.<p>The selection survives previews, folder changes and restarts. It moves your picks into an &quot;uploads&quot; folder inside folder. Afterwards: just upload to your digital photo frame.<p>It&#x27;s one Python file with no other dependencies. It runs a server on 127.0.0.1 and opens in your browser. \nThumbnails come from sips, which is built into macOS. Moves are renames, never overwrites, and the undo log is written before the first file moves.<p>This has saved me countless hours with getting my Aura Frame ready for Christmas.",
-        "title": "Show HN: Speed Pick Photos on a Mac",
-        "updated_at": "2026-12-22T15:46:48Z",
-        "url": "https://github.com/Gijs-Bos/photo-picker"
-      },
-      "source": "hackernews",
-      "summary": "I wanted to fill a digital photo frame with a selection of 20,000+ family photos. They sit in folders on an external drive. \nIn Finder this sucks: I&#x27;d select a few, preview the next ones, and my selection was gone.<p>So I had a small tool built for it. Space selects, Enter previews, and you can compare up to 12 photos side by side.<p>The selection survives previews, folder changes and restarts. It moves your picks into an &quot;uploads&quot; folder inside folder. Afterwards: just upload to your digital photo frame.<p>It&#x27;s one Python file with no other dependencies. It runs a server on 127.0.0.1 and opens in your browser. \nThumbnails come from sips, which is built into macOS. Moves are renames, never overwrites, and the undo log is written before the first file moves.<p>This has saved me countless hours with getting my Aura Frame ready for Christmas.",
-      "title": "Show HN: Speed Pick Photos on a Mac",
-      "url": "https://github.com/Gijs-Bos/photo-picker"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51005968",
-      "metadata": {
-        "author": "ayratmurtazin",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51005968",
-        "points": 1
-      },
-      "published_at": "2026-12-22T12:57:03Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "ayratmurtazin"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Show HN: Re-checking famous quant finance papers in <em>Python</em>"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/wondersome/quant-paper-checks"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_ayratmurtazin",
-          "story_51005968",
-          "show_hn"
-        ],
-        "author": "ayratmurtazin",
-        "children": [
-          51005975
-        ],
-        "created_at": "2026-12-22T12:57:03Z",
-        "created_at_i": 1797944223,
-        "num_comments": 0,
-        "objectID": "51005968",
-        "points": 1,
-        "story_id": 51005968,
-        "title": "Show HN: Re-checking famous quant finance papers in Python",
-        "updated_at": "2026-12-22T13:06:03Z",
-        "url": "https://github.com/wondersome/quant-paper-checks"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: Re-checking famous quant finance papers in Python",
-      "url": "https://github.com/wondersome/quant-paper-checks"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51005555",
-      "metadata": {
-        "author": "danebalia",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51005555",
-        "points": 2
-      },
-      "published_at": "2026-12-22T12:14:00Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "danebalia"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "How it works?\n1. Separate agents - spec, test, developer, architect, reviewer, security and auditor. Each has pre-defined policies on what they can and can't do. CEDAR to come.\n2. TDD - tests fail first, then work is driven to completion\n3. Strict controls - there are gates at each agent, and work changes are capped at 200 lines. If work exceeds budget, it's automatically split\n4. Sandbox - tests get no network, and agent can only access their AI provider. Immediate support is in Mac and Linux. If sandbox cannot be created, no work will be done or executed.\n5. Tripwires - canary tokens and decoys for detecting when agents go rogue<p>Evidence:\n1. We ported a popular <em>Python</em> library to Rust, and all 517 original tests pass. The agents never saw the tests to cheat the answers.\n2. Two wrong versions passed all the factory checks and gates, but only one was merged in the end.\n3. In 22 red team (attack drills) nothing escaped or was exfiltrated.<p>Limits:\n1. Very early alpha \n2. Attack drill was fully exercised only on MacOS.<p>Try it:\n1. The demo doesn't need an API key. You can add [simulate-breakout] to see an AI agent get caught :)"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: LightsOff – from GitHub issue to a PR for review"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://daneb.github.io/lightsOff/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_danebalia",
-          "story_51005555",
-          "show_hn"
-        ],
-        "author": "danebalia",
-        "created_at": "2026-12-22T12:14:00Z",
-        "created_at_i": 1797941640,
-        "num_comments": 0,
-        "objectID": "51005555",
-        "points": 2,
-        "story_id": 51005555,
-        "story_text": "How it works?\n1. Separate agents - spec, test, developer, architect, reviewer, security and auditor. Each has pre-defined policies on what they can and can&#x27;t do. CEDAR to come.\n2. TDD - tests fail first, then work is driven to completion\n3. Strict controls - there are gates at each agent, and work changes are capped at 200 lines. If work exceeds budget, it&#x27;s automatically split\n4. Sandbox - tests get no network, and agent can only access their AI provider. Immediate support is in Mac and Linux. If sandbox cannot be created, no work will be done or executed.\n5. Tripwires - canary tokens and decoys for detecting when agents go rogue<p>Evidence:\n1. We ported a popular Python library to Rust, and all 517 original tests pass. The agents never saw the tests to cheat the answers.\n2. Two wrong versions passed all the factory checks and gates, but only one was merged in the end.\n3. In 22 red team (attack drills) nothing escaped or was exfiltrated.<p>Limits:\n1. Very early alpha \n2. Attack drill was fully exercised only on MacOS.<p>Try it:\n1. The demo doesn&#x27;t need an API key. You can add [simulate-breakout] to see an AI agent get caught :)",
-        "title": "Show HN: LightsOff – from GitHub issue to a PR for review",
-        "updated_at": "2026-12-22T12:31:18Z",
-        "url": "https://daneb.github.io/lightsOff/"
-      },
-      "source": "hackernews",
-      "summary": "How it works?\n1. Separate agents - spec, test, developer, architect, reviewer, security and auditor. Each has pre-defined policies on what they can and can&#x27;t do. CEDAR to come.\n2. TDD - tests fail first, then work is driven to completion\n3. Strict controls - there are gates at each agent, and work changes are capped at 200 lines. If work exceeds budget, it&#x27;s automatically split\n4. Sandbox - tests get no network, and agent can only access their AI provider. Immediate support is in Mac and Linux. If sandbox cannot be created, no work will be done or executed.\n5. Tripwires - canary tokens and decoys for detecting when agents go rogue<p>Evidence:\n1. We ported a popular Python library to Rust, and all 517 original tests pass. The agents never saw the tests to cheat the answers.\n2. Two wrong versions passed all the factory checks and gates, but only one was merged in the end.\n3. In 22 red team (attack drills) nothing escaped or was exfiltrated.<p>Limits:\n1. Very early alpha \n2. Attack drill was fully exercised only on MacOS.<p>Try it:\n1. The demo doesn&#x27;t need an API key. You can add [simulate-breakout] to see an AI agent get caught :)",
-      "title": "Show HN: LightsOff – from GitHub issue to a PR for review",
-      "url": "https://daneb.github.io/lightsOff/"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51003227",
-      "metadata": {
-        "author": "pythonic_hell",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=51003227",
-        "points": 4
-      },
-      "published_at": "2026-12-22T08:04:47Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "<em>python</em>ic_hell"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "US lawmakers vote for controls on AI chip exports to China"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_pythonic_hell",
-          "story_51003227"
-        ],
-        "author": "pythonic_hell",
-        "children": [
-          51003228
-        ],
-        "created_at": "2026-12-22T08:04:47Z",
-        "created_at_i": 1797926687,
-        "num_comments": 1,
-        "objectID": "51003227",
-        "points": 4,
-        "story_id": 51003227,
-        "title": "US lawmakers vote for controls on AI chip exports to China",
-        "updated_at": "2026-12-22T11:25:47Z",
-        "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "US lawmakers vote for controls on AI chip exports to China",
-      "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
       "id": "github-marketplace:/marketplace/actions/datamodel-code-generator",
       "metadata": {
         "listing_type": "actions"
@@ -2220,7 +2210,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-25T13:27:16.859344+00:00",
+  "generated_at": "2026-12-25T22:42:19.733839+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
