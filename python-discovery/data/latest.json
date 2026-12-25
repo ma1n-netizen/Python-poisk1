@@ -12,446 +12,585 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:motor-asm-samu",
+      "id": "pypi:karu-admin",
       "metadata": {
-        "package_name": "motor-asm-samu"
+        "package_name": "karu-admin"
       },
-      "published_at": "Fri, 25 Dec 2026 04:55:43 GMT",
+      "published_at": "Fri, 25 Dec 2026 13:21:50 GMT",
       "raw": {
-        "description": "Motor matemático auto-compilable en Assembly SIMD (ARMv7 NEON, ARM64, x86_64) con fallback Python.",
-        "guid": "https://pypi.org/project/motor-asm-samu/",
-        "link": "https://pypi.org/project/motor-asm-samu/",
-        "pubDate": "Fri, 25 Dec 2026 04:55:43 GMT",
-        "title": "motor-asm-samu added to PyPI"
+        "author": "antosubash@live.com",
+        "description": "An admin panel for Karu apps",
+        "guid": "https://pypi.org/project/karu-admin/",
+        "link": "https://pypi.org/project/karu-admin/",
+        "pubDate": "Fri, 25 Dec 2026 13:21:50 GMT",
+        "title": "karu-admin added to PyPI"
       },
       "source": "pypi",
-      "summary": "Motor matemático auto-compilable en Assembly SIMD (ARMv7 NEON, ARM64, x86_64) con fallback Python.",
-      "title": "motor-asm-samu",
-      "url": "https://pypi.org/project/motor-asm-samu/"
+      "summary": "An admin panel for Karu apps",
+      "title": "karu-admin",
+      "url": "https://pypi.org/project/karu-admin/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:selltape",
+      "id": "pypi:travel-offer-travelpayouts-co-il-http-imp-local",
       "metadata": {
-        "package_name": "selltape"
+        "package_name": "travel-offer-travelpayouts-co-il-http-imp-local"
       },
-      "published_at": "Fri, 25 Dec 2026 04:53:56 GMT",
+      "published_at": "Fri, 25 Dec 2026 13:17:51 GMT",
       "raw": {
-        "author": "hello@selltape.io",
-        "description": "SellTape client: free token scan and x402-paid sell-side intelligence",
-        "guid": "https://pypi.org/project/selltape/",
-        "link": "https://pypi.org/project/selltape/",
-        "pubDate": "Fri, 25 Dec 2026 04:53:56 GMT",
-        "title": "selltape added to PyPI"
+        "author": "info@circlez.ai",
+        "description": "PyPI travel-offer-travelpayouts-co-il-http-imp-local Python Package owned by Circlez.ai",
+        "guid": "https://pypi.org/project/travel-offer-travelpayouts-co-il-http-imp-local/",
+        "link": "https://pypi.org/project/travel-offer-travelpayouts-co-il-http-imp-local/",
+        "pubDate": "Fri, 25 Dec 2026 13:17:51 GMT",
+        "title": "travel-offer-travelpayouts-co-il-http-imp-local added to PyPI"
       },
       "source": "pypi",
-      "summary": "SellTape client: free token scan and x402-paid sell-side intelligence",
-      "title": "selltape",
-      "url": "https://pypi.org/project/selltape/"
+      "summary": "PyPI travel-offer-travelpayouts-co-il-http-imp-local Python Package owned by Circlez.ai",
+      "title": "travel-offer-travelpayouts-co-il-http-imp-local",
+      "url": "https://pypi.org/project/travel-offer-travelpayouts-co-il-http-imp-local/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:portrait-photo-lint-mcp",
+      "id": "pypi:event-spec-rudderstack",
       "metadata": {
-        "package_name": "portrait-photo-lint-mcp"
+        "package_name": "event-spec-rudderstack"
       },
-      "published_at": "Fri, 25 Dec 2026 04:53:43 GMT",
+      "published_at": "Fri, 25 Dec 2026 13:17:08 GMT",
       "raw": {
-        "author": "hello@looksmaxscale.com",
-        "description": "Local zero-dependency MCP server for portrait photo capture linting, deterministic 2D facial proportion math, and progress-photo comparability checks.",
-        "guid": "https://pypi.org/project/portrait-photo-lint-mcp/",
-        "link": "https://pypi.org/project/portrait-photo-lint-mcp/",
-        "pubDate": "Fri, 25 Dec 2026 04:53:43 GMT",
-        "title": "portrait-photo-lint-mcp added to PyPI"
+        "description": "RudderStack provider for the event-spec Python runtime: analytics calls to a RudderStack data plane's HTTP API, with batching and retries",
+        "guid": "https://pypi.org/project/event-spec-rudderstack/",
+        "link": "https://pypi.org/project/event-spec-rudderstack/",
+        "pubDate": "Fri, 25 Dec 2026 13:17:08 GMT",
+        "title": "event-spec-rudderstack added to PyPI"
       },
       "source": "pypi",
-      "summary": "Local zero-dependency MCP server for portrait photo capture linting, deterministic 2D facial proportion math, and progress-photo comparability checks.",
-      "title": "portrait-photo-lint-mcp",
-      "url": "https://pypi.org/project/portrait-photo-lint-mcp/"
+      "summary": "RudderStack provider for the event-spec Python runtime: analytics calls to a RudderStack data plane's HTTP API, with batching and retries",
+      "title": "event-spec-rudderstack",
+      "url": "https://pypi.org/project/event-spec-rudderstack/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:remmap-skill-scan",
+      "id": "pypi:ents-mcp",
       "metadata": {
-        "package_name": "remmap-skill-scan"
+        "package_name": "ents-mcp"
       },
-      "published_at": "Fri, 25 Dec 2026 04:52:42 GMT",
+      "published_at": "Fri, 25 Dec 2026 13:17:01 GMT",
       "raw": {
-        "author": "contact@remmap.com",
-        "description": "Offline, zero-dependency static security scanner for AI agent skills (SKILL.md), instruction files, agent manifests, and MCP configs.",
-        "guid": "https://pypi.org/project/remmap-skill-scan/",
-        "link": "https://pypi.org/project/remmap-skill-scan/",
-        "pubDate": "Fri, 25 Dec 2026 04:52:42 GMT",
-        "title": "remmap-skill-scan added to PyPI"
+        "author": "kouki.sergey@gmail.com",
+        "description": "MCP server for enTS: statistics of English texts as tools for LLM agents",
+        "guid": "https://pypi.org/project/ents-mcp/",
+        "link": "https://pypi.org/project/ents-mcp/",
+        "pubDate": "Fri, 25 Dec 2026 13:17:01 GMT",
+        "title": "ents-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Offline, zero-dependency static security scanner for AI agent skills (SKILL.md), instruction files, agent manifests, and MCP configs.",
-      "title": "remmap-skill-scan",
-      "url": "https://pypi.org/project/remmap-skill-scan/"
+      "summary": "MCP server for enTS: statistics of English texts as tools for LLM agents",
+      "title": "ents-mcp",
+      "url": "https://pypi.org/project/ents-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:hcslib",
+      "id": "pypi:hdk-utils",
       "metadata": {
-        "package_name": "hcslib"
+        "package_name": "hdk-utils"
       },
-      "published_at": "Fri, 25 Dec 2026 04:51:40 GMT",
+      "published_at": "Fri, 25 Dec 2026 13:16:55 GMT",
       "raw": {
-        "author": "liz.osborn@humancensys.com",
-        "description": "HCSLib: the shared setup library. Sets up new projects and catalogs and publishes generic parts.",
-        "guid": "https://pypi.org/project/hcslib/",
-        "link": "https://pypi.org/project/hcslib/",
-        "pubDate": "Fri, 25 Dec 2026 04:51:40 GMT",
-        "title": "hcslib added to PyPI"
+        "description": "一个用于学习 Python 公共库构建和发布的示例工程",
+        "guid": "https://pypi.org/project/hdk-utils/",
+        "link": "https://pypi.org/project/hdk-utils/",
+        "pubDate": "Fri, 25 Dec 2026 13:16:55 GMT",
+        "title": "hdk-utils added to PyPI"
       },
       "source": "pypi",
-      "summary": "HCSLib: the shared setup library. Sets up new projects and catalogs and publishes generic parts.",
-      "title": "hcslib",
-      "url": "https://pypi.org/project/hcslib/"
+      "summary": "一个用于学习 Python 公共库构建和发布的示例工程",
+      "title": "hdk-utils",
+      "url": "https://pypi.org/project/hdk-utils/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:brkraw-viewer-accel",
+      "id": "pypi:azdo-mcp-server",
       "metadata": {
-        "package_name": "brkraw-viewer-accel"
+        "package_name": "azdo-mcp-server"
       },
-      "published_at": "Fri, 25 Dec 2026 04:49:36 GMT",
+      "published_at": "Fri, 25 Dec 2026 13:16:50 GMT",
       "raw": {
-        "description": "Rust 3D engine of the brkraw viewer",
-        "guid": "https://pypi.org/project/brkraw-viewer-accel/",
-        "link": "https://pypi.org/project/brkraw-viewer-accel/",
-        "pubDate": "Fri, 25 Dec 2026 04:49:36 GMT",
-        "title": "brkraw-viewer-accel added to PyPI"
+        "description": "MCP server for on-premises Azure DevOps — browse repositories, pull requests, work items, and wikis.",
+        "guid": "https://pypi.org/project/azdo-mcp-server/",
+        "link": "https://pypi.org/project/azdo-mcp-server/",
+        "pubDate": "Fri, 25 Dec 2026 13:16:50 GMT",
+        "title": "azdo-mcp-server added to PyPI"
       },
       "source": "pypi",
-      "summary": "Rust 3D engine of the brkraw viewer",
-      "title": "brkraw-viewer-accel",
-      "url": "https://pypi.org/project/brkraw-viewer-accel/"
+      "summary": "MCP server for on-premises Azure DevOps — browse repositories, pull requests, work items, and wikis.",
+      "title": "azdo-mcp-server",
+      "url": "https://pypi.org/project/azdo-mcp-server/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:node804-vcenter",
+      "id": "pypi:01010101",
       "metadata": {
-        "package_name": "node804-vcenter"
+        "package_name": "01010101"
       },
-      "published_at": "Fri, 25 Dec 2026 04:49:07 GMT",
+      "published_at": "Fri, 25 Dec 2026 13:16:48 GMT",
       "raw": {
-        "description": "Workflow-shaped, read-first MCP server for VMware vCenter / vSphere",
-        "guid": "https://pypi.org/project/node804-vcenter/",
-        "link": "https://pypi.org/project/node804-vcenter/",
-        "pubDate": "Fri, 25 Dec 2026 04:49:07 GMT",
-        "title": "node804-vcenter added to PyPI"
+        "description": "Thin public-surface client for 01010101.ai agent memory tools and offline receipt verification.",
+        "guid": "https://pypi.org/project/01010101/",
+        "link": "https://pypi.org/project/01010101/",
+        "pubDate": "Fri, 25 Dec 2026 13:16:48 GMT",
+        "title": "01010101 added to PyPI"
       },
       "source": "pypi",
-      "summary": "Workflow-shaped, read-first MCP server for VMware vCenter / vSphere",
-      "title": "node804-vcenter",
-      "url": "https://pypi.org/project/node804-vcenter/"
+      "summary": "Thin public-surface client for 01010101.ai agent memory tools and offline receipt verification.",
+      "title": "01010101",
+      "url": "https://pypi.org/project/01010101/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:ludishtein-match",
+      "id": "pypi:eisencut",
       "metadata": {
-        "package_name": "ludishtein-match"
+        "package_name": "eisencut"
       },
-      "published_at": "Fri, 25 Dec 2026 04:48:48 GMT",
+      "published_at": "Fri, 25 Dec 2026 13:13:39 GMT",
       "raw": {
-        "description": "Did you mean? Fast fuzzy string matching: the closest word in a list, near-duplicates, and the similarity of two strings. No dependencies.",
-        "guid": "https://pypi.org/project/ludishtein-match/",
-        "link": "https://pypi.org/project/ludishtein-match/",
-        "pubDate": "Fri, 25 Dec 2026 04:48:48 GMT",
-        "title": "ludishtein-match added to PyPI"
+        "author": "mahdaoui592@gmail.com",
+        "description": "A video editor that Claude can direct: it hears the song, reads the footage, invents a style, cuts on the music and renders on your GPU, with a full timeline editor.",
+        "guid": "https://pypi.org/project/eisencut/",
+        "link": "https://pypi.org/project/eisencut/",
+        "pubDate": "Fri, 25 Dec 2026 13:13:39 GMT",
+        "title": "eisencut added to PyPI"
       },
       "source": "pypi",
-      "summary": "Did you mean? Fast fuzzy string matching: the closest word in a list, near-duplicates, and the similarity of two strings. No dependencies.",
-      "title": "ludishtein-match",
-      "url": "https://pypi.org/project/ludishtein-match/"
+      "summary": "A video editor that Claude can direct: it hears the song, reads the footage, invents a style, cuts on the music and renders on your GPU, with a full timeline editor.",
+      "title": "eisencut",
+      "url": "https://pypi.org/project/eisencut/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:ht8-wiki-mcp",
+      "id": "pypi:inter-agent-sanitization-proxy",
       "metadata": {
-        "package_name": "ht8-wiki-mcp"
+        "package_name": "inter-agent-sanitization-proxy"
       },
-      "published_at": "Fri, 25 Dec 2026 04:48:48 GMT",
+      "published_at": "Fri, 25 Dec 2026 13:13:35 GMT",
       "raw": {
-        "description": "HT8 Wiki MCP Server - 为 AI Agent 提供 HT8 MCU 选型与知识检索（BA45F 起步）",
-        "guid": "https://pypi.org/project/ht8-wiki-mcp/",
-        "link": "https://pypi.org/project/ht8-wiki-mcp/",
-        "pubDate": "Fri, 25 Dec 2026 04:48:48 GMT",
-        "title": "ht8-wiki-mcp added to PyPI"
+        "description": "Inspect-only, LLM-classified security checks for messages exchanged between autonomous agents.",
+        "guid": "https://pypi.org/project/inter-agent-sanitization-proxy/",
+        "link": "https://pypi.org/project/inter-agent-sanitization-proxy/",
+        "pubDate": "Fri, 25 Dec 2026 13:13:35 GMT",
+        "title": "inter-agent-sanitization-proxy added to PyPI"
       },
       "source": "pypi",
-      "summary": "HT8 Wiki MCP Server - 为 AI Agent 提供 HT8 MCU 选型与知识检索（BA45F 起步）",
-      "title": "ht8-wiki-mcp",
-      "url": "https://pypi.org/project/ht8-wiki-mcp/"
+      "summary": "Inspect-only, LLM-classified security checks for messages exchanged between autonomous agents.",
+      "title": "inter-agent-sanitization-proxy",
+      "url": "https://pypi.org/project/inter-agent-sanitization-proxy/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:eikogram-cgm",
+      "id": "pypi:rsnews",
       "metadata": {
-        "package_name": "eikogram-cgm"
+        "package_name": "rsnews"
       },
-      "published_at": "Fri, 25 Dec 2026 04:46:34 GMT",
+      "published_at": "Fri, 25 Dec 2026 13:12:34 GMT",
       "raw": {
-        "author": "open.source@ribose.com",
-        "description": "Python bindings for eikogram-cgm: CGM (ISO/IEC 8632) metafile model, clear-text encoding, WebCGM 2.1 validation and Eikogram drawing projection",
-        "guid": "https://pypi.org/project/eikogram-cgm/",
-        "link": "https://pypi.org/project/eikogram-cgm/",
-        "pubDate": "Fri, 25 Dec 2026 04:46:34 GMT",
-        "title": "eikogram-cgm added to PyPI"
+        "author": "arajitpaul2010@gmail.com",
+        "description": "Python wrapper for the rsnews pure-Rust news toolkit (binary bundled per-platform)",
+        "guid": "https://pypi.org/project/rsnews/",
+        "link": "https://pypi.org/project/rsnews/",
+        "pubDate": "Fri, 25 Dec 2026 13:12:34 GMT",
+        "title": "rsnews added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python bindings for eikogram-cgm: CGM (ISO/IEC 8632) metafile model, clear-text encoding, WebCGM 2.1 validation and Eikogram drawing projection",
-      "title": "eikogram-cgm",
-      "url": "https://pypi.org/project/eikogram-cgm/"
+      "summary": "Python wrapper for the rsnews pure-Rust news toolkit (binary bundled per-platform)",
+      "title": "rsnews",
+      "url": "https://pypi.org/project/rsnews/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:fire-ai",
+      "id": "pypi:nocose-cli",
       "metadata": {
-        "package_name": "fire-ai"
+        "package_name": "nocose-cli"
       },
-      "published_at": "Fri, 25 Dec 2026 04:43:48 GMT",
+      "published_at": "Fri, 25 Dec 2026 13:11:30 GMT",
       "raw": {
-        "description": "Fast-compiling, memory-efficient deep learning framework in Rust with Python bindings",
-        "guid": "https://pypi.org/project/fire-ai/",
-        "link": "https://pypi.org/project/fire-ai/",
-        "pubDate": "Fri, 25 Dec 2026 04:43:48 GMT",
-        "title": "fire-ai added to PyPI"
+        "description": "Command-line client for Nocose: upload recordings and read generated notes.",
+        "guid": "https://pypi.org/project/nocose-cli/",
+        "link": "https://pypi.org/project/nocose-cli/",
+        "pubDate": "Fri, 25 Dec 2026 13:11:30 GMT",
+        "title": "nocose-cli added to PyPI"
       },
       "source": "pypi",
-      "summary": "Fast-compiling, memory-efficient deep learning framework in Rust with Python bindings",
-      "title": "fire-ai",
-      "url": "https://pypi.org/project/fire-ai/"
+      "summary": "Command-line client for Nocose: upload recordings and read generated notes.",
+      "title": "nocose-cli",
+      "url": "https://pypi.org/project/nocose-cli/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:lyrito-registry",
+      "id": "pypi:agenttrial",
       "metadata": {
-        "package_name": "lyrito-registry"
+        "package_name": "agenttrial"
       },
-      "published_at": "Fri, 25 Dec 2026 04:42:47 GMT",
+      "published_at": "Fri, 25 Dec 2026 13:11:23 GMT",
       "raw": {
-        "description": "Search and verify signed Lyrito Registry metadata for agent skills, plugins and MCP servers",
-        "guid": "https://pypi.org/project/lyrito-registry/",
-        "link": "https://pypi.org/project/lyrito-registry/",
-        "pubDate": "Fri, 25 Dec 2026 04:42:47 GMT",
-        "title": "lyrito-registry added to PyPI"
+        "description": "Controlled, reproducible, longitudinal A/B experiment runner for AI coding setups.",
+        "guid": "https://pypi.org/project/agenttrial/",
+        "link": "https://pypi.org/project/agenttrial/",
+        "pubDate": "Fri, 25 Dec 2026 13:11:23 GMT",
+        "title": "agenttrial added to PyPI"
       },
       "source": "pypi",
-      "summary": "Search and verify signed Lyrito Registry metadata for agent skills, plugins and MCP servers",
-      "title": "lyrito-registry",
-      "url": "https://pypi.org/project/lyrito-registry/"
+      "summary": "Controlled, reproducible, longitudinal A/B experiment runner for AI coding setups.",
+      "title": "agenttrial",
+      "url": "https://pypi.org/project/agenttrial/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:ablihub",
+      "id": "pypi:roboforge-studio",
       "metadata": {
-        "package_name": "ablihub"
+        "package_name": "roboforge-studio"
       },
-      "published_at": "Fri, 25 Dec 2026 04:38:37 GMT",
+      "published_at": "Fri, 25 Dec 2026 13:06:24 GMT",
       "raw": {
-        "description": "Official Python SDK & CLI for AbliHub (abli-1) — Anonymous Uncensored & Weight-Level Abliterated OpenAI-Compatible LLM API",
-        "guid": "https://pypi.org/project/ablihub/",
-        "link": "https://pypi.org/project/ablihub/",
-        "pubDate": "Fri, 25 Dec 2026 04:38:37 GMT",
-        "title": "ablihub added to PyPI"
+        "description": "AI-assisted parametric robot CAD: photo or description to a real B-rep model, exported to URDF, SDF, MJCF and STEP",
+        "guid": "https://pypi.org/project/roboforge-studio/",
+        "link": "https://pypi.org/project/roboforge-studio/",
+        "pubDate": "Fri, 25 Dec 2026 13:06:24 GMT",
+        "title": "roboforge-studio added to PyPI"
       },
       "source": "pypi",
-      "summary": "Official Python SDK & CLI for AbliHub (abli-1) — Anonymous Uncensored & Weight-Level Abliterated OpenAI-Compatible LLM API",
-      "title": "ablihub",
-      "url": "https://pypi.org/project/ablihub/"
+      "summary": "AI-assisted parametric robot CAD: photo or description to a real B-rep model, exported to URDF, SDF, MJCF and STEP",
+      "title": "roboforge-studio",
+      "url": "https://pypi.org/project/roboforge-studio/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:claude-exchange",
+      "id": "pypi:rawsel",
       "metadata": {
-        "package_name": "claude-exchange"
+        "package_name": "rawsel"
       },
-      "published_at": "Fri, 25 Dec 2026 04:28:57 GMT",
+      "published_at": "Fri, 25 Dec 2026 13:04:12 GMT",
       "raw": {
-        "description": "Connects the Claude Code installs on all your computers and operating systems: MCP server, skill and command line",
-        "guid": "https://pypi.org/project/claude-exchange/",
-        "link": "https://pypi.org/project/claude-exchange/",
-        "pubDate": "Fri, 25 Dec 2026 04:28:57 GMT",
-        "title": "claude-exchange added to PyPI"
+        "author": "oboki@kakao.com",
+        "description": "Photo culling in the browser: pick JPGs and move the matching RAW files with them",
+        "guid": "https://pypi.org/project/rawsel/",
+        "link": "https://pypi.org/project/rawsel/",
+        "pubDate": "Fri, 25 Dec 2026 13:04:12 GMT",
+        "title": "rawsel added to PyPI"
       },
       "source": "pypi",
-      "summary": "Connects the Claude Code installs on all your computers and operating systems: MCP server, skill and command line",
-      "title": "claude-exchange",
-      "url": "https://pypi.org/project/claude-exchange/"
+      "summary": "Photo culling in the browser: pick JPGs and move the matching RAW files with them",
+      "title": "rawsel",
+      "url": "https://pypi.org/project/rawsel/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:rottenford",
+      "id": "pypi:dftracer-utils-native",
       "metadata": {
-        "package_name": "rottenford"
+        "package_name": "dftracer-utils-native"
       },
-      "published_at": "Fri, 25 Dec 2026 04:28:44 GMT",
+      "published_at": "Fri, 25 Dec 2026 13:03:57 GMT",
       "raw": {
-        "description": "Collect hundreds of responses to the same prompts and measure what repeats and what goes wrong.",
-        "guid": "https://pypi.org/project/rottenford/",
-        "link": "https://pypi.org/project/rottenford/",
-        "pubDate": "Fri, 25 Dec 2026 04:28:44 GMT",
-        "title": "rottenford added to PyPI"
+        "author": "raydreww@gmail.com, hariharandev1@llnl.gov",
+        "description": "Libraries, tools and headers of dftracer-utils",
+        "guid": "https://pypi.org/project/dftracer-utils-native/",
+        "link": "https://pypi.org/project/dftracer-utils-native/",
+        "pubDate": "Fri, 25 Dec 2026 13:03:57 GMT",
+        "title": "dftracer-utils-native added to PyPI"
       },
       "source": "pypi",
-      "summary": "Collect hundreds of responses to the same prompts and measure what repeats and what goes wrong.",
-      "title": "rottenford",
-      "url": "https://pypi.org/project/rottenford/"
+      "summary": "Libraries, tools and headers of dftracer-utils",
+      "title": "dftracer-utils-native",
+      "url": "https://pypi.org/project/dftracer-utils-native/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:remmap-k8s-iac-audit",
+      "id": "pypi:pyedel",
       "metadata": {
-        "package_name": "remmap-k8s-iac-audit"
+        "package_name": "pyedel"
       },
-      "published_at": "Fri, 25 Dec 2026 04:26:32 GMT",
+      "published_at": "Fri, 25 Dec 2026 13:02:14 GMT",
       "raw": {
-        "author": "contact@remmap.com",
-        "description": "Offline, zero-dependency security auditor for Kubernetes manifests, Helm values, and Terraform IaC configs (AWS, GCP, Azure, Cloudflare) with SARIF output, GitHub Action, and stdio MCP server.",
-        "guid": "https://pypi.org/project/remmap-k8s-iac-audit/",
-        "link": "https://pypi.org/project/remmap-k8s-iac-audit/",
-        "pubDate": "Fri, 25 Dec 2026 04:26:32 GMT",
-        "title": "remmap-k8s-iac-audit added to PyPI"
+        "author": "shosseinib@ut.ac.ir",
+        "description": "A target-agnostic Python library for ensemble learning over ensemble docking.",
+        "guid": "https://pypi.org/project/pyedel/",
+        "link": "https://pypi.org/project/pyedel/",
+        "pubDate": "Fri, 25 Dec 2026 13:02:14 GMT",
+        "title": "pyedel added to PyPI"
       },
       "source": "pypi",
-      "summary": "Offline, zero-dependency security auditor for Kubernetes manifests, Helm values, and Terraform IaC configs (AWS, GCP, Azure, Cloudflare) with SARIF output, GitHub Action, and stdio MCP server.",
-      "title": "remmap-k8s-iac-audit",
-      "url": "https://pypi.org/project/remmap-k8s-iac-audit/"
+      "summary": "A target-agnostic Python library for ensemble learning over ensemble docking.",
+      "title": "pyedel",
+      "url": "https://pypi.org/project/pyedel/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:platypus-client",
+      "id": "pypi:popcornnn-chatvault-mcp",
       "metadata": {
-        "package_name": "platypus-client"
+        "package_name": "popcornnn-chatvault-mcp"
       },
-      "published_at": "Fri, 25 Dec 2026 04:24:25 GMT",
+      "published_at": "Fri, 25 Dec 2026 13:02:12 GMT",
       "raw": {
-        "description": "Client for the REST API of a Platypus server",
-        "guid": "https://pypi.org/project/platypus-client/",
-        "link": "https://pypi.org/project/platypus-client/",
-        "pubDate": "Fri, 25 Dec 2026 04:24:25 GMT",
-        "title": "platypus-client added to PyPI"
+        "description": "ChatVault MCP: local-first Weixin 4.x MCP server & SQLCipher 4 decryptor for macOS & Windows with real-time sync, hybrid search, multi-account isolation, and guarded iLink send.",
+        "guid": "https://pypi.org/project/popcornnn-chatvault-mcp/",
+        "link": "https://pypi.org/project/popcornnn-chatvault-mcp/",
+        "pubDate": "Fri, 25 Dec 2026 13:02:12 GMT",
+        "title": "popcornnn-chatvault-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Client for the REST API of a Platypus server",
-      "title": "platypus-client",
-      "url": "https://pypi.org/project/platypus-client/"
+      "summary": "ChatVault MCP: local-first Weixin 4.x MCP server & SQLCipher 4 decryptor for macOS & Windows with real-time sync, hybrid search, multi-account isolation, and guarded iLink send.",
+      "title": "popcornnn-chatvault-mcp",
+      "url": "https://pypi.org/project/popcornnn-chatvault-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:poseidon-agent",
+      "id": "pypi:trialstone",
       "metadata": {
-        "package_name": "poseidon-agent"
+        "package_name": "trialstone"
       },
-      "published_at": "Fri, 25 Dec 2026 04:23:23 GMT",
+      "published_at": "Fri, 25 Dec 2026 12:59:49 GMT",
       "raw": {
-        "description": "Deterministic phase-governed execution engine for Keel Nav.",
-        "guid": "https://pypi.org/project/poseidon-agent/",
-        "link": "https://pypi.org/project/poseidon-agent/",
-        "pubDate": "Fri, 25 Dec 2026 04:23:23 GMT",
-        "title": "poseidon-agent added to PyPI"
+        "description": "Placeholder for Trialstone, a touchstone for AI agents: record, replay and regression-test agent runs. Not usable yet.",
+        "guid": "https://pypi.org/project/trialstone/",
+        "link": "https://pypi.org/project/trialstone/",
+        "pubDate": "Fri, 25 Dec 2026 12:59:49 GMT",
+        "title": "trialstone added to PyPI"
       },
       "source": "pypi",
-      "summary": "Deterministic phase-governed execution engine for Keel Nav.",
-      "title": "poseidon-agent",
-      "url": "https://pypi.org/project/poseidon-agent/"
+      "summary": "Placeholder for Trialstone, a touchstone for AI agents: record, replay and regression-test agent runs. Not usable yet.",
+      "title": "trialstone",
+      "url": "https://pypi.org/project/trialstone/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:takemerge",
+      "id": "pypi:taskchain-p2p",
       "metadata": {
-        "package_name": "takemerge"
+        "package_name": "taskchain-p2p"
       },
-      "published_at": "Fri, 25 Dec 2026 04:22:16 GMT",
+      "published_at": "Fri, 25 Dec 2026 12:57:22 GMT",
       "raw": {
-        "description": "Record in parts. Publish as one. Gain-matched joining, gentle silence tightening and loudness mastering for multi-part voiceovers.",
-        "guid": "https://pypi.org/project/takemerge/",
-        "link": "https://pypi.org/project/takemerge/",
-        "pubDate": "Fri, 25 Dec 2026 04:22:16 GMT",
-        "title": "takemerge added to PyPI"
+        "description": "A local-first, peer-to-peer task manager",
+        "guid": "https://pypi.org/project/taskchain-p2p/",
+        "link": "https://pypi.org/project/taskchain-p2p/",
+        "pubDate": "Fri, 25 Dec 2026 12:57:22 GMT",
+        "title": "taskchain-p2p added to PyPI"
       },
       "source": "pypi",
-      "summary": "Record in parts. Publish as one. Gain-matched joining, gentle silence tightening and loudness mastering for multi-part voiceovers.",
-      "title": "takemerge",
-      "url": "https://pypi.org/project/takemerge/"
+      "summary": "A local-first, peer-to-peer task manager",
+      "title": "taskchain-p2p",
+      "url": "https://pypi.org/project/taskchain-p2p/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:tauway",
+      "id": "pypi:nomos-verify",
       "metadata": {
-        "package_name": "tauway"
+        "package_name": "nomos-verify"
       },
-      "published_at": "Fri, 25 Dec 2026 04:21:51 GMT",
+      "published_at": "Fri, 25 Dec 2026 12:56:55 GMT",
       "raw": {
-        "description": "Launch kit for Bittensor v11 subnets: scaffold, btauth/1 signing, hardened scoring, red-team gate, MCP facts server",
-        "guid": "https://pypi.org/project/tauway/",
-        "link": "https://pypi.org/project/tauway/",
-        "pubDate": "Fri, 25 Dec 2026 04:21:51 GMT",
-        "title": "tauway added to PyPI"
+        "author": "zhaoxinghua09@gmail.com",
+        "description": "A reader for AI-agent action receipts, and the five-value verdict that decides whether a record is still usable today.",
+        "guid": "https://pypi.org/project/nomos-verify/",
+        "link": "https://pypi.org/project/nomos-verify/",
+        "pubDate": "Fri, 25 Dec 2026 12:56:55 GMT",
+        "title": "nomos-verify added to PyPI"
       },
       "source": "pypi",
-      "summary": "Launch kit for Bittensor v11 subnets: scaffold, btauth/1 signing, hardened scoring, red-team gate, MCP facts server",
-      "title": "tauway",
-      "url": "https://pypi.org/project/tauway/"
+      "summary": "A reader for AI-agent action receipts, and the five-value verdict that decides whether a record is still usable today.",
+      "title": "nomos-verify",
+      "url": "https://pypi.org/project/nomos-verify/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51048380",
+      "metadata": {
+        "author": "i2y",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51048380",
+        "points": 2
+      },
+      "published_at": "2026-12-25T11:23:02Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "i2y"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "I wanted to run <em>Python</em> inside Go programs, to sandbox LLM-written code and to extend Go apps, without cgo or a separate <em>Python</em> install.<p>Orochi is a <em>Python</em> 3.15 interpreter in Go, largely translated from CPython's C code. The bytecode VM is different: it is register-based, with no JIT. Most of the standard library works. There is also a compiler that turns a <em>Python</em> program into a single executable.<p>I built it with AI. The output is compared with real CPython, and most of CPython's own tests pass, but not all.<p>On pyperformance it is about as fast as CPython 3.15 on average. With the compiler, 27 small programs run about 5x faster than CPython on average.<p>C extensions don't load, so NumPy and pandas don't work. But pydantic-core is ported to Go and built in, so FastAPI works.<p>For hostile code, use OS-level isolation as well as the sandbox.<p>Code: <a href=\"https://github.com/i2y/orochi\" rel=\"nofollow\">https://github.com/i2y/orochi</a>\nDocs: <a href=\"https://i2y.github.io/orochi/\" rel=\"nofollow\">https://i2y.github.io/orochi/</a>"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Show HN: Orochi – <em>Python</em> 3.15 in pure Go, with a sandbox and an AOT compiler"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://i2y.github.io/orochi/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_i2y",
+          "story_51048380",
+          "show_hn"
+        ],
+        "author": "i2y",
+        "children": [
+          51048646
+        ],
+        "created_at": "2026-12-25T11:23:02Z",
+        "created_at_i": 1798197782,
+        "num_comments": 1,
+        "objectID": "51048380",
+        "points": 2,
+        "story_id": 51048380,
+        "story_text": "I wanted to run Python inside Go programs, to sandbox LLM-written code and to extend Go apps, without cgo or a separate Python install.<p>Orochi is a Python 3.15 interpreter in Go, largely translated from CPython&#x27;s C code. The bytecode VM is different: it is register-based, with no JIT. Most of the standard library works. There is also a compiler that turns a Python program into a single executable.<p>I built it with AI. The output is compared with real CPython, and most of CPython&#x27;s own tests pass, but not all.<p>On pyperformance it is about as fast as CPython 3.15 on average. With the compiler, 27 small programs run about 5x faster than CPython on average.<p>C extensions don&#x27;t load, so NumPy and pandas don&#x27;t work. But pydantic-core is ported to Go and built in, so FastAPI works.<p>For hostile code, use OS-level isolation as well as the sandbox.<p>Code: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;i2y&#x2F;orochi\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;i2y&#x2F;orochi</a>\nDocs: <a href=\"https:&#x2F;&#x2F;i2y.github.io&#x2F;orochi&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;i2y.github.io&#x2F;orochi&#x2F;</a>",
+        "title": "Show HN: Orochi – Python 3.15 in pure Go, with a sandbox and an AOT compiler",
+        "updated_at": "2026-12-25T12:04:00Z",
+        "url": "https://i2y.github.io/orochi/"
+      },
+      "source": "hackernews",
+      "summary": "I wanted to run Python inside Go programs, to sandbox LLM-written code and to extend Go apps, without cgo or a separate Python install.<p>Orochi is a Python 3.15 interpreter in Go, largely translated from CPython&#x27;s C code. The bytecode VM is different: it is register-based, with no JIT. Most of the standard library works. There is also a compiler that turns a Python program into a single executable.<p>I built it with AI. The output is compared with real CPython, and most of CPython&#x27;s own tests pass, but not all.<p>On pyperformance it is about as fast as CPython 3.15 on average. With the compiler, 27 small programs run about 5x faster than CPython on average.<p>C extensions don&#x27;t load, so NumPy and pandas don&#x27;t work. But pydantic-core is ported to Go and built in, so FastAPI works.<p>For hostile code, use OS-level isolation as well as the sandbox.<p>Code: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;i2y&#x2F;orochi\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;i2y&#x2F;orochi</a>\nDocs: <a href=\"https:&#x2F;&#x2F;i2y.github.io&#x2F;orochi&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;i2y.github.io&#x2F;orochi&#x2F;</a>",
+      "title": "Show HN: Orochi – Python 3.15 in pure Go, with a sandbox and an AOT compiler",
+      "url": "https://i2y.github.io/orochi/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51046897",
+      "metadata": {
+        "author": "chokoswitch",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51046897",
+        "points": 5
+      },
+      "published_at": "2026-12-25T06:55:27Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "chokoswitch"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "I needed RE2 compatibility for implementing Protovalidate in Rust. While the excellent regex crate supports very similar syntax, there are enough differences to potentially trip up users if you pass RE2 patterns directly to it. ru-re2 translates the patterns and leaves the actual matching to regex. I believe there are quite a few libraries and ecosystems where users expect RE2 syntax, and I hope this can help any such project. It has extensive differential fuzz testing to ensure compatibility with other RE2 implementations.<p>Rust's regex is very fast and well maintained - I think this can be a great option for Rust projects needing RE2 support as well as existing C++ / <em>Python</em> projects using re2 or google-re2 for better performance and <em>Python</em> version compatibility."
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Show HN: Ru-re2 – RE2-compatible regex library for Rust, <em>Python</em>, C++"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/curioswitch/ru-re2"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_chokoswitch",
+          "story_51046897",
+          "show_hn"
+        ],
+        "author": "chokoswitch",
+        "children": [
+          51047620
+        ],
+        "created_at": "2026-12-25T06:55:27Z",
+        "created_at_i": 1798181727,
+        "num_comments": 0,
+        "objectID": "51046897",
+        "points": 5,
+        "story_id": 51046897,
+        "story_text": "I needed RE2 compatibility for implementing Protovalidate in Rust. While the excellent regex crate supports very similar syntax, there are enough differences to potentially trip up users if you pass RE2 patterns directly to it. ru-re2 translates the patterns and leaves the actual matching to regex. I believe there are quite a few libraries and ecosystems where users expect RE2 syntax, and I hope this can help any such project. It has extensive differential fuzz testing to ensure compatibility with other RE2 implementations.<p>Rust&#x27;s regex is very fast and well maintained - I think this can be a great option for Rust projects needing RE2 support as well as existing C++ &#x2F; Python projects using re2 or google-re2 for better performance and Python version compatibility.",
+        "title": "Show HN: Ru-re2 – RE2-compatible regex library for Rust, Python, C++",
+        "updated_at": "2026-12-25T12:22:30Z",
+        "url": "https://github.com/curioswitch/ru-re2"
+      },
+      "source": "hackernews",
+      "summary": "I needed RE2 compatibility for implementing Protovalidate in Rust. While the excellent regex crate supports very similar syntax, there are enough differences to potentially trip up users if you pass RE2 patterns directly to it. ru-re2 translates the patterns and leaves the actual matching to regex. I believe there are quite a few libraries and ecosystems where users expect RE2 syntax, and I hope this can help any such project. It has extensive differential fuzz testing to ensure compatibility with other RE2 implementations.<p>Rust&#x27;s regex is very fast and well maintained - I think this can be a great option for Rust projects needing RE2 support as well as existing C++ &#x2F; Python projects using re2 or google-re2 for better performance and Python version compatibility.",
+      "title": "Show HN: Ru-re2 – RE2-compatible regex library for Rust, Python, C++",
+      "url": "https://github.com/curioswitch/ru-re2"
     },
     {
       "analysis": {
@@ -523,7 +662,7 @@
       "id": "hackernews:51043195",
       "metadata": {
         "author": "gigatexal",
-        "comments": 4,
+        "comments": 7,
         "hn_url": "https://news.ycombinator.com/item?id=51043195",
         "points": 5
       },
@@ -558,19 +697,21 @@
         "author": "gigatexal",
         "children": [
           51043386,
+          51047201,
           51043260,
           51043595,
+          51046875,
           51044129
         ],
         "created_at": "2026-12-24T21:47:17Z",
         "created_at_i": 1798148837,
-        "num_comments": 4,
+        "num_comments": 7,
         "objectID": "51043195",
         "points": 5,
         "story_id": 51043195,
         "story_text": "I see interesting new languages springing up on the HN front page from time to time.<p>They’re novel. They’re interesting. But I think who cares? Claude’s frontier models can write Python better than I could. It can write 100 languages better than I can. I find no point in learning new languages instead I’m trying to move up the abstraction level to be more useful.<p>Are you all learning new languages? Still excited by them?",
         "title": "Ask HN: Do new languages matter in this age of LLMs?",
-        "updated_at": "2026-12-25T04:32:30Z"
+        "updated_at": "2026-12-25T10:07:45Z"
       },
       "source": "hackernews",
       "summary": "I see interesting new languages springing up on the HN front page from time to time.<p>They’re novel. They’re interesting. But I think who cares? Claude’s frontier models can write Python better than I could. It can write 100 languages better than I can. I find no point in learning new languages instead I’m trying to move up the abstraction level to be more useful.<p>Are you all learning new languages? Still excited by them?",
@@ -945,7 +1086,7 @@
         "author": "hectorrrt",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=51031553",
-        "points": 1
+        "points": 2
       },
       "published_at": "2026-12-24T01:08:46Z",
       "raw": {
@@ -981,15 +1122,19 @@
           "show_hn"
         ],
         "author": "hectorrrt",
+        "children": [
+          51049136,
+          51046710
+        ],
         "created_at": "2026-12-24T01:08:46Z",
         "created_at_i": 1798074526,
         "num_comments": 0,
         "objectID": "51031553",
-        "points": 1,
+        "points": 2,
         "story_id": 51031553,
         "story_text": "I stitched together an open source alternative to ElevenLabs Dubbing v2.5 + Lipsync.<p>- Music and background audio separation: python-audio-separator<p>- Face detection, tracking, and speaker identification: RetinaFace-PyTorch, OC-SORT, and Light-ASD<p>- Transcription, translation and voice cues: whisper-large-v3-turbo and AGENTS.md<p>- Voice cloning and dubbing: OpenVoiceV2 (timbre transfer to avoid accent bleed) and Fish Audio Drama 3<p>- Lip-sync: TBDub",
         "title": "Show HN: Open-source video dubbing and lip-sync",
-        "updated_at": "2026-12-24T01:11:41Z",
+        "updated_at": "2026-12-25T13:06:46Z",
         "url": "https://hectorrguez.github.io/libredub/"
       },
       "source": "hackernews",
@@ -1065,7 +1210,7 @@
         "author": "ParzivalHack",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=51021839",
-        "points": 5
+        "points": 6
       },
       "published_at": "2026-12-23T12:00:13Z",
       "raw": {
@@ -1101,15 +1246,18 @@
           "show_hn"
         ],
         "author": "ParzivalHack",
+        "children": [
+          51049147
+        ],
         "created_at": "2026-12-23T12:00:13Z",
         "created_at_i": 1798027213,
         "num_comments": 0,
         "objectID": "51021839",
-        "points": 5,
+        "points": 6,
         "story_id": 51021839,
         "story_text": "Hey HN, today i wanted to share a tool i made, called VideoShell.<p>Ever reproduced a bug for a colleague, or recorded a PoC video for a vulnerability report, and after ten tries you realized you weren&#x27;t even recording your screen? Or you messed up the last command you typed, and had to restart the whole video from the beginning? Yeah lol...<p>That&#x27;s why i created VideoShell, an open source Python CLI tool (and library), that records your terminal session (locally, of course) while you work, and then turns it into an MP4 video, with your exact commands being typed live, followed by their verbatim outputs. No screen recording needed, your commands never get run again, and if you get a notification from an app halfway through, you wont have to restart everything from scratch :)<p>Here&#x27;s pretty much how it works:<p><pre><code>  videoshell start\n  (do your thing)\n  videoshell stop\n  videoshell --generate --title &quot;My PoC&quot;\n</code></pre>\nAnd from that same recording, you can also:<p>- pick between 6 terminal themes (macOS, Windows, Debian, Ubuntu, Kali and Arch)\n- set a custom title and title color\n- speed up the replay, and cut long pauses in between commands\n- mask sensitive stuff with --redact, and your paths with --hide-path (still, rewatch every video before posting it, you never know xD)<p>It&#x27;s great for PoC videos, bug and vulnerability reports, tutorials, documentation and courses.<p>You can get it with a simple &quot;pip install videoshell&quot; on Windows and Linux (on macOS, you can install it from source for now, still super easy, i promise).<p>So if that sounds like something that would help, give it a try, let me know if anything breaks, and ofc feel free to open a PR anytime (also any star on GitHub is much appreciated) :))",
         "title": "Show HN: VideoShell – turn your terminal session into an MP4 video",
-        "updated_at": "2026-12-23T13:39:25Z",
+        "updated_at": "2026-12-25T13:07:46Z",
         "url": "https://github.com/ParzivalHack/VideoShell"
       },
       "source": "hackernews",
@@ -1195,7 +1343,7 @@
         "author": "zachgray",
         "comments": 11,
         "hn_url": "https://news.ycombinator.com/item?id=51017780",
-        "points": 11
+        "points": 12
       },
       "published_at": "2026-12-23T03:00:31Z",
       "raw": {
@@ -1244,11 +1392,11 @@
         "created_at_i": 1797994831,
         "num_comments": 11,
         "objectID": "51017780",
-        "points": 11,
+        "points": 12,
         "story_id": 51017780,
         "story_text": "If you&#x27;re interested in the lore:<p>I was inspired by Microsoft&#x27;s findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I&#x27;d take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn&#x27;t necessarily ideal, so I first replaced it with a single &quot;code mode&quot; tool via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding&#x2F;relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you&#x27;ve just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from OSS projects, and found that peered instances reliably complete the task faster and with less input&#x2F;output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this tool to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!",
         "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
-        "updated_at": "2026-12-25T04:19:59Z",
+        "updated_at": "2026-12-25T07:58:00Z",
         "url": "https://github.com/zachgrayio/freehands"
       },
       "source": "hackernews",
@@ -1560,134 +1708,6 @@
       "summary": "",
       "title": "US lawmakers vote for controls on AI chip exports to China",
       "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51001764",
-      "metadata": {
-        "author": "dwak",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51001764",
-        "points": 2
-      },
-      "published_at": "2026-12-22T04:20:25Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "dwak"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "I built Ursa Agent, a free (not open source) task scheduler for Windows. It performs basic task automation functions, while providing extra features to make these kinds of automations less of a hassle.<p>I've managed automated tasks on Windows via Windows Task Scheduler for decades.  It's fine for a couple of tasks, but when the job fleet grows much beyond that, the pain points start to become visible.<p>Ursa Agent started as a personal project to solve my specific pain points.  It's now at a stage that I think a wider audience may get value from it.<p>Some of what it does beyond Windows Task Scheduler:<p>• Saves stdout/stderr + exit code + run status for every task run.<p>• Gives you options for defining task success/failure beyond just exit code. Think robocopy.  Or a program that exits with code 0, but prints something to stderr.<p>• Gives you an &quot;at a glance&quot; view of the health of your tasks.<p>• Built-in task types for PowerShell (powershell/pwsh), <em>Python</em>, Node.js, C# script files, T-SQL, and plain programs/bat/cmd.<p>• Option to store your script(s) inline with the task definition.<p>• Options to install missing runtimes in an isolated environment; Runtimes may be isolated or shared.<p>• Secure secret storage (variables) and injection (environment).<p>• Variables &amp; Environment at the node and task level.<p>• Supports multiple triggers per task, including cron expression schedules, directory watch, and remote (http) triggers so your CI or monitoring systems can trigger tasks.<p>• Timeline view so you can see all upcoming scheduled runs, not just the next one.<p>It installs as a Windows service.  You manage it from the included desktop app or a browser on the same machine.\nThere is no sign-up, no license key, no telemetry, and no limit on the number of installs.<p>The business model:  Ursa Agent is free. Forever.\nUrsa Central is a separate paid product for managing multiple Ursa Agent nodes from one dashboard. It includes additional features such as version-controlled settings and task definitions plus alerts.\nIf an Ursa Central license lapses, each Agent continues running its own tasks without interruption. You do not need Central to run Agent (or multiple Agent nodes).<p>It's Windows x64 for now.  Other OSes are being considered.<p>It's built on .NET 11, written primarily in C#, with Razor Pages for the UI.<p>I'd like feedback, especially from people running job fleets on Windows servers. Happy to answer any questions."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Ursa Agent – a free task scheduler for Windows"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://confound-it.com/ursa"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_dwak",
-          "story_51001764",
-          "show_hn"
-        ],
-        "author": "dwak",
-        "created_at": "2026-12-22T04:20:25Z",
-        "created_at_i": 1797913225,
-        "num_comments": 0,
-        "objectID": "51001764",
-        "points": 2,
-        "story_id": 51001764,
-        "story_text": "I built Ursa Agent, a free (not open source) task scheduler for Windows. It performs basic task automation functions, while providing extra features to make these kinds of automations less of a hassle.<p>I&#x27;ve managed automated tasks on Windows via Windows Task Scheduler for decades.  It&#x27;s fine for a couple of tasks, but when the job fleet grows much beyond that, the pain points start to become visible.<p>Ursa Agent started as a personal project to solve my specific pain points.  It&#x27;s now at a stage that I think a wider audience may get value from it.<p>Some of what it does beyond Windows Task Scheduler:<p>• Saves stdout&#x2F;stderr + exit code + run status for every task run.<p>• Gives you options for defining task success&#x2F;failure beyond just exit code. Think robocopy.  Or a program that exits with code 0, but prints something to stderr.<p>• Gives you an &quot;at a glance&quot; view of the health of your tasks.<p>• Built-in task types for PowerShell (powershell&#x2F;pwsh), Python, Node.js, C# script files, T-SQL, and plain programs&#x2F;bat&#x2F;cmd.<p>• Option to store your script(s) inline with the task definition.<p>• Options to install missing runtimes in an isolated environment; Runtimes may be isolated or shared.<p>• Secure secret storage (variables) and injection (environment).<p>• Variables &amp; Environment at the node and task level.<p>• Supports multiple triggers per task, including cron expression schedules, directory watch, and remote (http) triggers so your CI or monitoring systems can trigger tasks.<p>• Timeline view so you can see all upcoming scheduled runs, not just the next one.<p>It installs as a Windows service.  You manage it from the included desktop app or a browser on the same machine.\nThere is no sign-up, no license key, no telemetry, and no limit on the number of installs.<p>The business model:  Ursa Agent is free. Forever.\nUrsa Central is a separate paid product for managing multiple Ursa Agent nodes from one dashboard. It includes additional features such as version-controlled settings and task definitions plus alerts.\nIf an Ursa Central license lapses, each Agent continues running its own tasks without interruption. You do not need Central to run Agent (or multiple Agent nodes).<p>It&#x27;s Windows x64 for now.  Other OSes are being considered.<p>It&#x27;s built on .NET 11, written primarily in C#, with Razor Pages for the UI.<p>I&#x27;d like feedback, especially from people running job fleets on Windows servers. Happy to answer any questions.",
-        "title": "Show HN: Ursa Agent – a free task scheduler for Windows",
-        "updated_at": "2026-12-22T05:13:15Z",
-        "url": "https://confound-it.com/ursa"
-      },
-      "source": "hackernews",
-      "summary": "I built Ursa Agent, a free (not open source) task scheduler for Windows. It performs basic task automation functions, while providing extra features to make these kinds of automations less of a hassle.<p>I&#x27;ve managed automated tasks on Windows via Windows Task Scheduler for decades.  It&#x27;s fine for a couple of tasks, but when the job fleet grows much beyond that, the pain points start to become visible.<p>Ursa Agent started as a personal project to solve my specific pain points.  It&#x27;s now at a stage that I think a wider audience may get value from it.<p>Some of what it does beyond Windows Task Scheduler:<p>• Saves stdout&#x2F;stderr + exit code + run status for every task run.<p>• Gives you options for defining task success&#x2F;failure beyond just exit code. Think robocopy.  Or a program that exits with code 0, but prints something to stderr.<p>• Gives you an &quot;at a glance&quot; view of the health of your tasks.<p>• Built-in task types for PowerShell (powershell&#x2F;pwsh), Python, Node.js, C# script files, T-SQL, and plain programs&#x2F;bat&#x2F;cmd.<p>• Option to store your script(s) inline with the task definition.<p>• Options to install missing runtimes in an isolated environment; Runtimes may be isolated or shared.<p>• Secure secret storage (variables) and injection (environment).<p>• Variables &amp; Environment at the node and task level.<p>• Supports multiple triggers per task, including cron expression schedules, directory watch, and remote (http) triggers so your CI or monitoring systems can trigger tasks.<p>• Timeline view so you can see all upcoming scheduled runs, not just the next one.<p>It installs as a Windows service.  You manage it from the included desktop app or a browser on the same machine.\nThere is no sign-up, no license key, no telemetry, and no limit on the number of installs.<p>The business model:  Ursa Agent is free. Forever.\nUrsa Central is a separate paid product for managing multiple Ursa Agent nodes from one dashboard. It includes additional features such as version-controlled settings and task definitions plus alerts.\nIf an Ursa Central license lapses, each Agent continues running its own tasks without interruption. You do not need Central to run Agent (or multiple Agent nodes).<p>It&#x27;s Windows x64 for now.  Other OSes are being considered.<p>It&#x27;s built on .NET 11, written primarily in C#, with Razor Pages for the UI.<p>I&#x27;d like feedback, especially from people running job fleets on Windows servers. Happy to answer any questions.",
-      "title": "Show HN: Ursa Agent – a free task scheduler for Windows",
-      "url": "https://confound-it.com/ursa"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:50997037",
-      "metadata": {
-        "author": "tijmentiming",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50997037",
-        "points": 3
-      },
-      "published_at": "2026-12-21T20:43:14Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "tijmentiming"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "I started with Eise before &quot;vibe-coding&quot; back in 2023, and implemented a combination of client side preprocessing in the browser, and a server-side fork of a <em>python</em> project (Planetary System Stacker) where all the difficult algorithms ran. This wasn't scalable. In the mean-time I was able to fork all algorithms to GPU shaders with the help of Claude. And now Eise is a worthy and fast competitor of Autostakkert! In my humble opinion :). If you don't have videos of planets, no worries, you can run a demo stack process by clicking &quot;try a sample Jupiter clip&quot;. Device support is mainly Desktop."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Planetary image stacking that runs in the browser with WebGPU"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://eise.app/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_tijmentiming",
-          "story_50997037",
-          "show_hn"
-        ],
-        "author": "tijmentiming",
-        "children": [
-          51001793,
-          50997345
-        ],
-        "created_at": "2026-12-21T20:43:14Z",
-        "created_at_i": 1797885794,
-        "num_comments": 1,
-        "objectID": "50997037",
-        "points": 3,
-        "story_id": 50997037,
-        "story_text": "I started with Eise before &quot;vibe-coding&quot; back in 2023, and implemented a combination of client side preprocessing in the browser, and a server-side fork of a python project (Planetary System Stacker) where all the difficult algorithms ran. This wasn&#x27;t scalable. In the mean-time I was able to fork all algorithms to GPU shaders with the help of Claude. And now Eise is a worthy and fast competitor of Autostakkert! In my humble opinion :). If you don&#x27;t have videos of planets, no worries, you can run a demo stack process by clicking &quot;try a sample Jupiter clip&quot;. Device support is mainly Desktop.",
-        "title": "Show HN: Planetary image stacking that runs in the browser with WebGPU",
-        "updated_at": "2026-12-22T04:26:45Z",
-        "url": "https://eise.app/"
-      },
-      "source": "hackernews",
-      "summary": "I started with Eise before &quot;vibe-coding&quot; back in 2023, and implemented a combination of client side preprocessing in the browser, and a server-side fork of a python project (Planetary System Stacker) where all the difficult algorithms ran. This wasn&#x27;t scalable. In the mean-time I was able to fork all algorithms to GPU shaders with the help of Claude. And now Eise is a worthy and fast competitor of Autostakkert! In my humble opinion :). If you don&#x27;t have videos of planets, no worries, you can run a demo stack process by clicking &quot;try a sample Jupiter clip&quot;. Device support is mainly Desktop.",
-      "title": "Show HN: Planetary image stacking that runs in the browser with WebGPU",
-      "url": "https://eise.app/"
     },
     {
       "analysis": {
@@ -2200,7 +2220,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-25T05:21:15.969429+00:00",
+  "generated_at": "2026-12-25T13:27:16.859344+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
