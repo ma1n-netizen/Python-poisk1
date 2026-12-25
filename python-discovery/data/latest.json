@@ -12,444 +12,446 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:nopacs",
+      "id": "pypi:motor-asm-samu",
       "metadata": {
-        "package_name": "nopacs"
+        "package_name": "motor-asm-samu"
       },
-      "published_at": "Thu, 24 Dec 2026 22:26:37 GMT",
+      "published_at": "Fri, 25 Dec 2026 04:55:43 GMT",
       "raw": {
-        "description": "Python client for the nopacs medical imaging archive's API",
-        "guid": "https://pypi.org/project/nopacs/",
-        "link": "https://pypi.org/project/nopacs/",
-        "pubDate": "Thu, 24 Dec 2026 22:26:37 GMT",
-        "title": "nopacs added to PyPI"
+        "description": "Motor matemático auto-compilable en Assembly SIMD (ARMv7 NEON, ARM64, x86_64) con fallback Python.",
+        "guid": "https://pypi.org/project/motor-asm-samu/",
+        "link": "https://pypi.org/project/motor-asm-samu/",
+        "pubDate": "Fri, 25 Dec 2026 04:55:43 GMT",
+        "title": "motor-asm-samu added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python client for the nopacs medical imaging archive's API",
-      "title": "nopacs",
-      "url": "https://pypi.org/project/nopacs/"
+      "summary": "Motor matemático auto-compilable en Assembly SIMD (ARMv7 NEON, ARM64, x86_64) con fallback Python.",
+      "title": "motor-asm-samu",
+      "url": "https://pypi.org/project/motor-asm-samu/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:idialab-ai",
+      "id": "pypi:selltape",
       "metadata": {
-        "package_name": "idialab-ai"
+        "package_name": "selltape"
       },
-      "published_at": "Thu, 24 Dec 2026 22:25:49 GMT",
+      "published_at": "Fri, 25 Dec 2026 04:53:56 GMT",
       "raw": {
-        "description": "AI engine for the idialab SaaS: design, listing, mockups and mockup prompts.",
-        "guid": "https://pypi.org/project/idialab-ai/",
-        "link": "https://pypi.org/project/idialab-ai/",
-        "pubDate": "Thu, 24 Dec 2026 22:25:49 GMT",
-        "title": "idialab-ai added to PyPI"
+        "author": "hello@selltape.io",
+        "description": "SellTape client: free token scan and x402-paid sell-side intelligence",
+        "guid": "https://pypi.org/project/selltape/",
+        "link": "https://pypi.org/project/selltape/",
+        "pubDate": "Fri, 25 Dec 2026 04:53:56 GMT",
+        "title": "selltape added to PyPI"
       },
       "source": "pypi",
-      "summary": "AI engine for the idialab SaaS: design, listing, mockups and mockup prompts.",
-      "title": "idialab-ai",
-      "url": "https://pypi.org/project/idialab-ai/"
+      "summary": "SellTape client: free token scan and x402-paid sell-side intelligence",
+      "title": "selltape",
+      "url": "https://pypi.org/project/selltape/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:machine-use",
+      "id": "pypi:portrait-photo-lint-mcp",
       "metadata": {
-        "package_name": "machine-use"
+        "package_name": "portrait-photo-lint-mcp"
       },
-      "published_at": "Thu, 24 Dec 2026 22:20:12 GMT",
+      "published_at": "Fri, 25 Dec 2026 04:53:43 GMT",
       "raw": {
-        "description": "Machine use: AI agents operating physical machines they weren't built or programmed for.",
-        "guid": "https://pypi.org/project/machine-use/",
-        "link": "https://pypi.org/project/machine-use/",
-        "pubDate": "Thu, 24 Dec 2026 22:20:12 GMT",
-        "title": "machine-use added to PyPI"
+        "author": "hello@looksmaxscale.com",
+        "description": "Local zero-dependency MCP server for portrait photo capture linting, deterministic 2D facial proportion math, and progress-photo comparability checks.",
+        "guid": "https://pypi.org/project/portrait-photo-lint-mcp/",
+        "link": "https://pypi.org/project/portrait-photo-lint-mcp/",
+        "pubDate": "Fri, 25 Dec 2026 04:53:43 GMT",
+        "title": "portrait-photo-lint-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Machine use: AI agents operating physical machines they weren't built or programmed for.",
-      "title": "machine-use",
-      "url": "https://pypi.org/project/machine-use/"
+      "summary": "Local zero-dependency MCP server for portrait photo capture linting, deterministic 2D facial proportion math, and progress-photo comparability checks.",
+      "title": "portrait-photo-lint-mcp",
+      "url": "https://pypi.org/project/portrait-photo-lint-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:benefitpredict-native",
+      "id": "pypi:remmap-skill-scan",
       "metadata": {
-        "package_name": "benefitpredict-native"
+        "package_name": "remmap-skill-scan"
       },
-      "published_at": "Thu, 24 Dec 2026 22:15:09 GMT",
+      "published_at": "Fri, 25 Dec 2026 04:52:42 GMT",
       "raw": {
-        "description": "Optional local calculation engine for the BenefitPredict Python reader",
-        "guid": "https://pypi.org/project/benefitpredict-native/",
-        "link": "https://pypi.org/project/benefitpredict-native/",
-        "pubDate": "Thu, 24 Dec 2026 22:15:09 GMT",
-        "title": "benefitpredict-native added to PyPI"
+        "author": "contact@remmap.com",
+        "description": "Offline, zero-dependency static security scanner for AI agent skills (SKILL.md), instruction files, agent manifests, and MCP configs.",
+        "guid": "https://pypi.org/project/remmap-skill-scan/",
+        "link": "https://pypi.org/project/remmap-skill-scan/",
+        "pubDate": "Fri, 25 Dec 2026 04:52:42 GMT",
+        "title": "remmap-skill-scan added to PyPI"
       },
       "source": "pypi",
-      "summary": "Optional local calculation engine for the BenefitPredict Python reader",
-      "title": "benefitpredict-native",
-      "url": "https://pypi.org/project/benefitpredict-native/"
+      "summary": "Offline, zero-dependency static security scanner for AI agent skills (SKILL.md), instruction files, agent manifests, and MCP configs.",
+      "title": "remmap-skill-scan",
+      "url": "https://pypi.org/project/remmap-skill-scan/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:tiktokapi-suprsonic",
+      "id": "pypi:hcslib",
       "metadata": {
-        "package_name": "tiktokapi-suprsonic"
+        "package_name": "hcslib"
       },
-      "published_at": "Thu, 24 Dec 2026 22:10:41 GMT",
+      "published_at": "Fri, 25 Dec 2026 04:51:40 GMT",
       "raw": {
-        "author": "support@suprsonic.ai",
-        "description": "Cloud-ready Python TikTok video, captions, profile, and transcription client without Playwright, Chromium, ms_token, cookies, or residential proxies.",
-        "guid": "https://pypi.org/project/tiktokapi-suprsonic/",
-        "link": "https://pypi.org/project/tiktokapi-suprsonic/",
-        "pubDate": "Thu, 24 Dec 2026 22:10:41 GMT",
-        "title": "tiktokapi-suprsonic added to PyPI"
+        "author": "liz.osborn@humancensys.com",
+        "description": "HCSLib: the shared setup library. Sets up new projects and catalogs and publishes generic parts.",
+        "guid": "https://pypi.org/project/hcslib/",
+        "link": "https://pypi.org/project/hcslib/",
+        "pubDate": "Fri, 25 Dec 2026 04:51:40 GMT",
+        "title": "hcslib added to PyPI"
       },
       "source": "pypi",
-      "summary": "Cloud-ready Python TikTok video, captions, profile, and transcription client without Playwright, Chromium, ms_token, cookies, or residential proxies.",
-      "title": "tiktokapi-suprsonic",
-      "url": "https://pypi.org/project/tiktokapi-suprsonic/"
+      "summary": "HCSLib: the shared setup library. Sets up new projects and catalogs and publishes generic parts.",
+      "title": "hcslib",
+      "url": "https://pypi.org/project/hcslib/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:systole-client",
+      "id": "pypi:brkraw-viewer-accel",
       "metadata": {
-        "package_name": "systole-client"
+        "package_name": "brkraw-viewer-accel"
       },
-      "published_at": "Thu, 24 Dec 2026 22:09:03 GMT",
+      "published_at": "Fri, 25 Dec 2026 04:49:36 GMT",
       "raw": {
-        "description": "Python client and worker for the Systole background job server",
-        "guid": "https://pypi.org/project/systole-client/",
-        "link": "https://pypi.org/project/systole-client/",
-        "pubDate": "Thu, 24 Dec 2026 22:09:03 GMT",
-        "title": "systole-client added to PyPI"
+        "description": "Rust 3D engine of the brkraw viewer",
+        "guid": "https://pypi.org/project/brkraw-viewer-accel/",
+        "link": "https://pypi.org/project/brkraw-viewer-accel/",
+        "pubDate": "Fri, 25 Dec 2026 04:49:36 GMT",
+        "title": "brkraw-viewer-accel added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python client and worker for the Systole background job server",
-      "title": "systole-client",
-      "url": "https://pypi.org/project/systole-client/"
+      "summary": "Rust 3D engine of the brkraw viewer",
+      "title": "brkraw-viewer-accel",
+      "url": "https://pypi.org/project/brkraw-viewer-accel/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:recondo",
+      "id": "pypi:node804-vcenter",
       "metadata": {
-        "package_name": "recondo"
+        "package_name": "node804-vcenter"
       },
-      "published_at": "Thu, 24 Dec 2026 22:06:44 GMT",
+      "published_at": "Fri, 25 Dec 2026 04:49:07 GMT",
       "raw": {
-        "description": "A cache for bytes that never change, on local disk or shared memory, with Arrow entries read through a memory map.",
-        "guid": "https://pypi.org/project/recondo/",
-        "link": "https://pypi.org/project/recondo/",
-        "pubDate": "Thu, 24 Dec 2026 22:06:44 GMT",
-        "title": "recondo added to PyPI"
+        "description": "Workflow-shaped, read-first MCP server for VMware vCenter / vSphere",
+        "guid": "https://pypi.org/project/node804-vcenter/",
+        "link": "https://pypi.org/project/node804-vcenter/",
+        "pubDate": "Fri, 25 Dec 2026 04:49:07 GMT",
+        "title": "node804-vcenter added to PyPI"
       },
       "source": "pypi",
-      "summary": "A cache for bytes that never change, on local disk or shared memory, with Arrow entries read through a memory map.",
-      "title": "recondo",
-      "url": "https://pypi.org/project/recondo/"
+      "summary": "Workflow-shaped, read-first MCP server for VMware vCenter / vSphere",
+      "title": "node804-vcenter",
+      "url": "https://pypi.org/project/node804-vcenter/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:litellm-saver",
+      "id": "pypi:ludishtein-match",
       "metadata": {
-        "package_name": "litellm-saver"
+        "package_name": "ludishtein-match"
       },
-      "published_at": "Thu, 24 Dec 2026 22:02:00 GMT",
+      "published_at": "Fri, 25 Dec 2026 04:48:48 GMT",
       "raw": {
-        "description": "Cuts the bill of a LiteLLM proxy by itself and shows how much it saved: prompt caching only when it pays, flex prices for calls that can wait, and cheaper models only after they pass trials on your own work.",
-        "guid": "https://pypi.org/project/litellm-saver/",
-        "link": "https://pypi.org/project/litellm-saver/",
-        "pubDate": "Thu, 24 Dec 2026 22:02:00 GMT",
-        "title": "litellm-saver added to PyPI"
+        "description": "Did you mean? Fast fuzzy string matching: the closest word in a list, near-duplicates, and the similarity of two strings. No dependencies.",
+        "guid": "https://pypi.org/project/ludishtein-match/",
+        "link": "https://pypi.org/project/ludishtein-match/",
+        "pubDate": "Fri, 25 Dec 2026 04:48:48 GMT",
+        "title": "ludishtein-match added to PyPI"
       },
       "source": "pypi",
-      "summary": "Cuts the bill of a LiteLLM proxy by itself and shows how much it saved: prompt caching only when it pays, flex prices for calls that can wait, and cheaper models only after they pass trials on your own work.",
-      "title": "litellm-saver",
-      "url": "https://pypi.org/project/litellm-saver/"
+      "summary": "Did you mean? Fast fuzzy string matching: the closest word in a list, near-duplicates, and the similarity of two strings. No dependencies.",
+      "title": "ludishtein-match",
+      "url": "https://pypi.org/project/ludishtein-match/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:packed-arena",
+      "id": "pypi:ht8-wiki-mcp",
       "metadata": {
-        "package_name": "packed-arena"
+        "package_name": "ht8-wiki-mcp"
       },
-      "published_at": "Thu, 24 Dec 2026 22:00:37 GMT",
+      "published_at": "Fri, 25 Dec 2026 04:48:48 GMT",
       "raw": {
-        "description": "Bounded packed expression arenas and structural rewrites",
-        "guid": "https://pypi.org/project/packed-arena/",
-        "link": "https://pypi.org/project/packed-arena/",
-        "pubDate": "Thu, 24 Dec 2026 22:00:37 GMT",
-        "title": "packed-arena added to PyPI"
+        "description": "HT8 Wiki MCP Server - 为 AI Agent 提供 HT8 MCU 选型与知识检索（BA45F 起步）",
+        "guid": "https://pypi.org/project/ht8-wiki-mcp/",
+        "link": "https://pypi.org/project/ht8-wiki-mcp/",
+        "pubDate": "Fri, 25 Dec 2026 04:48:48 GMT",
+        "title": "ht8-wiki-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Bounded packed expression arenas and structural rewrites",
-      "title": "packed-arena",
-      "url": "https://pypi.org/project/packed-arena/"
+      "summary": "HT8 Wiki MCP Server - 为 AI Agent 提供 HT8 MCU 选型与知识检索（BA45F 起步）",
+      "title": "ht8-wiki-mcp",
+      "url": "https://pypi.org/project/ht8-wiki-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:bridrail-fintech",
+      "id": "pypi:eikogram-cgm",
       "metadata": {
-        "package_name": "bridrail-fintech"
+        "package_name": "eikogram-cgm"
       },
-      "published_at": "Thu, 24 Dec 2026 22:00:01 GMT",
+      "published_at": "Fri, 25 Dec 2026 04:46:34 GMT",
       "raw": {
-        "description": "Payments in the Middle East from Python: a typed client for your own Bridrail gateway (mada, KNET, Apple Pay, Tabby and 17 providers)",
-        "guid": "https://pypi.org/project/bridrail-fintech/",
-        "link": "https://pypi.org/project/bridrail-fintech/",
-        "pubDate": "Thu, 24 Dec 2026 22:00:01 GMT",
-        "title": "bridrail-fintech added to PyPI"
+        "author": "open.source@ribose.com",
+        "description": "Python bindings for eikogram-cgm: CGM (ISO/IEC 8632) metafile model, clear-text encoding, WebCGM 2.1 validation and Eikogram drawing projection",
+        "guid": "https://pypi.org/project/eikogram-cgm/",
+        "link": "https://pypi.org/project/eikogram-cgm/",
+        "pubDate": "Fri, 25 Dec 2026 04:46:34 GMT",
+        "title": "eikogram-cgm added to PyPI"
       },
       "source": "pypi",
-      "summary": "Payments in the Middle East from Python: a typed client for your own Bridrail gateway (mada, KNET, Apple Pay, Tabby and 17 providers)",
-      "title": "bridrail-fintech",
-      "url": "https://pypi.org/project/bridrail-fintech/"
+      "summary": "Python bindings for eikogram-cgm: CGM (ISO/IEC 8632) metafile model, clear-text encoding, WebCGM 2.1 validation and Eikogram drawing projection",
+      "title": "eikogram-cgm",
+      "url": "https://pypi.org/project/eikogram-cgm/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:dtxpy",
+      "id": "pypi:fire-ai",
       "metadata": {
-        "package_name": "dtxpy"
+        "package_name": "fire-ai"
       },
-      "published_at": "Thu, 24 Dec 2026 21:59:19 GMT",
+      "published_at": "Fri, 25 Dec 2026 04:43:48 GMT",
       "raw": {
-        "description": "High-speed unified messaging SDK for Telegram, Bale, Soroush+, and Rubika",
-        "guid": "https://pypi.org/project/dtxpy/",
-        "link": "https://pypi.org/project/dtxpy/",
-        "pubDate": "Thu, 24 Dec 2026 21:59:19 GMT",
-        "title": "dtxpy added to PyPI"
+        "description": "Fast-compiling, memory-efficient deep learning framework in Rust with Python bindings",
+        "guid": "https://pypi.org/project/fire-ai/",
+        "link": "https://pypi.org/project/fire-ai/",
+        "pubDate": "Fri, 25 Dec 2026 04:43:48 GMT",
+        "title": "fire-ai added to PyPI"
       },
       "source": "pypi",
-      "summary": "High-speed unified messaging SDK for Telegram, Bale, Soroush+, and Rubika",
-      "title": "dtxpy",
-      "url": "https://pypi.org/project/dtxpy/"
+      "summary": "Fast-compiling, memory-efficient deep learning framework in Rust with Python bindings",
+      "title": "fire-ai",
+      "url": "https://pypi.org/project/fire-ai/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:rodlift-mcp",
+      "id": "pypi:lyrito-registry",
       "metadata": {
-        "package_name": "rodlift-mcp"
+        "package_name": "lyrito-registry"
       },
-      "published_at": "Thu, 24 Dec 2026 21:57:48 GMT",
+      "published_at": "Fri, 25 Dec 2026 04:42:47 GMT",
       "raw": {
-        "description": "The server of rodlift for AI assistants: sucker-rod pumping, multiphase well flow and black-oil fluid properties as tools of the Model Context Protocol.",
-        "guid": "https://pypi.org/project/rodlift-mcp/",
-        "link": "https://pypi.org/project/rodlift-mcp/",
-        "pubDate": "Thu, 24 Dec 2026 21:57:48 GMT",
-        "title": "rodlift-mcp added to PyPI"
+        "description": "Search and verify signed Lyrito Registry metadata for agent skills, plugins and MCP servers",
+        "guid": "https://pypi.org/project/lyrito-registry/",
+        "link": "https://pypi.org/project/lyrito-registry/",
+        "pubDate": "Fri, 25 Dec 2026 04:42:47 GMT",
+        "title": "lyrito-registry added to PyPI"
       },
       "source": "pypi",
-      "summary": "The server of rodlift for AI assistants: sucker-rod pumping, multiphase well flow and black-oil fluid properties as tools of the Model Context Protocol.",
-      "title": "rodlift-mcp",
-      "url": "https://pypi.org/project/rodlift-mcp/"
+      "summary": "Search and verify signed Lyrito Registry metadata for agent skills, plugins and MCP servers",
+      "title": "lyrito-registry",
+      "url": "https://pypi.org/project/lyrito-registry/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:django-cotizaciones",
+      "id": "pypi:ablihub",
       "metadata": {
-        "package_name": "django-cotizaciones"
+        "package_name": "ablihub"
       },
-      "published_at": "Thu, 24 Dec 2026 21:56:45 GMT",
+      "published_at": "Fri, 25 Dec 2026 04:38:37 GMT",
       "raw": {
-        "description": "Cotizaciones para Django: numeración por empresa, impuestos, estados y documento imprimible.",
-        "guid": "https://pypi.org/project/django-cotizaciones/",
-        "link": "https://pypi.org/project/django-cotizaciones/",
-        "pubDate": "Thu, 24 Dec 2026 21:56:45 GMT",
-        "title": "django-cotizaciones added to PyPI"
+        "description": "Official Python SDK & CLI for AbliHub (abli-1) — Anonymous Uncensored & Weight-Level Abliterated OpenAI-Compatible LLM API",
+        "guid": "https://pypi.org/project/ablihub/",
+        "link": "https://pypi.org/project/ablihub/",
+        "pubDate": "Fri, 25 Dec 2026 04:38:37 GMT",
+        "title": "ablihub added to PyPI"
       },
       "source": "pypi",
-      "summary": "Cotizaciones para Django: numeración por empresa, impuestos, estados y documento imprimible.",
-      "title": "django-cotizaciones",
-      "url": "https://pypi.org/project/django-cotizaciones/"
+      "summary": "Official Python SDK & CLI for AbliHub (abli-1) — Anonymous Uncensored & Weight-Level Abliterated OpenAI-Compatible LLM API",
+      "title": "ablihub",
+      "url": "https://pypi.org/project/ablihub/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:molic",
+      "id": "pypi:claude-exchange",
       "metadata": {
-        "package_name": "molic"
+        "package_name": "claude-exchange"
       },
-      "published_at": "Thu, 24 Dec 2026 21:55:34 GMT",
+      "published_at": "Fri, 25 Dec 2026 04:28:57 GMT",
       "raw": {
-        "author": "kammmran@tutamail.com",
-        "description": "Lightweight, AI-friendly chemistry data format: read, write, validate and convert molecules, proteins and spectra (PDB, CML, SDF, SMILES, XYZ)",
-        "guid": "https://pypi.org/project/molic/",
-        "link": "https://pypi.org/project/molic/",
-        "pubDate": "Thu, 24 Dec 2026 21:55:34 GMT",
-        "title": "molic added to PyPI"
+        "description": "Connects the Claude Code installs on all your computers and operating systems: MCP server, skill and command line",
+        "guid": "https://pypi.org/project/claude-exchange/",
+        "link": "https://pypi.org/project/claude-exchange/",
+        "pubDate": "Fri, 25 Dec 2026 04:28:57 GMT",
+        "title": "claude-exchange added to PyPI"
       },
       "source": "pypi",
-      "summary": "Lightweight, AI-friendly chemistry data format: read, write, validate and convert molecules, proteins and spectra (PDB, CML, SDF, SMILES, XYZ)",
-      "title": "molic",
-      "url": "https://pypi.org/project/molic/"
+      "summary": "Connects the Claude Code installs on all your computers and operating systems: MCP server, skill and command line",
+      "title": "claude-exchange",
+      "url": "https://pypi.org/project/claude-exchange/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:omnibus-engine",
+      "id": "pypi:rottenford",
       "metadata": {
-        "package_name": "omnibus-engine"
+        "package_name": "rottenford"
       },
-      "published_at": "Thu, 24 Dec 2026 21:50:11 GMT",
+      "published_at": "Fri, 25 Dec 2026 04:28:44 GMT",
       "raw": {
-        "description": "Omnibus — Governed multi-tier Knowledge Graph, hierarchical skill override plane, Bell-LaPadula MLS lattice, and local Obsidian vault harvester.",
-        "guid": "https://pypi.org/project/omnibus-engine/",
-        "link": "https://pypi.org/project/omnibus-engine/",
-        "pubDate": "Thu, 24 Dec 2026 21:50:11 GMT",
-        "title": "omnibus-engine added to PyPI"
+        "description": "Collect hundreds of responses to the same prompts and measure what repeats and what goes wrong.",
+        "guid": "https://pypi.org/project/rottenford/",
+        "link": "https://pypi.org/project/rottenford/",
+        "pubDate": "Fri, 25 Dec 2026 04:28:44 GMT",
+        "title": "rottenford added to PyPI"
       },
       "source": "pypi",
-      "summary": "Omnibus — Governed multi-tier Knowledge Graph, hierarchical skill override plane, Bell-LaPadula MLS lattice, and local Obsidian vault harvester.",
-      "title": "omnibus-engine",
-      "url": "https://pypi.org/project/omnibus-engine/"
+      "summary": "Collect hundreds of responses to the same prompts and measure what repeats and what goes wrong.",
+      "title": "rottenford",
+      "url": "https://pypi.org/project/rottenford/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:navig-tasks",
+      "id": "pypi:remmap-k8s-iac-audit",
       "metadata": {
-        "package_name": "navig-tasks"
+        "package_name": "remmap-k8s-iac-audit"
       },
-      "published_at": "Thu, 24 Dec 2026 21:49:19 GMT",
+      "published_at": "Fri, 25 Dec 2026 04:26:32 GMT",
       "raw": {
-        "author": "opensource@navig.run",
-        "description": "navig-tasks: project-scoped tasks, triggers, actions and a Telegram review loop for NAVIG.",
-        "guid": "https://pypi.org/project/navig-tasks/",
-        "link": "https://pypi.org/project/navig-tasks/",
-        "pubDate": "Thu, 24 Dec 2026 21:49:19 GMT",
-        "title": "navig-tasks added to PyPI"
+        "author": "contact@remmap.com",
+        "description": "Offline, zero-dependency security auditor for Kubernetes manifests, Helm values, and Terraform IaC configs (AWS, GCP, Azure, Cloudflare) with SARIF output, GitHub Action, and stdio MCP server.",
+        "guid": "https://pypi.org/project/remmap-k8s-iac-audit/",
+        "link": "https://pypi.org/project/remmap-k8s-iac-audit/",
+        "pubDate": "Fri, 25 Dec 2026 04:26:32 GMT",
+        "title": "remmap-k8s-iac-audit added to PyPI"
       },
       "source": "pypi",
-      "summary": "navig-tasks: project-scoped tasks, triggers, actions and a Telegram review loop for NAVIG.",
-      "title": "navig-tasks",
-      "url": "https://pypi.org/project/navig-tasks/"
+      "summary": "Offline, zero-dependency security auditor for Kubernetes manifests, Helm values, and Terraform IaC configs (AWS, GCP, Azure, Cloudflare) with SARIF output, GitHub Action, and stdio MCP server.",
+      "title": "remmap-k8s-iac-audit",
+      "url": "https://pypi.org/project/remmap-k8s-iac-audit/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:navig-signing",
+      "id": "pypi:platypus-client",
       "metadata": {
-        "package_name": "navig-signing"
+        "package_name": "platypus-client"
       },
-      "published_at": "Thu, 24 Dec 2026 21:49:14 GMT",
+      "published_at": "Fri, 25 Dec 2026 04:24:25 GMT",
       "raw": {
-        "description": "NAVIG signing — drive a project's Windows signing policy, verifier and release gate from NAVIG (read-only by default).",
-        "guid": "https://pypi.org/project/navig-signing/",
-        "link": "https://pypi.org/project/navig-signing/",
-        "pubDate": "Thu, 24 Dec 2026 21:49:14 GMT",
-        "title": "navig-signing added to PyPI"
+        "description": "Client for the REST API of a Platypus server",
+        "guid": "https://pypi.org/project/platypus-client/",
+        "link": "https://pypi.org/project/platypus-client/",
+        "pubDate": "Fri, 25 Dec 2026 04:24:25 GMT",
+        "title": "platypus-client added to PyPI"
       },
       "source": "pypi",
-      "summary": "NAVIG signing — drive a project's Windows signing policy, verifier and release gate from NAVIG (read-only by default).",
-      "title": "navig-signing",
-      "url": "https://pypi.org/project/navig-signing/"
+      "summary": "Client for the REST API of a Platypus server",
+      "title": "platypus-client",
+      "url": "https://pypi.org/project/platypus-client/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:navig-router",
+      "id": "pypi:poseidon-agent",
       "metadata": {
-        "package_name": "navig-router"
+        "package_name": "poseidon-agent"
       },
-      "published_at": "Thu, 24 Dec 2026 21:49:09 GMT",
+      "published_at": "Fri, 25 Dec 2026 04:23:23 GMT",
       "raw": {
-        "author": "opensource@navig.run",
-        "description": "NAVIG Router: one native OpenAI- and Anthropic-compatible LLM endpoint over every provider you already have keys for — aliases, fallbacks, retries, cost and latency accounting.",
-        "guid": "https://pypi.org/project/navig-router/",
-        "link": "https://pypi.org/project/navig-router/",
-        "pubDate": "Thu, 24 Dec 2026 21:49:09 GMT",
-        "title": "navig-router added to PyPI"
+        "description": "Deterministic phase-governed execution engine for Keel Nav.",
+        "guid": "https://pypi.org/project/poseidon-agent/",
+        "link": "https://pypi.org/project/poseidon-agent/",
+        "pubDate": "Fri, 25 Dec 2026 04:23:23 GMT",
+        "title": "poseidon-agent added to PyPI"
       },
       "source": "pypi",
-      "summary": "NAVIG Router: one native OpenAI- and Anthropic-compatible LLM endpoint over every provider you already have keys for — aliases, fallbacks, retries, cost and latency accounting.",
-      "title": "navig-router",
-      "url": "https://pypi.org/project/navig-router/"
+      "summary": "Deterministic phase-governed execution engine for Keel Nav.",
+      "title": "poseidon-agent",
+      "url": "https://pypi.org/project/poseidon-agent/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:navig-r2",
+      "id": "pypi:takemerge",
       "metadata": {
-        "package_name": "navig-r2"
+        "package_name": "takemerge"
       },
-      "published_at": "Thu, 24 Dec 2026 21:49:05 GMT",
+      "published_at": "Fri, 25 Dec 2026 04:22:16 GMT",
       "raw": {
-        "description": "NAVIG R2 — read and write single objects in a Cloudflare R2 bucket over its S3 endpoint, with vault credentials (read-only by default).",
-        "guid": "https://pypi.org/project/navig-r2/",
-        "link": "https://pypi.org/project/navig-r2/",
-        "pubDate": "Thu, 24 Dec 2026 21:49:05 GMT",
-        "title": "navig-r2 added to PyPI"
+        "description": "Record in parts. Publish as one. Gain-matched joining, gentle silence tightening and loudness mastering for multi-part voiceovers.",
+        "guid": "https://pypi.org/project/takemerge/",
+        "link": "https://pypi.org/project/takemerge/",
+        "pubDate": "Fri, 25 Dec 2026 04:22:16 GMT",
+        "title": "takemerge added to PyPI"
       },
       "source": "pypi",
-      "summary": "NAVIG R2 — read and write single objects in a Cloudflare R2 bucket over its S3 endpoint, with vault credentials (read-only by default).",
-      "title": "navig-r2",
-      "url": "https://pypi.org/project/navig-r2/"
+      "summary": "Record in parts. Publish as one. Gain-matched joining, gentle silence tightening and loudness mastering for multi-part voiceovers.",
+      "title": "takemerge",
+      "url": "https://pypi.org/project/takemerge/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:adalflow-runtime",
+      "id": "pypi:tauway",
       "metadata": {
-        "package_name": "adalflow-runtime"
+        "package_name": "tauway"
       },
-      "published_at": "Thu, 24 Dec 2026 21:48:52 GMT",
+      "published_at": "Fri, 25 Dec 2026 04:21:51 GMT",
       "raw": {
-        "description": "Runtime metadata for AdalFlow",
-        "guid": "https://pypi.org/project/adalflow-runtime/",
-        "link": "https://pypi.org/project/adalflow-runtime/",
-        "pubDate": "Thu, 24 Dec 2026 21:48:52 GMT",
-        "title": "adalflow-runtime added to PyPI"
+        "description": "Launch kit for Bittensor v11 subnets: scaffold, btauth/1 signing, hardened scoring, red-team gate, MCP facts server",
+        "guid": "https://pypi.org/project/tauway/",
+        "link": "https://pypi.org/project/tauway/",
+        "pubDate": "Fri, 25 Dec 2026 04:21:51 GMT",
+        "title": "tauway added to PyPI"
       },
       "source": "pypi",
-      "summary": "Runtime metadata for AdalFlow",
-      "title": "adalflow-runtime",
-      "url": "https://pypi.org/project/adalflow-runtime/"
+      "summary": "Launch kit for Bittensor v11 subnets: scaffold, btauth/1 signing, hardened scoring, red-team gate, MCP facts server",
+      "title": "tauway",
+      "url": "https://pypi.org/project/tauway/"
     },
     {
       "analysis": {
@@ -521,9 +523,9 @@
       "id": "hackernews:51043195",
       "metadata": {
         "author": "gigatexal",
-        "comments": 3,
+        "comments": 4,
         "hn_url": "https://news.ycombinator.com/item?id=51043195",
-        "points": 2
+        "points": 5
       },
       "published_at": "2026-12-24T21:47:17Z",
       "raw": {
@@ -555,19 +557,20 @@
         ],
         "author": "gigatexal",
         "children": [
-          51043595,
           51043386,
-          51043260
+          51043260,
+          51043595,
+          51044129
         ],
         "created_at": "2026-12-24T21:47:17Z",
         "created_at_i": 1798148837,
-        "num_comments": 3,
+        "num_comments": 4,
         "objectID": "51043195",
-        "points": 2,
+        "points": 5,
         "story_id": 51043195,
         "story_text": "I see interesting new languages springing up on the HN front page from time to time.<p>They’re novel. They’re interesting. But I think who cares? Claude’s frontier models can write Python better than I could. It can write 100 languages better than I can. I find no point in learning new languages instead I’m trying to move up the abstraction level to be more useful.<p>Are you all learning new languages? Still excited by them?",
         "title": "Ask HN: Do new languages matter in this age of LLMs?",
-        "updated_at": "2026-12-24T22:29:16Z"
+        "updated_at": "2026-12-25T04:32:30Z"
       },
       "source": "hackernews",
       "summary": "I see interesting new languages springing up on the HN front page from time to time.<p>They’re novel. They’re interesting. But I think who cares? Claude’s frontier models can write Python better than I could. It can write 100 languages better than I can. I find no point in learning new languages instead I’m trying to move up the abstraction level to be more useful.<p>Are you all learning new languages? Still excited by them?",
@@ -1245,7 +1248,7 @@
         "story_id": 51017780,
         "story_text": "If you&#x27;re interested in the lore:<p>I was inspired by Microsoft&#x27;s findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I&#x27;d take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn&#x27;t necessarily ideal, so I first replaced it with a single &quot;code mode&quot; tool via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding&#x2F;relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you&#x27;ve just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from OSS projects, and found that peered instances reliably complete the task faster and with less input&#x2F;output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this tool to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!",
         "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
-        "updated_at": "2026-12-24T05:06:14Z",
+        "updated_at": "2026-12-25T04:19:59Z",
         "url": "https://github.com/zachgrayio/freehands"
       },
       "source": "hackernews",
@@ -2197,7 +2200,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-24T22:42:01.745621+00:00",
+  "generated_at": "2026-12-25T05:21:15.969429+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
