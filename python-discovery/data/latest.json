@@ -1,6 +1,6 @@
 {
   "analyzer": {
-    "error": "Ollama request failed: timed out",
+    "error": "Model omitted or returned invalid analysis for 43 finding(s).",
     "model": "qwen2.5:0.5b",
     "provider": "ollama",
     "status": "error"
@@ -9,455 +9,812 @@
   "findings": [
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
-      "id": "pypi:aayanall",
+      "id": "pypi:open-timebuzzer",
       "metadata": {
-        "package_name": "aayanall"
+        "package_name": "open-timebuzzer"
       },
-      "published_at": "Sat, 26 Dec 2026 12:38:17 GMT",
+      "published_at": "Sat, 26 Dec 2026 21:33:04 GMT",
       "raw": {
-        "description": "All-in-One Python Toolkit",
-        "guid": "https://pypi.org/project/aayanall/",
-        "link": "https://pypi.org/project/aayanall/",
-        "pubDate": "Sat, 26 Dec 2026 12:38:17 GMT",
-        "title": "aayanall added to PyPI"
+        "description": "Python SDK for the usb-timeBuzzer device - https://timebuzzer.com/de/preise/",
+        "guid": "https://pypi.org/project/open-timebuzzer/",
+        "link": "https://pypi.org/project/open-timebuzzer/",
+        "pubDate": "Sat, 26 Dec 2026 21:33:04 GMT",
+        "title": "open-timebuzzer added to PyPI"
       },
       "source": "pypi",
-      "summary": "All-in-One Python Toolkit",
-      "title": "aayanall",
-      "url": "https://pypi.org/project/aayanall/"
+      "summary": "Python SDK for the usb-timeBuzzer device - https://timebuzzer.com/de/preise/",
+      "title": "open-timebuzzer",
+      "url": "https://pypi.org/project/open-timebuzzer/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
-      "id": "pypi:hindu-festival-calendar-2027",
+      "id": "pypi:caddforge-structure",
       "metadata": {
-        "package_name": "hindu-festival-calendar-2027"
+        "package_name": "caddforge-structure"
       },
-      "published_at": "Sat, 26 Dec 2026 12:37:14 GMT",
+      "published_at": "Sat, 26 Dec 2026 21:32:43 GMT",
       "raw": {
-        "author": "support@astroaum.in",
-        "description": "The 2027 date of 35 Hindu festivals for 234 cities in India and abroad, by each city's own sunrise and time zone.",
-        "guid": "https://pypi.org/project/hindu-festival-calendar-2027/",
-        "link": "https://pypi.org/project/hindu-festival-calendar-2027/",
-        "pubDate": "Sat, 26 Dec 2026 12:37:14 GMT",
-        "title": "hindu-festival-calendar-2027 added to PyPI"
+        "author": "manuel.sellner@idorsia.com, christoph.sager@idorsia.com",
+        "description": "Protein-ligand cofolding workflows (Cofoldia) for the CADDForge toolbox.",
+        "guid": "https://pypi.org/project/caddforge-structure/",
+        "link": "https://pypi.org/project/caddforge-structure/",
+        "pubDate": "Sat, 26 Dec 2026 21:32:43 GMT",
+        "title": "caddforge-structure added to PyPI"
       },
       "source": "pypi",
-      "summary": "The 2027 date of 35 Hindu festivals for 234 cities in India and abroad, by each city's own sunrise and time zone.",
-      "title": "hindu-festival-calendar-2027",
-      "url": "https://pypi.org/project/hindu-festival-calendar-2027/"
+      "summary": "Protein-ligand cofolding workflows (Cofoldia) for the CADDForge toolbox.",
+      "title": "caddforge-structure",
+      "url": "https://pypi.org/project/caddforge-structure/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
-      "id": "pypi:expertsmith",
+      "id": "pypi:parse-css",
       "metadata": {
-        "package_name": "expertsmith"
+        "package_name": "parse-css"
       },
-      "published_at": "Sat, 26 Dec 2026 12:34:00 GMT",
+      "published_at": "Sat, 26 Dec 2026 21:32:20 GMT",
       "raw": {
-        "description": "Build expert agents from a corpus: a book, an author's articles or a set of papers become a portable Agent Skill bundle, an MCP-servable corpus and a Claude Code plugin.",
-        "guid": "https://pypi.org/project/expertsmith/",
-        "link": "https://pypi.org/project/expertsmith/",
-        "pubDate": "Sat, 26 Dec 2026 12:34:00 GMT",
-        "title": "expertsmith added to PyPI"
+        "description": "Bounded, source-preserving CSS parsing for Python",
+        "guid": "https://pypi.org/project/parse-css/",
+        "link": "https://pypi.org/project/parse-css/",
+        "pubDate": "Sat, 26 Dec 2026 21:32:20 GMT",
+        "title": "parse-css added to PyPI"
       },
       "source": "pypi",
-      "summary": "Build expert agents from a corpus: a book, an author's articles or a set of papers become a portable Agent Skill bundle, an MCP-servable corpus and a Claude Code plugin.",
-      "title": "expertsmith",
-      "url": "https://pypi.org/project/expertsmith/"
+      "summary": "Bounded, source-preserving CSS parsing for Python",
+      "title": "parse-css",
+      "url": "https://pypi.org/project/parse-css/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
-      "id": "pypi:lagobind",
+      "id": "pypi:finite-cli",
       "metadata": {
-        "package_name": "lagobind"
+        "package_name": "finite-cli"
       },
-      "published_at": "Sat, 26 Dec 2026 12:32:33 GMT",
+      "published_at": "Sat, 26 Dec 2026 21:30:53 GMT",
       "raw": {
-        "author": "thescepticalrabbit@gmail.com",
-        "description": "Python bindings to Zig via Cython, for rabbits.",
-        "guid": "https://pypi.org/project/lagobind/",
-        "link": "https://pypi.org/project/lagobind/",
-        "pubDate": "Sat, 26 Dec 2026 12:32:33 GMT",
-        "title": "lagobind added to PyPI"
+        "author": "ayush438500@gmail.com",
+        "description": "A memento mori wallpaper generator",
+        "guid": "https://pypi.org/project/finite-cli/",
+        "link": "https://pypi.org/project/finite-cli/",
+        "pubDate": "Sat, 26 Dec 2026 21:30:53 GMT",
+        "title": "finite-cli added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python bindings to Zig via Cython, for rabbits.",
-      "title": "lagobind",
-      "url": "https://pypi.org/project/lagobind/"
+      "summary": "A memento mori wallpaper generator",
+      "title": "finite-cli",
+      "url": "https://pypi.org/project/finite-cli/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
-      "id": "pypi:date10k",
+      "id": "pypi:detect-secrets-rs",
       "metadata": {
-        "package_name": "date10k"
+        "package_name": "detect-secrets-rs"
       },
-      "published_at": "Sat, 26 Dec 2026 12:31:42 GMT",
+      "published_at": "Sat, 26 Dec 2026 21:27:36 GMT",
       "raw": {
-        "description": "Y10K Fast Date Calculator",
-        "guid": "https://pypi.org/project/date10k/",
-        "link": "https://pypi.org/project/date10k/",
-        "pubDate": "Sat, 26 Dec 2026 12:31:42 GMT",
-        "title": "date10k added to PyPI"
+        "description": "Fast, drop-in Rust port of Yelp's detect-secrets 1.5.0 with identical output",
+        "guid": "https://pypi.org/project/detect-secrets-rs/",
+        "link": "https://pypi.org/project/detect-secrets-rs/",
+        "pubDate": "Sat, 26 Dec 2026 21:27:36 GMT",
+        "title": "detect-secrets-rs added to PyPI"
       },
       "source": "pypi",
-      "summary": "Y10K Fast Date Calculator",
-      "title": "date10k",
-      "url": "https://pypi.org/project/date10k/"
+      "summary": "Fast, drop-in Rust port of Yelp's detect-secrets 1.5.0 with identical output",
+      "title": "detect-secrets-rs",
+      "url": "https://pypi.org/project/detect-secrets-rs/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
-      "id": "pypi:astilbe",
+      "id": "pypi:parse-ecma404",
       "metadata": {
-        "package_name": "astilbe"
+        "package_name": "parse-ecma404"
       },
-      "published_at": "Sat, 26 Dec 2026 12:31:14 GMT",
+      "published_at": "Sat, 26 Dec 2026 21:27:07 GMT",
       "raw": {
-        "description": "Train, evaluate and compress multi-vector (late-interaction, ColBERT-style) retrieval models with Sentence Transformers",
-        "guid": "https://pypi.org/project/astilbe/",
-        "link": "https://pypi.org/project/astilbe/",
-        "pubDate": "Sat, 26 Dec 2026 12:31:14 GMT",
-        "title": "astilbe added to PyPI"
+        "description": "Bounded, source-aware ECMA-404 JSON parsing for Python",
+        "guid": "https://pypi.org/project/parse-ecma404/",
+        "link": "https://pypi.org/project/parse-ecma404/",
+        "pubDate": "Sat, 26 Dec 2026 21:27:07 GMT",
+        "title": "parse-ecma404 added to PyPI"
       },
       "source": "pypi",
-      "summary": "Train, evaluate and compress multi-vector (late-interaction, ColBERT-style) retrieval models with Sentence Transformers",
-      "title": "astilbe",
-      "url": "https://pypi.org/project/astilbe/"
+      "summary": "Bounded, source-aware ECMA-404 JSON parsing for Python",
+      "title": "parse-ecma404",
+      "url": "https://pypi.org/project/parse-ecma404/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
-      "id": "pypi:gscore-sdk",
+      "id": "pypi:optio-storage",
       "metadata": {
-        "package_name": "gscore-sdk"
+        "package_name": "optio-storage"
       },
-      "published_at": "Sat, 26 Dec 2026 12:30:52 GMT",
+      "published_at": "Sat, 26 Dec 2026 21:26:22 GMT",
       "raw": {
-        "author": "444835641@qq.com, MingxuanGame@outlook.com",
-        "description": "Lightweight dual-mode plugin SDK and wire protocol for GsCore.",
-        "guid": "https://pypi.org/project/gscore-sdk/",
-        "link": "https://pypi.org/project/gscore-sdk/",
-        "pubDate": "Sat, 26 Dec 2026 12:30:52 GMT",
-        "title": "gscore-sdk added to PyPI"
+        "author": "kristof.csillag@deai-labs.com",
+        "description": "Where optio keeps its data: the storage object, the errors of its stores and the tests' tools",
+        "guid": "https://pypi.org/project/optio-storage/",
+        "link": "https://pypi.org/project/optio-storage/",
+        "pubDate": "Sat, 26 Dec 2026 21:26:22 GMT",
+        "title": "optio-storage added to PyPI"
       },
       "source": "pypi",
-      "summary": "Lightweight dual-mode plugin SDK and wire protocol for GsCore.",
-      "title": "gscore-sdk",
-      "url": "https://pypi.org/project/gscore-sdk/"
+      "summary": "Where optio keeps its data: the storage object, the errors of its stores and the tests' tools",
+      "title": "optio-storage",
+      "url": "https://pypi.org/project/optio-storage/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
-      "id": "pypi:splusx",
+      "id": "pypi:cairn-py",
       "metadata": {
-        "package_name": "splusx"
+        "package_name": "cairn-py"
       },
-      "published_at": "Sat, 26 Dec 2026 12:28:51 GMT",
+      "published_at": "Sat, 26 Dec 2026 21:24:40 GMT",
       "raw": {
-        "description": "Modern, fast, production-ready async Python framework & client for Soroush Plus Bot API",
-        "guid": "https://pypi.org/project/splusx/",
-        "link": "https://pypi.org/project/splusx/",
-        "pubDate": "Sat, 26 Dec 2026 12:28:51 GMT",
-        "title": "splusx added to PyPI"
+        "description": "Negation-explicit assumption-based truth maintenance (de Kleer ATMS) with Postgres persistence, REST API, and MCP server",
+        "guid": "https://pypi.org/project/cairn-py/",
+        "link": "https://pypi.org/project/cairn-py/",
+        "pubDate": "Sat, 26 Dec 2026 21:24:40 GMT",
+        "title": "cairn-py added to PyPI"
       },
       "source": "pypi",
-      "summary": "Modern, fast, production-ready async Python framework & client for Soroush Plus Bot API",
-      "title": "splusx",
-      "url": "https://pypi.org/project/splusx/"
+      "summary": "Negation-explicit assumption-based truth maintenance (de Kleer ATMS) with Postgres persistence, REST API, and MCP server",
+      "title": "cairn-py",
+      "url": "https://pypi.org/project/cairn-py/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
-      "id": "pypi:repofiles",
+      "id": "pypi:pyjo-prometheus",
       "metadata": {
-        "package_name": "repofiles"
+        "package_name": "pyjo-prometheus"
       },
-      "published_at": "Sat, 26 Dec 2026 12:27:11 GMT",
+      "published_at": "Sat, 26 Dec 2026 21:21:04 GMT",
       "raw": {
-        "description": "Dotfiles set up your computer. Repofiles set up your repos, and tell your AI agents the rules.",
-        "guid": "https://pypi.org/project/repofiles/",
-        "link": "https://pypi.org/project/repofiles/",
-        "pubDate": "Sat, 26 Dec 2026 12:27:11 GMT",
-        "title": "repofiles added to PyPI"
+        "author": "piotr.roszatycki@gmail.com",
+        "description": "Prometheus for Pyjoyment: the metrics of an application in the text format, for a scrape.",
+        "guid": "https://pypi.org/project/pyjo-prometheus/",
+        "link": "https://pypi.org/project/pyjo-prometheus/",
+        "pubDate": "Sat, 26 Dec 2026 21:21:04 GMT",
+        "title": "Pyjo-Prometheus added to PyPI"
       },
       "source": "pypi",
-      "summary": "Dotfiles set up your computer. Repofiles set up your repos, and tell your AI agents the rules.",
-      "title": "repofiles",
-      "url": "https://pypi.org/project/repofiles/"
+      "summary": "Prometheus for Pyjoyment: the metrics of an application in the text format, for a scrape.",
+      "title": "pyjo-prometheus",
+      "url": "https://pypi.org/project/pyjo-prometheus/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
-      "id": "pypi:hemobyte",
+      "id": "pypi:pyjo-opentelemetry",
       "metadata": {
-        "package_name": "hemobyte"
+        "package_name": "pyjo-opentelemetry"
       },
-      "published_at": "Sat, 26 Dec 2026 12:26:59 GMT",
+      "published_at": "Sat, 26 Dec 2026 21:20:53 GMT",
       "raw": {
-        "description": "A JavaScript engine for agents. Run scripts with Python tools, limits and checkpoints.",
-        "guid": "https://pypi.org/project/hemobyte/",
-        "link": "https://pypi.org/project/hemobyte/",
-        "pubDate": "Sat, 26 Dec 2026 12:26:59 GMT",
-        "title": "hemobyte added to PyPI"
+        "author": "piotr.roszatycki@gmail.com",
+        "description": "OpenTelemetry for Pyjoyment: the metrics of an application sent with OTLP, without an SDK.",
+        "guid": "https://pypi.org/project/pyjo-opentelemetry/",
+        "link": "https://pypi.org/project/pyjo-opentelemetry/",
+        "pubDate": "Sat, 26 Dec 2026 21:20:53 GMT",
+        "title": "Pyjo-OpenTelemetry added to PyPI"
       },
       "source": "pypi",
-      "summary": "A JavaScript engine for agents. Run scripts with Python tools, limits and checkpoints.",
-      "title": "hemobyte",
-      "url": "https://pypi.org/project/hemobyte/"
+      "summary": "OpenTelemetry for Pyjoyment: the metrics of an application sent with OTLP, without an SDK.",
+      "title": "pyjo-opentelemetry",
+      "url": "https://pypi.org/project/pyjo-opentelemetry/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
-      "id": "pypi:sf-process-governor",
+      "id": "pypi:gempub",
       "metadata": {
-        "package_name": "sf-process-governor"
+        "package_name": "gempub"
       },
-      "published_at": "Sat, 26 Dec 2026 12:22:04 GMT",
+      "published_at": "Sat, 26 Dec 2026 21:19:46 GMT",
       "raw": {
-        "description": "Resource-aware, self-healing, learning process mechanics for the SmartFamily agent fleet (IAIso Layer 0).",
-        "guid": "https://pypi.org/project/sf-process-governor/",
-        "link": "https://pypi.org/project/sf-process-governor/",
-        "pubDate": "Sat, 26 Dec 2026 12:22:04 GMT",
-        "title": "sf-process-governor added to PyPI"
+        "description": "Create, check and read Gempub (.gpub) e-books, and convert EPUB books to Gempub or Gemini capsules",
+        "guid": "https://pypi.org/project/gempub/",
+        "link": "https://pypi.org/project/gempub/",
+        "pubDate": "Sat, 26 Dec 2026 21:19:46 GMT",
+        "title": "gempub added to PyPI"
       },
       "source": "pypi",
-      "summary": "Resource-aware, self-healing, learning process mechanics for the SmartFamily agent fleet (IAIso Layer 0).",
-      "title": "sf-process-governor",
-      "url": "https://pypi.org/project/sf-process-governor/"
+      "summary": "Create, check and read Gempub (.gpub) e-books, and convert EPUB books to Gempub or Gemini capsules",
+      "title": "gempub",
+      "url": "https://pypi.org/project/gempub/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
-      "id": "pypi:tokor-windows-mcp",
+      "id": "pypi:dj-fresco",
       "metadata": {
-        "package_name": "tokor-windows-mcp"
+        "package_name": "dj-fresco"
       },
-      "published_at": "Sat, 26 Dec 2026 12:20:25 GMT",
+      "published_at": "Sat, 26 Dec 2026 21:19:17 GMT",
       "raw": {
-        "author": "jeogeoalukka@gmail.com",
-        "description": "Lightweight MCP Server for interacting with Windows Operating System.",
-        "guid": "https://pypi.org/project/tokor-windows-mcp/",
-        "link": "https://pypi.org/project/tokor-windows-mcp/",
-        "pubDate": "Sat, 26 Dec 2026 12:20:25 GMT",
-        "title": "tokor-windows-mcp added to PyPI"
+        "description": "Byte-identical fast paths for Django's UI layer: widget rendering, date and number formatting. Same templates, fewer microseconds.",
+        "guid": "https://pypi.org/project/dj-fresco/",
+        "link": "https://pypi.org/project/dj-fresco/",
+        "pubDate": "Sat, 26 Dec 2026 21:19:17 GMT",
+        "title": "dj-fresco added to PyPI"
       },
       "source": "pypi",
-      "summary": "Lightweight MCP Server for interacting with Windows Operating System.",
-      "title": "tokor-windows-mcp",
-      "url": "https://pypi.org/project/tokor-windows-mcp/"
+      "summary": "Byte-identical fast paths for Django's UI layer: widget rendering, date and number formatting. Same templates, fewer microseconds.",
+      "title": "dj-fresco",
+      "url": "https://pypi.org/project/dj-fresco/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
-      "id": "pypi:tempest-workers",
+      "id": "pypi:geochem",
       "metadata": {
-        "package_name": "tempest-workers"
+        "package_name": "geochem"
       },
-      "published_at": "Sat, 26 Dec 2026 12:17:19 GMT",
+      "published_at": "Sat, 26 Dec 2026 21:18:57 GMT",
       "raw": {
-        "description": "Message queues (FastStream) and background tasks (TaskIQ) without a web framework: typed events, retry topology, dead letters, deduplication, a leased scheduler, heartbeats and lag metrics.",
-        "guid": "https://pypi.org/project/tempest-workers/",
-        "link": "https://pypi.org/project/tempest-workers/",
-        "pubDate": "Sat, 26 Dec 2026 12:17:19 GMT",
-        "title": "tempest-workers added to PyPI"
+        "author": "jose@udec.cl",
+        "description": "A Python package for exploration, description, and analysis of geochemical data.",
+        "guid": "https://pypi.org/project/geochem/",
+        "link": "https://pypi.org/project/geochem/",
+        "pubDate": "Sat, 26 Dec 2026 21:18:57 GMT",
+        "title": "geochem added to PyPI"
       },
       "source": "pypi",
-      "summary": "Message queues (FastStream) and background tasks (TaskIQ) without a web framework: typed events, retry topology, dead letters, deduplication, a leased scheduler, heartbeats and lag metrics.",
-      "title": "tempest-workers",
-      "url": "https://pypi.org/project/tempest-workers/"
+      "summary": "A Python package for exploration, description, and analysis of geochemical data.",
+      "title": "geochem",
+      "url": "https://pypi.org/project/geochem/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
-      "id": "pypi:loanschedule",
+      "id": "pypi:xgsp-renter",
       "metadata": {
-        "package_name": "loanschedule"
+        "package_name": "xgsp-renter"
       },
-      "published_at": "Sat, 26 Dec 2026 12:15:58 GMT",
+      "published_at": "Sat, 26 Dec 2026 21:15:41 GMT",
       "raw": {
-        "description": "Loan amortisation schedules in Python: fixed-rate monthly annuity loans, exact Decimal money, and DataFrame-ready output",
-        "guid": "https://pypi.org/project/loanschedule/",
-        "link": "https://pypi.org/project/loanschedule/",
-        "pubDate": "Sat, 26 Dec 2026 12:15:58 GMT",
-        "title": "loanschedule added to PyPI"
+        "description": "Command line client for renting and operating Xiotic game servers",
+        "guid": "https://pypi.org/project/xgsp-renter/",
+        "link": "https://pypi.org/project/xgsp-renter/",
+        "pubDate": "Sat, 26 Dec 2026 21:15:41 GMT",
+        "title": "xgsp-renter added to PyPI"
       },
       "source": "pypi",
-      "summary": "Loan amortisation schedules in Python: fixed-rate monthly annuity loans, exact Decimal money, and DataFrame-ready output",
-      "title": "loanschedule",
-      "url": "https://pypi.org/project/loanschedule/"
+      "summary": "Command line client for renting and operating Xiotic game servers",
+      "title": "xgsp-renter",
+      "url": "https://pypi.org/project/xgsp-renter/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
-      "id": "pypi:chaladshop-monty-mcp-sandbox",
+      "id": "pypi:qtyparse",
       "metadata": {
-        "package_name": "chaladshop-monty-mcp-sandbox"
+        "package_name": "qtyparse"
       },
-      "published_at": "Sat, 26 Dec 2026 12:15:25 GMT",
+      "published_at": "Sat, 26 Dec 2026 21:13:48 GMT",
       "raw": {
-        "author": "hello@chaladshop.store",
-        "description": "Fail-closed AST & capability sandbox, deterministic safe-eval runner & 5-tool stdio MCP server for untrusted AI code. Zero dependencies.",
-        "guid": "https://pypi.org/project/chaladshop-monty-mcp-sandbox/",
-        "link": "https://pypi.org/project/chaladshop-monty-mcp-sandbox/",
-        "pubDate": "Sat, 26 Dec 2026 12:15:25 GMT",
-        "title": "chaladshop-monty-mcp-sandbox added to PyPI"
+        "description": "Extract mass, volume and count from product names in Russian, English and Kazakh",
+        "guid": "https://pypi.org/project/qtyparse/",
+        "link": "https://pypi.org/project/qtyparse/",
+        "pubDate": "Sat, 26 Dec 2026 21:13:48 GMT",
+        "title": "qtyparse added to PyPI"
       },
       "source": "pypi",
-      "summary": "Fail-closed AST & capability sandbox, deterministic safe-eval runner & 5-tool stdio MCP server for untrusted AI code. Zero dependencies.",
-      "title": "chaladshop-monty-mcp-sandbox",
-      "url": "https://pypi.org/project/chaladshop-monty-mcp-sandbox/"
+      "summary": "Extract mass, volume and count from product names in Russian, English and Kazakh",
+      "title": "qtyparse",
+      "url": "https://pypi.org/project/qtyparse/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
-      "id": "pypi:chaladshop-mcp-doctor",
+      "id": "pypi:seqframe",
       "metadata": {
-        "package_name": "chaladshop-mcp-doctor"
+        "package_name": "seqframe"
       },
-      "published_at": "Sat, 26 Dec 2026 12:15:22 GMT",
+      "published_at": "Sat, 26 Dec 2026 21:12:20 GMT",
       "raw": {
-        "author": "hello@chaladshop.store",
-        "description": "Zero-Dependency MCP Server & Agent Skill Health Auditor, Latency Benchmarker & stdio MCP Server",
-        "guid": "https://pypi.org/project/chaladshop-mcp-doctor/",
-        "link": "https://pypi.org/project/chaladshop-mcp-doctor/",
-        "pubDate": "Sat, 26 Dec 2026 12:15:22 GMT",
-        "title": "chaladshop-mcp-doctor added to PyPI"
+        "author": "info@ltbase.dev",
+        "description": "Ordered sequence algebra for Python: window functions, sequential grouping and ordered search over Arrow tables.",
+        "guid": "https://pypi.org/project/seqframe/",
+        "link": "https://pypi.org/project/seqframe/",
+        "pubDate": "Sat, 26 Dec 2026 21:12:20 GMT",
+        "title": "seqframe added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-Dependency MCP Server & Agent Skill Health Auditor, Latency Benchmarker & stdio MCP Server",
-      "title": "chaladshop-mcp-doctor",
-      "url": "https://pypi.org/project/chaladshop-mcp-doctor/"
+      "summary": "Ordered sequence algebra for Python: window functions, sequential grouping and ordered search over Arrow tables.",
+      "title": "seqframe",
+      "url": "https://pypi.org/project/seqframe/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
-      "id": "pypi:chaladshop-ai-referral-revenue-tracker",
+      "id": "pypi:paretoswarm",
       "metadata": {
-        "package_name": "chaladshop-ai-referral-revenue-tracker"
+        "package_name": "paretoswarm"
       },
-      "published_at": "Sat, 26 Dec 2026 12:15:17 GMT",
+      "published_at": "Sat, 26 Dec 2026 21:12:11 GMT",
       "raw": {
-        "author": "hello@chaladshop.store",
-        "description": "Local-first AI referral revenue attribution engine (ChatGPT, Claude, Perplexity, Gemini, Copilot), robots.txt/llms.txt discoverability auditor (AIR001-AIR010) & 5-tool read-only stdio MCP server. Zero dependencies.",
-        "guid": "https://pypi.org/project/chaladshop-ai-referral-revenue-tracker/",
-        "link": "https://pypi.org/project/chaladshop-ai-referral-revenue-tracker/",
-        "pubDate": "Sat, 26 Dec 2026 12:15:17 GMT",
-        "title": "chaladshop-ai-referral-revenue-tracker added to PyPI"
+        "description": "Automatic extreme value detection in time series: peaks over threshold, particle swarm optimization and goodness-of-fit tests.",
+        "guid": "https://pypi.org/project/paretoswarm/",
+        "link": "https://pypi.org/project/paretoswarm/",
+        "pubDate": "Sat, 26 Dec 2026 21:12:11 GMT",
+        "title": "paretoswarm added to PyPI"
       },
       "source": "pypi",
-      "summary": "Local-first AI referral revenue attribution engine (ChatGPT, Claude, Perplexity, Gemini, Copilot), robots.txt/llms.txt discoverability auditor (AIR001-AIR010) & 5-tool read-only stdio MCP server. Zero dependencies.",
-      "title": "chaladshop-ai-referral-revenue-tracker",
-      "url": "https://pypi.org/project/chaladshop-ai-referral-revenue-tracker/"
+      "summary": "Automatic extreme value detection in time series: peaks over threshold, particle swarm optimization and goodness-of-fit tests.",
+      "title": "paretoswarm",
+      "url": "https://pypi.org/project/paretoswarm/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
-      "id": "pypi:chaladshop-agent-audit-shield",
+      "id": "pypi:vcti-shader-outline",
       "metadata": {
-        "package_name": "chaladshop-agent-audit-shield"
+        "package_name": "vcti-shader-outline"
       },
-      "published_at": "Sat, 26 Dec 2026 12:15:13 GMT",
+      "published_at": "Sat, 26 Dec 2026 21:11:25 GMT",
       "raw": {
-        "author": "hello@chaladshop.store",
-        "description": "Fail-closed AI secret leak scanner, MCP & agent config hardener (Claude Code, Codex, OpenClaw, Hermes, Cursor, n8n), SARIF 2.1.0 + SHA-256 NDJSON audit exporter & 5-tool read-only stdio MCP server (AAS001-AAS010). Zero runtime dependencies.",
-        "guid": "https://pypi.org/project/chaladshop-agent-audit-shield/",
-        "link": "https://pypi.org/project/chaladshop-agent-audit-shield/",
-        "pubDate": "Sat, 26 Dec 2026 12:15:13 GMT",
-        "title": "chaladshop-agent-audit-shield added to PyPI"
+        "description": "The outline shader feature: the full-screen pass that draws an outline around the selected geometry on screen.",
+        "guid": "https://pypi.org/project/vcti-shader-outline/",
+        "link": "https://pypi.org/project/vcti-shader-outline/",
+        "pubDate": "Sat, 26 Dec 2026 21:11:25 GMT",
+        "title": "vcti-shader-outline added to PyPI"
       },
       "source": "pypi",
-      "summary": "Fail-closed AI secret leak scanner, MCP & agent config hardener (Claude Code, Codex, OpenClaw, Hermes, Cursor, n8n), SARIF 2.1.0 + SHA-256 NDJSON audit exporter & 5-tool read-only stdio MCP server (AAS001-AAS010). Zero runtime dependencies.",
-      "title": "chaladshop-agent-audit-shield",
-      "url": "https://pypi.org/project/chaladshop-agent-audit-shield/"
+      "summary": "The outline shader feature: the full-screen pass that draws an outline around the selected geometry on screen.",
+      "title": "vcti-shader-outline",
+      "url": "https://pypi.org/project/vcti-shader-outline/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
-      "id": "pypi:x-sched",
+      "id": "pypi:unofficial-whattomine",
       "metadata": {
-        "package_name": "x-sched"
+        "package_name": "unofficial-whattomine"
       },
-      "published_at": "Sat, 26 Dec 2026 12:14:56 GMT",
+      "published_at": "Sat, 26 Dec 2026 21:11:19 GMT",
       "raw": {
-        "description": "Microkernel GPU/CPU compute scheduler (x-kernel), performance kit, and bilingual real-time dashboard for research labs",
-        "guid": "https://pypi.org/project/x-sched/",
-        "link": "https://pypi.org/project/x-sched/",
-        "pubDate": "Sat, 26 Dec 2026 12:14:56 GMT",
-        "title": "x-sched added to PyPI"
+        "description": "Unofficial typed synchronous and asynchronous clients for the WhatToMine v1 API",
+        "guid": "https://pypi.org/project/unofficial-whattomine/",
+        "link": "https://pypi.org/project/unofficial-whattomine/",
+        "pubDate": "Sat, 26 Dec 2026 21:11:19 GMT",
+        "title": "unofficial-whattomine added to PyPI"
       },
       "source": "pypi",
-      "summary": "Microkernel GPU/CPU compute scheduler (x-kernel), performance kit, and bilingual real-time dashboard for research labs",
-      "title": "x-sched",
-      "url": "https://pypi.org/project/x-sched/"
+      "summary": "Unofficial typed synchronous and asynchronous clients for the WhatToMine v1 API",
+      "title": "unofficial-whattomine",
+      "url": "https://pypi.org/project/unofficial-whattomine/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
-      "id": "pypi:agentguardzen",
+      "id": "pypi:capibr-titulo-eleitor",
       "metadata": {
-        "package_name": "agentguardzen"
+        "package_name": "capibr-titulo-eleitor"
       },
-      "published_at": "Sat, 26 Dec 2026 12:11:57 GMT",
+      "published_at": "Sat, 26 Dec 2026 21:11:18 GMT",
       "raw": {
-        "description": "Hierarchical Budget Enforcement Gateway for Multi-Agent LLMs",
-        "guid": "https://pypi.org/project/agentguardzen/",
-        "link": "https://pypi.org/project/agentguardzen/",
-        "pubDate": "Sat, 26 Dec 2026 12:11:57 GMT",
-        "title": "agentguardzen added to PyPI"
+        "description": "Validação e geração de título de eleitor (número de inscrição eleitoral).",
+        "guid": "https://pypi.org/project/capibr-titulo-eleitor/",
+        "link": "https://pypi.org/project/capibr-titulo-eleitor/",
+        "pubDate": "Sat, 26 Dec 2026 21:11:18 GMT",
+        "title": "capibr-titulo-eleitor added to PyPI"
       },
       "source": "pypi",
-      "summary": "Hierarchical Budget Enforcement Gateway for Multi-Agent LLMs",
-      "title": "agentguardzen",
-      "url": "https://pypi.org/project/agentguardzen/"
+      "summary": "Validação e geração de título de eleitor (número de inscrição eleitoral).",
+      "title": "capibr-titulo-eleitor",
+      "url": "https://pypi.org/project/capibr-titulo-eleitor/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "status": "error"
+      },
+      "id": "hackernews:51065814",
+      "metadata": {
+        "author": "gweiss",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51065814",
+        "points": 1
+      },
+      "published_at": "2026-12-26T19:54:35Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "gweiss"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Hi everyone,<p>A big issue I have with AI is markdown files. I often find that it can be difficult for AI to really follow the instructions I provide consistently. For agentic coding loops, this deteriorates into loops of AI slop code that gets worse and worse as the codebase grows.<p>I built grasp ([<a href=\"https://github.com\" rel=\"nofollow\">https://github.com</a>](<a href=\"https://github.com\" rel=\"nofollow\">https://github.com</a>)) which replaces the `.md` file with `.lp` files. This allows rules to be first-class citizens in the codebase and be actionable. For a bit of background, a rule looks something like this:<p>```prolog\nviolation(&quot;no-direct-redis&quot;, File) :-\n    imports(File, &quot;redis&quot;),\n    File != &quot;app/redis_store.py&quot;.\n```<p>This is fairly simple to understand. It flags a violation if a file imports `redis` and that file isn't `app/redis_store.py`. Even better, `grasp` automatically infers rules like this from conventions your codebase already follows.<p>This structure is used to build rules which can then be programmatically checked using grasp on your codebase to provide fast and verifiable feedback. (It's also very fast!!)<p>Right now I support TypeScript, JavaScript, Go, Rust, <em>Python</em>, and Bash, and I'm looking to expand, improve, and grow the project.<p>If this sounds interesting, check it out!"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Grasp – Extract codebase .md files into actionable rules"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/GidiGumDrop/grasp"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_gweiss",
+          "story_51065814",
+          "show_hn"
+        ],
+        "author": "gweiss",
+        "created_at": "2026-12-26T19:54:35Z",
+        "created_at_i": 1798314875,
+        "num_comments": 0,
+        "objectID": "51065814",
+        "points": 1,
+        "story_id": 51065814,
+        "story_text": "Hi everyone,<p>A big issue I have with AI is markdown files. I often find that it can be difficult for AI to really follow the instructions I provide consistently. For agentic coding loops, this deteriorates into loops of AI slop code that gets worse and worse as the codebase grows.<p>I built grasp ([<a href=\"https:&#x2F;&#x2F;github.com\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com</a>](<a href=\"https:&#x2F;&#x2F;github.com\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com</a>)) which replaces the `.md` file with `.lp` files. This allows rules to be first-class citizens in the codebase and be actionable. For a bit of background, a rule looks something like this:<p>```prolog\nviolation(&quot;no-direct-redis&quot;, File) :-\n    imports(File, &quot;redis&quot;),\n    File != &quot;app&#x2F;redis_store.py&quot;.\n```<p>This is fairly simple to understand. It flags a violation if a file imports `redis` and that file isn&#x27;t `app&#x2F;redis_store.py`. Even better, `grasp` automatically infers rules like this from conventions your codebase already follows.<p>This structure is used to build rules which can then be programmatically checked using grasp on your codebase to provide fast and verifiable feedback. (It&#x27;s also very fast!!)<p>Right now I support TypeScript, JavaScript, Go, Rust, Python, and Bash, and I&#x27;m looking to expand, improve, and grow the project.<p>If this sounds interesting, check it out!",
+        "title": "Show HN: Grasp – Extract codebase .md files into actionable rules",
+        "updated_at": "2026-12-26T19:58:22Z",
+        "url": "https://github.com/GidiGumDrop/grasp"
+      },
+      "source": "hackernews",
+      "summary": "Hi everyone,<p>A big issue I have with AI is markdown files. I often find that it can be difficult for AI to really follow the instructions I provide consistently. For agentic coding loops, this deteriorates into loops of AI slop code that gets worse and worse as the codebase grows.<p>I built grasp ([<a href=\"https:&#x2F;&#x2F;github.com\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com</a>](<a href=\"https:&#x2F;&#x2F;github.com\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com</a>)) which replaces the `.md` file with `.lp` files. This allows rules to be first-class citizens in the codebase and be actionable. For a bit of background, a rule looks something like this:<p>```prolog\nviolation(&quot;no-direct-redis&quot;, File) :-\n    imports(File, &quot;redis&quot;),\n    File != &quot;app&#x2F;redis_store.py&quot;.\n```<p>This is fairly simple to understand. It flags a violation if a file imports `redis` and that file isn&#x27;t `app&#x2F;redis_store.py`. Even better, `grasp` automatically infers rules like this from conventions your codebase already follows.<p>This structure is used to build rules which can then be programmatically checked using grasp on your codebase to provide fast and verifiable feedback. (It&#x27;s also very fast!!)<p>Right now I support TypeScript, JavaScript, Go, Rust, Python, and Bash, and I&#x27;m looking to expand, improve, and grow the project.<p>If this sounds interesting, check it out!",
+      "title": "Show HN: Grasp – Extract codebase .md files into actionable rules",
+      "url": "https://github.com/GidiGumDrop/grasp"
+    },
+    {
+      "analysis": {
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "status": "error"
+      },
+      "id": "hackernews:51065374",
+      "metadata": {
+        "author": "dougcalobrisi",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51065374",
+        "points": 2
+      },
+      "published_at": "2026-12-26T19:19:30Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "dougcalobrisi"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "I'm building a game for our cats, which will follow the cats and use cheap projectors to project prey on the floor and lead the cats to an automatic feeder. So, I needed a camera I could control programmatically. The OBSBOT Tiny 2 Lite is relatively inexpensive at the moment, and has a motorized gimbal/PTZ.<p>I put this <em>Python</em> library together to aim it from code, CLI, MCP, etc. It's kinda fun to let an agent control it.<p>It doesn't need a driver and doesn't take over the camera, so you can still use the video stream in other programs while this controls it.<p>More details: <a href=\"https://doug.sh/posts/obsbot-tiny2/\" rel=\"nofollow\">https://doug.sh/posts/obsbot-tiny2/</a><p>Docs: <a href=\"https://doug.sh/docs/obsbot-tiny2/\" rel=\"nofollow\">https://doug.sh/docs/obsbot-tiny2/</a>"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Show HN: Control an OBSBOT Tiny 2 webcam from <em>Python</em> or an AI agent"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/dougcalobrisi/obsbot-tiny2"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_dougcalobrisi",
+          "story_51065374",
+          "show_hn"
+        ],
+        "author": "dougcalobrisi",
+        "children": [
+          51065435
+        ],
+        "created_at": "2026-12-26T19:19:30Z",
+        "created_at_i": 1798312770,
+        "num_comments": 1,
+        "objectID": "51065374",
+        "points": 2,
+        "story_id": 51065374,
+        "story_text": "I&#x27;m building a game for our cats, which will follow the cats and use cheap projectors to project prey on the floor and lead the cats to an automatic feeder. So, I needed a camera I could control programmatically. The OBSBOT Tiny 2 Lite is relatively inexpensive at the moment, and has a motorized gimbal&#x2F;PTZ.<p>I put this Python library together to aim it from code, CLI, MCP, etc. It&#x27;s kinda fun to let an agent control it.<p>It doesn&#x27;t need a driver and doesn&#x27;t take over the camera, so you can still use the video stream in other programs while this controls it.<p>More details: <a href=\"https:&#x2F;&#x2F;doug.sh&#x2F;posts&#x2F;obsbot-tiny2&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;doug.sh&#x2F;posts&#x2F;obsbot-tiny2&#x2F;</a><p>Docs: <a href=\"https:&#x2F;&#x2F;doug.sh&#x2F;docs&#x2F;obsbot-tiny2&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;doug.sh&#x2F;docs&#x2F;obsbot-tiny2&#x2F;</a>",
+        "title": "Show HN: Control an OBSBOT Tiny 2 webcam from Python or an AI agent",
+        "updated_at": "2026-12-26T19:31:53Z",
+        "url": "https://github.com/dougcalobrisi/obsbot-tiny2"
+      },
+      "source": "hackernews",
+      "summary": "I&#x27;m building a game for our cats, which will follow the cats and use cheap projectors to project prey on the floor and lead the cats to an automatic feeder. So, I needed a camera I could control programmatically. The OBSBOT Tiny 2 Lite is relatively inexpensive at the moment, and has a motorized gimbal&#x2F;PTZ.<p>I put this Python library together to aim it from code, CLI, MCP, etc. It&#x27;s kinda fun to let an agent control it.<p>It doesn&#x27;t need a driver and doesn&#x27;t take over the camera, so you can still use the video stream in other programs while this controls it.<p>More details: <a href=\"https:&#x2F;&#x2F;doug.sh&#x2F;posts&#x2F;obsbot-tiny2&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;doug.sh&#x2F;posts&#x2F;obsbot-tiny2&#x2F;</a><p>Docs: <a href=\"https:&#x2F;&#x2F;doug.sh&#x2F;docs&#x2F;obsbot-tiny2&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;doug.sh&#x2F;docs&#x2F;obsbot-tiny2&#x2F;</a>",
+      "title": "Show HN: Control an OBSBOT Tiny 2 webcam from Python or an AI agent",
+      "url": "https://github.com/dougcalobrisi/obsbot-tiny2"
+    },
+    {
+      "analysis": {
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "status": "error"
+      },
+      "id": "hackernews:51064758",
+      "metadata": {
+        "author": "Swag100",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51064758",
+        "points": 3
+      },
+      "published_at": "2026-12-26T18:34:15Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Swag100"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Show HN: Job Scout – An open-source <em>Python</em> toolkit for job discovery"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/Saptami191/Job-search"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_Swag100",
+          "story_51064758",
+          "show_hn"
+        ],
+        "author": "Swag100",
+        "children": [
+          51064764
+        ],
+        "created_at": "2026-12-26T18:34:15Z",
+        "created_at_i": 1798310055,
+        "num_comments": 0,
+        "objectID": "51064758",
+        "points": 3,
+        "story_id": 51064758,
+        "title": "Show HN: Job Scout – An open-source Python toolkit for job discovery",
+        "updated_at": "2026-12-26T19:46:06Z",
+        "url": "https://github.com/Saptami191/Job-search"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Show HN: Job Scout – An open-source Python toolkit for job discovery",
+      "url": "https://github.com/Saptami191/Job-search"
+    },
+    {
+      "analysis": {
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "status": "error"
+      },
+      "id": "hackernews:51061816",
+      "metadata": {
+        "author": "themaxdavitt",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51061816",
+        "points": 1
+      },
+      "published_at": "2026-12-26T15:05:07Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "themaxdavitt"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Ticky: <em>Python</em>ic language that compiles to Factorio blueprints"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://trentmkelly.github.io/ticky/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_themaxdavitt",
+          "story_51061816"
+        ],
+        "author": "themaxdavitt",
+        "created_at": "2026-12-26T15:05:07Z",
+        "created_at_i": 1798297507,
+        "num_comments": 0,
+        "objectID": "51061816",
+        "points": 1,
+        "story_id": 51061816,
+        "title": "Ticky: Pythonic language that compiles to Factorio blueprints",
+        "updated_at": "2026-12-26T15:09:35Z",
+        "url": "https://trentmkelly.github.io/ticky/"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Ticky: Pythonic language that compiles to Factorio blueprints",
+      "url": "https://trentmkelly.github.io/ticky/"
+    },
+    {
+      "analysis": {
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "status": "error"
+      },
+      "id": "hackernews:51061366",
+      "metadata": {
+        "author": "project_silenc",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51061366",
+        "points": 1
+      },
+      "published_at": "2026-12-26T14:24:27Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "project_silenc"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "I was concerned about the changing the search engines with AI and showing fake information and tracking happening and it create a privacy problem while searching and for general search it is almost like providing your room key to someone else. This is the point of intersection for someone who researches on web daily find some informative works read web pages and enjoy reading and here AI disturbed that place and this is why i created AXIOM which is a new search engine which works on what needed. Anyone who wants to access it can go and use it for general search anytime and for research we are still improving the quality so that it can work better for this type of works. It combines the raw network execution velocity of Rust with state-of-the-art AI transformer models in <em>Python</em> to ingest, refine, and index millions of domain-specific semantic facts into vector space.<p>You can access it live on: https://aromaxiom.vercel.app/"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Built AXIOM a new search engine with vector embedding and bm25"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_project_silenc",
+          "story_51061366",
+          "ask_hn"
+        ],
+        "author": "project_silenc",
+        "created_at": "2026-12-26T14:24:27Z",
+        "created_at_i": 1798295067,
+        "num_comments": 0,
+        "objectID": "51061366",
+        "points": 1,
+        "story_id": 51061366,
+        "story_text": "I was concerned about the changing the search engines with AI and showing fake information and tracking happening and it create a privacy problem while searching and for general search it is almost like providing your room key to someone else. This is the point of intersection for someone who researches on web daily find some informative works read web pages and enjoy reading and here AI disturbed that place and this is why i created AXIOM which is a new search engine which works on what needed. Anyone who wants to access it can go and use it for general search anytime and for research we are still improving the quality so that it can work better for this type of works. It combines the raw network execution velocity of Rust with state-of-the-art AI transformer models in Python to ingest, refine, and index millions of domain-specific semantic facts into vector space.<p>You can access it live on: https:&#x2F;&#x2F;aromaxiom.vercel.app&#x2F;",
+        "title": "Built AXIOM a new search engine with vector embedding and bm25",
+        "updated_at": "2026-12-26T14:27:49Z"
+      },
+      "source": "hackernews",
+      "summary": "I was concerned about the changing the search engines with AI and showing fake information and tracking happening and it create a privacy problem while searching and for general search it is almost like providing your room key to someone else. This is the point of intersection for someone who researches on web daily find some informative works read web pages and enjoy reading and here AI disturbed that place and this is why i created AXIOM which is a new search engine which works on what needed. Anyone who wants to access it can go and use it for general search anytime and for research we are still improving the quality so that it can work better for this type of works. It combines the raw network execution velocity of Rust with state-of-the-art AI transformer models in Python to ingest, refine, and index millions of domain-specific semantic facts into vector space.<p>You can access it live on: https:&#x2F;&#x2F;aromaxiom.vercel.app&#x2F;",
+      "title": "Built AXIOM a new search engine with vector embedding and bm25",
+      "url": "https://news.ycombinator.com/item?id=51061366"
+    },
+    {
+      "analysis": {
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "status": "error"
+      },
+      "id": "hackernews:51060881",
+      "metadata": {
+        "author": "bytedev82",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51060881",
+        "points": 1
+      },
+      "published_at": "2026-12-26T13:34:54Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "bytedev82"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Running Linux 6.18 and <em>Python</em> 3.12 on the ESP32-S31"
+          },
+          "url": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "https://circuitdigest.com/news/esp32-s31-runs-linux-6-18-and-<em>python</em>-3-12-in-espressifs-new-developer-preview"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_bytedev82",
+          "story_51060881"
+        ],
+        "author": "bytedev82",
+        "created_at": "2026-12-26T13:34:54Z",
+        "created_at_i": 1798292094,
+        "num_comments": 0,
+        "objectID": "51060881",
+        "points": 1,
+        "story_id": 51060881,
+        "title": "Running Linux 6.18 and Python 3.12 on the ESP32-S31",
+        "updated_at": "2026-12-26T18:32:06Z",
+        "url": "https://circuitdigest.com/news/esp32-s31-runs-linux-6-18-and-python-3-12-in-espressifs-new-developer-preview"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Running Linux 6.18 and Python 3.12 on the ESP32-S31",
+      "url": "https://circuitdigest.com/news/esp32-s31-runs-linux-6-18-and-python-3-12-in-espressifs-new-developer-preview"
+    },
+    {
+      "analysis": {
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51054189",
@@ -512,7 +869,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51052350",
@@ -570,7 +927,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51051134",
@@ -626,7 +983,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51050695",
@@ -691,7 +1048,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51048380",
@@ -760,7 +1117,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51046897",
@@ -828,7 +1185,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51043226",
@@ -890,7 +1247,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51043195",
@@ -930,9 +1287,9 @@
         ],
         "author": "gigatexal",
         "children": [
-          51050619,
           51043386,
           51043260,
+          51050619,
           51043595,
           51047201,
           51044129,
@@ -947,7 +1304,7 @@
         "story_id": 51043195,
         "story_text": "I see interesting new languages springing up on the HN front page from time to time.<p>They’re novel. They’re interesting. But I think who cares? Claude’s frontier models can write Python better than I could. It can write 100 languages better than I can. I find no point in learning new languages instead I’m trying to move up the abstraction level to be more useful.<p>Are you all learning new languages? Still excited by them?",
         "title": "Ask HN: Do new languages matter in this age of LLMs?",
-        "updated_at": "2026-12-26T02:51:48Z"
+        "updated_at": "2026-12-26T20:05:50Z"
       },
       "source": "hackernews",
       "summary": "I see interesting new languages springing up on the HN front page from time to time.<p>They’re novel. They’re interesting. But I think who cares? Claude’s frontier models can write Python better than I could. It can write 100 languages better than I can. I find no point in learning new languages instead I’m trying to move up the abstraction level to be more useful.<p>Are you all learning new languages? Still excited by them?",
@@ -956,7 +1313,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51039163",
@@ -964,7 +1321,7 @@
         "author": "qtqtqt",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=51039163",
-        "points": 1
+        "points": 3
       },
       "published_at": "2026-12-24T15:56:23Z",
       "raw": {
@@ -998,10 +1355,10 @@
         "created_at_i": 1798127783,
         "num_comments": 0,
         "objectID": "51039163",
-        "points": 1,
+        "points": 3,
         "story_id": 51039163,
         "title": "CPython: Stable ABI for Free-Threaded Builds",
-        "updated_at": "2026-12-24T16:00:16Z",
+        "updated_at": "2026-12-26T16:12:20Z",
         "url": "https://blog.python.org/2026/12/abi3t/"
       },
       "source": "hackernews",
@@ -1011,7 +1368,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51038332",
@@ -1076,7 +1433,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51035585",
@@ -1141,7 +1498,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51032897",
@@ -1199,7 +1556,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51031704",
@@ -1255,7 +1612,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51031691",
@@ -1314,398 +1671,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51031553",
-      "metadata": {
-        "author": "hectorrrt",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51031553",
-        "points": 2
-      },
-      "published_at": "2026-12-24T01:08:46Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "hectorrrt"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "I stitched together an open source alternative to ElevenLabs Dubbing v2.5 + Lipsync.<p>- Music and background audio separation: <em>python</em>-audio-separator<p>- Face detection, tracking, and speaker identification: RetinaFace-PyTorch, OC-SORT, and Light-ASD<p>- Transcription, translation and voice cues: whisper-large-v3-turbo and AGENTS.md<p>- Voice cloning and dubbing: OpenVoiceV2 (timbre transfer to avoid accent bleed) and Fish Audio Drama 3<p>- Lip-sync: TBDub"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Open-source video dubbing and lip-sync"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://hectorrguez.github.io/libredub/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_hectorrrt",
-          "story_51031553",
-          "show_hn"
-        ],
-        "author": "hectorrrt",
-        "children": [
-          51049136,
-          51046710
-        ],
-        "created_at": "2026-12-24T01:08:46Z",
-        "created_at_i": 1798074526,
-        "num_comments": 0,
-        "objectID": "51031553",
-        "points": 2,
-        "story_id": 51031553,
-        "story_text": "I stitched together an open source alternative to ElevenLabs Dubbing v2.5 + Lipsync.<p>- Music and background audio separation: python-audio-separator<p>- Face detection, tracking, and speaker identification: RetinaFace-PyTorch, OC-SORT, and Light-ASD<p>- Transcription, translation and voice cues: whisper-large-v3-turbo and AGENTS.md<p>- Voice cloning and dubbing: OpenVoiceV2 (timbre transfer to avoid accent bleed) and Fish Audio Drama 3<p>- Lip-sync: TBDub",
-        "title": "Show HN: Open-source video dubbing and lip-sync",
-        "updated_at": "2026-12-25T13:06:46Z",
-        "url": "https://hectorrguez.github.io/libredub/"
-      },
-      "source": "hackernews",
-      "summary": "I stitched together an open source alternative to ElevenLabs Dubbing v2.5 + Lipsync.<p>- Music and background audio separation: python-audio-separator<p>- Face detection, tracking, and speaker identification: RetinaFace-PyTorch, OC-SORT, and Light-ASD<p>- Transcription, translation and voice cues: whisper-large-v3-turbo and AGENTS.md<p>- Voice cloning and dubbing: OpenVoiceV2 (timbre transfer to avoid accent bleed) and Fish Audio Drama 3<p>- Lip-sync: TBDub",
-      "title": "Show HN: Open-source video dubbing and lip-sync",
-      "url": "https://hectorrguez.github.io/libredub/"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51027990",
-      "metadata": {
-        "author": "arthurffht",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51027990",
-        "points": 1
-      },
-      "published_at": "2026-12-23T19:50:04Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "arthurffht"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Irpf-local – Offline, zero-dep <em>Python</em> workbench for Brazilian IRPF"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/arthurffht/irpf-local"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_arthurffht",
-          "story_51027990"
-        ],
-        "author": "arthurffht",
-        "children": [
-          51027995
-        ],
-        "created_at": "2026-12-23T19:50:04Z",
-        "created_at_i": 1798055404,
-        "num_comments": 0,
-        "objectID": "51027990",
-        "points": 1,
-        "story_id": 51027990,
-        "title": "Irpf-local – Offline, zero-dep Python workbench for Brazilian IRPF",
-        "updated_at": "2026-12-23T19:51:57Z",
-        "url": "https://github.com/arthurffht/irpf-local"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Irpf-local – Offline, zero-dep Python workbench for Brazilian IRPF",
-      "url": "https://github.com/arthurffht/irpf-local"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51021839",
-      "metadata": {
-        "author": "ParzivalHack",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51021839",
-        "points": 6
-      },
-      "published_at": "2026-12-23T12:00:13Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "ParzivalHack"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Hey HN, today i wanted to share a tool i made, called VideoShell.<p>Ever reproduced a bug for a colleague, or recorded a PoC video for a vulnerability report, and after ten tries you realized you weren't even recording your screen? Or you messed up the last command you typed, and had to restart the whole video from the beginning? Yeah lol...<p>That's why i created VideoShell, an open source <em>Python</em> CLI tool (and library), that records your terminal session (locally, of course) while you work, and then turns it into an MP4 video, with your exact commands being typed live, followed by their verbatim outputs. No screen recording needed, your commands never get run again, and if you get a notification from an app halfway through, you wont have to restart everything from scratch :)<p>Here's pretty much how it works:<p><pre><code>  videoshell start\n  (do your thing)\n  videoshell stop\n  videoshell --generate --title &quot;My PoC&quot;\n</code></pre>\nAnd from that same recording, you can also:<p>- pick between 6 terminal themes (macOS, Windows, Debian, Ubuntu, Kali and Arch)\n- set a custom title and title color\n- speed up the replay, and cut long pauses in between commands\n- mask sensitive stuff with --redact, and your paths with --hide-path (still, rewatch every video before posting it, you never know xD)<p>It's great for PoC videos, bug and vulnerability reports, tutorials, documentation and courses.<p>You can get it with a simple &quot;pip install videoshell&quot; on Windows and Linux (on macOS, you can install it from source for now, still super easy, i promise).<p>So if that sounds like something that would help, give it a try, let me know if anything breaks, and ofc feel free to open a PR anytime (also any star on GitHub is much appreciated) :))"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: VideoShell – turn your terminal session into an MP4 video"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/ParzivalHack/VideoShell"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_ParzivalHack",
-          "story_51021839",
-          "show_hn"
-        ],
-        "author": "ParzivalHack",
-        "children": [
-          51049147
-        ],
-        "created_at": "2026-12-23T12:00:13Z",
-        "created_at_i": 1798027213,
-        "num_comments": 0,
-        "objectID": "51021839",
-        "points": 6,
-        "story_id": 51021839,
-        "story_text": "Hey HN, today i wanted to share a tool i made, called VideoShell.<p>Ever reproduced a bug for a colleague, or recorded a PoC video for a vulnerability report, and after ten tries you realized you weren&#x27;t even recording your screen? Or you messed up the last command you typed, and had to restart the whole video from the beginning? Yeah lol...<p>That&#x27;s why i created VideoShell, an open source Python CLI tool (and library), that records your terminal session (locally, of course) while you work, and then turns it into an MP4 video, with your exact commands being typed live, followed by their verbatim outputs. No screen recording needed, your commands never get run again, and if you get a notification from an app halfway through, you wont have to restart everything from scratch :)<p>Here&#x27;s pretty much how it works:<p><pre><code>  videoshell start\n  (do your thing)\n  videoshell stop\n  videoshell --generate --title &quot;My PoC&quot;\n</code></pre>\nAnd from that same recording, you can also:<p>- pick between 6 terminal themes (macOS, Windows, Debian, Ubuntu, Kali and Arch)\n- set a custom title and title color\n- speed up the replay, and cut long pauses in between commands\n- mask sensitive stuff with --redact, and your paths with --hide-path (still, rewatch every video before posting it, you never know xD)<p>It&#x27;s great for PoC videos, bug and vulnerability reports, tutorials, documentation and courses.<p>You can get it with a simple &quot;pip install videoshell&quot; on Windows and Linux (on macOS, you can install it from source for now, still super easy, i promise).<p>So if that sounds like something that would help, give it a try, let me know if anything breaks, and ofc feel free to open a PR anytime (also any star on GitHub is much appreciated) :))",
-        "title": "Show HN: VideoShell – turn your terminal session into an MP4 video",
-        "updated_at": "2026-12-25T13:07:46Z",
-        "url": "https://github.com/ParzivalHack/VideoShell"
-      },
-      "source": "hackernews",
-      "summary": "Hey HN, today i wanted to share a tool i made, called VideoShell.<p>Ever reproduced a bug for a colleague, or recorded a PoC video for a vulnerability report, and after ten tries you realized you weren&#x27;t even recording your screen? Or you messed up the last command you typed, and had to restart the whole video from the beginning? Yeah lol...<p>That&#x27;s why i created VideoShell, an open source Python CLI tool (and library), that records your terminal session (locally, of course) while you work, and then turns it into an MP4 video, with your exact commands being typed live, followed by their verbatim outputs. No screen recording needed, your commands never get run again, and if you get a notification from an app halfway through, you wont have to restart everything from scratch :)<p>Here&#x27;s pretty much how it works:<p><pre><code>  videoshell start\n  (do your thing)\n  videoshell stop\n  videoshell --generate --title &quot;My PoC&quot;\n</code></pre>\nAnd from that same recording, you can also:<p>- pick between 6 terminal themes (macOS, Windows, Debian, Ubuntu, Kali and Arch)\n- set a custom title and title color\n- speed up the replay, and cut long pauses in between commands\n- mask sensitive stuff with --redact, and your paths with --hide-path (still, rewatch every video before posting it, you never know xD)<p>It&#x27;s great for PoC videos, bug and vulnerability reports, tutorials, documentation and courses.<p>You can get it with a simple &quot;pip install videoshell&quot; on Windows and Linux (on macOS, you can install it from source for now, still super easy, i promise).<p>So if that sounds like something that would help, give it a try, let me know if anything breaks, and ofc feel free to open a PR anytime (also any star on GitHub is much appreciated) :))",
-      "title": "Show HN: VideoShell – turn your terminal session into an MP4 video",
-      "url": "https://github.com/ParzivalHack/VideoShell"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51018192",
-      "metadata": {
-        "author": "sottol",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51018192",
-        "points": 2
-      },
-      "published_at": "2026-12-23T04:00:49Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "sottol"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "PCB/DC uses <em>Python</em> code to describe a PCB design - components, connections, placement constraints and electrical requirements. The framework will then take this spec, place, route and generate a Kicad PCB. A C++ engine is used to place and routes the board, KiCad then independently checks the result, there are also various check and validation helpers built in. By using &quot;normal&quot; code, you do get readable diffs, reusable circuits and repeatable checks.<p>The goal is to allow novices (like me!) to use agents to design PCBs, guiding them and giving the agent a better chance of producing a succesful board - not just one that looks plausible. It's probably still a good idea to double-check the output but it seems to work ok for low/medium-complexity boards for me. It seems to work better for me than having an agent use/write Kicad stand-alone.<p>Just for show (definitely not production ready), I've had a few agents generate a few designs in ./examples from single prompts, if you're interested. These are definitely not professional-grade boards but with a few iterations you should be able to produce working prototypes.<p>To try it, clone the repo, build the C++ backend and set up a <em>python</em> venv.<p>There's still plenty of rough edges. I'd love to read feedback if you have any."
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Show HN: PCB/DC – <em>Python</em>-to-KiCad PCB compiler with automatic placement, routing"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/thingsapart/pcbdc"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_sottol",
-          "story_51018192",
-          "show_hn"
-        ],
-        "author": "sottol",
-        "children": [
-          51034502
-        ],
-        "created_at": "2026-12-23T04:00:49Z",
-        "created_at_i": 1797998449,
-        "num_comments": 0,
-        "objectID": "51018192",
-        "points": 2,
-        "story_id": 51018192,
-        "story_text": "PCB&#x2F;DC uses Python code to describe a PCB design - components, connections, placement constraints and electrical requirements. The framework will then take this spec, place, route and generate a Kicad PCB. A C++ engine is used to place and routes the board, KiCad then independently checks the result, there are also various check and validation helpers built in. By using &quot;normal&quot; code, you do get readable diffs, reusable circuits and repeatable checks.<p>The goal is to allow novices (like me!) to use agents to design PCBs, guiding them and giving the agent a better chance of producing a succesful board - not just one that looks plausible. It&#x27;s probably still a good idea to double-check the output but it seems to work ok for low&#x2F;medium-complexity boards for me. It seems to work better for me than having an agent use&#x2F;write Kicad stand-alone.<p>Just for show (definitely not production ready), I&#x27;ve had a few agents generate a few designs in .&#x2F;examples from single prompts, if you&#x27;re interested. These are definitely not professional-grade boards but with a few iterations you should be able to produce working prototypes.<p>To try it, clone the repo, build the C++ backend and set up a python venv.<p>There&#x27;s still plenty of rough edges. I&#x27;d love to read feedback if you have any.",
-        "title": "Show HN: PCB/DC – Python-to-KiCad PCB compiler with automatic placement, routing",
-        "updated_at": "2026-12-24T07:30:57Z",
-        "url": "https://github.com/thingsapart/pcbdc"
-      },
-      "source": "hackernews",
-      "summary": "PCB&#x2F;DC uses Python code to describe a PCB design - components, connections, placement constraints and electrical requirements. The framework will then take this spec, place, route and generate a Kicad PCB. A C++ engine is used to place and routes the board, KiCad then independently checks the result, there are also various check and validation helpers built in. By using &quot;normal&quot; code, you do get readable diffs, reusable circuits and repeatable checks.<p>The goal is to allow novices (like me!) to use agents to design PCBs, guiding them and giving the agent a better chance of producing a succesful board - not just one that looks plausible. It&#x27;s probably still a good idea to double-check the output but it seems to work ok for low&#x2F;medium-complexity boards for me. It seems to work better for me than having an agent use&#x2F;write Kicad stand-alone.<p>Just for show (definitely not production ready), I&#x27;ve had a few agents generate a few designs in .&#x2F;examples from single prompts, if you&#x27;re interested. These are definitely not professional-grade boards but with a few iterations you should be able to produce working prototypes.<p>To try it, clone the repo, build the C++ backend and set up a python venv.<p>There&#x27;s still plenty of rough edges. I&#x27;d love to read feedback if you have any.",
-      "title": "Show HN: PCB/DC – Python-to-KiCad PCB compiler with automatic placement, routing",
-      "url": "https://github.com/thingsapart/pcbdc"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51017780",
-      "metadata": {
-        "author": "zachgray",
-        "comments": 12,
-        "hn_url": "https://news.ycombinator.com/item?id=51017780",
-        "points": 17
-      },
-      "published_at": "2026-12-23T03:00:31Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "zachgray"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "If you're interested in the lore:<p>I was inspired by Microsoft's findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is <em>Python</em> + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I'd take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn't necessarily ideal, so I first replaced it with a single &quot;code mode&quot; tool via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding/relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you've just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from OSS projects, and found that peered instances reliably complete the task faster and with less input/output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this tool to implement the entire project after bootstrapping with a throwaway <em>python</em> prototype. There may be some rough edges, especially in documents.<p>Happy holidays!"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/zachgrayio/freehands"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_zachgray",
-          "story_51017780",
-          "show_hn"
-        ],
-        "author": "zachgray",
-        "children": [
-          51059285,
-          51018819,
-          51018532,
-          51026723,
-          51023135,
-          51020811,
-          51017992,
-          51055513,
-          51017872
-        ],
-        "created_at": "2026-12-23T03:00:31Z",
-        "created_at_i": 1797994831,
-        "num_comments": 12,
-        "objectID": "51017780",
-        "points": 17,
-        "story_id": 51017780,
-        "story_text": "If you&#x27;re interested in the lore:<p>I was inspired by Microsoft&#x27;s findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I&#x27;d take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn&#x27;t necessarily ideal, so I first replaced it with a single &quot;code mode&quot; tool via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding&#x2F;relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you&#x27;ve just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from OSS projects, and found that peered instances reliably complete the task faster and with less input&#x2F;output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this tool to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!",
-        "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
-        "updated_at": "2026-12-26T09:45:05Z",
-        "url": "https://github.com/zachgrayio/freehands"
-      },
-      "source": "hackernews",
-      "summary": "If you&#x27;re interested in the lore:<p>I was inspired by Microsoft&#x27;s findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I&#x27;d take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn&#x27;t necessarily ideal, so I first replaced it with a single &quot;code mode&quot; tool via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding&#x2F;relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you&#x27;ve just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from OSS projects, and found that peered instances reliably complete the task faster and with less input&#x2F;output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this tool to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!",
-      "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
-      "url": "https://github.com/zachgrayio/freehands"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51014106",
-      "metadata": {
-        "author": "runningmike",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51014106",
-        "points": 3
-      },
-      "published_at": "2026-12-22T21:38:52Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "runningmike"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "The State of <em>Python</em> Security in 2026"
-          },
-          "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "https://nocomplexity.com/<em>python</em>-security-in-2026/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_runningmike",
-          "story_51014106"
-        ],
-        "author": "runningmike",
-        "children": [
-          51014228
-        ],
-        "created_at": "2026-12-22T21:38:52Z",
-        "created_at_i": 1797975532,
-        "num_comments": 0,
-        "objectID": "51014106",
-        "points": 3,
-        "story_id": 51014106,
-        "title": "The State of Python Security in 2026",
-        "updated_at": "2026-12-22T21:46:08Z",
-        "url": "https://nocomplexity.com/python-security-in-2026/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "The State of Python Security in 2026",
-      "url": "https://nocomplexity.com/python-security-in-2026/"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/datamodel-code-generator",
@@ -1730,7 +1696,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/wemake-python-styleguide",
@@ -1755,7 +1721,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/setup-python",
@@ -1780,7 +1746,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/pypi-publish",
@@ -1805,7 +1771,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/python-semantic-release",
@@ -1830,7 +1796,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/skylos-python-sast-dead-code-detection-pr-gate",
@@ -1855,7 +1821,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/publish-test-results",
@@ -1880,7 +1846,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/python-poetry-action",
@@ -1905,7 +1871,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/pycharm-python-security-scanner",
@@ -1930,7 +1896,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/ruff-action",
@@ -1955,7 +1921,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/travis-ci",
@@ -1981,7 +1947,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/django-doctor",
@@ -2007,7 +1973,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/metabob-app",
@@ -2033,7 +1999,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/pep-8-speaks",
@@ -2059,7 +2025,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/pullapprove",
@@ -2085,7 +2051,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/helipod-app",
@@ -2111,7 +2077,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/myget",
@@ -2137,7 +2103,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/codeflash-ai",
@@ -2163,7 +2129,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/watchman-pypi",
@@ -2189,7 +2155,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/bemu-chat",
@@ -2214,7 +2180,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-26T12:46:01.522853+00:00",
+  "generated_at": "2026-12-26T21:36:43.542528+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
