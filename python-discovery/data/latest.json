@@ -12,454 +12,448 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-toolkit-accessibility",
+      "id": "pypi:aayanall",
       "metadata": {
-        "package_name": "swarmauri-toolkit-accessibility"
+        "package_name": "aayanall"
       },
-      "published_at": "Sat, 26 Dec 2026 05:12:02 GMT",
+      "published_at": "Sat, 26 Dec 2026 12:38:17 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Combine five readability metrics in AccessibilityToolkit.",
-        "guid": "https://pypi.org/project/swarmauri-toolkit-accessibility/",
-        "link": "https://pypi.org/project/swarmauri-toolkit-accessibility/",
-        "pubDate": "Sat, 26 Dec 2026 05:12:02 GMT",
-        "title": "swarmauri_toolkit_accessibility added to PyPI"
+        "description": "All-in-One Python Toolkit",
+        "guid": "https://pypi.org/project/aayanall/",
+        "link": "https://pypi.org/project/aayanall/",
+        "pubDate": "Sat, 26 Dec 2026 12:38:17 GMT",
+        "title": "aayanall added to PyPI"
       },
       "source": "pypi",
-      "summary": "Combine five readability metrics in AccessibilityToolkit.",
-      "title": "swarmauri-toolkit-accessibility",
-      "url": "https://pypi.org/project/swarmauri-toolkit-accessibility/"
+      "summary": "All-in-One Python Toolkit",
+      "title": "aayanall",
+      "url": "https://pypi.org/project/aayanall/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-llm-default",
+      "id": "pypi:hindu-festival-calendar-2027",
       "metadata": {
-        "package_name": "swarmauri-llm-default"
+        "package_name": "hindu-festival-calendar-2027"
       },
-      "published_at": "Sat, 26 Dec 2026 05:11:49 GMT",
+      "published_at": "Sat, 26 Dec 2026 12:37:14 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Send chat requests with the configurable LLM client.",
-        "guid": "https://pypi.org/project/swarmauri-llm-default/",
-        "link": "https://pypi.org/project/swarmauri-llm-default/",
-        "pubDate": "Sat, 26 Dec 2026 05:11:49 GMT",
-        "title": "swarmauri_llm_default added to PyPI"
+        "author": "support@astroaum.in",
+        "description": "The 2027 date of 35 Hindu festivals for 234 cities in India and abroad, by each city's own sunrise and time zone.",
+        "guid": "https://pypi.org/project/hindu-festival-calendar-2027/",
+        "link": "https://pypi.org/project/hindu-festival-calendar-2027/",
+        "pubDate": "Sat, 26 Dec 2026 12:37:14 GMT",
+        "title": "hindu-festival-calendar-2027 added to PyPI"
       },
       "source": "pypi",
-      "summary": "Send chat requests with the configurable LLM client.",
-      "title": "swarmauri-llm-default",
-      "url": "https://pypi.org/project/swarmauri-llm-default/"
+      "summary": "The 2027 date of 35 Hindu festivals for 234 cities in India and abroad, by each city's own sunrise and time zone.",
+      "title": "hindu-festival-calendar-2027",
+      "url": "https://pypi.org/project/hindu-festival-calendar-2027/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pytest-aeo-inspector",
+      "id": "pypi:expertsmith",
       "metadata": {
-        "package_name": "pytest-aeo-inspector"
+        "package_name": "expertsmith"
       },
-      "published_at": "Sat, 26 Dec 2026 05:11:04 GMT",
+      "published_at": "Sat, 26 Dec 2026 12:34:00 GMT",
       "raw": {
-        "description": "Offline pytest checks for business names, locations and citation URLs in saved AI answers",
-        "guid": "https://pypi.org/project/pytest-aeo-inspector/",
-        "link": "https://pypi.org/project/pytest-aeo-inspector/",
-        "pubDate": "Sat, 26 Dec 2026 05:11:04 GMT",
-        "title": "pytest-aeo-inspector added to PyPI"
+        "description": "Build expert agents from a corpus: a book, an author's articles or a set of papers become a portable Agent Skill bundle, an MCP-servable corpus and a Claude Code plugin.",
+        "guid": "https://pypi.org/project/expertsmith/",
+        "link": "https://pypi.org/project/expertsmith/",
+        "pubDate": "Sat, 26 Dec 2026 12:34:00 GMT",
+        "title": "expertsmith added to PyPI"
       },
       "source": "pypi",
-      "summary": "Offline pytest checks for business names, locations and citation URLs in saved AI answers",
-      "title": "pytest-aeo-inspector",
-      "url": "https://pypi.org/project/pytest-aeo-inspector/"
+      "summary": "Build expert agents from a corpus: a book, an author's articles or a set of papers become a portable Agent Skill bundle, an MCP-servable corpus and a Claude Code plugin.",
+      "title": "expertsmith",
+      "url": "https://pypi.org/project/expertsmith/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:ferric-terf-tables",
+      "id": "pypi:lagobind",
       "metadata": {
-        "package_name": "ferric-terf-tables"
+        "package_name": "lagobind"
       },
-      "published_at": "Sat, 26 Dec 2026 05:10:09 GMT",
+      "published_at": "Sat, 26 Dec 2026 12:32:33 GMT",
       "raw": {
-        "description": "Interpolation tables for ferric's terf and terfc attenuated Coulomb integrals",
-        "guid": "https://pypi.org/project/ferric-terf-tables/",
-        "link": "https://pypi.org/project/ferric-terf-tables/",
-        "pubDate": "Sat, 26 Dec 2026 05:10:09 GMT",
-        "title": "ferric-terf-tables added to PyPI"
+        "author": "thescepticalrabbit@gmail.com",
+        "description": "Python bindings to Zig via Cython, for rabbits.",
+        "guid": "https://pypi.org/project/lagobind/",
+        "link": "https://pypi.org/project/lagobind/",
+        "pubDate": "Sat, 26 Dec 2026 12:32:33 GMT",
+        "title": "lagobind added to PyPI"
       },
       "source": "pypi",
-      "summary": "Interpolation tables for ferric's terf and terfc attenuated Coulomb integrals",
-      "title": "ferric-terf-tables",
-      "url": "https://pypi.org/project/ferric-terf-tables/"
+      "summary": "Python bindings to Zig via Cython, for rabbits.",
+      "title": "lagobind",
+      "url": "https://pypi.org/project/lagobind/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-toolllm-default",
+      "id": "pypi:date10k",
       "metadata": {
-        "package_name": "swarmauri-toolllm-default"
+        "package_name": "date10k"
       },
-      "published_at": "Sat, 26 Dec 2026 05:08:27 GMT",
+      "published_at": "Sat, 26 Dec 2026 12:31:42 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Run tool calls with the configurable ToolLLM client.",
-        "guid": "https://pypi.org/project/swarmauri-toolllm-default/",
-        "link": "https://pypi.org/project/swarmauri-toolllm-default/",
-        "pubDate": "Sat, 26 Dec 2026 05:08:27 GMT",
-        "title": "swarmauri_toolllm_default added to PyPI"
+        "description": "Y10K Fast Date Calculator",
+        "guid": "https://pypi.org/project/date10k/",
+        "link": "https://pypi.org/project/date10k/",
+        "pubDate": "Sat, 26 Dec 2026 12:31:42 GMT",
+        "title": "date10k added to PyPI"
       },
       "source": "pypi",
-      "summary": "Run tool calls with the configurable ToolLLM client.",
-      "title": "swarmauri-toolllm-default",
-      "url": "https://pypi.org/project/swarmauri-toolllm-default/"
+      "summary": "Y10K Fast Date Calculator",
+      "title": "date10k",
+      "url": "https://pypi.org/project/date10k/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-tool-fleschreadingease",
+      "id": "pypi:astilbe",
       "metadata": {
-        "package_name": "swarmauri-tool-fleschreadingease"
+        "package_name": "astilbe"
       },
-      "published_at": "Sat, 26 Dec 2026 05:08:22 GMT",
+      "published_at": "Sat, 26 Dec 2026 12:31:14 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Calculate text readability with FleschReadingEaseTool.",
-        "guid": "https://pypi.org/project/swarmauri-tool-fleschreadingease/",
-        "link": "https://pypi.org/project/swarmauri-tool-fleschreadingease/",
-        "pubDate": "Sat, 26 Dec 2026 05:08:22 GMT",
-        "title": "swarmauri_tool_fleschreadingease added to PyPI"
+        "description": "Train, evaluate and compress multi-vector (late-interaction, ColBERT-style) retrieval models with Sentence Transformers",
+        "guid": "https://pypi.org/project/astilbe/",
+        "link": "https://pypi.org/project/astilbe/",
+        "pubDate": "Sat, 26 Dec 2026 12:31:14 GMT",
+        "title": "astilbe added to PyPI"
       },
       "source": "pypi",
-      "summary": "Calculate text readability with FleschReadingEaseTool.",
-      "title": "swarmauri-tool-fleschreadingease",
-      "url": "https://pypi.org/project/swarmauri-tool-fleschreadingease/"
+      "summary": "Train, evaluate and compress multi-vector (late-interaction, ColBERT-style) retrieval models with Sentence Transformers",
+      "title": "astilbe",
+      "url": "https://pypi.org/project/astilbe/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-tool-gunningfog",
+      "id": "pypi:gscore-sdk",
       "metadata": {
-        "package_name": "swarmauri-tool-gunningfog"
+        "package_name": "gscore-sdk"
       },
-      "published_at": "Sat, 26 Dec 2026 05:08:04 GMT",
+      "published_at": "Sat, 26 Dec 2026 12:30:52 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Calculate text readability with GunningFogTool.",
-        "guid": "https://pypi.org/project/swarmauri-tool-gunningfog/",
-        "link": "https://pypi.org/project/swarmauri-tool-gunningfog/",
-        "pubDate": "Sat, 26 Dec 2026 05:08:04 GMT",
-        "title": "swarmauri_tool_gunningfog added to PyPI"
+        "author": "444835641@qq.com, MingxuanGame@outlook.com",
+        "description": "Lightweight dual-mode plugin SDK and wire protocol for GsCore.",
+        "guid": "https://pypi.org/project/gscore-sdk/",
+        "link": "https://pypi.org/project/gscore-sdk/",
+        "pubDate": "Sat, 26 Dec 2026 12:30:52 GMT",
+        "title": "gscore-sdk added to PyPI"
       },
       "source": "pypi",
-      "summary": "Calculate text readability with GunningFogTool.",
-      "title": "swarmauri-tool-gunningfog",
-      "url": "https://pypi.org/project/swarmauri-tool-gunningfog/"
+      "summary": "Lightweight dual-mode plugin SDK and wire protocol for GsCore.",
+      "title": "gscore-sdk",
+      "url": "https://pypi.org/project/gscore-sdk/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-tool-colemanliauindex",
+      "id": "pypi:splusx",
       "metadata": {
-        "package_name": "swarmauri-tool-colemanliauindex"
+        "package_name": "splusx"
       },
-      "published_at": "Sat, 26 Dec 2026 05:04:51 GMT",
+      "published_at": "Sat, 26 Dec 2026 12:28:51 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Calculate text readability with ColemanLiauIndexTool.",
-        "guid": "https://pypi.org/project/swarmauri-tool-colemanliauindex/",
-        "link": "https://pypi.org/project/swarmauri-tool-colemanliauindex/",
-        "pubDate": "Sat, 26 Dec 2026 05:04:51 GMT",
-        "title": "swarmauri_tool_colemanliauindex added to PyPI"
+        "description": "Modern, fast, production-ready async Python framework & client for Soroush Plus Bot API",
+        "guid": "https://pypi.org/project/splusx/",
+        "link": "https://pypi.org/project/splusx/",
+        "pubDate": "Sat, 26 Dec 2026 12:28:51 GMT",
+        "title": "splusx added to PyPI"
       },
       "source": "pypi",
-      "summary": "Calculate text readability with ColemanLiauIndexTool.",
-      "title": "swarmauri-tool-colemanliauindex",
-      "url": "https://pypi.org/project/swarmauri-tool-colemanliauindex/"
+      "summary": "Modern, fast, production-ready async Python framework & client for Soroush Plus Bot API",
+      "title": "splusx",
+      "url": "https://pypi.org/project/splusx/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-tool-automatedreadabilityindex",
+      "id": "pypi:repofiles",
       "metadata": {
-        "package_name": "swarmauri-tool-automatedreadabilityindex"
+        "package_name": "repofiles"
       },
-      "published_at": "Sat, 26 Dec 2026 05:04:43 GMT",
+      "published_at": "Sat, 26 Dec 2026 12:27:11 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Calculate text readability with AutomatedReadabilityIndexTool.",
-        "guid": "https://pypi.org/project/swarmauri-tool-automatedreadabilityindex/",
-        "link": "https://pypi.org/project/swarmauri-tool-automatedreadabilityindex/",
-        "pubDate": "Sat, 26 Dec 2026 05:04:43 GMT",
-        "title": "swarmauri_tool_automatedreadabilityindex added to PyPI"
+        "description": "Dotfiles set up your computer. Repofiles set up your repos, and tell your AI agents the rules.",
+        "guid": "https://pypi.org/project/repofiles/",
+        "link": "https://pypi.org/project/repofiles/",
+        "pubDate": "Sat, 26 Dec 2026 12:27:11 GMT",
+        "title": "repofiles added to PyPI"
       },
       "source": "pypi",
-      "summary": "Calculate text readability with AutomatedReadabilityIndexTool.",
-      "title": "swarmauri-tool-automatedreadabilityindex",
-      "url": "https://pypi.org/project/swarmauri-tool-automatedreadabilityindex/"
+      "summary": "Dotfiles set up your computer. Repofiles set up your repos, and tell your AI agents the rules.",
+      "title": "repofiles",
+      "url": "https://pypi.org/project/repofiles/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-tool-fleschkincaid",
+      "id": "pypi:hemobyte",
       "metadata": {
-        "package_name": "swarmauri-tool-fleschkincaid"
+        "package_name": "hemobyte"
       },
-      "published_at": "Sat, 26 Dec 2026 05:04:36 GMT",
+      "published_at": "Sat, 26 Dec 2026 12:26:59 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Calculate text readability with FleschKincaidTool.",
-        "guid": "https://pypi.org/project/swarmauri-tool-fleschkincaid/",
-        "link": "https://pypi.org/project/swarmauri-tool-fleschkincaid/",
-        "pubDate": "Sat, 26 Dec 2026 05:04:36 GMT",
-        "title": "swarmauri_tool_fleschkincaid added to PyPI"
+        "description": "A JavaScript engine for agents. Run scripts with Python tools, limits and checkpoints.",
+        "guid": "https://pypi.org/project/hemobyte/",
+        "link": "https://pypi.org/project/hemobyte/",
+        "pubDate": "Sat, 26 Dec 2026 12:26:59 GMT",
+        "title": "hemobyte added to PyPI"
       },
       "source": "pypi",
-      "summary": "Calculate text readability with FleschKincaidTool.",
-      "title": "swarmauri-tool-fleschkincaid",
-      "url": "https://pypi.org/project/swarmauri-tool-fleschkincaid/"
+      "summary": "A JavaScript engine for agents. Run scripts with Python tools, limits and checkpoints.",
+      "title": "hemobyte",
+      "url": "https://pypi.org/project/hemobyte/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:petal-workspace",
+      "id": "pypi:sf-process-governor",
       "metadata": {
-        "package_name": "petal-workspace"
+        "package_name": "sf-process-governor"
       },
-      "published_at": "Sat, 26 Dec 2026 05:04:21 GMT",
+      "published_at": "Sat, 26 Dec 2026 12:22:04 GMT",
       "raw": {
-        "description": "Track coding agents across projects, find sessions waiting for input and review task evidence locally.",
-        "guid": "https://pypi.org/project/petal-workspace/",
-        "link": "https://pypi.org/project/petal-workspace/",
-        "pubDate": "Sat, 26 Dec 2026 05:04:21 GMT",
-        "title": "petal-workspace added to PyPI"
+        "description": "Resource-aware, self-healing, learning process mechanics for the SmartFamily agent fleet (IAIso Layer 0).",
+        "guid": "https://pypi.org/project/sf-process-governor/",
+        "link": "https://pypi.org/project/sf-process-governor/",
+        "pubDate": "Sat, 26 Dec 2026 12:22:04 GMT",
+        "title": "sf-process-governor added to PyPI"
       },
       "source": "pypi",
-      "summary": "Track coding agents across projects, find sessions waiting for input and review task evidence locally.",
-      "title": "petal-workspace",
-      "url": "https://pypi.org/project/petal-workspace/"
+      "summary": "Resource-aware, self-healing, learning process mechanics for the SmartFamily agent fleet (IAIso Layer 0).",
+      "title": "sf-process-governor",
+      "url": "https://pypi.org/project/sf-process-governor/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-agent-simpleconversation",
+      "id": "pypi:tokor-windows-mcp",
       "metadata": {
-        "package_name": "swarmauri-agent-simpleconversation"
+        "package_name": "tokor-windows-mcp"
       },
-      "published_at": "Sat, 26 Dec 2026 05:02:03 GMT",
+      "published_at": "Sat, 26 Dec 2026 12:20:25 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Run conversational workflows with SimpleConversationAgent.",
-        "guid": "https://pypi.org/project/swarmauri-agent-simpleconversation/",
-        "link": "https://pypi.org/project/swarmauri-agent-simpleconversation/",
-        "pubDate": "Sat, 26 Dec 2026 05:02:03 GMT",
-        "title": "swarmauri_agent_simpleconversation added to PyPI"
+        "author": "jeogeoalukka@gmail.com",
+        "description": "Lightweight MCP Server for interacting with Windows Operating System.",
+        "guid": "https://pypi.org/project/tokor-windows-mcp/",
+        "link": "https://pypi.org/project/tokor-windows-mcp/",
+        "pubDate": "Sat, 26 Dec 2026 12:20:25 GMT",
+        "title": "tokor-windows-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Run conversational workflows with SimpleConversationAgent.",
-      "title": "swarmauri-agent-simpleconversation",
-      "url": "https://pypi.org/project/swarmauri-agent-simpleconversation/"
+      "summary": "Lightweight MCP Server for interacting with Windows Operating System.",
+      "title": "tokor-windows-mcp",
+      "url": "https://pypi.org/project/tokor-windows-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-agent-rag",
+      "id": "pypi:tempest-workers",
       "metadata": {
-        "package_name": "swarmauri-agent-rag"
+        "package_name": "tempest-workers"
       },
-      "published_at": "Sat, 26 Dec 2026 05:01:50 GMT",
+      "published_at": "Sat, 26 Dec 2026 12:17:19 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Run conversational workflows with RagAgent.",
-        "guid": "https://pypi.org/project/swarmauri-agent-rag/",
-        "link": "https://pypi.org/project/swarmauri-agent-rag/",
-        "pubDate": "Sat, 26 Dec 2026 05:01:50 GMT",
-        "title": "swarmauri_agent_rag added to PyPI"
+        "description": "Message queues (FastStream) and background tasks (TaskIQ) without a web framework: typed events, retry topology, dead letters, deduplication, a leased scheduler, heartbeats and lag metrics.",
+        "guid": "https://pypi.org/project/tempest-workers/",
+        "link": "https://pypi.org/project/tempest-workers/",
+        "pubDate": "Sat, 26 Dec 2026 12:17:19 GMT",
+        "title": "tempest-workers added to PyPI"
       },
       "source": "pypi",
-      "summary": "Run conversational workflows with RagAgent.",
-      "title": "swarmauri-agent-rag",
-      "url": "https://pypi.org/project/swarmauri-agent-rag/"
+      "summary": "Message queues (FastStream) and background tasks (TaskIQ) without a web framework: typed events, retry topology, dead letters, deduplication, a leased scheduler, heartbeats and lag metrics.",
+      "title": "tempest-workers",
+      "url": "https://pypi.org/project/tempest-workers/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-agent-qa",
+      "id": "pypi:loanschedule",
       "metadata": {
-        "package_name": "swarmauri-agent-qa"
+        "package_name": "loanschedule"
       },
-      "published_at": "Sat, 26 Dec 2026 05:00:26 GMT",
+      "published_at": "Sat, 26 Dec 2026 12:15:58 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Run conversational workflows with QAAgent.",
-        "guid": "https://pypi.org/project/swarmauri-agent-qa/",
-        "link": "https://pypi.org/project/swarmauri-agent-qa/",
-        "pubDate": "Sat, 26 Dec 2026 05:00:26 GMT",
-        "title": "swarmauri_agent_qa added to PyPI"
+        "description": "Loan amortisation schedules in Python: fixed-rate monthly annuity loans, exact Decimal money, and DataFrame-ready output",
+        "guid": "https://pypi.org/project/loanschedule/",
+        "link": "https://pypi.org/project/loanschedule/",
+        "pubDate": "Sat, 26 Dec 2026 12:15:58 GMT",
+        "title": "loanschedule added to PyPI"
       },
       "source": "pypi",
-      "summary": "Run conversational workflows with QAAgent.",
-      "title": "swarmauri-agent-qa",
-      "url": "https://pypi.org/project/swarmauri-agent-qa/"
+      "summary": "Loan amortisation schedules in Python: fixed-rate monthly annuity loans, exact Decimal money, and DataFrame-ready output",
+      "title": "loanschedule",
+      "url": "https://pypi.org/project/loanschedule/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:first-light-eda",
+      "id": "pypi:chaladshop-monty-mcp-sandbox",
       "metadata": {
-        "package_name": "first-light-eda"
+        "package_name": "chaladshop-monty-mcp-sandbox"
       },
-      "published_at": "Sat, 26 Dec 2026 04:59:47 GMT",
+      "published_at": "Sat, 26 Dec 2026 12:15:25 GMT",
       "raw": {
-        "description": "first-light: 从嘉立创 EDA .eprj3 工程到能上板的 STM32 固件（引脚→固件→上板验收）",
-        "guid": "https://pypi.org/project/first-light-eda/",
-        "link": "https://pypi.org/project/first-light-eda/",
-        "pubDate": "Sat, 26 Dec 2026 04:59:47 GMT",
-        "title": "first-light-eda added to PyPI"
+        "author": "hello@chaladshop.store",
+        "description": "Fail-closed AST & capability sandbox, deterministic safe-eval runner & 5-tool stdio MCP server for untrusted AI code. Zero dependencies.",
+        "guid": "https://pypi.org/project/chaladshop-monty-mcp-sandbox/",
+        "link": "https://pypi.org/project/chaladshop-monty-mcp-sandbox/",
+        "pubDate": "Sat, 26 Dec 2026 12:15:25 GMT",
+        "title": "chaladshop-monty-mcp-sandbox added to PyPI"
       },
       "source": "pypi",
-      "summary": "first-light: 从嘉立创 EDA .eprj3 工程到能上板的 STM32 固件（引脚→固件→上板验收）",
-      "title": "first-light-eda",
-      "url": "https://pypi.org/project/first-light-eda/"
+      "summary": "Fail-closed AST & capability sandbox, deterministic safe-eval runner & 5-tool stdio MCP server for untrusted AI code. Zero dependencies.",
+      "title": "chaladshop-monty-mcp-sandbox",
+      "url": "https://pypi.org/project/chaladshop-monty-mcp-sandbox/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-agent-tool",
+      "id": "pypi:chaladshop-mcp-doctor",
       "metadata": {
-        "package_name": "swarmauri-agent-tool"
+        "package_name": "chaladshop-mcp-doctor"
       },
-      "published_at": "Sat, 26 Dec 2026 04:59:35 GMT",
+      "published_at": "Sat, 26 Dec 2026 12:15:22 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Run conversational workflows with ToolAgent.",
-        "guid": "https://pypi.org/project/swarmauri-agent-tool/",
-        "link": "https://pypi.org/project/swarmauri-agent-tool/",
-        "pubDate": "Sat, 26 Dec 2026 04:59:35 GMT",
-        "title": "swarmauri_agent_tool added to PyPI"
+        "author": "hello@chaladshop.store",
+        "description": "Zero-Dependency MCP Server & Agent Skill Health Auditor, Latency Benchmarker & stdio MCP Server",
+        "guid": "https://pypi.org/project/chaladshop-mcp-doctor/",
+        "link": "https://pypi.org/project/chaladshop-mcp-doctor/",
+        "pubDate": "Sat, 26 Dec 2026 12:15:22 GMT",
+        "title": "chaladshop-mcp-doctor added to PyPI"
       },
       "source": "pypi",
-      "summary": "Run conversational workflows with ToolAgent.",
-      "title": "swarmauri-agent-tool",
-      "url": "https://pypi.org/project/swarmauri-agent-tool/"
+      "summary": "Zero-Dependency MCP Server & Agent Skill Health Auditor, Latency Benchmarker & stdio MCP Server",
+      "title": "chaladshop-mcp-doctor",
+      "url": "https://pypi.org/project/chaladshop-mcp-doctor/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-tts-playht-retired",
+      "id": "pypi:chaladshop-ai-referral-revenue-tracker",
       "metadata": {
-        "package_name": "swarmauri-tts-playht-retired"
+        "package_name": "chaladshop-ai-referral-revenue-tracker"
       },
-      "published_at": "Sat, 26 Dec 2026 04:59:24 GMT",
+      "published_at": "Sat, 26 Dec 2026 12:15:17 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Identify retired speech integrations for migration with PlayhtTTS.",
-        "guid": "https://pypi.org/project/swarmauri-tts-playht-retired/",
-        "link": "https://pypi.org/project/swarmauri-tts-playht-retired/",
-        "pubDate": "Sat, 26 Dec 2026 04:59:24 GMT",
-        "title": "swarmauri_tts_playht_retired added to PyPI"
+        "author": "hello@chaladshop.store",
+        "description": "Local-first AI referral revenue attribution engine (ChatGPT, Claude, Perplexity, Gemini, Copilot), robots.txt/llms.txt discoverability auditor (AIR001-AIR010) & 5-tool read-only stdio MCP server. Zero dependencies.",
+        "guid": "https://pypi.org/project/chaladshop-ai-referral-revenue-tracker/",
+        "link": "https://pypi.org/project/chaladshop-ai-referral-revenue-tracker/",
+        "pubDate": "Sat, 26 Dec 2026 12:15:17 GMT",
+        "title": "chaladshop-ai-referral-revenue-tracker added to PyPI"
       },
       "source": "pypi",
-      "summary": "Identify retired speech integrations for migration with PlayhtTTS.",
-      "title": "swarmauri-tts-playht-retired",
-      "url": "https://pypi.org/project/swarmauri-tts-playht-retired/"
+      "summary": "Local-first AI referral revenue attribution engine (ChatGPT, Claude, Perplexity, Gemini, Copilot), robots.txt/llms.txt discoverability auditor (AIR001-AIR010) & 5-tool read-only stdio MCP server. Zero dependencies.",
+      "title": "chaladshop-ai-referral-revenue-tracker",
+      "url": "https://pypi.org/project/chaladshop-ai-referral-revenue-tracker/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:wgridrs",
+      "id": "pypi:chaladshop-agent-audit-shield",
       "metadata": {
-        "package_name": "wgridrs"
+        "package_name": "chaladshop-agent-audit-shield"
       },
-      "published_at": "Sat, 26 Dec 2026 04:58:49 GMT",
+      "published_at": "Sat, 26 Dec 2026 12:15:13 GMT",
       "raw": {
-        "description": "Gridding and degridding of radio interferometric visibilities",
-        "guid": "https://pypi.org/project/wgridrs/",
-        "link": "https://pypi.org/project/wgridrs/",
-        "pubDate": "Sat, 26 Dec 2026 04:58:49 GMT",
-        "title": "wgridrs added to PyPI"
+        "author": "hello@chaladshop.store",
+        "description": "Fail-closed AI secret leak scanner, MCP & agent config hardener (Claude Code, Codex, OpenClaw, Hermes, Cursor, n8n), SARIF 2.1.0 + SHA-256 NDJSON audit exporter & 5-tool read-only stdio MCP server (AAS001-AAS010). Zero runtime dependencies.",
+        "guid": "https://pypi.org/project/chaladshop-agent-audit-shield/",
+        "link": "https://pypi.org/project/chaladshop-agent-audit-shield/",
+        "pubDate": "Sat, 26 Dec 2026 12:15:13 GMT",
+        "title": "chaladshop-agent-audit-shield added to PyPI"
       },
       "source": "pypi",
-      "summary": "Gridding and degridding of radio interferometric visibilities",
-      "title": "wgridrs",
-      "url": "https://pypi.org/project/wgridrs/"
+      "summary": "Fail-closed AI secret leak scanner, MCP & agent config hardener (Claude Code, Codex, OpenClaw, Hermes, Cursor, n8n), SARIF 2.1.0 + SHA-256 NDJSON audit exporter & 5-tool read-only stdio MCP server (AAS001-AAS010). Zero runtime dependencies.",
+      "title": "chaladshop-agent-audit-shield",
+      "url": "https://pypi.org/project/chaladshop-agent-audit-shield/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:cnaescout",
+      "id": "pypi:x-sched",
       "metadata": {
-        "package_name": "cnaescout"
+        "package_name": "x-sched"
       },
-      "published_at": "Sat, 26 Dec 2026 04:58:04 GMT",
+      "published_at": "Sat, 26 Dec 2026 12:14:56 GMT",
       "raw": {
-        "description": "Offline CNAE subclass suggestions for Brazilian business activity descriptions, with evidence",
-        "guid": "https://pypi.org/project/cnaescout/",
-        "link": "https://pypi.org/project/cnaescout/",
-        "pubDate": "Sat, 26 Dec 2026 04:58:04 GMT",
-        "title": "cnaescout added to PyPI"
+        "description": "Microkernel GPU/CPU compute scheduler (x-kernel), performance kit, and bilingual real-time dashboard for research labs",
+        "guid": "https://pypi.org/project/x-sched/",
+        "link": "https://pypi.org/project/x-sched/",
+        "pubDate": "Sat, 26 Dec 2026 12:14:56 GMT",
+        "title": "x-sched added to PyPI"
       },
       "source": "pypi",
-      "summary": "Offline CNAE subclass suggestions for Brazilian business activity descriptions, with evidence",
-      "title": "cnaescout",
-      "url": "https://pypi.org/project/cnaescout/"
+      "summary": "Microkernel GPU/CPU compute scheduler (x-kernel), performance kit, and bilingual real-time dashboard for research labs",
+      "title": "x-sched",
+      "url": "https://pypi.org/project/x-sched/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-stt-whisperlarge",
+      "id": "pypi:agentguardzen",
       "metadata": {
-        "package_name": "swarmauri-stt-whisperlarge"
+        "package_name": "agentguardzen"
       },
-      "published_at": "Sat, 26 Dec 2026 04:57:42 GMT",
+      "published_at": "Sat, 26 Dec 2026 12:11:57 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Transcribe audio with WhisperLargeSTT.",
-        "guid": "https://pypi.org/project/swarmauri-stt-whisperlarge/",
-        "link": "https://pypi.org/project/swarmauri-stt-whisperlarge/",
-        "pubDate": "Sat, 26 Dec 2026 04:57:42 GMT",
-        "title": "swarmauri_stt_whisperlarge added to PyPI"
+        "description": "Hierarchical Budget Enforcement Gateway for Multi-Agent LLMs",
+        "guid": "https://pypi.org/project/agentguardzen/",
+        "link": "https://pypi.org/project/agentguardzen/",
+        "pubDate": "Sat, 26 Dec 2026 12:11:57 GMT",
+        "title": "agentguardzen added to PyPI"
       },
       "source": "pypi",
-      "summary": "Transcribe audio with WhisperLargeSTT.",
-      "title": "swarmauri-stt-whisperlarge",
-      "url": "https://pypi.org/project/swarmauri-stt-whisperlarge/"
+      "summary": "Hierarchical Budget Enforcement Gateway for Multi-Agent LLMs",
+      "title": "agentguardzen",
+      "url": "https://pypi.org/project/agentguardzen/"
     },
     {
       "analysis": {
@@ -1583,9 +1577,9 @@
       "id": "hackernews:51017780",
       "metadata": {
         "author": "zachgray",
-        "comments": 11,
+        "comments": 12,
         "hn_url": "https://news.ycombinator.com/item?id=51017780",
-        "points": 15
+        "points": 17
       },
       "published_at": "2026-12-23T03:00:31Z",
       "raw": {
@@ -1622,24 +1616,25 @@
         ],
         "author": "zachgray",
         "children": [
+          51059285,
           51018819,
           51018532,
           51026723,
-          51020811,
           51023135,
+          51020811,
           51017992,
           51055513,
           51017872
         ],
         "created_at": "2026-12-23T03:00:31Z",
         "created_at_i": 1797994831,
-        "num_comments": 11,
+        "num_comments": 12,
         "objectID": "51017780",
-        "points": 15,
+        "points": 17,
         "story_id": 51017780,
         "story_text": "If you&#x27;re interested in the lore:<p>I was inspired by Microsoft&#x27;s findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I&#x27;d take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn&#x27;t necessarily ideal, so I first replaced it with a single &quot;code mode&quot; tool via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding&#x2F;relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you&#x27;ve just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from OSS projects, and found that peered instances reliably complete the task faster and with less input&#x2F;output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this tool to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!",
         "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
-        "updated_at": "2026-12-26T02:31:17Z",
+        "updated_at": "2026-12-26T09:45:05Z",
         "url": "https://github.com/zachgrayio/freehands"
       },
       "source": "hackernews",
@@ -2219,7 +2214,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-26T05:19:43.000545+00:00",
+  "generated_at": "2026-12-26T12:46:01.522853+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
