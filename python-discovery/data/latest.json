@@ -1,6 +1,6 @@
 {
   "analyzer": {
-    "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+    "error": "Ollama request failed: timed out",
     "model": "qwen2.5:0.5b",
     "provider": "ollama",
     "status": "error"
@@ -9,454 +9,572 @@
   "findings": [
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:open-timebuzzer",
+      "id": "pypi:oft-arrival-check",
       "metadata": {
-        "package_name": "open-timebuzzer"
+        "package_name": "oft-arrival-check"
       },
-      "published_at": "Sat, 26 Dec 2026 21:33:04 GMT",
+      "published_at": "Sun, 27 Dec 2026 04:54:06 GMT",
       "raw": {
-        "description": "Python SDK for the usb-timeBuzzer device - https://timebuzzer.com/de/preise/",
-        "guid": "https://pypi.org/project/open-timebuzzer/",
-        "link": "https://pypi.org/project/open-timebuzzer/",
-        "pubDate": "Sat, 26 Dec 2026 21:33:04 GMT",
-        "title": "open-timebuzzer added to PyPI"
+        "author": "sales@weio.ai",
+        "description": "Does your LayerZero v2 token (OFT) still arrive on Ethereum after the Glamsterdam upgrade? Measures it on a local copy, without a key.",
+        "guid": "https://pypi.org/project/oft-arrival-check/",
+        "link": "https://pypi.org/project/oft-arrival-check/",
+        "pubDate": "Sun, 27 Dec 2026 04:54:06 GMT",
+        "title": "oft-arrival-check added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python SDK for the usb-timeBuzzer device - https://timebuzzer.com/de/preise/",
-      "title": "open-timebuzzer",
-      "url": "https://pypi.org/project/open-timebuzzer/"
+      "summary": "Does your LayerZero v2 token (OFT) still arrive on Ethereum after the Glamsterdam upgrade? Measures it on a local copy, without a key.",
+      "title": "oft-arrival-check",
+      "url": "https://pypi.org/project/oft-arrival-check/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:caddforge-structure",
+      "id": "pypi:sf-smarthardwareguard",
       "metadata": {
-        "package_name": "caddforge-structure"
+        "package_name": "sf-smarthardwareguard"
       },
-      "published_at": "Sat, 26 Dec 2026 21:32:43 GMT",
+      "published_at": "Sun, 27 Dec 2026 04:53:20 GMT",
       "raw": {
-        "author": "manuel.sellner@idorsia.com, christoph.sager@idorsia.com",
-        "description": "Protein-ligand cofolding workflows (Cofoldia) for the CADDForge toolbox.",
-        "guid": "https://pypi.org/project/caddforge-structure/",
-        "link": "https://pypi.org/project/caddforge-structure/",
-        "pubDate": "Sat, 26 Dec 2026 21:32:43 GMT",
-        "title": "caddforge-structure added to PyPI"
+        "description": "Layer 0 attestation authority: verify TPM/SEV/measured-boot, issue short-lived tokens, emit offline-verifiable in-toto evidence mapped to NIST/ISO/OWASP/TORK controls.",
+        "guid": "https://pypi.org/project/sf-smarthardwareguard/",
+        "link": "https://pypi.org/project/sf-smarthardwareguard/",
+        "pubDate": "Sun, 27 Dec 2026 04:53:20 GMT",
+        "title": "sf-smarthardwareguard added to PyPI"
       },
       "source": "pypi",
-      "summary": "Protein-ligand cofolding workflows (Cofoldia) for the CADDForge toolbox.",
-      "title": "caddforge-structure",
-      "url": "https://pypi.org/project/caddforge-structure/"
+      "summary": "Layer 0 attestation authority: verify TPM/SEV/measured-boot, issue short-lived tokens, emit offline-verifiable in-toto evidence mapped to NIST/ISO/OWASP/TORK controls.",
+      "title": "sf-smarthardwareguard",
+      "url": "https://pypi.org/project/sf-smarthardwareguard/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:parse-css",
+      "id": "pypi:leant",
       "metadata": {
-        "package_name": "parse-css"
+        "package_name": "leant"
       },
-      "published_at": "Sat, 26 Dec 2026 21:32:20 GMT",
+      "published_at": "Sun, 27 Dec 2026 04:49:52 GMT",
       "raw": {
-        "description": "Bounded, source-preserving CSS parsing for Python",
-        "guid": "https://pypi.org/project/parse-css/",
-        "link": "https://pypi.org/project/parse-css/",
-        "pubDate": "Sat, 26 Dec 2026 21:32:20 GMT",
-        "title": "parse-css added to PyPI"
+        "author": "team@xerj.org",
+        "description": "Zero-dependency LeanT (Extended Lean) AI data protocol, streaming parser, deterministic to_text and to_markdown serializers, FastAPI/MCP/OpenAI/Anthropic adapters, and converters.",
+        "guid": "https://pypi.org/project/leant/",
+        "link": "https://pypi.org/project/leant/",
+        "pubDate": "Sun, 27 Dec 2026 04:49:52 GMT",
+        "title": "leant added to PyPI"
       },
       "source": "pypi",
-      "summary": "Bounded, source-preserving CSS parsing for Python",
-      "title": "parse-css",
-      "url": "https://pypi.org/project/parse-css/"
+      "summary": "Zero-dependency LeanT (Extended Lean) AI data protocol, streaming parser, deterministic to_text and to_markdown serializers, FastAPI/MCP/OpenAI/Anthropic adapters, and converters.",
+      "title": "leant",
+      "url": "https://pypi.org/project/leant/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:finite-cli",
+      "id": "pypi:koalas-evo",
       "metadata": {
-        "package_name": "finite-cli"
+        "package_name": "koalas-evo"
       },
-      "published_at": "Sat, 26 Dec 2026 21:30:53 GMT",
+      "published_at": "Sun, 27 Dec 2026 04:47:16 GMT",
       "raw": {
-        "author": "ayush438500@gmail.com",
-        "description": "A memento mori wallpaper generator",
-        "guid": "https://pypi.org/project/finite-cli/",
-        "link": "https://pypi.org/project/finite-cli/",
-        "pubDate": "Sat, 26 Dec 2026 21:30:53 GMT",
-        "title": "finite-cli added to PyPI"
+        "description": "Tree and AVL tree classes",
+        "guid": "https://pypi.org/project/koalas-evo/",
+        "link": "https://pypi.org/project/koalas-evo/",
+        "pubDate": "Sun, 27 Dec 2026 04:47:16 GMT",
+        "title": "koalas-evo added to PyPI"
       },
       "source": "pypi",
-      "summary": "A memento mori wallpaper generator",
-      "title": "finite-cli",
-      "url": "https://pypi.org/project/finite-cli/"
+      "summary": "Tree and AVL tree classes",
+      "title": "koalas-evo",
+      "url": "https://pypi.org/project/koalas-evo/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:detect-secrets-rs",
+      "id": "pypi:boto-maintained",
       "metadata": {
-        "package_name": "detect-secrets-rs"
+        "package_name": "boto-maintained"
       },
-      "published_at": "Sat, 26 Dec 2026 21:27:36 GMT",
+      "published_at": "Sun, 27 Dec 2026 04:42:20 GMT",
       "raw": {
-        "description": "Fast, drop-in Rust port of Yelp's detect-secrets 1.5.0 with identical output",
-        "guid": "https://pypi.org/project/detect-secrets-rs/",
-        "link": "https://pypi.org/project/detect-secrets-rs/",
-        "pubDate": "Sat, 26 Dec 2026 21:27:36 GMT",
-        "title": "detect-secrets-rs added to PyPI"
+        "author": "mitch@garnaat.com",
+        "description": "Maintained fork of boto 2 that works on Python 3.12, 3.13 and 3.14",
+        "guid": "https://pypi.org/project/boto-maintained/",
+        "link": "https://pypi.org/project/boto-maintained/",
+        "pubDate": "Sun, 27 Dec 2026 04:42:20 GMT",
+        "title": "boto-maintained added to PyPI"
       },
       "source": "pypi",
-      "summary": "Fast, drop-in Rust port of Yelp's detect-secrets 1.5.0 with identical output",
-      "title": "detect-secrets-rs",
-      "url": "https://pypi.org/project/detect-secrets-rs/"
+      "summary": "Maintained fork of boto 2 that works on Python 3.12, 3.13 and 3.14",
+      "title": "boto-maintained",
+      "url": "https://pypi.org/project/boto-maintained/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:parse-ecma404",
+      "id": "pypi:mohazab",
       "metadata": {
-        "package_name": "parse-ecma404"
+        "package_name": "mohazab"
       },
-      "published_at": "Sat, 26 Dec 2026 21:27:07 GMT",
+      "published_at": "Sun, 27 Dec 2026 04:38:35 GMT",
       "raw": {
-        "description": "Bounded, source-aware ECMA-404 JSON parsing for Python",
-        "guid": "https://pypi.org/project/parse-ecma404/",
-        "link": "https://pypi.org/project/parse-ecma404/",
-        "pubDate": "Sat, 26 Dec 2026 21:27:07 GMT",
-        "title": "parse-ecma404 added to PyPI"
+        "description": "Multilingual, evasion-resistant profanity filter. 50 languages, strong Arabic and Arabizi support.",
+        "guid": "https://pypi.org/project/mohazab/",
+        "link": "https://pypi.org/project/mohazab/",
+        "pubDate": "Sun, 27 Dec 2026 04:38:35 GMT",
+        "title": "mohazab added to PyPI"
       },
       "source": "pypi",
-      "summary": "Bounded, source-aware ECMA-404 JSON parsing for Python",
-      "title": "parse-ecma404",
-      "url": "https://pypi.org/project/parse-ecma404/"
+      "summary": "Multilingual, evasion-resistant profanity filter. 50 languages, strong Arabic and Arabizi support.",
+      "title": "mohazab",
+      "url": "https://pypi.org/project/mohazab/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:optio-storage",
+      "id": "pypi:sf-consentsync",
       "metadata": {
-        "package_name": "optio-storage"
+        "package_name": "sf-consentsync"
       },
-      "published_at": "Sat, 26 Dec 2026 21:26:22 GMT",
+      "published_at": "Sun, 27 Dec 2026 04:37:14 GMT",
       "raw": {
-        "author": "kristof.csillag@deai-labs.com",
-        "description": "Where optio keeps its data: the storage object, the errors of its stores and the tests' tools",
-        "guid": "https://pypi.org/project/optio-storage/",
-        "link": "https://pypi.org/project/optio-storage/",
-        "pubDate": "Sat, 26 Dec 2026 21:26:22 GMT",
-        "title": "optio-storage added to PyPI"
+        "description": "Convergent, fail-closed consent synchronisation for the SmartFamily agent fleet: a CRDT LWW-register of who-may-do-what, with fail-closed queries and a signed hash-chained audit.",
+        "guid": "https://pypi.org/project/sf-consentsync/",
+        "link": "https://pypi.org/project/sf-consentsync/",
+        "pubDate": "Sun, 27 Dec 2026 04:37:14 GMT",
+        "title": "sf-consentsync added to PyPI"
       },
       "source": "pypi",
-      "summary": "Where optio keeps its data: the storage object, the errors of its stores and the tests' tools",
-      "title": "optio-storage",
-      "url": "https://pypi.org/project/optio-storage/"
+      "summary": "Convergent, fail-closed consent synchronisation for the SmartFamily agent fleet: a CRDT LWW-register of who-may-do-what, with fail-closed queries and a signed hash-chained audit.",
+      "title": "sf-consentsync",
+      "url": "https://pypi.org/project/sf-consentsync/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:cairn-py",
+      "id": "pypi:sf-smartfallback",
       "metadata": {
-        "package_name": "cairn-py"
+        "package_name": "sf-smartfallback"
       },
-      "published_at": "Sat, 26 Dec 2026 21:24:40 GMT",
+      "published_at": "Sun, 27 Dec 2026 04:37:05 GMT",
       "raw": {
-        "description": "Negation-explicit assumption-based truth maintenance (de Kleer ATMS) with Postgres persistence, REST API, and MCP server",
-        "guid": "https://pypi.org/project/cairn-py/",
-        "link": "https://pypi.org/project/cairn-py/",
-        "pubDate": "Sat, 26 Dec 2026 21:24:40 GMT",
-        "title": "cairn-py added to PyPI"
+        "description": "Policy-driven failover orchestration, enforced from outside the workload: SmartFeed/SmartSim signals -> propose -> IAIso Layer 0 governor authorizes -> signed audit.",
+        "guid": "https://pypi.org/project/sf-smartfallback/",
+        "link": "https://pypi.org/project/sf-smartfallback/",
+        "pubDate": "Sun, 27 Dec 2026 04:37:05 GMT",
+        "title": "sf-smartfallback added to PyPI"
       },
       "source": "pypi",
-      "summary": "Negation-explicit assumption-based truth maintenance (de Kleer ATMS) with Postgres persistence, REST API, and MCP server",
-      "title": "cairn-py",
-      "url": "https://pypi.org/project/cairn-py/"
+      "summary": "Policy-driven failover orchestration, enforced from outside the workload: SmartFeed/SmartSim signals -> propose -> IAIso Layer 0 governor authorizes -> signed audit.",
+      "title": "sf-smartfallback",
+      "url": "https://pypi.org/project/sf-smartfallback/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pyjo-prometheus",
+      "id": "pypi:wenjin",
       "metadata": {
-        "package_name": "pyjo-prometheus"
+        "package_name": "wenjin"
       },
-      "published_at": "Sat, 26 Dec 2026 21:21:04 GMT",
+      "published_at": "Sun, 27 Dec 2026 04:31:39 GMT",
       "raw": {
-        "author": "piotr.roszatycki@gmail.com",
-        "description": "Prometheus for Pyjoyment: the metrics of an application in the text format, for a scrape.",
-        "guid": "https://pypi.org/project/pyjo-prometheus/",
-        "link": "https://pypi.org/project/pyjo-prometheus/",
-        "pubDate": "Sat, 26 Dec 2026 21:21:04 GMT",
-        "title": "Pyjo-Prometheus added to PyPI"
+        "description": "问津 wenjin：AI 技能依赖预检 MCP——四维探测＋硬兼容协议，纯标准库单文件",
+        "guid": "https://pypi.org/project/wenjin/",
+        "link": "https://pypi.org/project/wenjin/",
+        "pubDate": "Sun, 27 Dec 2026 04:31:39 GMT",
+        "title": "wenjin added to PyPI"
       },
       "source": "pypi",
-      "summary": "Prometheus for Pyjoyment: the metrics of an application in the text format, for a scrape.",
-      "title": "pyjo-prometheus",
-      "url": "https://pypi.org/project/pyjo-prometheus/"
+      "summary": "问津 wenjin：AI 技能依赖预检 MCP——四维探测＋硬兼容协议，纯标准库单文件",
+      "title": "wenjin",
+      "url": "https://pypi.org/project/wenjin/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pyjo-opentelemetry",
+      "id": "pypi:metabo-kg",
       "metadata": {
-        "package_name": "pyjo-opentelemetry"
+        "package_name": "metabo-kg"
       },
-      "published_at": "Sat, 26 Dec 2026 21:20:53 GMT",
+      "published_at": "Sun, 27 Dec 2026 04:31:19 GMT",
       "raw": {
-        "author": "piotr.roszatycki@gmail.com",
-        "description": "OpenTelemetry for Pyjoyment: the metrics of an application sent with OTLP, without an SDK.",
-        "guid": "https://pypi.org/project/pyjo-opentelemetry/",
-        "link": "https://pypi.org/project/pyjo-opentelemetry/",
-        "pubDate": "Sat, 26 Dec 2026 21:20:53 GMT",
-        "title": "Pyjo-OpenTelemetry added to PyPI"
+        "author": "suchanek@flux-frontiers.com",
+        "description": "Metabolic pathway parser and semantic knowledge graph with MCP support",
+        "guid": "https://pypi.org/project/metabo-kg/",
+        "link": "https://pypi.org/project/metabo-kg/",
+        "pubDate": "Sun, 27 Dec 2026 04:31:19 GMT",
+        "title": "metabo-kg added to PyPI"
       },
       "source": "pypi",
-      "summary": "OpenTelemetry for Pyjoyment: the metrics of an application sent with OTLP, without an SDK.",
-      "title": "pyjo-opentelemetry",
-      "url": "https://pypi.org/project/pyjo-opentelemetry/"
+      "summary": "Metabolic pathway parser and semantic knowledge graph with MCP support",
+      "title": "metabo-kg",
+      "url": "https://pypi.org/project/metabo-kg/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:gempub",
+      "id": "pypi:mcp-verify-gate",
       "metadata": {
-        "package_name": "gempub"
+        "package_name": "mcp-verify-gate"
       },
-      "published_at": "Sat, 26 Dec 2026 21:19:46 GMT",
+      "published_at": "Sun, 27 Dec 2026 04:29:54 GMT",
       "raw": {
-        "description": "Create, check and read Gempub (.gpub) e-books, and convert EPUB books to Gempub or Gemini capsules",
-        "guid": "https://pypi.org/project/gempub/",
-        "link": "https://pypi.org/project/gempub/",
-        "pubDate": "Sat, 26 Dec 2026 21:19:46 GMT",
-        "title": "gempub added to PyPI"
+        "description": "Deterministic verification gate CLI and MCP/Skill server for AI coding agents",
+        "guid": "https://pypi.org/project/mcp-verify-gate/",
+        "link": "https://pypi.org/project/mcp-verify-gate/",
+        "pubDate": "Sun, 27 Dec 2026 04:29:54 GMT",
+        "title": "mcp-verify-gate added to PyPI"
       },
       "source": "pypi",
-      "summary": "Create, check and read Gempub (.gpub) e-books, and convert EPUB books to Gempub or Gemini capsules",
-      "title": "gempub",
-      "url": "https://pypi.org/project/gempub/"
+      "summary": "Deterministic verification gate CLI and MCP/Skill server for AI coding agents",
+      "title": "mcp-verify-gate",
+      "url": "https://pypi.org/project/mcp-verify-gate/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:dj-fresco",
+      "id": "pypi:gutenberg-kg",
       "metadata": {
-        "package_name": "dj-fresco"
+        "package_name": "gutenberg-kg"
       },
-      "published_at": "Sat, 26 Dec 2026 21:19:17 GMT",
+      "published_at": "Sun, 27 Dec 2026 04:29:51 GMT",
       "raw": {
-        "description": "Byte-identical fast paths for Django's UI layer: widget rendering, date and number formatting. Same templates, fewer microseconds.",
-        "guid": "https://pypi.org/project/dj-fresco/",
-        "link": "https://pypi.org/project/dj-fresco/",
-        "pubDate": "Sat, 26 Dec 2026 21:19:17 GMT",
-        "title": "dj-fresco added to PyPI"
+        "author": "suchanek@flux-frontiers.com",
+        "description": "The Knowledge Press — universal ingestion engine for digitized text corpora",
+        "guid": "https://pypi.org/project/gutenberg-kg/",
+        "link": "https://pypi.org/project/gutenberg-kg/",
+        "pubDate": "Sun, 27 Dec 2026 04:29:51 GMT",
+        "title": "gutenberg-kg added to PyPI"
       },
       "source": "pypi",
-      "summary": "Byte-identical fast paths for Django's UI layer: widget rendering, date and number formatting. Same templates, fewer microseconds.",
-      "title": "dj-fresco",
-      "url": "https://pypi.org/project/dj-fresco/"
+      "summary": "The Knowledge Press — universal ingestion engine for digitized text corpora",
+      "title": "gutenberg-kg",
+      "url": "https://pypi.org/project/gutenberg-kg/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:geochem",
+      "id": "pypi:oom-blame",
       "metadata": {
-        "package_name": "geochem"
+        "package_name": "oom-blame"
       },
-      "published_at": "Sat, 26 Dec 2026 21:18:57 GMT",
+      "published_at": "Sun, 27 Dec 2026 04:29:33 GMT",
       "raw": {
-        "author": "jose@udec.cl",
-        "description": "A Python package for exploration, description, and analysis of geochemical data.",
-        "guid": "https://pypi.org/project/geochem/",
-        "link": "https://pypi.org/project/geochem/",
-        "pubDate": "Sat, 26 Dec 2026 21:18:57 GMT",
-        "title": "geochem added to PyPI"
+        "description": "Zero-config PyTorch CUDA OutOfMemoryError autopsy tool with caller-site attribution",
+        "guid": "https://pypi.org/project/oom-blame/",
+        "link": "https://pypi.org/project/oom-blame/",
+        "pubDate": "Sun, 27 Dec 2026 04:29:33 GMT",
+        "title": "oom-blame added to PyPI"
       },
       "source": "pypi",
-      "summary": "A Python package for exploration, description, and analysis of geochemical data.",
-      "title": "geochem",
-      "url": "https://pypi.org/project/geochem/"
+      "summary": "Zero-config PyTorch CUDA OutOfMemoryError autopsy tool with caller-site attribution",
+      "title": "oom-blame",
+      "url": "https://pypi.org/project/oom-blame/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:xgsp-renter",
+      "id": "pypi:isaacsim-server-simulation",
       "metadata": {
-        "package_name": "xgsp-renter"
+        "package_name": "isaacsim-server-simulation"
       },
-      "published_at": "Sat, 26 Dec 2026 21:15:41 GMT",
+      "published_at": "Sun, 27 Dec 2026 04:29:00 GMT",
       "raw": {
-        "description": "Command line client for renting and operating Xiotic game servers",
-        "guid": "https://pypi.org/project/xgsp-renter/",
-        "link": "https://pypi.org/project/xgsp-renter/",
-        "pubDate": "Sat, 26 Dec 2026 21:15:41 GMT",
-        "title": "xgsp-renter added to PyPI"
+        "author": "kitmaker@nvidia.com",
+        "description": "Zero version placeholder for isaacsim_server_simulation",
+        "guid": "https://pypi.org/project/isaacsim-server-simulation/",
+        "link": "https://pypi.org/project/isaacsim-server-simulation/",
+        "pubDate": "Sun, 27 Dec 2026 04:29:00 GMT",
+        "title": "isaacsim-server-simulation added to PyPI"
       },
       "source": "pypi",
-      "summary": "Command line client for renting and operating Xiotic game servers",
-      "title": "xgsp-renter",
-      "url": "https://pypi.org/project/xgsp-renter/"
+      "summary": "Zero version placeholder for isaacsim_server_simulation",
+      "title": "isaacsim-server-simulation",
+      "url": "https://pypi.org/project/isaacsim-server-simulation/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:qtyparse",
+      "id": "pypi:nirayana",
       "metadata": {
-        "package_name": "qtyparse"
+        "package_name": "nirayana"
       },
-      "published_at": "Sat, 26 Dec 2026 21:13:48 GMT",
+      "published_at": "Sun, 27 Dec 2026 04:25:23 GMT",
       "raw": {
-        "description": "Extract mass, volume and count from product names in Russian, English and Kazakh",
-        "guid": "https://pypi.org/project/qtyparse/",
-        "link": "https://pypi.org/project/qtyparse/",
-        "pubDate": "Sat, 26 Dec 2026 21:13:48 GMT",
-        "title": "qtyparse added to PyPI"
+        "description": "Sidereal ephemeris for Python on NASA JPL DE440: positions, rise and set, eclipses, calendars and chart angles.",
+        "guid": "https://pypi.org/project/nirayana/",
+        "link": "https://pypi.org/project/nirayana/",
+        "pubDate": "Sun, 27 Dec 2026 04:25:23 GMT",
+        "title": "nirayana added to PyPI"
       },
       "source": "pypi",
-      "summary": "Extract mass, volume and count from product names in Russian, English and Kazakh",
-      "title": "qtyparse",
-      "url": "https://pypi.org/project/qtyparse/"
+      "summary": "Sidereal ephemeris for Python on NASA JPL DE440: positions, rise and set, eclipses, calendars and chart angles.",
+      "title": "nirayana",
+      "url": "https://pypi.org/project/nirayana/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:seqframe",
+      "id": "pypi:aiocapi",
       "metadata": {
-        "package_name": "seqframe"
+        "package_name": "aiocapi"
       },
-      "published_at": "Sat, 26 Dec 2026 21:12:20 GMT",
+      "published_at": "Sun, 27 Dec 2026 04:22:29 GMT",
       "raw": {
-        "author": "info@ltbase.dev",
-        "description": "Ordered sequence algebra for Python: window functions, sequential grouping and ordered search over Arrow tables.",
-        "guid": "https://pypi.org/project/seqframe/",
-        "link": "https://pypi.org/project/seqframe/",
-        "pubDate": "Sat, 26 Dec 2026 21:12:20 GMT",
-        "title": "seqframe added to PyPI"
+        "author": "VizonexBusiness@gmail.com",
+        "description": "Low Level Helper Library for exposing underlying asyncio functionality.",
+        "guid": "https://pypi.org/project/aiocapi/",
+        "link": "https://pypi.org/project/aiocapi/",
+        "pubDate": "Sun, 27 Dec 2026 04:22:29 GMT",
+        "title": "aiocapi added to PyPI"
       },
       "source": "pypi",
-      "summary": "Ordered sequence algebra for Python: window functions, sequential grouping and ordered search over Arrow tables.",
-      "title": "seqframe",
-      "url": "https://pypi.org/project/seqframe/"
+      "summary": "Low Level Helper Library for exposing underlying asyncio functionality.",
+      "title": "aiocapi",
+      "url": "https://pypi.org/project/aiocapi/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:paretoswarm",
+      "id": "pypi:seedpath",
       "metadata": {
-        "package_name": "paretoswarm"
+        "package_name": "seedpath"
       },
-      "published_at": "Sat, 26 Dec 2026 21:12:11 GMT",
+      "published_at": "Sun, 27 Dec 2026 04:21:18 GMT",
       "raw": {
-        "description": "Automatic extreme value detection in time series: peaks over threshold, particle swarm optimization and goodness-of-fit tests.",
-        "guid": "https://pypi.org/project/paretoswarm/",
-        "link": "https://pypi.org/project/paretoswarm/",
-        "pubDate": "Sat, 26 Dec 2026 21:12:11 GMT",
-        "title": "paretoswarm added to PyPI"
+        "author": "brandon.franklin@gmail.com",
+        "description": "Portable hierarchical seeds and deterministic random streams.",
+        "guid": "https://pypi.org/project/seedpath/",
+        "link": "https://pypi.org/project/seedpath/",
+        "pubDate": "Sun, 27 Dec 2026 04:21:18 GMT",
+        "title": "seedpath added to PyPI"
       },
       "source": "pypi",
-      "summary": "Automatic extreme value detection in time series: peaks over threshold, particle swarm optimization and goodness-of-fit tests.",
-      "title": "paretoswarm",
-      "url": "https://pypi.org/project/paretoswarm/"
+      "summary": "Portable hierarchical seeds and deterministic random streams.",
+      "title": "seedpath",
+      "url": "https://pypi.org/project/seedpath/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:vcti-shader-outline",
+      "id": "pypi:refledger",
       "metadata": {
-        "package_name": "vcti-shader-outline"
+        "package_name": "refledger"
       },
-      "published_at": "Sat, 26 Dec 2026 21:11:25 GMT",
+      "published_at": "Sun, 27 Dec 2026 04:18:33 GMT",
       "raw": {
-        "description": "The outline shader feature: the full-screen pass that draws an outline around the selected geometry on screen.",
-        "guid": "https://pypi.org/project/vcti-shader-outline/",
-        "link": "https://pypi.org/project/vcti-shader-outline/",
-        "pubDate": "Sat, 26 Dec 2026 21:11:25 GMT",
-        "title": "vcti-shader-outline added to PyPI"
+        "description": "Read-only Git history preflight and ref-by-ref migration verification",
+        "guid": "https://pypi.org/project/refledger/",
+        "link": "https://pypi.org/project/refledger/",
+        "pubDate": "Sun, 27 Dec 2026 04:18:33 GMT",
+        "title": "refledger added to PyPI"
       },
       "source": "pypi",
-      "summary": "The outline shader feature: the full-screen pass that draws an outline around the selected geometry on screen.",
-      "title": "vcti-shader-outline",
-      "url": "https://pypi.org/project/vcti-shader-outline/"
+      "summary": "Read-only Git history preflight and ref-by-ref migration verification",
+      "title": "refledger",
+      "url": "https://pypi.org/project/refledger/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:unofficial-whattomine",
+      "id": "pypi:ownersfix",
       "metadata": {
-        "package_name": "unofficial-whattomine"
+        "package_name": "ownersfix"
       },
-      "published_at": "Sat, 26 Dec 2026 21:11:19 GMT",
+      "published_at": "Sun, 27 Dec 2026 04:13:40 GMT",
       "raw": {
-        "description": "Unofficial typed synchronous and asynchronous clients for the WhatToMine v1 API",
-        "guid": "https://pypi.org/project/unofficial-whattomine/",
-        "link": "https://pypi.org/project/unofficial-whattomine/",
-        "pubDate": "Sat, 26 Dec 2026 21:11:19 GMT",
-        "title": "unofficial-whattomine added to PyPI"
+        "author": "natthasithp@users.noreply.github.com",
+        "description": "Checks a fix an AI made by itself before it may go in: protected areas need a person, tests may only be added to, any doubt is a refusal.",
+        "guid": "https://pypi.org/project/ownersfix/",
+        "link": "https://pypi.org/project/ownersfix/",
+        "pubDate": "Sun, 27 Dec 2026 04:13:40 GMT",
+        "title": "ownersfix added to PyPI"
       },
       "source": "pypi",
-      "summary": "Unofficial typed synchronous and asynchronous clients for the WhatToMine v1 API",
-      "title": "unofficial-whattomine",
-      "url": "https://pypi.org/project/unofficial-whattomine/"
+      "summary": "Checks a fix an AI made by itself before it may go in: protected areas need a person, tests may only be added to, any doubt is a refusal.",
+      "title": "ownersfix",
+      "url": "https://pypi.org/project/ownersfix/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:capibr-titulo-eleitor",
+      "id": "pypi:isaacsim-sensors-rendered",
       "metadata": {
-        "package_name": "capibr-titulo-eleitor"
+        "package_name": "isaacsim-sensors-rendered"
       },
-      "published_at": "Sat, 26 Dec 2026 21:11:18 GMT",
+      "published_at": "Sun, 27 Dec 2026 04:13:15 GMT",
       "raw": {
-        "description": "Validação e geração de título de eleitor (número de inscrição eleitoral).",
-        "guid": "https://pypi.org/project/capibr-titulo-eleitor/",
-        "link": "https://pypi.org/project/capibr-titulo-eleitor/",
-        "pubDate": "Sat, 26 Dec 2026 21:11:18 GMT",
-        "title": "capibr-titulo-eleitor added to PyPI"
+        "author": "kitmaker@nvidia.com",
+        "description": "Zero version placeholder for isaacsim_sensors_rendered",
+        "guid": "https://pypi.org/project/isaacsim-sensors-rendered/",
+        "link": "https://pypi.org/project/isaacsim-sensors-rendered/",
+        "pubDate": "Sun, 27 Dec 2026 04:13:15 GMT",
+        "title": "isaacsim-sensors-rendered added to PyPI"
       },
       "source": "pypi",
-      "summary": "Validação e geração de título de eleitor (número de inscrição eleitoral).",
-      "title": "capibr-titulo-eleitor",
-      "url": "https://pypi.org/project/capibr-titulo-eleitor/"
+      "summary": "Zero version placeholder for isaacsim_sensors_rendered",
+      "title": "isaacsim-sensors-rendered",
+      "url": "https://pypi.org/project/isaacsim-sensors-rendered/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51069868",
+      "metadata": {
+        "author": "neehao",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51069868",
+        "points": 2
+      },
+      "published_at": "2026-12-27T03:19:48Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "neehao"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Show HN: Send typed <em>Python</em> function calls and replies as WAV files"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/gojiplus/callbywav"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_neehao",
+          "story_51069868",
+          "show_hn"
+        ],
+        "author": "neehao",
+        "created_at": "2026-12-27T03:19:48Z",
+        "created_at_i": 1798341588,
+        "num_comments": 0,
+        "objectID": "51069868",
+        "points": 2,
+        "story_id": 51069868,
+        "title": "Show HN: Send typed Python function calls and replies as WAV files",
+        "updated_at": "2026-12-27T03:22:36Z",
+        "url": "https://github.com/gojiplus/callbywav"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Show HN: Send typed Python function calls and replies as WAV files",
+      "url": "https://github.com/gojiplus/callbywav"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51068223",
+      "metadata": {
+        "author": "jincg",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51068223",
+        "points": 2
+      },
+      "published_at": "2026-12-26T23:38:26Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "jincg"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Show HN: py4cl3 (Common Lisp ↔ <em>Python</em> bridge)"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/jcguu95/py4cl3"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_jincg",
+          "story_51068223",
+          "show_hn"
+        ],
+        "author": "jincg",
+        "children": [
+          51068224
+        ],
+        "created_at": "2026-12-26T23:38:26Z",
+        "created_at_i": 1798328306,
+        "num_comments": 1,
+        "objectID": "51068223",
+        "points": 2,
+        "story_id": 51068223,
+        "title": "Show HN: py4cl3 (Common Lisp ↔ Python bridge)",
+        "updated_at": "2026-12-27T02:54:51Z",
+        "url": "https://github.com/jcguu95/py4cl3"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Show HN: py4cl3 (Common Lisp ↔ Python bridge)",
+      "url": "https://github.com/jcguu95/py4cl3"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51065814",
@@ -500,6 +618,9 @@
           "show_hn"
         ],
         "author": "gweiss",
+        "children": [
+          51067455
+        ],
         "created_at": "2026-12-26T19:54:35Z",
         "created_at_i": 1798314875,
         "num_comments": 0,
@@ -508,7 +629,7 @@
         "story_id": 51065814,
         "story_text": "Hi everyone,<p>A big issue I have with AI is markdown files. I often find that it can be difficult for AI to really follow the instructions I provide consistently. For agentic coding loops, this deteriorates into loops of AI slop code that gets worse and worse as the codebase grows.<p>I built grasp ([<a href=\"https:&#x2F;&#x2F;github.com\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com</a>](<a href=\"https:&#x2F;&#x2F;github.com\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com</a>)) which replaces the `.md` file with `.lp` files. This allows rules to be first-class citizens in the codebase and be actionable. For a bit of background, a rule looks something like this:<p>```prolog\nviolation(&quot;no-direct-redis&quot;, File) :-\n    imports(File, &quot;redis&quot;),\n    File != &quot;app&#x2F;redis_store.py&quot;.\n```<p>This is fairly simple to understand. It flags a violation if a file imports `redis` and that file isn&#x27;t `app&#x2F;redis_store.py`. Even better, `grasp` automatically infers rules like this from conventions your codebase already follows.<p>This structure is used to build rules which can then be programmatically checked using grasp on your codebase to provide fast and verifiable feedback. (It&#x27;s also very fast!!)<p>Right now I support TypeScript, JavaScript, Go, Rust, Python, and Bash, and I&#x27;m looking to expand, improve, and grow the project.<p>If this sounds interesting, check it out!",
         "title": "Show HN: Grasp – Extract codebase .md files into actionable rules",
-        "updated_at": "2026-12-26T19:58:22Z",
+        "updated_at": "2026-12-26T22:17:50Z",
         "url": "https://github.com/GidiGumDrop/grasp"
       },
       "source": "hackernews",
@@ -518,7 +639,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51065374",
@@ -586,7 +707,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51064758",
@@ -645,7 +766,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51061816",
@@ -700,7 +821,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51061366",
@@ -756,7 +877,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51060881",
@@ -814,7 +935,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51054189",
@@ -869,7 +990,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51052350",
@@ -927,7 +1048,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51051134",
@@ -983,7 +1104,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51050695",
@@ -1048,7 +1169,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51048380",
@@ -1117,7 +1238,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51046897",
@@ -1185,7 +1306,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51043226",
@@ -1247,7 +1368,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51043195",
@@ -1313,7 +1434,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51039163",
@@ -1368,7 +1489,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51038332",
@@ -1433,7 +1554,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51035585",
@@ -1498,7 +1619,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51032897",
@@ -1556,122 +1677,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
-        "status": "error"
-      },
-      "id": "hackernews:51031704",
-      "metadata": {
-        "author": "sfraise",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51031704",
-        "points": 5
-      },
-      "published_at": "2026-12-24T01:26:40Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "sfraise"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "That brings me down to if anyone remembers Aaron Swartz?<p>Have you ever heard of RSS or web.py?<p>If <em>Python</em> is really your main stack, web.py might be familiar.<p>Even though it wasn't his initial project going into that first YC batch, Aaron jumped into a little thing called Reddit that you might have heard of.  Even that was contentious for him and again, if you know you know.<p>If you read this far then I leave the rest of Aaron's history up for you to research and learn.  It's really something you should discover on your own but I'll warn you, it may change how you think a little bit.<p>So why do I even bring him or the start of YC up now?  The world has moved on, we've evolved right?  Ghosts are ghost and should be left in the past no?<p>Think about why this platform here is called &quot;hacker news&quot; and what a &quot;hacker&quot; actually is.<p>Just like I watched the evolution of this entire industry since the 80's, I watched the evolution of YC since batch one.<p>I watched it change hands to Sam and then I watched it change hands to Michael.  I watched lightning in a bottle quickly get replaced with politics and &quot;culture&quot; over building something people want and how to build a company around that.<p>I don't want to talk out of school here but I remember a time Ron Conway was stumping for a mayor candidate to startup founders and that never sat right with me, regardless of if he was right or wrong.  I'll even say that I'm dealing with my own H1B issue with a developer right now, still doesn't sit right with me!  Focusing on company culture before you've even gotten to a point where you have a real solvent company with real users and revenue is wrong, that's just not what any of this was about.  THEN dangle funding in front of hungry founders just trying to get off the ground with the &quot;insinuation&quot; that you should believe what I believe and agree with what I think as a carrot.  Nobody ever said &quot;you can't get funded if you don't agree&quot;, they didn't have to, it was just implied.  That's bullshit and not what any of this was supposed to be about!<p>It just gets worse from there, internal politics along with external politics.  Right against left, me against you, him against her, us against them.  Wrong think (again if you know you know) and just who cares?  What does any of it have to do with building something cool that people want to use and trying to build a company around it?  It's stupid.<p>What does any of it have to do with Aaron Swartz?  Why even open up old wounds like that?<p>Because what would Arron Swartz think today?  What was the point of any of it?  That's why.<p>For most of you this will make no sense and go straight over your heads and that's fine.  I highly recommend learning some history though because you're standing on the shoulders of giants and martyrs.  And I mean in the literal sense.  What a loss with Aaron, what could have been?<p>If this lands on one person though that knows, what are we doing here?  What have we done?  How do we fix it?"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Anyone Remember How YC Started and Aaron Swartz? Part 3"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_sfraise",
-          "story_51031704",
-          "ask_hn"
-        ],
-        "author": "sfraise",
-        "created_at": "2026-12-24T01:26:40Z",
-        "created_at_i": 1798075600,
-        "num_comments": 0,
-        "objectID": "51031704",
-        "points": 5,
-        "story_id": 51031704,
-        "story_text": "That brings me down to if anyone remembers Aaron Swartz?<p>Have you ever heard of RSS or web.py?<p>If Python is really your main stack, web.py might be familiar.<p>Even though it wasn&#x27;t his initial project going into that first YC batch, Aaron jumped into a little thing called Reddit that you might have heard of.  Even that was contentious for him and again, if you know you know.<p>If you read this far then I leave the rest of Aaron&#x27;s history up for you to research and learn.  It&#x27;s really something you should discover on your own but I&#x27;ll warn you, it may change how you think a little bit.<p>So why do I even bring him or the start of YC up now?  The world has moved on, we&#x27;ve evolved right?  Ghosts are ghost and should be left in the past no?<p>Think about why this platform here is called &quot;hacker news&quot; and what a &quot;hacker&quot; actually is.<p>Just like I watched the evolution of this entire industry since the 80&#x27;s, I watched the evolution of YC since batch one.<p>I watched it change hands to Sam and then I watched it change hands to Michael.  I watched lightning in a bottle quickly get replaced with politics and &quot;culture&quot; over building something people want and how to build a company around that.<p>I don&#x27;t want to talk out of school here but I remember a time Ron Conway was stumping for a mayor candidate to startup founders and that never sat right with me, regardless of if he was right or wrong.  I&#x27;ll even say that I&#x27;m dealing with my own H1B issue with a developer right now, still doesn&#x27;t sit right with me!  Focusing on company culture before you&#x27;ve even gotten to a point where you have a real solvent company with real users and revenue is wrong, that&#x27;s just not what any of this was about.  THEN dangle funding in front of hungry founders just trying to get off the ground with the &quot;insinuation&quot; that you should believe what I believe and agree with what I think as a carrot.  Nobody ever said &quot;you can&#x27;t get funded if you don&#x27;t agree&quot;, they didn&#x27;t have to, it was just implied.  That&#x27;s bullshit and not what any of this was supposed to be about!<p>It just gets worse from there, internal politics along with external politics.  Right against left, me against you, him against her, us against them.  Wrong think (again if you know you know) and just who cares?  What does any of it have to do with building something cool that people want to use and trying to build a company around it?  It&#x27;s stupid.<p>What does any of it have to do with Aaron Swartz?  Why even open up old wounds like that?<p>Because what would Arron Swartz think today?  What was the point of any of it?  That&#x27;s why.<p>For most of you this will make no sense and go straight over your heads and that&#x27;s fine.  I highly recommend learning some history though because you&#x27;re standing on the shoulders of giants and martyrs.  And I mean in the literal sense.  What a loss with Aaron, what could have been?<p>If this lands on one person though that knows, what are we doing here?  What have we done?  How do we fix it?",
-        "title": "Anyone Remember How YC Started and Aaron Swartz? Part 3",
-        "updated_at": "2026-12-24T14:22:29Z"
-      },
-      "source": "hackernews",
-      "summary": "That brings me down to if anyone remembers Aaron Swartz?<p>Have you ever heard of RSS or web.py?<p>If Python is really your main stack, web.py might be familiar.<p>Even though it wasn&#x27;t his initial project going into that first YC batch, Aaron jumped into a little thing called Reddit that you might have heard of.  Even that was contentious for him and again, if you know you know.<p>If you read this far then I leave the rest of Aaron&#x27;s history up for you to research and learn.  It&#x27;s really something you should discover on your own but I&#x27;ll warn you, it may change how you think a little bit.<p>So why do I even bring him or the start of YC up now?  The world has moved on, we&#x27;ve evolved right?  Ghosts are ghost and should be left in the past no?<p>Think about why this platform here is called &quot;hacker news&quot; and what a &quot;hacker&quot; actually is.<p>Just like I watched the evolution of this entire industry since the 80&#x27;s, I watched the evolution of YC since batch one.<p>I watched it change hands to Sam and then I watched it change hands to Michael.  I watched lightning in a bottle quickly get replaced with politics and &quot;culture&quot; over building something people want and how to build a company around that.<p>I don&#x27;t want to talk out of school here but I remember a time Ron Conway was stumping for a mayor candidate to startup founders and that never sat right with me, regardless of if he was right or wrong.  I&#x27;ll even say that I&#x27;m dealing with my own H1B issue with a developer right now, still doesn&#x27;t sit right with me!  Focusing on company culture before you&#x27;ve even gotten to a point where you have a real solvent company with real users and revenue is wrong, that&#x27;s just not what any of this was about.  THEN dangle funding in front of hungry founders just trying to get off the ground with the &quot;insinuation&quot; that you should believe what I believe and agree with what I think as a carrot.  Nobody ever said &quot;you can&#x27;t get funded if you don&#x27;t agree&quot;, they didn&#x27;t have to, it was just implied.  That&#x27;s bullshit and not what any of this was supposed to be about!<p>It just gets worse from there, internal politics along with external politics.  Right against left, me against you, him against her, us against them.  Wrong think (again if you know you know) and just who cares?  What does any of it have to do with building something cool that people want to use and trying to build a company around it?  It&#x27;s stupid.<p>What does any of it have to do with Aaron Swartz?  Why even open up old wounds like that?<p>Because what would Arron Swartz think today?  What was the point of any of it?  That&#x27;s why.<p>For most of you this will make no sense and go straight over your heads and that&#x27;s fine.  I highly recommend learning some history though because you&#x27;re standing on the shoulders of giants and martyrs.  And I mean in the literal sense.  What a loss with Aaron, what could have been?<p>If this lands on one person though that knows, what are we doing here?  What have we done?  How do we fix it?",
-      "title": "Anyone Remember How YC Started and Aaron Swartz? Part 3",
-      "url": "https://news.ycombinator.com/item?id=51031704"
-    },
-    {
-      "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
-        "status": "error"
-      },
-      "id": "hackernews:51031691",
-      "metadata": {
-        "author": "sfraise",
-        "comments": 3,
-        "hn_url": "https://news.ycombinator.com/item?id=51031691",
-        "points": 3
-      },
-      "published_at": "2026-12-24T01:24:57Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "sfraise"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "But there's a dark side to everything, nothing is good without the bad and the thing about lightning in a bottle is you can't hold it for very long.<p>I can tell you the day Yahoo died before anyone knew it was dead.  If you know, you know.  I'd like to say MySpace was as cut and dry as Yahoo but let's be honest, the minute they let you design your own profile and auto-play music on page load had that writing on the wall rapidly lol.<p>I've spent all of these years, decades now, building my own startups and companies as well as working for other startups and companies.  I'd like to say that I hit a homerun and retired a billionaire but I didn't and I'm not.  I'm still building at 50 years old because I need a support group for compulsive founders disorder (CFD) and refuse to settle for &quot;lifestyle&quot; good enough companies and it forces me to just keep gambling on the next idea that won't let me sleep until I make it happen.  I think it might be a legit problem someone should diagnose lol.<p>I have sat with partners trying to figure out what bills we could pay this month and what bills could wait to keep the lights on and get us through one more month, and I've sat at conference tables with fortune 500 company executive teams.<p>I've gone from the old timex sinclair (still sitting here above my desk by the way), to dos to lamp stacks (php before it was actually OOP and we tried to fake it with things like cake).  To the new flavor of the week of what's hot for a Javascript framework.  Angular, React, Vue, etc.  Everybody wants their apps rewritten in the cool new framework right?  It works fine as is, just sayin.<p>Backstory is to just set it up to convey that I've been here a minute or two.<p>Now we get to where I said I left the AWS conference sad.<p>Every session at that conference was about AI.  Every booth in the expo regardless of if it was big blue or some startup, shouting AI.  That's fine, it's boring but it's fine and honestly expected.<p>What made me sad was the conversations I had with other &quot;developers&quot; at the conference.  Maybe I show my age but when I talk to other devs I usually ask &quot;what stack are you working with&quot; and that's never a point of confusion.  I'm a LAMP stack guy or I'm a Node.js guy and use xyz framework or I'm super old and running massive mainframes with COBOL (again, if you know you know lol).<p>Every single &quot;developer&quot; I talked to in Vegas and asked the question to, they looked like a deer in the headlights.  Most of them settled on <em>Python</em> as the stack they work with now.  What does that even mean?  Vibe coding with AI is one thing, working for actual companies as a paid dev saying <em>Python</em> is your main stack?  I've either gotten too old to where I don't understand and <em>Python</em> has evolved or we have an entirely new generation of &quot;devs&quot; that know how to vibe code with AI with no understanding of what's actually happening under the hood.<p>I'm not even saying this is all a bad thing, the most valuable thing AI has brought me (and I use a full fleet now with Claude, Codex, Grok and even a little bit of opencode go with deepseek if I have to) is they could start making sense of AWS's FUCKING DOCS!!!!  Again, if you know YOU KNOW!  I still want to find the guy that writes docs for AWS in a dark alley lmao.<p>AI is cool, AI is way more capable than I thought it would be at this point even a year ago.  Until 2 years ago I didn't even take it seriously if I'm being honest.  But here we are.<p>At what cost if we have no more actual developers out there solving hard problems with actual code and cutting their teeth learning how to just do something as simple as a foreach loop or navigate and search arrays?  We can't have an entire industry of &quot;developers&quot; that say &quot;Claude, build me this&quot;."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Anyone Remember How YC Started and Aaron Swartz? Part 2"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_sfraise",
-          "story_51031691",
-          "ask_hn"
-        ],
-        "author": "sfraise",
-        "children": [
-          51032696
-        ],
-        "created_at": "2026-12-24T01:24:57Z",
-        "created_at_i": 1798075497,
-        "num_comments": 3,
-        "objectID": "51031691",
-        "points": 3,
-        "story_id": 51031691,
-        "story_text": "But there&#x27;s a dark side to everything, nothing is good without the bad and the thing about lightning in a bottle is you can&#x27;t hold it for very long.<p>I can tell you the day Yahoo died before anyone knew it was dead.  If you know, you know.  I&#x27;d like to say MySpace was as cut and dry as Yahoo but let&#x27;s be honest, the minute they let you design your own profile and auto-play music on page load had that writing on the wall rapidly lol.<p>I&#x27;ve spent all of these years, decades now, building my own startups and companies as well as working for other startups and companies.  I&#x27;d like to say that I hit a homerun and retired a billionaire but I didn&#x27;t and I&#x27;m not.  I&#x27;m still building at 50 years old because I need a support group for compulsive founders disorder (CFD) and refuse to settle for &quot;lifestyle&quot; good enough companies and it forces me to just keep gambling on the next idea that won&#x27;t let me sleep until I make it happen.  I think it might be a legit problem someone should diagnose lol.<p>I have sat with partners trying to figure out what bills we could pay this month and what bills could wait to keep the lights on and get us through one more month, and I&#x27;ve sat at conference tables with fortune 500 company executive teams.<p>I&#x27;ve gone from the old timex sinclair (still sitting here above my desk by the way), to dos to lamp stacks (php before it was actually OOP and we tried to fake it with things like cake).  To the new flavor of the week of what&#x27;s hot for a Javascript framework.  Angular, React, Vue, etc.  Everybody wants their apps rewritten in the cool new framework right?  It works fine as is, just sayin.<p>Backstory is to just set it up to convey that I&#x27;ve been here a minute or two.<p>Now we get to where I said I left the AWS conference sad.<p>Every session at that conference was about AI.  Every booth in the expo regardless of if it was big blue or some startup, shouting AI.  That&#x27;s fine, it&#x27;s boring but it&#x27;s fine and honestly expected.<p>What made me sad was the conversations I had with other &quot;developers&quot; at the conference.  Maybe I show my age but when I talk to other devs I usually ask &quot;what stack are you working with&quot; and that&#x27;s never a point of confusion.  I&#x27;m a LAMP stack guy or I&#x27;m a Node.js guy and use xyz framework or I&#x27;m super old and running massive mainframes with COBOL (again, if you know you know lol).<p>Every single &quot;developer&quot; I talked to in Vegas and asked the question to, they looked like a deer in the headlights.  Most of them settled on Python as the stack they work with now.  What does that even mean?  Vibe coding with AI is one thing, working for actual companies as a paid dev saying Python is your main stack?  I&#x27;ve either gotten too old to where I don&#x27;t understand and Python has evolved or we have an entirely new generation of &quot;devs&quot; that know how to vibe code with AI with no understanding of what&#x27;s actually happening under the hood.<p>I&#x27;m not even saying this is all a bad thing, the most valuable thing AI has brought me (and I use a full fleet now with Claude, Codex, Grok and even a little bit of opencode go with deepseek if I have to) is they could start making sense of AWS&#x27;s FUCKING DOCS!!!!  Again, if you know YOU KNOW!  I still want to find the guy that writes docs for AWS in a dark alley lmao.<p>AI is cool, AI is way more capable than I thought it would be at this point even a year ago.  Until 2 years ago I didn&#x27;t even take it seriously if I&#x27;m being honest.  But here we are.<p>At what cost if we have no more actual developers out there solving hard problems with actual code and cutting their teeth learning how to just do something as simple as a foreach loop or navigate and search arrays?  We can&#x27;t have an entire industry of &quot;developers&quot; that say &quot;Claude, build me this&quot;.",
-        "title": "Anyone Remember How YC Started and Aaron Swartz? Part 2",
-        "updated_at": "2026-12-24T05:11:26Z"
-      },
-      "source": "hackernews",
-      "summary": "But there&#x27;s a dark side to everything, nothing is good without the bad and the thing about lightning in a bottle is you can&#x27;t hold it for very long.<p>I can tell you the day Yahoo died before anyone knew it was dead.  If you know, you know.  I&#x27;d like to say MySpace was as cut and dry as Yahoo but let&#x27;s be honest, the minute they let you design your own profile and auto-play music on page load had that writing on the wall rapidly lol.<p>I&#x27;ve spent all of these years, decades now, building my own startups and companies as well as working for other startups and companies.  I&#x27;d like to say that I hit a homerun and retired a billionaire but I didn&#x27;t and I&#x27;m not.  I&#x27;m still building at 50 years old because I need a support group for compulsive founders disorder (CFD) and refuse to settle for &quot;lifestyle&quot; good enough companies and it forces me to just keep gambling on the next idea that won&#x27;t let me sleep until I make it happen.  I think it might be a legit problem someone should diagnose lol.<p>I have sat with partners trying to figure out what bills we could pay this month and what bills could wait to keep the lights on and get us through one more month, and I&#x27;ve sat at conference tables with fortune 500 company executive teams.<p>I&#x27;ve gone from the old timex sinclair (still sitting here above my desk by the way), to dos to lamp stacks (php before it was actually OOP and we tried to fake it with things like cake).  To the new flavor of the week of what&#x27;s hot for a Javascript framework.  Angular, React, Vue, etc.  Everybody wants their apps rewritten in the cool new framework right?  It works fine as is, just sayin.<p>Backstory is to just set it up to convey that I&#x27;ve been here a minute or two.<p>Now we get to where I said I left the AWS conference sad.<p>Every session at that conference was about AI.  Every booth in the expo regardless of if it was big blue or some startup, shouting AI.  That&#x27;s fine, it&#x27;s boring but it&#x27;s fine and honestly expected.<p>What made me sad was the conversations I had with other &quot;developers&quot; at the conference.  Maybe I show my age but when I talk to other devs I usually ask &quot;what stack are you working with&quot; and that&#x27;s never a point of confusion.  I&#x27;m a LAMP stack guy or I&#x27;m a Node.js guy and use xyz framework or I&#x27;m super old and running massive mainframes with COBOL (again, if you know you know lol).<p>Every single &quot;developer&quot; I talked to in Vegas and asked the question to, they looked like a deer in the headlights.  Most of them settled on Python as the stack they work with now.  What does that even mean?  Vibe coding with AI is one thing, working for actual companies as a paid dev saying Python is your main stack?  I&#x27;ve either gotten too old to where I don&#x27;t understand and Python has evolved or we have an entirely new generation of &quot;devs&quot; that know how to vibe code with AI with no understanding of what&#x27;s actually happening under the hood.<p>I&#x27;m not even saying this is all a bad thing, the most valuable thing AI has brought me (and I use a full fleet now with Claude, Codex, Grok and even a little bit of opencode go with deepseek if I have to) is they could start making sense of AWS&#x27;s FUCKING DOCS!!!!  Again, if you know YOU KNOW!  I still want to find the guy that writes docs for AWS in a dark alley lmao.<p>AI is cool, AI is way more capable than I thought it would be at this point even a year ago.  Until 2 years ago I didn&#x27;t even take it seriously if I&#x27;m being honest.  But here we are.<p>At what cost if we have no more actual developers out there solving hard problems with actual code and cutting their teeth learning how to just do something as simple as a foreach loop or navigate and search arrays?  We can&#x27;t have an entire industry of &quot;developers&quot; that say &quot;Claude, build me this&quot;.",
-      "title": "Anyone Remember How YC Started and Aaron Swartz? Part 2",
-      "url": "https://news.ycombinator.com/item?id=51031691"
-    },
-    {
-      "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/datamodel-code-generator",
@@ -1696,7 +1702,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/wemake-python-styleguide",
@@ -1721,7 +1727,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/setup-python",
@@ -1746,7 +1752,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/pypi-publish",
@@ -1771,7 +1777,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/python-semantic-release",
@@ -1796,7 +1802,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/skylos-python-sast-dead-code-detection-pr-gate",
@@ -1821,7 +1827,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/publish-test-results",
@@ -1846,7 +1852,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/python-poetry-action",
@@ -1871,7 +1877,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/pycharm-python-security-scanner",
@@ -1896,7 +1902,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/ruff-action",
@@ -1921,7 +1927,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/travis-ci",
@@ -1947,7 +1953,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/django-doctor",
@@ -1973,7 +1979,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/metabob-app",
@@ -1999,7 +2005,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/pep-8-speaks",
@@ -2025,7 +2031,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/pullapprove",
@@ -2051,7 +2057,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/helipod-app",
@@ -2077,7 +2083,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/myget",
@@ -2103,7 +2109,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/codeflash-ai",
@@ -2129,7 +2135,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/watchman-pypi",
@@ -2155,7 +2161,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 43 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/bemu-chat",
@@ -2180,7 +2186,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-26T21:36:43.542528+00:00",
+  "generated_at": "2026-12-27T05:04:32.345099+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
