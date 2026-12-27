@@ -12,451 +12,738 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:ezt-lint",
+      "id": "pypi:xtr-warp-rs-cuda",
       "metadata": {
-        "package_name": "ezt-lint"
+        "package_name": "xtr-warp-rs-cuda"
       },
-      "published_at": "Sun, 27 Dec 2026 12:51:32 GMT",
+      "published_at": "Sun, 27 Dec 2026 21:59:32 GMT",
       "raw": {
-        "author": "wander4096@gmail.com",
-        "description": "Zero-dependency static analyzer and linter for EZT (.ezt) and ASF Pelican EZMD (.ezmd) templates",
-        "guid": "https://pypi.org/project/ezt-lint/",
-        "link": "https://pypi.org/project/ezt-lint/",
-        "pubDate": "Sun, 27 Dec 2026 12:51:32 GMT",
-        "title": "ezt-lint added to PyPI"
+        "author": "pau.mopuig@gmail.com",
+        "description": "XTR-Warp",
+        "guid": "https://pypi.org/project/xtr-warp-rs-cuda/",
+        "link": "https://pypi.org/project/xtr-warp-rs-cuda/",
+        "pubDate": "Sun, 27 Dec 2026 21:59:32 GMT",
+        "title": "xtr-warp-rs-cuda added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency static analyzer and linter for EZT (.ezt) and ASF Pelican EZMD (.ezmd) templates",
-      "title": "ezt-lint",
-      "url": "https://pypi.org/project/ezt-lint/"
+      "summary": "XTR-Warp",
+      "title": "xtr-warp-rs-cuda",
+      "url": "https://pypi.org/project/xtr-warp-rs-cuda/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:kite-cli-trader",
+      "id": "pypi:molly-os",
       "metadata": {
-        "package_name": "kite-cli-trader"
+        "package_name": "molly-os"
       },
-      "published_at": "Sun, 27 Dec 2026 12:48:07 GMT",
+      "published_at": "Sun, 27 Dec 2026 21:59:13 GMT",
       "raw": {
-        "author": "mr.xprasadx@gmail.com",
-        "description": "Unofficial: bracket orders, dashboard, alerts and menus for Zerodha Kite, built on the official kite CLI.",
-        "guid": "https://pypi.org/project/kite-cli-trader/",
-        "link": "https://pypi.org/project/kite-cli-trader/",
-        "pubDate": "Sun, 27 Dec 2026 12:48:07 GMT",
-        "title": "kite-cli-trader added to PyPI"
+        "description": "Thin Python SDK for the Molly OS OpenAI-compatible API",
+        "guid": "https://pypi.org/project/molly-os/",
+        "link": "https://pypi.org/project/molly-os/",
+        "pubDate": "Sun, 27 Dec 2026 21:59:13 GMT",
+        "title": "molly-os added to PyPI"
       },
       "source": "pypi",
-      "summary": "Unofficial: bracket orders, dashboard, alerts and menus for Zerodha Kite, built on the official kite CLI.",
-      "title": "kite-cli-trader",
-      "url": "https://pypi.org/project/kite-cli-trader/"
+      "summary": "Thin Python SDK for the Molly OS OpenAI-compatible API",
+      "title": "molly-os",
+      "url": "https://pypi.org/project/molly-os/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:glyphpress",
+      "id": "pypi:ccnav",
       "metadata": {
-        "package_name": "glyphpress"
+        "package_name": "ccnav"
       },
-      "published_at": "Sun, 27 Dec 2026 12:47:36 GMT",
+      "published_at": "Sun, 27 Dec 2026 21:57:19 GMT",
       "raw": {
-        "description": "Generate, inspect and edit PDF documents with an API that small AI models can use.",
-        "guid": "https://pypi.org/project/glyphpress/",
-        "link": "https://pypi.org/project/glyphpress/",
-        "pubDate": "Sun, 27 Dec 2026 12:47:36 GMT",
-        "title": "glyphpress added to PyPI"
+        "description": "Browse, pin and resume your Claude Code sessions from the terminal",
+        "guid": "https://pypi.org/project/ccnav/",
+        "link": "https://pypi.org/project/ccnav/",
+        "pubDate": "Sun, 27 Dec 2026 21:57:19 GMT",
+        "title": "ccnav added to PyPI"
       },
       "source": "pypi",
-      "summary": "Generate, inspect and edit PDF documents with an API that small AI models can use.",
-      "title": "glyphpress",
-      "url": "https://pypi.org/project/glyphpress/"
+      "summary": "Browse, pin and resume your Claude Code sessions from the terminal",
+      "title": "ccnav",
+      "url": "https://pypi.org/project/ccnav/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:emailroyal",
+      "id": "pypi:stashcc",
       "metadata": {
-        "package_name": "emailroyal"
+        "package_name": "stashcc"
       },
-      "published_at": "Sun, 27 Dec 2026 12:46:26 GMT",
+      "published_at": "Sun, 27 Dec 2026 21:54:04 GMT",
       "raw": {
-        "author": "support@emailroyal.com",
-        "description": "Send password resets, sign-in codes and receipts with EmailRoyal, and see what happened to each email.",
-        "guid": "https://pypi.org/project/emailroyal/",
-        "link": "https://pypi.org/project/emailroyal/",
-        "pubDate": "Sun, 27 Dec 2026 12:46:26 GMT",
-        "title": "emailroyal added to PyPI"
+        "description": "Python client for stash.cc.cd — free anonymous file sharing, no signup, expiring links. Klien Python untuk stash.cc.cd.",
+        "guid": "https://pypi.org/project/stashcc/",
+        "link": "https://pypi.org/project/stashcc/",
+        "pubDate": "Sun, 27 Dec 2026 21:54:04 GMT",
+        "title": "stashcc added to PyPI"
       },
       "source": "pypi",
-      "summary": "Send password resets, sign-in codes and receipts with EmailRoyal, and see what happened to each email.",
-      "title": "emailroyal",
-      "url": "https://pypi.org/project/emailroyal/"
+      "summary": "Python client for stash.cc.cd — free anonymous file sharing, no signup, expiring links. Klien Python untuk stash.cc.cd.",
+      "title": "stashcc",
+      "url": "https://pypi.org/project/stashcc/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:factorio-rl-gym",
+      "id": "pypi:kamerton",
       "metadata": {
-        "package_name": "factorio-rl-gym"
+        "package_name": "kamerton"
       },
-      "published_at": "Sun, 27 Dec 2026 12:46:26 GMT",
+      "published_at": "Sun, 27 Dec 2026 21:53:03 GMT",
       "raw": {
-        "description": "Building blocks for reinforcement learning environments in Factorio 2.0",
-        "guid": "https://pypi.org/project/factorio-rl-gym/",
-        "link": "https://pypi.org/project/factorio-rl-gym/",
-        "pubDate": "Sun, 27 Dec 2026 12:46:26 GMT",
-        "title": "factorio-rl-gym added to PyPI"
+        "description": "Readable reference implementation of a small neural network, from the Kamerton project (preview)",
+        "guid": "https://pypi.org/project/kamerton/",
+        "link": "https://pypi.org/project/kamerton/",
+        "pubDate": "Sun, 27 Dec 2026 21:53:03 GMT",
+        "title": "kamerton added to PyPI"
       },
       "source": "pypi",
-      "summary": "Building blocks for reinforcement learning environments in Factorio 2.0",
-      "title": "factorio-rl-gym",
-      "url": "https://pypi.org/project/factorio-rl-gym/"
+      "summary": "Readable reference implementation of a small neural network, from the Kamerton project (preview)",
+      "title": "kamerton",
+      "url": "https://pypi.org/project/kamerton/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:py-pytest-cov",
+      "id": "pypi:pesarail",
       "metadata": {
-        "package_name": "py-pytest-cov"
+        "package_name": "pesarail"
       },
-      "published_at": "Sun, 27 Dec 2026 12:46:23 GMT",
+      "published_at": "Sun, 27 Dec 2026 21:52:35 GMT",
       "raw": {
-        "author": "adam.jackson@createfuture.com",
-        "description": "Zero-dependency pure-Python 3.12+ coverage.py / pytest-cov artifact, config, and AST reachability analyzer",
-        "guid": "https://pypi.org/project/py-pytest-cov/",
-        "link": "https://pypi.org/project/py-pytest-cov/",
-        "pubDate": "Sun, 27 Dec 2026 12:46:23 GMT",
-        "title": "py-pytest-cov added to PyPI"
+        "author": "support@pesarail.com",
+        "description": "Official Python SDK for PesaRail non-custodial Kenyan payment orchestration APIs.",
+        "guid": "https://pypi.org/project/pesarail/",
+        "link": "https://pypi.org/project/pesarail/",
+        "pubDate": "Sun, 27 Dec 2026 21:52:35 GMT",
+        "title": "pesarail added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency pure-Python 3.12+ coverage.py / pytest-cov artifact, config, and AST reachability analyzer",
-      "title": "py-pytest-cov",
-      "url": "https://pypi.org/project/py-pytest-cov/"
+      "summary": "Official Python SDK for PesaRail non-custodial Kenyan payment orchestration APIs.",
+      "title": "pesarail",
+      "url": "https://pypi.org/project/pesarail/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:changeplus-dev",
+      "id": "pypi:agentlens-collector",
       "metadata": {
-        "package_name": "changeplus-dev"
+        "package_name": "agentlens-collector"
       },
-      "published_at": "Sun, 27 Dec 2026 12:46:15 GMT",
+      "published_at": "Sun, 27 Dec 2026 21:52:26 GMT",
       "raw": {
-        "description": "Daily summaries, code history and release notes from your local Git history, also for AI coding assistants.",
-        "guid": "https://pypi.org/project/changeplus-dev/",
-        "link": "https://pypi.org/project/changeplus-dev/",
-        "pubDate": "Sun, 27 Dec 2026 12:46:15 GMT",
-        "title": "changeplus-dev added to PyPI"
+        "description": "Local AI usage reports for Claude Code, Codex and Cursor, with optional AgentLens team sync",
+        "guid": "https://pypi.org/project/agentlens-collector/",
+        "link": "https://pypi.org/project/agentlens-collector/",
+        "pubDate": "Sun, 27 Dec 2026 21:52:26 GMT",
+        "title": "agentlens-collector added to PyPI"
       },
       "source": "pypi",
-      "summary": "Daily summaries, code history and release notes from your local Git history, also for AI coding assistants.",
-      "title": "changeplus-dev",
-      "url": "https://pypi.org/project/changeplus-dev/"
+      "summary": "Local AI usage reports for Claude Code, Codex and Cursor, with optional AgentLens team sync",
+      "title": "agentlens-collector",
+      "url": "https://pypi.org/project/agentlens-collector/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:parviso-mcp",
+      "id": "pypi:skill-share-client",
       "metadata": {
-        "package_name": "parviso-mcp"
+        "package_name": "skill-share-client"
       },
-      "published_at": "Sun, 27 Dec 2026 12:45:42 GMT",
+      "published_at": "Sun, 27 Dec 2026 21:51:27 GMT",
       "raw": {
-        "description": "Check your CV against a job post, fix lines and track jobs from your coding agent, in your own Parviso account.",
-        "guid": "https://pypi.org/project/parviso-mcp/",
-        "link": "https://pypi.org/project/parviso-mcp/",
-        "pubDate": "Sun, 27 Dec 2026 12:45:42 GMT",
-        "title": "parviso-mcp added to PyPI"
+        "description": "Install verified releases from a Skill-Share deployment",
+        "guid": "https://pypi.org/project/skill-share-client/",
+        "link": "https://pypi.org/project/skill-share-client/",
+        "pubDate": "Sun, 27 Dec 2026 21:51:27 GMT",
+        "title": "skill-share-client added to PyPI"
       },
       "source": "pypi",
-      "summary": "Check your CV against a job post, fix lines and track jobs from your coding agent, in your own Parviso account.",
-      "title": "parviso-mcp",
-      "url": "https://pypi.org/project/parviso-mcp/"
+      "summary": "Install verified releases from a Skill-Share deployment",
+      "title": "skill-share-client",
+      "url": "https://pypi.org/project/skill-share-client/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:hoolock",
+      "id": "pypi:pr-collector",
       "metadata": {
-        "package_name": "hoolock"
+        "package_name": "pr-collector"
       },
-      "published_at": "Sun, 27 Dec 2026 12:45:41 GMT",
+      "published_at": "Sun, 27 Dec 2026 21:50:54 GMT",
       "raw": {
-        "author": "vikash.singh@linuxmail.org",
-        "description": "Copy small, tested modules into your Python project and swap the library behind them without touching the rest of your code.",
-        "guid": "https://pypi.org/project/hoolock/",
-        "link": "https://pypi.org/project/hoolock/",
-        "pubDate": "Sun, 27 Dec 2026 12:45:41 GMT",
-        "title": "hoolock added to PyPI"
+        "description": "Archive merged GitHub pull requests, reviews, comments and diffs as JSON and Markdown.",
+        "guid": "https://pypi.org/project/pr-collector/",
+        "link": "https://pypi.org/project/pr-collector/",
+        "pubDate": "Sun, 27 Dec 2026 21:50:54 GMT",
+        "title": "pr-collector added to PyPI"
       },
       "source": "pypi",
-      "summary": "Copy small, tested modules into your Python project and swap the library behind them without touching the rest of your code.",
-      "title": "hoolock",
-      "url": "https://pypi.org/project/hoolock/"
+      "summary": "Archive merged GitHub pull requests, reviews, comments and diffs as JSON and Markdown.",
+      "title": "pr-collector",
+      "url": "https://pypi.org/project/pr-collector/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:hermes-kosa8",
+      "id": "pypi:nuhlis",
       "metadata": {
-        "package_name": "hermes-kosa8"
+        "package_name": "nuhlis"
       },
-      "published_at": "Sun, 27 Dec 2026 12:44:46 GMT",
+      "published_at": "Sun, 27 Dec 2026 21:50:21 GMT",
       "raw": {
-        "description": "kosa8 Cloud terminal backend for Hermes Agent: commands run in a kosa8 Cloud microVM sandbox",
-        "guid": "https://pypi.org/project/hermes-kosa8/",
-        "link": "https://pypi.org/project/hermes-kosa8/",
-        "pubDate": "Sun, 27 Dec 2026 12:44:46 GMT",
-        "title": "hermes-kosa8 added to PyPI"
+        "description": "Lights, sensors, motors and robots in simple words, for Arduino, ESP32, mBot and smart house kits",
+        "guid": "https://pypi.org/project/nuhlis/",
+        "link": "https://pypi.org/project/nuhlis/",
+        "pubDate": "Sun, 27 Dec 2026 21:50:21 GMT",
+        "title": "nuhlis added to PyPI"
       },
       "source": "pypi",
-      "summary": "kosa8 Cloud terminal backend for Hermes Agent: commands run in a kosa8 Cloud microVM sandbox",
-      "title": "hermes-kosa8",
-      "url": "https://pypi.org/project/hermes-kosa8/"
+      "summary": "Lights, sensors, motors and robots in simple words, for Arduino, ESP32, mBot and smart house kits",
+      "title": "nuhlis",
+      "url": "https://pypi.org/project/nuhlis/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:cproof",
+      "id": "pypi:imagemagick-mcp",
       "metadata": {
-        "package_name": "cproof"
+        "package_name": "imagemagick-mcp"
       },
-      "published_at": "Sun, 27 Dec 2026 12:43:54 GMT",
+      "published_at": "Sun, 27 Dec 2026 21:48:03 GMT",
       "raw": {
-        "author": "admin@canvass.cfd",
-        "description": "Canvass CFD cryptographic simulation and wind-tunnel receipt verifier",
-        "guid": "https://pypi.org/project/cproof/",
-        "link": "https://pypi.org/project/cproof/",
-        "pubDate": "Sun, 27 Dec 2026 12:43:54 GMT",
-        "title": "cproof added to PyPI"
+        "description": "Token-efficient Model Context Protocol (MCP) server for ImageMagick image processing, thumbnails, GIFs, and batch compositing",
+        "guid": "https://pypi.org/project/imagemagick-mcp/",
+        "link": "https://pypi.org/project/imagemagick-mcp/",
+        "pubDate": "Sun, 27 Dec 2026 21:48:03 GMT",
+        "title": "imagemagick-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Canvass CFD cryptographic simulation and wind-tunnel receipt verifier",
-      "title": "cproof",
-      "url": "https://pypi.org/project/cproof/"
+      "summary": "Token-efficient Model Context Protocol (MCP) server for ImageMagick image processing, thumbnails, GIFs, and batch compositing",
+      "title": "imagemagick-mcp",
+      "url": "https://pypi.org/project/imagemagick-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:flawtrail",
+      "id": "pypi:hyperghost",
       "metadata": {
-        "package_name": "flawtrail"
+        "package_name": "hyperghost"
       },
-      "published_at": "Sun, 27 Dec 2026 12:39:25 GMT",
+      "published_at": "Sun, 27 Dec 2026 21:48:01 GMT",
       "raw": {
-        "description": "Hand in pentest findings with proof, and keep the activity log, in Flawtrail from Python",
-        "guid": "https://pypi.org/project/flawtrail/",
-        "link": "https://pypi.org/project/flawtrail/",
-        "pubDate": "Sun, 27 Dec 2026 12:39:25 GMT",
-        "title": "flawtrail added to PyPI"
+        "description": "Execution simulator for Hyperliquid's order-by-order (L4) book: replay your own node's files or the Oxford L4 dataset, verified against L4 checkpoints, with exact queue position and simulated fills",
+        "guid": "https://pypi.org/project/hyperghost/",
+        "link": "https://pypi.org/project/hyperghost/",
+        "pubDate": "Sun, 27 Dec 2026 21:48:01 GMT",
+        "title": "hyperghost added to PyPI"
       },
       "source": "pypi",
-      "summary": "Hand in pentest findings with proof, and keep the activity log, in Flawtrail from Python",
-      "title": "flawtrail",
-      "url": "https://pypi.org/project/flawtrail/"
+      "summary": "Execution simulator for Hyperliquid's order-by-order (L4) book: replay your own node's files or the Oxford L4 dataset, verified against L4 checkpoints, with exact queue position and simulated fills",
+      "title": "hyperghost",
+      "url": "https://pypi.org/project/hyperghost/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:aws-cli-query-validator",
+      "id": "pypi:pkes-alg",
       "metadata": {
-        "package_name": "aws-cli-query-validator"
+        "package_name": "pkes-alg"
       },
-      "published_at": "Sun, 27 Dec 2026 12:38:24 GMT",
+      "published_at": "Sun, 27 Dec 2026 21:47:56 GMT",
       "raw": {
-        "author": "engineering@codeninety.com",
-        "description": "Finds wrong field names in the --query part of AWS CLI commands in your scripts",
-        "guid": "https://pypi.org/project/aws-cli-query-validator/",
-        "link": "https://pypi.org/project/aws-cli-query-validator/",
-        "pubDate": "Sun, 27 Dec 2026 12:38:24 GMT",
-        "title": "aws-cli-query-validator added to PyPI"
+        "author": "p.kaminski@pkes.pl",
+        "description": "Algorithm to solve 3sat expressions",
+        "guid": "https://pypi.org/project/pkes-alg/",
+        "link": "https://pypi.org/project/pkes-alg/",
+        "pubDate": "Sun, 27 Dec 2026 21:47:56 GMT",
+        "title": "pkes-alg added to PyPI"
       },
       "source": "pypi",
-      "summary": "Finds wrong field names in the --query part of AWS CLI commands in your scripts",
-      "title": "aws-cli-query-validator",
-      "url": "https://pypi.org/project/aws-cli-query-validator/"
+      "summary": "Algorithm to solve 3sat expressions",
+      "title": "pkes-alg",
+      "url": "https://pypi.org/project/pkes-alg/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:opds-mcp",
+      "id": "pypi:libreoffice-studio-mcp",
       "metadata": {
-        "package_name": "opds-mcp"
+        "package_name": "libreoffice-studio-mcp"
       },
-      "published_at": "Sun, 27 Dec 2026 12:38:16 GMT",
+      "published_at": "Sun, 27 Dec 2026 21:47:53 GMT",
       "raw": {
-        "author": "serghei@cebotari.ru",
-        "description": "MCP server: search books in open OPDS catalogs (Flibusta, IKnigi, Project Gutenberg, Textos.info, Wolne Lektury) and download them to disk.",
-        "guid": "https://pypi.org/project/opds-mcp/",
-        "link": "https://pypi.org/project/opds-mcp/",
-        "pubDate": "Sun, 27 Dec 2026 12:38:16 GMT",
-        "title": "opds-mcp added to PyPI"
+        "description": "Token-efficient Model Context Protocol (MCP) server for LibreOffice headless conversion, document creation, and OOXML inspection",
+        "guid": "https://pypi.org/project/libreoffice-studio-mcp/",
+        "link": "https://pypi.org/project/libreoffice-studio-mcp/",
+        "pubDate": "Sun, 27 Dec 2026 21:47:53 GMT",
+        "title": "libreoffice-studio-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "MCP server: search books in open OPDS catalogs (Flibusta, IKnigi, Project Gutenberg, Textos.info, Wolne Lektury) and download them to disk.",
-      "title": "opds-mcp",
-      "url": "https://pypi.org/project/opds-mcp/"
+      "summary": "Token-efficient Model Context Protocol (MCP) server for LibreOffice headless conversion, document creation, and OOXML inspection",
+      "title": "libreoffice-studio-mcp",
+      "url": "https://pypi.org/project/libreoffice-studio-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:hmlc",
+      "id": "pypi:solidtony-psync-plugin-artifactory",
       "metadata": {
-        "package_name": "hmlc"
+        "package_name": "solidtony-psync-plugin-artifactory"
       },
-      "published_at": "Sun, 27 Dec 2026 12:35:54 GMT",
+      "published_at": "Sun, 27 Dec 2026 21:47:51 GMT",
       "raw": {
-        "author": "julian.schelb@uni-konstanz.de",
-        "description": "Hierarchical multilabel text classification in Python with one API for training, prediction and evaluation.",
-        "guid": "https://pypi.org/project/hmlc/",
-        "link": "https://pypi.org/project/hmlc/",
-        "pubDate": "Sun, 27 Dec 2026 12:35:54 GMT",
-        "title": "hmlc added to PyPI"
+        "description": "JFrog Artifactory Generic Repository filesystem plugin for psync",
+        "guid": "https://pypi.org/project/solidtony-psync-plugin-artifactory/",
+        "link": "https://pypi.org/project/solidtony-psync-plugin-artifactory/",
+        "pubDate": "Sun, 27 Dec 2026 21:47:51 GMT",
+        "title": "solidtony-psync-plugin-artifactory added to PyPI"
       },
       "source": "pypi",
-      "summary": "Hierarchical multilabel text classification in Python with one API for training, prediction and evaluation.",
-      "title": "hmlc",
-      "url": "https://pypi.org/project/hmlc/"
+      "summary": "JFrog Artifactory Generic Repository filesystem plugin for psync",
+      "title": "solidtony-psync-plugin-artifactory",
+      "url": "https://pypi.org/project/solidtony-psync-plugin-artifactory/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:apive-collector",
+      "id": "pypi:massnaijaz-kasauti",
       "metadata": {
-        "package_name": "apive-collector"
+        "package_name": "massnaijaz-kasauti"
       },
-      "published_at": "Sun, 27 Dec 2026 12:34:10 GMT",
+      "published_at": "Sun, 27 Dec 2026 21:47:04 GMT",
       "raw": {
-        "description": "Device collection and remote CLI for Apive",
-        "guid": "https://pypi.org/project/apive-collector/",
-        "link": "https://pypi.org/project/apive-collector/",
-        "pubDate": "Sun, 27 Dec 2026 12:34:10 GMT",
-        "title": "apive-collector added to PyPI"
+        "description": "RAG hallucination detection in Python without an LLM or API key: checks every sentence of an answer against its passages. By Massna Ijaz.",
+        "guid": "https://pypi.org/project/massnaijaz-kasauti/",
+        "link": "https://pypi.org/project/massnaijaz-kasauti/",
+        "pubDate": "Sun, 27 Dec 2026 21:47:04 GMT",
+        "title": "massnaijaz-kasauti added to PyPI"
       },
       "source": "pypi",
-      "summary": "Device collection and remote CLI for Apive",
-      "title": "apive-collector",
-      "url": "https://pypi.org/project/apive-collector/"
+      "summary": "RAG hallucination detection in Python without an LLM or API key: checks every sentence of an answer against its passages. By Massna Ijaz.",
+      "title": "massnaijaz-kasauti",
+      "url": "https://pypi.org/project/massnaijaz-kasauti/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:py-jacoco",
+      "id": "pypi:winnotch",
       "metadata": {
-        "package_name": "py-jacoco"
+        "package_name": "winnotch"
       },
-      "published_at": "Sun, 27 Dec 2026 12:34:02 GMT",
+      "published_at": "Sun, 27 Dec 2026 21:45:11 GMT",
       "raw": {
-        "author": "adam.jackson@createfuture.com",
-        "description": "Zero-dependency pure-Python 3.12+ port of JaCoCo (.exec, XML, CSV) and Scoverage with multi-module JVM reachability",
-        "guid": "https://pypi.org/project/py-jacoco/",
-        "link": "https://pypi.org/project/py-jacoco/",
-        "pubDate": "Sun, 27 Dec 2026 12:34:02 GMT",
-        "title": "py-jacoco added to PyPI"
+        "description": "A small notch at the top of your Windows screen: one task at a time, with Claude Code one click away",
+        "guid": "https://pypi.org/project/winnotch/",
+        "link": "https://pypi.org/project/winnotch/",
+        "pubDate": "Sun, 27 Dec 2026 21:45:11 GMT",
+        "title": "winnotch added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency pure-Python 3.12+ port of JaCoCo (.exec, XML, CSV) and Scoverage with multi-module JVM reachability",
-      "title": "py-jacoco",
-      "url": "https://pypi.org/project/py-jacoco/"
+      "summary": "A small notch at the top of your Windows screen: one task at a time, with Claude Code one click away",
+      "title": "winnotch",
+      "url": "https://pypi.org/project/winnotch/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:py-go-cover",
+      "id": "pypi:solidtony-psync-plugin-gitlab",
       "metadata": {
-        "package_name": "py-go-cover"
+        "package_name": "solidtony-psync-plugin-gitlab"
       },
-      "published_at": "Sun, 27 Dec 2026 12:33:09 GMT",
+      "published_at": "Sun, 27 Dec 2026 21:44:15 GMT",
       "raw": {
-        "author": "adam.jackson@createfuture.com",
-        "description": "Zero-dependency pure-Python 3.12+ port of go tool cover and go-test-coverage with Go package reachability analysis",
-        "guid": "https://pypi.org/project/py-go-cover/",
-        "link": "https://pypi.org/project/py-go-cover/",
-        "pubDate": "Sun, 27 Dec 2026 12:33:09 GMT",
-        "title": "py-go-cover added to PyPI"
+        "description": "GitLab Generic Package Registry filesystem plugin for psync",
+        "guid": "https://pypi.org/project/solidtony-psync-plugin-gitlab/",
+        "link": "https://pypi.org/project/solidtony-psync-plugin-gitlab/",
+        "pubDate": "Sun, 27 Dec 2026 21:44:15 GMT",
+        "title": "solidtony-psync-plugin-gitlab added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency pure-Python 3.12+ port of go tool cover and go-test-coverage with Go package reachability analysis",
-      "title": "py-go-cover",
-      "url": "https://pypi.org/project/py-go-cover/"
+      "summary": "GitLab Generic Package Registry filesystem plugin for psync",
+      "title": "solidtony-psync-plugin-gitlab",
+      "url": "https://pypi.org/project/solidtony-psync-plugin-gitlab/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:strands-kosa8",
+      "id": "pypi:svt-render",
       "metadata": {
-        "package_name": "strands-kosa8"
+        "package_name": "svt-render"
       },
-      "published_at": "Sun, 27 Dec 2026 12:32:41 GMT",
+      "published_at": "Sun, 27 Dec 2026 21:41:43 GMT",
       "raw": {
-        "description": "kosa8 Cloud microVM sandboxes for Strands Agents",
-        "guid": "https://pypi.org/project/strands-kosa8/",
-        "link": "https://pypi.org/project/strands-kosa8/",
-        "pubDate": "Sun, 27 Dec 2026 12:32:41 GMT",
-        "title": "strands-kosa8 added to PyPI"
+        "author": "aia@illinois.edu",
+        "description": "Python software for scientific visualizations and renderings.",
+        "guid": "https://pypi.org/project/svt-render/",
+        "link": "https://pypi.org/project/svt-render/",
+        "pubDate": "Sun, 27 Dec 2026 21:41:43 GMT",
+        "title": "svt-render added to PyPI"
       },
       "source": "pypi",
-      "summary": "kosa8 Cloud microVM sandboxes for Strands Agents",
-      "title": "strands-kosa8",
-      "url": "https://pypi.org/project/strands-kosa8/"
+      "summary": "Python software for scientific visualizations and renderings.",
+      "title": "svt-render",
+      "url": "https://pypi.org/project/svt-render/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:sagad",
+      "id": "pypi:shinas-marketing-analytics-mcp",
       "metadata": {
-        "package_name": "sagad"
+        "package_name": "shinas-marketing-analytics-mcp"
       },
-      "published_at": "Sun, 27 Dec 2026 12:31:57 GMT",
+      "published_at": "Sun, 27 Dec 2026 21:41:27 GMT",
       "raw": {
-        "description": "Zero-dependency Python client SDK for Sagad MCP 2026-07-28 gateway",
-        "guid": "https://pypi.org/project/sagad/",
-        "link": "https://pypi.org/project/sagad/",
-        "pubDate": "Sun, 27 Dec 2026 12:31:57 GMT",
-        "title": "sagad added to PyPI"
+        "description": "Read-only MCP reports for Meta Ads, Google Analytics, Google Ads and Search Console",
+        "guid": "https://pypi.org/project/shinas-marketing-analytics-mcp/",
+        "link": "https://pypi.org/project/shinas-marketing-analytics-mcp/",
+        "pubDate": "Sun, 27 Dec 2026 21:41:27 GMT",
+        "title": "shinas-marketing-analytics-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency Python client SDK for Sagad MCP 2026-07-28 gateway",
-      "title": "sagad",
-      "url": "https://pypi.org/project/sagad/"
+      "summary": "Read-only MCP reports for Meta Ads, Google Analytics, Google Ads and Search Console",
+      "title": "shinas-marketing-analytics-mcp",
+      "url": "https://pypi.org/project/shinas-marketing-analytics-mcp/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51078413",
+      "metadata": {
+        "author": "PaulHoule",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51078413",
+        "points": 1
+      },
+      "published_at": "2026-12-27T21:30:35Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "PaulHoule"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Late-bound argument defaults for <em>Python</em>"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://lwn.net/Articles/1112333/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_PaulHoule",
+          "story_51078413"
+        ],
+        "author": "PaulHoule",
+        "created_at": "2026-12-27T21:30:35Z",
+        "created_at_i": 1798407035,
+        "num_comments": 0,
+        "objectID": "51078413",
+        "points": 1,
+        "story_id": 51078413,
+        "title": "Late-bound argument defaults for Python",
+        "updated_at": "2026-12-27T21:31:56Z",
+        "url": "https://lwn.net/Articles/1112333/"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Late-bound argument defaults for Python",
+      "url": "https://lwn.net/Articles/1112333/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51077719",
+      "metadata": {
+        "author": "ndr",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51077719",
+        "points": 1
+      },
+      "published_at": "2026-12-27T20:15:51Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "ndr"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Modernising Speed.<em>python</em>.org"
+          },
+          "url": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "https://blog.<em>python</em>.org/2026/12/spe-refresh/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_ndr",
+          "story_51077719"
+        ],
+        "author": "ndr",
+        "created_at": "2026-12-27T20:15:51Z",
+        "created_at_i": 1798402551,
+        "num_comments": 0,
+        "objectID": "51077719",
+        "points": 1,
+        "story_id": 51077719,
+        "title": "Modernising Speed.python.org",
+        "updated_at": "2026-12-27T20:18:24Z",
+        "url": "https://blog.python.org/2026/12/spe-refresh/"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Modernising Speed.python.org",
+      "url": "https://blog.python.org/2026/12/spe-refresh/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51077479",
+      "metadata": {
+        "author": "meitzcraft7",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51077479",
+        "points": 1
+      },
+      "published_at": "2026-12-27T19:51:43Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "meitzcraft7"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Local-first 5-agent hypothesis loop for Obsidian, pure <em>Python</em> stdlib"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/jmeitz-claw/hypothesis-swarm-obsidian"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_meitzcraft7",
+          "story_51077479"
+        ],
+        "author": "meitzcraft7",
+        "children": [
+          51077480
+        ],
+        "created_at": "2026-12-27T19:51:43Z",
+        "created_at_i": 1798401103,
+        "num_comments": 0,
+        "objectID": "51077479",
+        "points": 1,
+        "story_id": 51077479,
+        "title": "Local-first 5-agent hypothesis loop for Obsidian, pure Python stdlib",
+        "updated_at": "2026-12-27T19:52:39Z",
+        "url": "https://github.com/jmeitz-claw/hypothesis-swarm-obsidian"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Local-first 5-agent hypothesis loop for Obsidian, pure Python stdlib",
+      "url": "https://github.com/jmeitz-claw/hypothesis-swarm-obsidian"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51077334",
+      "metadata": {
+        "author": "Bluestein",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51077334",
+        "points": 2
+      },
+      "published_at": "2026-12-27T19:37:27Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Bluestein"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "trackio is a lightweight, free experiment tracking <em>Python</em> library"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://huggingface.co/docs/trackio/index"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_Bluestein",
+          "story_51077334"
+        ],
+        "author": "Bluestein",
+        "children": [
+          51077531
+        ],
+        "created_at": "2026-12-27T19:37:27Z",
+        "created_at_i": 1798400247,
+        "num_comments": 1,
+        "objectID": "51077334",
+        "points": 2,
+        "story_id": 51077334,
+        "title": "trackio is a lightweight, free experiment tracking Python library",
+        "updated_at": "2026-12-27T19:58:08Z",
+        "url": "https://huggingface.co/docs/trackio/index"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "trackio is a lightweight, free experiment tracking Python library",
+      "url": "https://huggingface.co/docs/trackio/index"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51074767",
+      "metadata": {
+        "author": "DigitalDynosaur",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51074767",
+        "points": 1
+      },
+      "published_at": "2026-12-27T15:25:04Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "DigitalDynosaur"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Yeufonic is a web app to generate music and optionally video. The user can put in as much or as little of their own talent as they wish. I wrote this as a previously active Suno user who is also a songwriter and got fed up with the limitations, and basically wanted something I could run locally and without any arbitrary restrictions. It's since been expanded to offer things like karaoke, music videos, and audio processing, and yue2.cpp for those who don't like the idea of ComfyUI as the engine (I partly wanted to create Yeufonic as I also don't like ComfyUI's spaghetti wiring paradigm).<p>Mostly written in <em>Python</em> at the backend and RUST for audio DSP.<p>YuE2 itself is a pretty cool song generator but it was a bit limiting in output. Yeufonic has various features to push the audio generation away from generic repetitive loops. It can get pretty wacky if pushed all the way, which I guess some people may still tap their feet to. You can also modify the score via MIDI/piano roll/ABC if you wanted to get into the weeds.<p>Music video examples: <a href=\"https://yeufonic.com/videos/\" rel=\"nofollow\">https://yeufonic.com/videos/</a>\nAudio examples: <a href=\"https://yeufonic.com/examples/\" rel=\"nofollow\">https://yeufonic.com/examples/</a><p>Hardware &amp; licensing:<p>- Runs on Windows, Linux with NVIDIA GPU (native installers or Docker), and macOS (Apple Silicon via Metal, though slower than NVIDIA).<p>- The code is available for free non-commercial personal use like the upstream YuE2 weights, which are CC BY-NC 4.0."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Yeufonic – Local AI music studio with an editable score (YuE2)"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/yeufonic/yeufonic"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_DigitalDynosaur",
+          "story_51074767",
+          "show_hn"
+        ],
+        "author": "DigitalDynosaur",
+        "children": [
+          51074840
+        ],
+        "created_at": "2026-12-27T15:25:04Z",
+        "created_at_i": 1798385104,
+        "num_comments": 1,
+        "objectID": "51074767",
+        "points": 1,
+        "story_id": 51074767,
+        "story_text": "Yeufonic is a web app to generate music and optionally video. The user can put in as much or as little of their own talent as they wish. I wrote this as a previously active Suno user who is also a songwriter and got fed up with the limitations, and basically wanted something I could run locally and without any arbitrary restrictions. It&#x27;s since been expanded to offer things like karaoke, music videos, and audio processing, and yue2.cpp for those who don&#x27;t like the idea of ComfyUI as the engine (I partly wanted to create Yeufonic as I also don&#x27;t like ComfyUI&#x27;s spaghetti wiring paradigm).<p>Mostly written in Python at the backend and RUST for audio DSP.<p>YuE2 itself is a pretty cool song generator but it was a bit limiting in output. Yeufonic has various features to push the audio generation away from generic repetitive loops. It can get pretty wacky if pushed all the way, which I guess some people may still tap their feet to. You can also modify the score via MIDI&#x2F;piano roll&#x2F;ABC if you wanted to get into the weeds.<p>Music video examples: <a href=\"https:&#x2F;&#x2F;yeufonic.com&#x2F;videos&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;yeufonic.com&#x2F;videos&#x2F;</a>\nAudio examples: <a href=\"https:&#x2F;&#x2F;yeufonic.com&#x2F;examples&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;yeufonic.com&#x2F;examples&#x2F;</a><p>Hardware &amp; licensing:<p>- Runs on Windows, Linux with NVIDIA GPU (native installers or Docker), and macOS (Apple Silicon via Metal, though slower than NVIDIA).<p>- The code is available for free non-commercial personal use like the upstream YuE2 weights, which are CC BY-NC 4.0.",
+        "title": "Show HN: Yeufonic – Local AI music studio with an editable score (YuE2)",
+        "updated_at": "2026-12-27T15:53:53Z",
+        "url": "https://github.com/yeufonic/yeufonic"
+      },
+      "source": "hackernews",
+      "summary": "Yeufonic is a web app to generate music and optionally video. The user can put in as much or as little of their own talent as they wish. I wrote this as a previously active Suno user who is also a songwriter and got fed up with the limitations, and basically wanted something I could run locally and without any arbitrary restrictions. It&#x27;s since been expanded to offer things like karaoke, music videos, and audio processing, and yue2.cpp for those who don&#x27;t like the idea of ComfyUI as the engine (I partly wanted to create Yeufonic as I also don&#x27;t like ComfyUI&#x27;s spaghetti wiring paradigm).<p>Mostly written in Python at the backend and RUST for audio DSP.<p>YuE2 itself is a pretty cool song generator but it was a bit limiting in output. Yeufonic has various features to push the audio generation away from generic repetitive loops. It can get pretty wacky if pushed all the way, which I guess some people may still tap their feet to. You can also modify the score via MIDI&#x2F;piano roll&#x2F;ABC if you wanted to get into the weeds.<p>Music video examples: <a href=\"https:&#x2F;&#x2F;yeufonic.com&#x2F;videos&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;yeufonic.com&#x2F;videos&#x2F;</a>\nAudio examples: <a href=\"https:&#x2F;&#x2F;yeufonic.com&#x2F;examples&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;yeufonic.com&#x2F;examples&#x2F;</a><p>Hardware &amp; licensing:<p>- Runs on Windows, Linux with NVIDIA GPU (native installers or Docker), and macOS (Apple Silicon via Metal, though slower than NVIDIA).<p>- The code is available for free non-commercial personal use like the upstream YuE2 weights, which are CC BY-NC 4.0.",
+      "title": "Show HN: Yeufonic – Local AI music studio with an editable score (YuE2)",
+      "url": "https://github.com/yeufonic/yeufonic"
     },
     {
       "analysis": {
@@ -1372,315 +1659,6 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "hackernews:51043195",
-      "metadata": {
-        "author": "gigatexal",
-        "comments": 8,
-        "hn_url": "https://news.ycombinator.com/item?id=51043195",
-        "points": 5
-      },
-      "published_at": "2026-12-24T21:47:17Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "gigatexal"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "I see interesting new languages springing up on the HN front page from time to time.<p>They’re novel. They’re interesting. But I think who cares? Claude’s frontier models can write <em>Python</em> better than I could. It can write 100 languages better than I can. I find no point in learning new languages instead I’m trying to move up the abstraction level to be more useful.<p>Are you all learning new languages? Still excited by them?"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Ask HN: Do new languages matter in this age of LLMs?"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_gigatexal",
-          "story_51043195",
-          "ask_hn"
-        ],
-        "author": "gigatexal",
-        "children": [
-          51046875,
-          51043386,
-          51043260,
-          51050619,
-          51043595,
-          51047201,
-          51044129,
-          51050851
-        ],
-        "created_at": "2026-12-24T21:47:17Z",
-        "created_at_i": 1798148837,
-        "num_comments": 8,
-        "objectID": "51043195",
-        "points": 5,
-        "story_id": 51043195,
-        "story_text": "I see interesting new languages springing up on the HN front page from time to time.<p>They’re novel. They’re interesting. But I think who cares? Claude’s frontier models can write Python better than I could. It can write 100 languages better than I can. I find no point in learning new languages instead I’m trying to move up the abstraction level to be more useful.<p>Are you all learning new languages? Still excited by them?",
-        "title": "Ask HN: Do new languages matter in this age of LLMs?",
-        "updated_at": "2026-12-27T07:56:36Z"
-      },
-      "source": "hackernews",
-      "summary": "I see interesting new languages springing up on the HN front page from time to time.<p>They’re novel. They’re interesting. But I think who cares? Claude’s frontier models can write Python better than I could. It can write 100 languages better than I can. I find no point in learning new languages instead I’m trying to move up the abstraction level to be more useful.<p>Are you all learning new languages? Still excited by them?",
-      "title": "Ask HN: Do new languages matter in this age of LLMs?",
-      "url": "https://news.ycombinator.com/item?id=51043195"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51039163",
-      "metadata": {
-        "author": "qtqtqt",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51039163",
-        "points": 3
-      },
-      "published_at": "2026-12-24T15:56:23Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "qtqtqt"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "CPython: Stable ABI for Free-Threaded Builds"
-          },
-          "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "https://blog.<em>python</em>.org/2026/12/abi3t/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_qtqtqt",
-          "story_51039163"
-        ],
-        "author": "qtqtqt",
-        "created_at": "2026-12-24T15:56:23Z",
-        "created_at_i": 1798127783,
-        "num_comments": 0,
-        "objectID": "51039163",
-        "points": 3,
-        "story_id": 51039163,
-        "title": "CPython: Stable ABI for Free-Threaded Builds",
-        "updated_at": "2026-12-26T16:12:20Z",
-        "url": "https://blog.python.org/2026/12/abi3t/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "CPython: Stable ABI for Free-Threaded Builds",
-      "url": "https://blog.python.org/2026/12/abi3t/"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51038332",
-      "metadata": {
-        "author": "mamba99",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51038332",
-        "points": 1
-      },
-      "published_at": "2026-12-24T14:50:03Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "mamba99"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "I wrote the same small JSON API three times and checked that all three\nreturn byte-identical responses.<p>The result I didn't expect: in its own code, assembly uses about 5x less\nCPU than Rust and 80x less than <em>Python</em>. But Rust and assembly serve the\nsame ~27k requests/sec, because over 98% of the assembly server's CPU\ntime is spent in the kernel, and loopback networking saturates first.<p>Caveats are in the README: the assembly server is a kqueue event loop\nwith JSON prepared at build time, the others use a thread per\nconnection, and client and server share one machine."
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Show HN: The Same HTTP API in <em>Python</em>, Rust and ARM64 Assembly, Benchmarked"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/ayoubighissou99/AssemblyAPI"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_mamba99",
-          "story_51038332",
-          "show_hn"
-        ],
-        "author": "mamba99",
-        "created_at": "2026-12-24T14:50:03Z",
-        "created_at_i": 1798123803,
-        "num_comments": 0,
-        "objectID": "51038332",
-        "points": 1,
-        "story_id": 51038332,
-        "story_text": "I wrote the same small JSON API three times and checked that all three\nreturn byte-identical responses.<p>The result I didn&#x27;t expect: in its own code, assembly uses about 5x less\nCPU than Rust and 80x less than Python. But Rust and assembly serve the\nsame ~27k requests&#x2F;sec, because over 98% of the assembly server&#x27;s CPU\ntime is spent in the kernel, and loopback networking saturates first.<p>Caveats are in the README: the assembly server is a kqueue event loop\nwith JSON prepared at build time, the others use a thread per\nconnection, and client and server share one machine.",
-        "title": "Show HN: The Same HTTP API in Python, Rust and ARM64 Assembly, Benchmarked",
-        "updated_at": "2026-12-24T14:51:59Z",
-        "url": "https://github.com/ayoubighissou99/AssemblyAPI"
-      },
-      "source": "hackernews",
-      "summary": "I wrote the same small JSON API three times and checked that all three\nreturn byte-identical responses.<p>The result I didn&#x27;t expect: in its own code, assembly uses about 5x less\nCPU than Rust and 80x less than Python. But Rust and assembly serve the\nsame ~27k requests&#x2F;sec, because over 98% of the assembly server&#x27;s CPU\ntime is spent in the kernel, and loopback networking saturates first.<p>Caveats are in the README: the assembly server is a kqueue event loop\nwith JSON prepared at build time, the others use a thread per\nconnection, and client and server share one machine.",
-      "title": "Show HN: The Same HTTP API in Python, Rust and ARM64 Assembly, Benchmarked",
-      "url": "https://github.com/ayoubighissou99/AssemblyAPI"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51035585",
-      "metadata": {
-        "author": "doenertello",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51035585",
-        "points": 2
-      },
-      "published_at": "2026-12-24T10:11:18Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "doenertello"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "This framework (py315+, pg18+) is my attempt at an ORM built for reviewable code — especially when working with coding agents. As soon as a database steps into an application, typing and testing often suffer. My personal take is that test coverage is an illusion once database interactions are involved.<p>By closing all raw SQL escape hatches, we can introduce strict end-to-end typing and structural SQL AST branch coverage (pytest --pgdorm-sql-cov), which guarantees us that each possible branch in our queries is tested. So no more &quot;oopsies&quot;.<p>Those features come with a full focus on PostgreSQL, which allows us to apply optimizations towards single network round trips to avoid the classic &quot;chatty&quot; database interactions. This laser focus allows us to outperform existing multi-database frameworks (without resorting to raw SQL), as the performance bottleneck has never been building the query: <a href=\"https://pgdorm.wergstatt.eu/benchmarks/\" rel=\"nofollow\">https://pgdorm.wergstatt.eu/benchmarks/</a><p>At the same time, the framework puts on stable guardrails, in order to use a consistent style in modeling, which allows us to write elegant <em>Python</em> syntax (hopefully without restricting the feature space).<p>I'd be honored if you could give it a test ride. My hope is that the coverage tool proves insightful even if just on an isolated branch of your projects. Any feedback here or in the issue tracker is heavily appreciated on my end.<p>Otherwise, it's the classic tailored, genie-based framework. I felt like all the necessary building blocks exist and it was time to bring them together into a cohesive framework that also takes care of migrations. Let's see if I've managed to learn from the massive amount of existing frameworks to condense them into something useful for some of us.<p>Merry Christmas ^_^"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Pgdorm – An ORM that closes the SQL testing gap"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://pgdorm.wergstatt.eu/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_doenertello",
-          "story_51035585",
-          "show_hn"
-        ],
-        "author": "doenertello",
-        "children": [
-          51039664
-        ],
-        "created_at": "2026-12-24T10:11:18Z",
-        "created_at_i": 1798107078,
-        "num_comments": 0,
-        "objectID": "51035585",
-        "points": 2,
-        "story_id": 51035585,
-        "story_text": "This framework (py315+, pg18+) is my attempt at an ORM built for reviewable code — especially when working with coding agents. As soon as a database steps into an application, typing and testing often suffer. My personal take is that test coverage is an illusion once database interactions are involved.<p>By closing all raw SQL escape hatches, we can introduce strict end-to-end typing and structural SQL AST branch coverage (pytest --pgdorm-sql-cov), which guarantees us that each possible branch in our queries is tested. So no more &quot;oopsies&quot;.<p>Those features come with a full focus on PostgreSQL, which allows us to apply optimizations towards single network round trips to avoid the classic &quot;chatty&quot; database interactions. This laser focus allows us to outperform existing multi-database frameworks (without resorting to raw SQL), as the performance bottleneck has never been building the query: <a href=\"https:&#x2F;&#x2F;pgdorm.wergstatt.eu&#x2F;benchmarks&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;pgdorm.wergstatt.eu&#x2F;benchmarks&#x2F;</a><p>At the same time, the framework puts on stable guardrails, in order to use a consistent style in modeling, which allows us to write elegant Python syntax (hopefully without restricting the feature space).<p>I&#x27;d be honored if you could give it a test ride. My hope is that the coverage tool proves insightful even if just on an isolated branch of your projects. Any feedback here or in the issue tracker is heavily appreciated on my end.<p>Otherwise, it&#x27;s the classic tailored, genie-based framework. I felt like all the necessary building blocks exist and it was time to bring them together into a cohesive framework that also takes care of migrations. Let&#x27;s see if I&#x27;ve managed to learn from the massive amount of existing frameworks to condense them into something useful for some of us.<p>Merry Christmas ^_^",
-        "title": "Show HN: Pgdorm – An ORM that closes the SQL testing gap",
-        "updated_at": "2026-12-24T16:35:59Z",
-        "url": "https://pgdorm.wergstatt.eu/"
-      },
-      "source": "hackernews",
-      "summary": "This framework (py315+, pg18+) is my attempt at an ORM built for reviewable code — especially when working with coding agents. As soon as a database steps into an application, typing and testing often suffer. My personal take is that test coverage is an illusion once database interactions are involved.<p>By closing all raw SQL escape hatches, we can introduce strict end-to-end typing and structural SQL AST branch coverage (pytest --pgdorm-sql-cov), which guarantees us that each possible branch in our queries is tested. So no more &quot;oopsies&quot;.<p>Those features come with a full focus on PostgreSQL, which allows us to apply optimizations towards single network round trips to avoid the classic &quot;chatty&quot; database interactions. This laser focus allows us to outperform existing multi-database frameworks (without resorting to raw SQL), as the performance bottleneck has never been building the query: <a href=\"https:&#x2F;&#x2F;pgdorm.wergstatt.eu&#x2F;benchmarks&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;pgdorm.wergstatt.eu&#x2F;benchmarks&#x2F;</a><p>At the same time, the framework puts on stable guardrails, in order to use a consistent style in modeling, which allows us to write elegant Python syntax (hopefully without restricting the feature space).<p>I&#x27;d be honored if you could give it a test ride. My hope is that the coverage tool proves insightful even if just on an isolated branch of your projects. Any feedback here or in the issue tracker is heavily appreciated on my end.<p>Otherwise, it&#x27;s the classic tailored, genie-based framework. I felt like all the necessary building blocks exist and it was time to bring them together into a cohesive framework that also takes care of migrations. Let&#x27;s see if I&#x27;ve managed to learn from the massive amount of existing frameworks to condense them into something useful for some of us.<p>Merry Christmas ^_^",
-      "title": "Show HN: Pgdorm – An ORM that closes the SQL testing gap",
-      "url": "https://pgdorm.wergstatt.eu/"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51032897",
-      "metadata": {
-        "author": "teleforce",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51032897",
-        "points": 1
-      },
-      "published_at": "2026-12-24T03:52:57Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "teleforce"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Simplify GPU Programming with Nvidia CUDA Tile in <em>Python</em>"
-          },
-          "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "https://developer.nvidia.com/blog/simplify-gpu-programming-with-nvidia-cuda-tile-in-<em>python</em>/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_teleforce",
-          "story_51032897"
-        ],
-        "author": "teleforce",
-        "created_at": "2026-12-24T03:52:57Z",
-        "created_at_i": 1798084377,
-        "num_comments": 0,
-        "objectID": "51032897",
-        "points": 1,
-        "story_id": 51032897,
-        "title": "Simplify GPU Programming with Nvidia CUDA Tile in Python",
-        "updated_at": "2026-12-24T03:54:26Z",
-        "url": "https://developer.nvidia.com/blog/simplify-gpu-programming-with-nvidia-cuda-tile-in-python/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Simplify GPU Programming with Nvidia CUDA Tile in Python",
-      "url": "https://developer.nvidia.com/blog/simplify-gpu-programming-with-nvidia-cuda-tile-in-python/"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
       "id": "github-marketplace:/marketplace/actions/datamodel-code-generator",
       "metadata": {
         "listing_type": "actions"
@@ -2187,7 +2165,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-27T12:57:48.777405+00:00",
+  "generated_at": "2026-12-27T22:03:45.312252+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
