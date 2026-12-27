@@ -12,450 +12,451 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:oft-arrival-check",
+      "id": "pypi:ezt-lint",
       "metadata": {
-        "package_name": "oft-arrival-check"
+        "package_name": "ezt-lint"
       },
-      "published_at": "Sun, 27 Dec 2026 04:54:06 GMT",
+      "published_at": "Sun, 27 Dec 2026 12:51:32 GMT",
       "raw": {
-        "author": "sales@weio.ai",
-        "description": "Does your LayerZero v2 token (OFT) still arrive on Ethereum after the Glamsterdam upgrade? Measures it on a local copy, without a key.",
-        "guid": "https://pypi.org/project/oft-arrival-check/",
-        "link": "https://pypi.org/project/oft-arrival-check/",
-        "pubDate": "Sun, 27 Dec 2026 04:54:06 GMT",
-        "title": "oft-arrival-check added to PyPI"
+        "author": "wander4096@gmail.com",
+        "description": "Zero-dependency static analyzer and linter for EZT (.ezt) and ASF Pelican EZMD (.ezmd) templates",
+        "guid": "https://pypi.org/project/ezt-lint/",
+        "link": "https://pypi.org/project/ezt-lint/",
+        "pubDate": "Sun, 27 Dec 2026 12:51:32 GMT",
+        "title": "ezt-lint added to PyPI"
       },
       "source": "pypi",
-      "summary": "Does your LayerZero v2 token (OFT) still arrive on Ethereum after the Glamsterdam upgrade? Measures it on a local copy, without a key.",
-      "title": "oft-arrival-check",
-      "url": "https://pypi.org/project/oft-arrival-check/"
+      "summary": "Zero-dependency static analyzer and linter for EZT (.ezt) and ASF Pelican EZMD (.ezmd) templates",
+      "title": "ezt-lint",
+      "url": "https://pypi.org/project/ezt-lint/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:sf-smarthardwareguard",
+      "id": "pypi:kite-cli-trader",
       "metadata": {
-        "package_name": "sf-smarthardwareguard"
+        "package_name": "kite-cli-trader"
       },
-      "published_at": "Sun, 27 Dec 2026 04:53:20 GMT",
+      "published_at": "Sun, 27 Dec 2026 12:48:07 GMT",
       "raw": {
-        "description": "Layer 0 attestation authority: verify TPM/SEV/measured-boot, issue short-lived tokens, emit offline-verifiable in-toto evidence mapped to NIST/ISO/OWASP/TORK controls.",
-        "guid": "https://pypi.org/project/sf-smarthardwareguard/",
-        "link": "https://pypi.org/project/sf-smarthardwareguard/",
-        "pubDate": "Sun, 27 Dec 2026 04:53:20 GMT",
-        "title": "sf-smarthardwareguard added to PyPI"
+        "author": "mr.xprasadx@gmail.com",
+        "description": "Unofficial: bracket orders, dashboard, alerts and menus for Zerodha Kite, built on the official kite CLI.",
+        "guid": "https://pypi.org/project/kite-cli-trader/",
+        "link": "https://pypi.org/project/kite-cli-trader/",
+        "pubDate": "Sun, 27 Dec 2026 12:48:07 GMT",
+        "title": "kite-cli-trader added to PyPI"
       },
       "source": "pypi",
-      "summary": "Layer 0 attestation authority: verify TPM/SEV/measured-boot, issue short-lived tokens, emit offline-verifiable in-toto evidence mapped to NIST/ISO/OWASP/TORK controls.",
-      "title": "sf-smarthardwareguard",
-      "url": "https://pypi.org/project/sf-smarthardwareguard/"
+      "summary": "Unofficial: bracket orders, dashboard, alerts and menus for Zerodha Kite, built on the official kite CLI.",
+      "title": "kite-cli-trader",
+      "url": "https://pypi.org/project/kite-cli-trader/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:leant",
+      "id": "pypi:glyphpress",
       "metadata": {
-        "package_name": "leant"
+        "package_name": "glyphpress"
       },
-      "published_at": "Sun, 27 Dec 2026 04:49:52 GMT",
+      "published_at": "Sun, 27 Dec 2026 12:47:36 GMT",
       "raw": {
-        "author": "team@xerj.org",
-        "description": "Zero-dependency LeanT (Extended Lean) AI data protocol, streaming parser, deterministic to_text and to_markdown serializers, FastAPI/MCP/OpenAI/Anthropic adapters, and converters.",
-        "guid": "https://pypi.org/project/leant/",
-        "link": "https://pypi.org/project/leant/",
-        "pubDate": "Sun, 27 Dec 2026 04:49:52 GMT",
-        "title": "leant added to PyPI"
+        "description": "Generate, inspect and edit PDF documents with an API that small AI models can use.",
+        "guid": "https://pypi.org/project/glyphpress/",
+        "link": "https://pypi.org/project/glyphpress/",
+        "pubDate": "Sun, 27 Dec 2026 12:47:36 GMT",
+        "title": "glyphpress added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency LeanT (Extended Lean) AI data protocol, streaming parser, deterministic to_text and to_markdown serializers, FastAPI/MCP/OpenAI/Anthropic adapters, and converters.",
-      "title": "leant",
-      "url": "https://pypi.org/project/leant/"
+      "summary": "Generate, inspect and edit PDF documents with an API that small AI models can use.",
+      "title": "glyphpress",
+      "url": "https://pypi.org/project/glyphpress/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:koalas-evo",
+      "id": "pypi:emailroyal",
       "metadata": {
-        "package_name": "koalas-evo"
+        "package_name": "emailroyal"
       },
-      "published_at": "Sun, 27 Dec 2026 04:47:16 GMT",
+      "published_at": "Sun, 27 Dec 2026 12:46:26 GMT",
       "raw": {
-        "description": "Tree and AVL tree classes",
-        "guid": "https://pypi.org/project/koalas-evo/",
-        "link": "https://pypi.org/project/koalas-evo/",
-        "pubDate": "Sun, 27 Dec 2026 04:47:16 GMT",
-        "title": "koalas-evo added to PyPI"
+        "author": "support@emailroyal.com",
+        "description": "Send password resets, sign-in codes and receipts with EmailRoyal, and see what happened to each email.",
+        "guid": "https://pypi.org/project/emailroyal/",
+        "link": "https://pypi.org/project/emailroyal/",
+        "pubDate": "Sun, 27 Dec 2026 12:46:26 GMT",
+        "title": "emailroyal added to PyPI"
       },
       "source": "pypi",
-      "summary": "Tree and AVL tree classes",
-      "title": "koalas-evo",
-      "url": "https://pypi.org/project/koalas-evo/"
+      "summary": "Send password resets, sign-in codes and receipts with EmailRoyal, and see what happened to each email.",
+      "title": "emailroyal",
+      "url": "https://pypi.org/project/emailroyal/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:boto-maintained",
+      "id": "pypi:factorio-rl-gym",
       "metadata": {
-        "package_name": "boto-maintained"
+        "package_name": "factorio-rl-gym"
       },
-      "published_at": "Sun, 27 Dec 2026 04:42:20 GMT",
+      "published_at": "Sun, 27 Dec 2026 12:46:26 GMT",
       "raw": {
-        "author": "mitch@garnaat.com",
-        "description": "Maintained fork of boto 2 that works on Python 3.12, 3.13 and 3.14",
-        "guid": "https://pypi.org/project/boto-maintained/",
-        "link": "https://pypi.org/project/boto-maintained/",
-        "pubDate": "Sun, 27 Dec 2026 04:42:20 GMT",
-        "title": "boto-maintained added to PyPI"
+        "description": "Building blocks for reinforcement learning environments in Factorio 2.0",
+        "guid": "https://pypi.org/project/factorio-rl-gym/",
+        "link": "https://pypi.org/project/factorio-rl-gym/",
+        "pubDate": "Sun, 27 Dec 2026 12:46:26 GMT",
+        "title": "factorio-rl-gym added to PyPI"
       },
       "source": "pypi",
-      "summary": "Maintained fork of boto 2 that works on Python 3.12, 3.13 and 3.14",
-      "title": "boto-maintained",
-      "url": "https://pypi.org/project/boto-maintained/"
+      "summary": "Building blocks for reinforcement learning environments in Factorio 2.0",
+      "title": "factorio-rl-gym",
+      "url": "https://pypi.org/project/factorio-rl-gym/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:mohazab",
+      "id": "pypi:py-pytest-cov",
       "metadata": {
-        "package_name": "mohazab"
+        "package_name": "py-pytest-cov"
       },
-      "published_at": "Sun, 27 Dec 2026 04:38:35 GMT",
+      "published_at": "Sun, 27 Dec 2026 12:46:23 GMT",
       "raw": {
-        "description": "Multilingual, evasion-resistant profanity filter. 50 languages, strong Arabic and Arabizi support.",
-        "guid": "https://pypi.org/project/mohazab/",
-        "link": "https://pypi.org/project/mohazab/",
-        "pubDate": "Sun, 27 Dec 2026 04:38:35 GMT",
-        "title": "mohazab added to PyPI"
+        "author": "adam.jackson@createfuture.com",
+        "description": "Zero-dependency pure-Python 3.12+ coverage.py / pytest-cov artifact, config, and AST reachability analyzer",
+        "guid": "https://pypi.org/project/py-pytest-cov/",
+        "link": "https://pypi.org/project/py-pytest-cov/",
+        "pubDate": "Sun, 27 Dec 2026 12:46:23 GMT",
+        "title": "py-pytest-cov added to PyPI"
       },
       "source": "pypi",
-      "summary": "Multilingual, evasion-resistant profanity filter. 50 languages, strong Arabic and Arabizi support.",
-      "title": "mohazab",
-      "url": "https://pypi.org/project/mohazab/"
+      "summary": "Zero-dependency pure-Python 3.12+ coverage.py / pytest-cov artifact, config, and AST reachability analyzer",
+      "title": "py-pytest-cov",
+      "url": "https://pypi.org/project/py-pytest-cov/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:sf-consentsync",
+      "id": "pypi:changeplus-dev",
       "metadata": {
-        "package_name": "sf-consentsync"
+        "package_name": "changeplus-dev"
       },
-      "published_at": "Sun, 27 Dec 2026 04:37:14 GMT",
+      "published_at": "Sun, 27 Dec 2026 12:46:15 GMT",
       "raw": {
-        "description": "Convergent, fail-closed consent synchronisation for the SmartFamily agent fleet: a CRDT LWW-register of who-may-do-what, with fail-closed queries and a signed hash-chained audit.",
-        "guid": "https://pypi.org/project/sf-consentsync/",
-        "link": "https://pypi.org/project/sf-consentsync/",
-        "pubDate": "Sun, 27 Dec 2026 04:37:14 GMT",
-        "title": "sf-consentsync added to PyPI"
+        "description": "Daily summaries, code history and release notes from your local Git history, also for AI coding assistants.",
+        "guid": "https://pypi.org/project/changeplus-dev/",
+        "link": "https://pypi.org/project/changeplus-dev/",
+        "pubDate": "Sun, 27 Dec 2026 12:46:15 GMT",
+        "title": "changeplus-dev added to PyPI"
       },
       "source": "pypi",
-      "summary": "Convergent, fail-closed consent synchronisation for the SmartFamily agent fleet: a CRDT LWW-register of who-may-do-what, with fail-closed queries and a signed hash-chained audit.",
-      "title": "sf-consentsync",
-      "url": "https://pypi.org/project/sf-consentsync/"
+      "summary": "Daily summaries, code history and release notes from your local Git history, also for AI coding assistants.",
+      "title": "changeplus-dev",
+      "url": "https://pypi.org/project/changeplus-dev/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:sf-smartfallback",
+      "id": "pypi:parviso-mcp",
       "metadata": {
-        "package_name": "sf-smartfallback"
+        "package_name": "parviso-mcp"
       },
-      "published_at": "Sun, 27 Dec 2026 04:37:05 GMT",
+      "published_at": "Sun, 27 Dec 2026 12:45:42 GMT",
       "raw": {
-        "description": "Policy-driven failover orchestration, enforced from outside the workload: SmartFeed/SmartSim signals -> propose -> IAIso Layer 0 governor authorizes -> signed audit.",
-        "guid": "https://pypi.org/project/sf-smartfallback/",
-        "link": "https://pypi.org/project/sf-smartfallback/",
-        "pubDate": "Sun, 27 Dec 2026 04:37:05 GMT",
-        "title": "sf-smartfallback added to PyPI"
+        "description": "Check your CV against a job post, fix lines and track jobs from your coding agent, in your own Parviso account.",
+        "guid": "https://pypi.org/project/parviso-mcp/",
+        "link": "https://pypi.org/project/parviso-mcp/",
+        "pubDate": "Sun, 27 Dec 2026 12:45:42 GMT",
+        "title": "parviso-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Policy-driven failover orchestration, enforced from outside the workload: SmartFeed/SmartSim signals -> propose -> IAIso Layer 0 governor authorizes -> signed audit.",
-      "title": "sf-smartfallback",
-      "url": "https://pypi.org/project/sf-smartfallback/"
+      "summary": "Check your CV against a job post, fix lines and track jobs from your coding agent, in your own Parviso account.",
+      "title": "parviso-mcp",
+      "url": "https://pypi.org/project/parviso-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:wenjin",
+      "id": "pypi:hoolock",
       "metadata": {
-        "package_name": "wenjin"
+        "package_name": "hoolock"
       },
-      "published_at": "Sun, 27 Dec 2026 04:31:39 GMT",
+      "published_at": "Sun, 27 Dec 2026 12:45:41 GMT",
       "raw": {
-        "description": "问津 wenjin：AI 技能依赖预检 MCP——四维探测＋硬兼容协议，纯标准库单文件",
-        "guid": "https://pypi.org/project/wenjin/",
-        "link": "https://pypi.org/project/wenjin/",
-        "pubDate": "Sun, 27 Dec 2026 04:31:39 GMT",
-        "title": "wenjin added to PyPI"
+        "author": "vikash.singh@linuxmail.org",
+        "description": "Copy small, tested modules into your Python project and swap the library behind them without touching the rest of your code.",
+        "guid": "https://pypi.org/project/hoolock/",
+        "link": "https://pypi.org/project/hoolock/",
+        "pubDate": "Sun, 27 Dec 2026 12:45:41 GMT",
+        "title": "hoolock added to PyPI"
       },
       "source": "pypi",
-      "summary": "问津 wenjin：AI 技能依赖预检 MCP——四维探测＋硬兼容协议，纯标准库单文件",
-      "title": "wenjin",
-      "url": "https://pypi.org/project/wenjin/"
+      "summary": "Copy small, tested modules into your Python project and swap the library behind them without touching the rest of your code.",
+      "title": "hoolock",
+      "url": "https://pypi.org/project/hoolock/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:metabo-kg",
+      "id": "pypi:hermes-kosa8",
       "metadata": {
-        "package_name": "metabo-kg"
+        "package_name": "hermes-kosa8"
       },
-      "published_at": "Sun, 27 Dec 2026 04:31:19 GMT",
+      "published_at": "Sun, 27 Dec 2026 12:44:46 GMT",
       "raw": {
-        "author": "suchanek@flux-frontiers.com",
-        "description": "Metabolic pathway parser and semantic knowledge graph with MCP support",
-        "guid": "https://pypi.org/project/metabo-kg/",
-        "link": "https://pypi.org/project/metabo-kg/",
-        "pubDate": "Sun, 27 Dec 2026 04:31:19 GMT",
-        "title": "metabo-kg added to PyPI"
+        "description": "kosa8 Cloud terminal backend for Hermes Agent: commands run in a kosa8 Cloud microVM sandbox",
+        "guid": "https://pypi.org/project/hermes-kosa8/",
+        "link": "https://pypi.org/project/hermes-kosa8/",
+        "pubDate": "Sun, 27 Dec 2026 12:44:46 GMT",
+        "title": "hermes-kosa8 added to PyPI"
       },
       "source": "pypi",
-      "summary": "Metabolic pathway parser and semantic knowledge graph with MCP support",
-      "title": "metabo-kg",
-      "url": "https://pypi.org/project/metabo-kg/"
+      "summary": "kosa8 Cloud terminal backend for Hermes Agent: commands run in a kosa8 Cloud microVM sandbox",
+      "title": "hermes-kosa8",
+      "url": "https://pypi.org/project/hermes-kosa8/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:mcp-verify-gate",
+      "id": "pypi:cproof",
       "metadata": {
-        "package_name": "mcp-verify-gate"
+        "package_name": "cproof"
       },
-      "published_at": "Sun, 27 Dec 2026 04:29:54 GMT",
+      "published_at": "Sun, 27 Dec 2026 12:43:54 GMT",
       "raw": {
-        "description": "Deterministic verification gate CLI and MCP/Skill server for AI coding agents",
-        "guid": "https://pypi.org/project/mcp-verify-gate/",
-        "link": "https://pypi.org/project/mcp-verify-gate/",
-        "pubDate": "Sun, 27 Dec 2026 04:29:54 GMT",
-        "title": "mcp-verify-gate added to PyPI"
+        "author": "admin@canvass.cfd",
+        "description": "Canvass CFD cryptographic simulation and wind-tunnel receipt verifier",
+        "guid": "https://pypi.org/project/cproof/",
+        "link": "https://pypi.org/project/cproof/",
+        "pubDate": "Sun, 27 Dec 2026 12:43:54 GMT",
+        "title": "cproof added to PyPI"
       },
       "source": "pypi",
-      "summary": "Deterministic verification gate CLI and MCP/Skill server for AI coding agents",
-      "title": "mcp-verify-gate",
-      "url": "https://pypi.org/project/mcp-verify-gate/"
+      "summary": "Canvass CFD cryptographic simulation and wind-tunnel receipt verifier",
+      "title": "cproof",
+      "url": "https://pypi.org/project/cproof/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:gutenberg-kg",
+      "id": "pypi:flawtrail",
       "metadata": {
-        "package_name": "gutenberg-kg"
+        "package_name": "flawtrail"
       },
-      "published_at": "Sun, 27 Dec 2026 04:29:51 GMT",
+      "published_at": "Sun, 27 Dec 2026 12:39:25 GMT",
       "raw": {
-        "author": "suchanek@flux-frontiers.com",
-        "description": "The Knowledge Press — universal ingestion engine for digitized text corpora",
-        "guid": "https://pypi.org/project/gutenberg-kg/",
-        "link": "https://pypi.org/project/gutenberg-kg/",
-        "pubDate": "Sun, 27 Dec 2026 04:29:51 GMT",
-        "title": "gutenberg-kg added to PyPI"
+        "description": "Hand in pentest findings with proof, and keep the activity log, in Flawtrail from Python",
+        "guid": "https://pypi.org/project/flawtrail/",
+        "link": "https://pypi.org/project/flawtrail/",
+        "pubDate": "Sun, 27 Dec 2026 12:39:25 GMT",
+        "title": "flawtrail added to PyPI"
       },
       "source": "pypi",
-      "summary": "The Knowledge Press — universal ingestion engine for digitized text corpora",
-      "title": "gutenberg-kg",
-      "url": "https://pypi.org/project/gutenberg-kg/"
+      "summary": "Hand in pentest findings with proof, and keep the activity log, in Flawtrail from Python",
+      "title": "flawtrail",
+      "url": "https://pypi.org/project/flawtrail/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:oom-blame",
+      "id": "pypi:aws-cli-query-validator",
       "metadata": {
-        "package_name": "oom-blame"
+        "package_name": "aws-cli-query-validator"
       },
-      "published_at": "Sun, 27 Dec 2026 04:29:33 GMT",
+      "published_at": "Sun, 27 Dec 2026 12:38:24 GMT",
       "raw": {
-        "description": "Zero-config PyTorch CUDA OutOfMemoryError autopsy tool with caller-site attribution",
-        "guid": "https://pypi.org/project/oom-blame/",
-        "link": "https://pypi.org/project/oom-blame/",
-        "pubDate": "Sun, 27 Dec 2026 04:29:33 GMT",
-        "title": "oom-blame added to PyPI"
+        "author": "engineering@codeninety.com",
+        "description": "Finds wrong field names in the --query part of AWS CLI commands in your scripts",
+        "guid": "https://pypi.org/project/aws-cli-query-validator/",
+        "link": "https://pypi.org/project/aws-cli-query-validator/",
+        "pubDate": "Sun, 27 Dec 2026 12:38:24 GMT",
+        "title": "aws-cli-query-validator added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-config PyTorch CUDA OutOfMemoryError autopsy tool with caller-site attribution",
-      "title": "oom-blame",
-      "url": "https://pypi.org/project/oom-blame/"
+      "summary": "Finds wrong field names in the --query part of AWS CLI commands in your scripts",
+      "title": "aws-cli-query-validator",
+      "url": "https://pypi.org/project/aws-cli-query-validator/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:isaacsim-server-simulation",
+      "id": "pypi:opds-mcp",
       "metadata": {
-        "package_name": "isaacsim-server-simulation"
+        "package_name": "opds-mcp"
       },
-      "published_at": "Sun, 27 Dec 2026 04:29:00 GMT",
+      "published_at": "Sun, 27 Dec 2026 12:38:16 GMT",
       "raw": {
-        "author": "kitmaker@nvidia.com",
-        "description": "Zero version placeholder for isaacsim_server_simulation",
-        "guid": "https://pypi.org/project/isaacsim-server-simulation/",
-        "link": "https://pypi.org/project/isaacsim-server-simulation/",
-        "pubDate": "Sun, 27 Dec 2026 04:29:00 GMT",
-        "title": "isaacsim-server-simulation added to PyPI"
+        "author": "serghei@cebotari.ru",
+        "description": "MCP server: search books in open OPDS catalogs (Flibusta, IKnigi, Project Gutenberg, Textos.info, Wolne Lektury) and download them to disk.",
+        "guid": "https://pypi.org/project/opds-mcp/",
+        "link": "https://pypi.org/project/opds-mcp/",
+        "pubDate": "Sun, 27 Dec 2026 12:38:16 GMT",
+        "title": "opds-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero version placeholder for isaacsim_server_simulation",
-      "title": "isaacsim-server-simulation",
-      "url": "https://pypi.org/project/isaacsim-server-simulation/"
+      "summary": "MCP server: search books in open OPDS catalogs (Flibusta, IKnigi, Project Gutenberg, Textos.info, Wolne Lektury) and download them to disk.",
+      "title": "opds-mcp",
+      "url": "https://pypi.org/project/opds-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:nirayana",
+      "id": "pypi:hmlc",
       "metadata": {
-        "package_name": "nirayana"
+        "package_name": "hmlc"
       },
-      "published_at": "Sun, 27 Dec 2026 04:25:23 GMT",
+      "published_at": "Sun, 27 Dec 2026 12:35:54 GMT",
       "raw": {
-        "description": "Sidereal ephemeris for Python on NASA JPL DE440: positions, rise and set, eclipses, calendars and chart angles.",
-        "guid": "https://pypi.org/project/nirayana/",
-        "link": "https://pypi.org/project/nirayana/",
-        "pubDate": "Sun, 27 Dec 2026 04:25:23 GMT",
-        "title": "nirayana added to PyPI"
+        "author": "julian.schelb@uni-konstanz.de",
+        "description": "Hierarchical multilabel text classification in Python with one API for training, prediction and evaluation.",
+        "guid": "https://pypi.org/project/hmlc/",
+        "link": "https://pypi.org/project/hmlc/",
+        "pubDate": "Sun, 27 Dec 2026 12:35:54 GMT",
+        "title": "hmlc added to PyPI"
       },
       "source": "pypi",
-      "summary": "Sidereal ephemeris for Python on NASA JPL DE440: positions, rise and set, eclipses, calendars and chart angles.",
-      "title": "nirayana",
-      "url": "https://pypi.org/project/nirayana/"
+      "summary": "Hierarchical multilabel text classification in Python with one API for training, prediction and evaluation.",
+      "title": "hmlc",
+      "url": "https://pypi.org/project/hmlc/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:aiocapi",
+      "id": "pypi:apive-collector",
       "metadata": {
-        "package_name": "aiocapi"
+        "package_name": "apive-collector"
       },
-      "published_at": "Sun, 27 Dec 2026 04:22:29 GMT",
+      "published_at": "Sun, 27 Dec 2026 12:34:10 GMT",
       "raw": {
-        "author": "VizonexBusiness@gmail.com",
-        "description": "Low Level Helper Library for exposing underlying asyncio functionality.",
-        "guid": "https://pypi.org/project/aiocapi/",
-        "link": "https://pypi.org/project/aiocapi/",
-        "pubDate": "Sun, 27 Dec 2026 04:22:29 GMT",
-        "title": "aiocapi added to PyPI"
+        "description": "Device collection and remote CLI for Apive",
+        "guid": "https://pypi.org/project/apive-collector/",
+        "link": "https://pypi.org/project/apive-collector/",
+        "pubDate": "Sun, 27 Dec 2026 12:34:10 GMT",
+        "title": "apive-collector added to PyPI"
       },
       "source": "pypi",
-      "summary": "Low Level Helper Library for exposing underlying asyncio functionality.",
-      "title": "aiocapi",
-      "url": "https://pypi.org/project/aiocapi/"
+      "summary": "Device collection and remote CLI for Apive",
+      "title": "apive-collector",
+      "url": "https://pypi.org/project/apive-collector/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:seedpath",
+      "id": "pypi:py-jacoco",
       "metadata": {
-        "package_name": "seedpath"
+        "package_name": "py-jacoco"
       },
-      "published_at": "Sun, 27 Dec 2026 04:21:18 GMT",
+      "published_at": "Sun, 27 Dec 2026 12:34:02 GMT",
       "raw": {
-        "author": "brandon.franklin@gmail.com",
-        "description": "Portable hierarchical seeds and deterministic random streams.",
-        "guid": "https://pypi.org/project/seedpath/",
-        "link": "https://pypi.org/project/seedpath/",
-        "pubDate": "Sun, 27 Dec 2026 04:21:18 GMT",
-        "title": "seedpath added to PyPI"
+        "author": "adam.jackson@createfuture.com",
+        "description": "Zero-dependency pure-Python 3.12+ port of JaCoCo (.exec, XML, CSV) and Scoverage with multi-module JVM reachability",
+        "guid": "https://pypi.org/project/py-jacoco/",
+        "link": "https://pypi.org/project/py-jacoco/",
+        "pubDate": "Sun, 27 Dec 2026 12:34:02 GMT",
+        "title": "py-jacoco added to PyPI"
       },
       "source": "pypi",
-      "summary": "Portable hierarchical seeds and deterministic random streams.",
-      "title": "seedpath",
-      "url": "https://pypi.org/project/seedpath/"
+      "summary": "Zero-dependency pure-Python 3.12+ port of JaCoCo (.exec, XML, CSV) and Scoverage with multi-module JVM reachability",
+      "title": "py-jacoco",
+      "url": "https://pypi.org/project/py-jacoco/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:refledger",
+      "id": "pypi:py-go-cover",
       "metadata": {
-        "package_name": "refledger"
+        "package_name": "py-go-cover"
       },
-      "published_at": "Sun, 27 Dec 2026 04:18:33 GMT",
+      "published_at": "Sun, 27 Dec 2026 12:33:09 GMT",
       "raw": {
-        "description": "Read-only Git history preflight and ref-by-ref migration verification",
-        "guid": "https://pypi.org/project/refledger/",
-        "link": "https://pypi.org/project/refledger/",
-        "pubDate": "Sun, 27 Dec 2026 04:18:33 GMT",
-        "title": "refledger added to PyPI"
+        "author": "adam.jackson@createfuture.com",
+        "description": "Zero-dependency pure-Python 3.12+ port of go tool cover and go-test-coverage with Go package reachability analysis",
+        "guid": "https://pypi.org/project/py-go-cover/",
+        "link": "https://pypi.org/project/py-go-cover/",
+        "pubDate": "Sun, 27 Dec 2026 12:33:09 GMT",
+        "title": "py-go-cover added to PyPI"
       },
       "source": "pypi",
-      "summary": "Read-only Git history preflight and ref-by-ref migration verification",
-      "title": "refledger",
-      "url": "https://pypi.org/project/refledger/"
+      "summary": "Zero-dependency pure-Python 3.12+ port of go tool cover and go-test-coverage with Go package reachability analysis",
+      "title": "py-go-cover",
+      "url": "https://pypi.org/project/py-go-cover/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:ownersfix",
+      "id": "pypi:strands-kosa8",
       "metadata": {
-        "package_name": "ownersfix"
+        "package_name": "strands-kosa8"
       },
-      "published_at": "Sun, 27 Dec 2026 04:13:40 GMT",
+      "published_at": "Sun, 27 Dec 2026 12:32:41 GMT",
       "raw": {
-        "author": "natthasithp@users.noreply.github.com",
-        "description": "Checks a fix an AI made by itself before it may go in: protected areas need a person, tests may only be added to, any doubt is a refusal.",
-        "guid": "https://pypi.org/project/ownersfix/",
-        "link": "https://pypi.org/project/ownersfix/",
-        "pubDate": "Sun, 27 Dec 2026 04:13:40 GMT",
-        "title": "ownersfix added to PyPI"
+        "description": "kosa8 Cloud microVM sandboxes for Strands Agents",
+        "guid": "https://pypi.org/project/strands-kosa8/",
+        "link": "https://pypi.org/project/strands-kosa8/",
+        "pubDate": "Sun, 27 Dec 2026 12:32:41 GMT",
+        "title": "strands-kosa8 added to PyPI"
       },
       "source": "pypi",
-      "summary": "Checks a fix an AI made by itself before it may go in: protected areas need a person, tests may only be added to, any doubt is a refusal.",
-      "title": "ownersfix",
-      "url": "https://pypi.org/project/ownersfix/"
+      "summary": "kosa8 Cloud microVM sandboxes for Strands Agents",
+      "title": "strands-kosa8",
+      "url": "https://pypi.org/project/strands-kosa8/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:isaacsim-sensors-rendered",
+      "id": "pypi:sagad",
       "metadata": {
-        "package_name": "isaacsim-sensors-rendered"
+        "package_name": "sagad"
       },
-      "published_at": "Sun, 27 Dec 2026 04:13:15 GMT",
+      "published_at": "Sun, 27 Dec 2026 12:31:57 GMT",
       "raw": {
-        "author": "kitmaker@nvidia.com",
-        "description": "Zero version placeholder for isaacsim_sensors_rendered",
-        "guid": "https://pypi.org/project/isaacsim-sensors-rendered/",
-        "link": "https://pypi.org/project/isaacsim-sensors-rendered/",
-        "pubDate": "Sun, 27 Dec 2026 04:13:15 GMT",
-        "title": "isaacsim-sensors-rendered added to PyPI"
+        "description": "Zero-dependency Python client SDK for Sagad MCP 2026-07-28 gateway",
+        "guid": "https://pypi.org/project/sagad/",
+        "link": "https://pypi.org/project/sagad/",
+        "pubDate": "Sun, 27 Dec 2026 12:31:57 GMT",
+        "title": "sagad added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero version placeholder for isaacsim_sensors_rendered",
-      "title": "isaacsim-sensors-rendered",
-      "url": "https://pypi.org/project/isaacsim-sensors-rendered/"
+      "summary": "Zero-dependency Python client SDK for Sagad MCP 2026-07-28 gateway",
+      "title": "sagad",
+      "url": "https://pypi.org/project/sagad/"
     },
     {
       "analysis": {
@@ -1408,13 +1409,13 @@
         ],
         "author": "gigatexal",
         "children": [
+          51046875,
           51043386,
           51043260,
           51050619,
           51043595,
           51047201,
           51044129,
-          51046875,
           51050851
         ],
         "created_at": "2026-12-24T21:47:17Z",
@@ -1425,7 +1426,7 @@
         "story_id": 51043195,
         "story_text": "I see interesting new languages springing up on the HN front page from time to time.<p>They’re novel. They’re interesting. But I think who cares? Claude’s frontier models can write Python better than I could. It can write 100 languages better than I can. I find no point in learning new languages instead I’m trying to move up the abstraction level to be more useful.<p>Are you all learning new languages? Still excited by them?",
         "title": "Ask HN: Do new languages matter in this age of LLMs?",
-        "updated_at": "2026-12-26T20:05:50Z"
+        "updated_at": "2026-12-27T07:56:36Z"
       },
       "source": "hackernews",
       "summary": "I see interesting new languages springing up on the HN front page from time to time.<p>They’re novel. They’re interesting. But I think who cares? Claude’s frontier models can write Python better than I could. It can write 100 languages better than I can. I find no point in learning new languages instead I’m trying to move up the abstraction level to be more useful.<p>Are you all learning new languages? Still excited by them?",
@@ -2186,7 +2187,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-27T05:04:32.345099+00:00",
+  "generated_at": "2026-12-27T12:57:48.777405+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
