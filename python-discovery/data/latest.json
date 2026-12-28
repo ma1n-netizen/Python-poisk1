@@ -12,444 +12,620 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:xtr-warp-rs-cuda",
+      "id": "pypi:avikala-mcp",
       "metadata": {
-        "package_name": "xtr-warp-rs-cuda"
+        "package_name": "avikala-mcp"
       },
-      "published_at": "Sun, 27 Dec 2026 21:59:32 GMT",
+      "published_at": "Mon, 28 Dec 2026 05:33:06 GMT",
       "raw": {
-        "author": "pau.mopuig@gmail.com",
-        "description": "XTR-Warp",
-        "guid": "https://pypi.org/project/xtr-warp-rs-cuda/",
-        "link": "https://pypi.org/project/xtr-warp-rs-cuda/",
-        "pubDate": "Sun, 27 Dec 2026 21:59:32 GMT",
-        "title": "xtr-warp-rs-cuda added to PyPI"
+        "description": "An MCP tool that parses a document in a workspace folder with a running Avikala target.",
+        "guid": "https://pypi.org/project/avikala-mcp/",
+        "link": "https://pypi.org/project/avikala-mcp/",
+        "pubDate": "Mon, 28 Dec 2026 05:33:06 GMT",
+        "title": "avikala-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "XTR-Warp",
-      "title": "xtr-warp-rs-cuda",
-      "url": "https://pypi.org/project/xtr-warp-rs-cuda/"
+      "summary": "An MCP tool that parses a document in a workspace folder with a running Avikala target.",
+      "title": "avikala-mcp",
+      "url": "https://pypi.org/project/avikala-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:molly-os",
+      "id": "pypi:avikala-app",
       "metadata": {
-        "package_name": "molly-os"
+        "package_name": "avikala-app"
       },
-      "published_at": "Sun, 27 Dec 2026 21:59:13 GMT",
+      "published_at": "Mon, 28 Dec 2026 05:33:05 GMT",
       "raw": {
-        "description": "Thin Python SDK for the Molly OS OpenAI-compatible API",
-        "guid": "https://pypi.org/project/molly-os/",
-        "link": "https://pypi.org/project/molly-os/",
-        "pubDate": "Sun, 27 Dec 2026 21:59:13 GMT",
-        "title": "molly-os added to PyPI"
+        "description": "The web app of Avikala: a document beside what was read on it, served to your own computer alone.",
+        "guid": "https://pypi.org/project/avikala-app/",
+        "link": "https://pypi.org/project/avikala-app/",
+        "pubDate": "Mon, 28 Dec 2026 05:33:05 GMT",
+        "title": "avikala-app added to PyPI"
       },
       "source": "pypi",
-      "summary": "Thin Python SDK for the Molly OS OpenAI-compatible API",
-      "title": "molly-os",
-      "url": "https://pypi.org/project/molly-os/"
+      "summary": "The web app of Avikala: a document beside what was read on it, served to your own computer alone.",
+      "title": "avikala-app",
+      "url": "https://pypi.org/project/avikala-app/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:ccnav",
+      "id": "pypi:avikala",
       "metadata": {
-        "package_name": "ccnav"
+        "package_name": "avikala"
       },
-      "published_at": "Sun, 27 Dec 2026 21:57:19 GMT",
+      "published_at": "Mon, 28 Dec 2026 05:33:02 GMT",
       "raw": {
-        "description": "Browse, pin and resume your Claude Code sessions from the terminal",
-        "guid": "https://pypi.org/project/ccnav/",
-        "link": "https://pypi.org/project/ccnav/",
-        "pubDate": "Sun, 27 Dec 2026 21:57:19 GMT",
-        "title": "ccnav added to PyPI"
+        "description": "Turn PDF, PNG and JPEG documents into Markdown and structured elements with small open-weight models you run yourself.",
+        "guid": "https://pypi.org/project/avikala/",
+        "link": "https://pypi.org/project/avikala/",
+        "pubDate": "Mon, 28 Dec 2026 05:33:02 GMT",
+        "title": "avikala added to PyPI"
       },
       "source": "pypi",
-      "summary": "Browse, pin and resume your Claude Code sessions from the terminal",
-      "title": "ccnav",
-      "url": "https://pypi.org/project/ccnav/"
+      "summary": "Turn PDF, PNG and JPEG documents into Markdown and structured elements with small open-weight models you run yourself.",
+      "title": "avikala",
+      "url": "https://pypi.org/project/avikala/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:stashcc",
+      "id": "pypi:ml4sci-contributor",
       "metadata": {
-        "package_name": "stashcc"
+        "package_name": "ml4sci-contributor"
       },
-      "published_at": "Sun, 27 Dec 2026 21:54:04 GMT",
+      "published_at": "Mon, 28 Dec 2026 05:30:02 GMT",
       "raw": {
-        "description": "Python client for stash.cc.cd — free anonymous file sharing, no signup, expiring links. Klien Python untuk stash.cc.cd.",
-        "guid": "https://pypi.org/project/stashcc/",
-        "link": "https://pypi.org/project/stashcc/",
-        "pubDate": "Sun, 27 Dec 2026 21:54:04 GMT",
-        "title": "stashcc added to PyPI"
+        "description": "Two Codex skills for contributing to DeepLense and understanding GitHub issues and pull requests.",
+        "guid": "https://pypi.org/project/ml4sci-contributor/",
+        "link": "https://pypi.org/project/ml4sci-contributor/",
+        "pubDate": "Mon, 28 Dec 2026 05:30:02 GMT",
+        "title": "ml4sci-contributor added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python client for stash.cc.cd — free anonymous file sharing, no signup, expiring links. Klien Python untuk stash.cc.cd.",
-      "title": "stashcc",
-      "url": "https://pypi.org/project/stashcc/"
+      "summary": "Two Codex skills for contributing to DeepLense and understanding GitHub issues and pull requests.",
+      "title": "ml4sci-contributor",
+      "url": "https://pypi.org/project/ml4sci-contributor/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:kamerton",
+      "id": "pypi:apputil",
       "metadata": {
-        "package_name": "kamerton"
+        "package_name": "apputil"
       },
-      "published_at": "Sun, 27 Dec 2026 21:53:03 GMT",
+      "published_at": "Mon, 28 Dec 2026 05:29:43 GMT",
       "raw": {
-        "description": "Readable reference implementation of a small neural network, from the Kamerton project (preview)",
-        "guid": "https://pypi.org/project/kamerton/",
-        "link": "https://pypi.org/project/kamerton/",
-        "pubDate": "Sun, 27 Dec 2026 21:53:03 GMT",
-        "title": "kamerton added to PyPI"
+        "description": "Single instance and system helpers for desktop apps.",
+        "guid": "https://pypi.org/project/apputil/",
+        "link": "https://pypi.org/project/apputil/",
+        "pubDate": "Mon, 28 Dec 2026 05:29:43 GMT",
+        "title": "apputil added to PyPI"
       },
       "source": "pypi",
-      "summary": "Readable reference implementation of a small neural network, from the Kamerton project (preview)",
-      "title": "kamerton",
-      "url": "https://pypi.org/project/kamerton/"
+      "summary": "Single instance and system helpers for desktop apps.",
+      "title": "apputil",
+      "url": "https://pypi.org/project/apputil/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pesarail",
+      "id": "pypi:rask-cli",
       "metadata": {
-        "package_name": "pesarail"
+        "package_name": "rask-cli"
       },
-      "published_at": "Sun, 27 Dec 2026 21:52:35 GMT",
+      "published_at": "Mon, 28 Dec 2026 05:26:44 GMT",
       "raw": {
-        "author": "support@pesarail.com",
-        "description": "Official Python SDK for PesaRail non-custodial Kenyan payment orchestration APIs.",
-        "guid": "https://pypi.org/project/pesarail/",
-        "link": "https://pypi.org/project/pesarail/",
-        "pubDate": "Sun, 27 Dec 2026 21:52:35 GMT",
-        "title": "pesarail added to PyPI"
+        "description": "A task runner configured in KDL",
+        "guid": "https://pypi.org/project/rask-cli/",
+        "link": "https://pypi.org/project/rask-cli/",
+        "pubDate": "Mon, 28 Dec 2026 05:26:44 GMT",
+        "title": "rask-cli added to PyPI"
       },
       "source": "pypi",
-      "summary": "Official Python SDK for PesaRail non-custodial Kenyan payment orchestration APIs.",
-      "title": "pesarail",
-      "url": "https://pypi.org/project/pesarail/"
+      "summary": "A task runner configured in KDL",
+      "title": "rask-cli",
+      "url": "https://pypi.org/project/rask-cli/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:agentlens-collector",
+      "id": "pypi:cyxel",
       "metadata": {
-        "package_name": "agentlens-collector"
+        "package_name": "cyxel"
       },
-      "published_at": "Sun, 27 Dec 2026 21:52:26 GMT",
+      "published_at": "Mon, 28 Dec 2026 05:25:07 GMT",
       "raw": {
-        "description": "Local AI usage reports for Claude Code, Codex and Cursor, with optional AgentLens team sync",
-        "guid": "https://pypi.org/project/agentlens-collector/",
-        "link": "https://pypi.org/project/agentlens-collector/",
-        "pubDate": "Sun, 27 Dec 2026 21:52:26 GMT",
-        "title": "agentlens-collector added to PyPI"
+        "description": "Cyxel — 3D motion & video engine (C++ core) built for AI Agents. Everything is just lines of code.",
+        "guid": "https://pypi.org/project/cyxel/",
+        "link": "https://pypi.org/project/cyxel/",
+        "pubDate": "Mon, 28 Dec 2026 05:25:07 GMT",
+        "title": "cyxel added to PyPI"
       },
       "source": "pypi",
-      "summary": "Local AI usage reports for Claude Code, Codex and Cursor, with optional AgentLens team sync",
-      "title": "agentlens-collector",
-      "url": "https://pypi.org/project/agentlens-collector/"
+      "summary": "Cyxel — 3D motion & video engine (C++ core) built for AI Agents. Everything is just lines of code.",
+      "title": "cyxel",
+      "url": "https://pypi.org/project/cyxel/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:skill-share-client",
+      "id": "pypi:chess-line-interface",
       "metadata": {
-        "package_name": "skill-share-client"
+        "package_name": "chess-line-interface"
       },
-      "published_at": "Sun, 27 Dec 2026 21:51:27 GMT",
+      "published_at": "Mon, 28 Dec 2026 05:24:14 GMT",
       "raw": {
-        "description": "Install verified releases from a Skill-Share deployment",
-        "guid": "https://pypi.org/project/skill-share-client/",
-        "link": "https://pypi.org/project/skill-share-client/",
-        "pubDate": "Sun, 27 Dec 2026 21:51:27 GMT",
-        "title": "skill-share-client added to PyPI"
+        "description": "Chess Line Interface: a chessboard, real clocks, and a little room to think — in your terminal.",
+        "guid": "https://pypi.org/project/chess-line-interface/",
+        "link": "https://pypi.org/project/chess-line-interface/",
+        "pubDate": "Mon, 28 Dec 2026 05:24:14 GMT",
+        "title": "chess-line-interface added to PyPI"
       },
       "source": "pypi",
-      "summary": "Install verified releases from a Skill-Share deployment",
-      "title": "skill-share-client",
-      "url": "https://pypi.org/project/skill-share-client/"
+      "summary": "Chess Line Interface: a chessboard, real clocks, and a little room to think — in your terminal.",
+      "title": "chess-line-interface",
+      "url": "https://pypi.org/project/chess-line-interface/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pr-collector",
+      "id": "pypi:pewpew-muninn",
       "metadata": {
-        "package_name": "pr-collector"
+        "package_name": "pewpew-muninn"
       },
-      "published_at": "Sun, 27 Dec 2026 21:50:54 GMT",
+      "published_at": "Mon, 28 Dec 2026 05:24:07 GMT",
       "raw": {
-        "description": "Archive merged GitHub pull requests, reviews, comments and diffs as JSON and Markdown.",
-        "guid": "https://pypi.org/project/pr-collector/",
-        "link": "https://pypi.org/project/pr-collector/",
-        "pubDate": "Sun, 27 Dec 2026 21:50:54 GMT",
-        "title": "pr-collector added to PyPI"
+        "description": "Muninn agent messaging CLI for Linux x86_64",
+        "guid": "https://pypi.org/project/pewpew-muninn/",
+        "link": "https://pypi.org/project/pewpew-muninn/",
+        "pubDate": "Mon, 28 Dec 2026 05:24:07 GMT",
+        "title": "pewpew-muninn added to PyPI"
       },
       "source": "pypi",
-      "summary": "Archive merged GitHub pull requests, reviews, comments and diffs as JSON and Markdown.",
-      "title": "pr-collector",
-      "url": "https://pypi.org/project/pr-collector/"
+      "summary": "Muninn agent messaging CLI for Linux x86_64",
+      "title": "pewpew-muninn",
+      "url": "https://pypi.org/project/pewpew-muninn/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:nuhlis",
+      "id": "pypi:voiceaeg",
       "metadata": {
-        "package_name": "nuhlis"
+        "package_name": "voiceaeg"
       },
-      "published_at": "Sun, 27 Dec 2026 21:50:21 GMT",
+      "published_at": "Mon, 28 Dec 2026 05:22:53 GMT",
       "raw": {
-        "description": "Lights, sensors, motors and robots in simple words, for Arduino, ESP32, mBot and smart house kits",
-        "guid": "https://pypi.org/project/nuhlis/",
-        "link": "https://pypi.org/project/nuhlis/",
-        "pubDate": "Sun, 27 Dec 2026 21:50:21 GMT",
-        "title": "nuhlis added to PyPI"
+        "description": "VoiceAEGis: reproducible red-teaming and evidence harness for EN/TH/AR/MS/TR/ZH code-switched voice and RAG agents.",
+        "guid": "https://pypi.org/project/voiceaeg/",
+        "link": "https://pypi.org/project/voiceaeg/",
+        "pubDate": "Mon, 28 Dec 2026 05:22:53 GMT",
+        "title": "voiceaeg added to PyPI"
       },
       "source": "pypi",
-      "summary": "Lights, sensors, motors and robots in simple words, for Arduino, ESP32, mBot and smart house kits",
-      "title": "nuhlis",
-      "url": "https://pypi.org/project/nuhlis/"
+      "summary": "VoiceAEGis: reproducible red-teaming and evidence harness for EN/TH/AR/MS/TR/ZH code-switched voice and RAG agents.",
+      "title": "voiceaeg",
+      "url": "https://pypi.org/project/voiceaeg/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:imagemagick-mcp",
+      "id": "pypi:aft-language",
       "metadata": {
-        "package_name": "imagemagick-mcp"
+        "package_name": "aft-language"
       },
-      "published_at": "Sun, 27 Dec 2026 21:48:03 GMT",
+      "published_at": "Mon, 28 Dec 2026 05:20:16 GMT",
       "raw": {
-        "description": "Token-efficient Model Context Protocol (MCP) server for ImageMagick image processing, thumbnails, GIFs, and batch compositing",
-        "guid": "https://pypi.org/project/imagemagick-mcp/",
-        "link": "https://pypi.org/project/imagemagick-mcp/",
-        "pubDate": "Sun, 27 Dec 2026 21:48:03 GMT",
-        "title": "imagemagick-mcp added to PyPI"
+        "description": "Aft — linguagem de programação interpretada, construída sobre Python",
+        "guid": "https://pypi.org/project/aft-language/",
+        "link": "https://pypi.org/project/aft-language/",
+        "pubDate": "Mon, 28 Dec 2026 05:20:16 GMT",
+        "title": "aft-language added to PyPI"
       },
       "source": "pypi",
-      "summary": "Token-efficient Model Context Protocol (MCP) server for ImageMagick image processing, thumbnails, GIFs, and batch compositing",
-      "title": "imagemagick-mcp",
-      "url": "https://pypi.org/project/imagemagick-mcp/"
+      "summary": "Aft — linguagem de programação interpretada, construída sobre Python",
+      "title": "aft-language",
+      "url": "https://pypi.org/project/aft-language/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:hyperghost",
+      "id": "pypi:dspy-dsml-adapter",
       "metadata": {
-        "package_name": "hyperghost"
+        "package_name": "dspy-dsml-adapter"
       },
-      "published_at": "Sun, 27 Dec 2026 21:48:01 GMT",
+      "published_at": "Mon, 28 Dec 2026 05:18:13 GMT",
       "raw": {
-        "description": "Execution simulator for Hyperliquid's order-by-order (L4) book: replay your own node's files or the Oxford L4 dataset, verified against L4 checkpoints, with exact queue position and simulated fills",
-        "guid": "https://pypi.org/project/hyperghost/",
-        "link": "https://pypi.org/project/hyperghost/",
-        "pubDate": "Sun, 27 Dec 2026 21:48:01 GMT",
-        "title": "hyperghost added to PyPI"
+        "author": "dbreunig@gmail.com",
+        "description": "A drop-in DSPy 3.5+ adapter using DeepSeek Markup Language (DSML) for DeepSeek-V4 series models across Predict, ReAct, and RLM.",
+        "guid": "https://pypi.org/project/dspy-dsml-adapter/",
+        "link": "https://pypi.org/project/dspy-dsml-adapter/",
+        "pubDate": "Mon, 28 Dec 2026 05:18:13 GMT",
+        "title": "dspy-dsml-adapter added to PyPI"
       },
       "source": "pypi",
-      "summary": "Execution simulator for Hyperliquid's order-by-order (L4) book: replay your own node's files or the Oxford L4 dataset, verified against L4 checkpoints, with exact queue position and simulated fills",
-      "title": "hyperghost",
-      "url": "https://pypi.org/project/hyperghost/"
+      "summary": "A drop-in DSPy 3.5+ adapter using DeepSeek Markup Language (DSML) for DeepSeek-V4 series models across Predict, ReAct, and RLM.",
+      "title": "dspy-dsml-adapter",
+      "url": "https://pypi.org/project/dspy-dsml-adapter/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pkes-alg",
+      "id": "pypi:my-package-learning-2026-48271",
       "metadata": {
-        "package_name": "pkes-alg"
+        "package_name": "my-package-learning-2026-48271"
       },
-      "published_at": "Sun, 27 Dec 2026 21:47:56 GMT",
+      "published_at": "Mon, 28 Dec 2026 05:17:58 GMT",
       "raw": {
-        "author": "p.kaminski@pkes.pl",
-        "description": "Algorithm to solve 3sat expressions",
-        "guid": "https://pypi.org/project/pkes-alg/",
-        "link": "https://pypi.org/project/pkes-alg/",
-        "pubDate": "Sun, 27 Dec 2026 21:47:56 GMT",
-        "title": "pkes-alg added to PyPI"
+        "description": "None",
+        "guid": "https://pypi.org/project/my-package-learning-2026-48271/",
+        "link": "https://pypi.org/project/my-package-learning-2026-48271/",
+        "pubDate": "Mon, 28 Dec 2026 05:17:58 GMT",
+        "title": "my-package-learning-2026-48271 added to PyPI"
       },
       "source": "pypi",
-      "summary": "Algorithm to solve 3sat expressions",
-      "title": "pkes-alg",
-      "url": "https://pypi.org/project/pkes-alg/"
+      "summary": "None",
+      "title": "my-package-learning-2026-48271",
+      "url": "https://pypi.org/project/my-package-learning-2026-48271/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:libreoffice-studio-mcp",
+      "id": "pypi:mindthedragons",
       "metadata": {
-        "package_name": "libreoffice-studio-mcp"
+        "package_name": "mindthedragons"
       },
-      "published_at": "Sun, 27 Dec 2026 21:47:53 GMT",
+      "published_at": "Mon, 28 Dec 2026 05:17:55 GMT",
       "raw": {
-        "description": "Token-efficient Model Context Protocol (MCP) server for LibreOffice headless conversion, document creation, and OOXML inspection",
-        "guid": "https://pypi.org/project/libreoffice-studio-mcp/",
-        "link": "https://pypi.org/project/libreoffice-studio-mcp/",
-        "pubDate": "Sun, 27 Dec 2026 21:47:53 GMT",
-        "title": "libreoffice-studio-mcp added to PyPI"
+        "description": "The Mind the Dragons Hatchling for Python. It shows the owner of an MCP server how AI apps use its tools.",
+        "guid": "https://pypi.org/project/mindthedragons/",
+        "link": "https://pypi.org/project/mindthedragons/",
+        "pubDate": "Mon, 28 Dec 2026 05:17:55 GMT",
+        "title": "mindthedragons added to PyPI"
       },
       "source": "pypi",
-      "summary": "Token-efficient Model Context Protocol (MCP) server for LibreOffice headless conversion, document creation, and OOXML inspection",
-      "title": "libreoffice-studio-mcp",
-      "url": "https://pypi.org/project/libreoffice-studio-mcp/"
+      "summary": "The Mind the Dragons Hatchling for Python. It shows the owner of an MCP server how AI apps use its tools.",
+      "title": "mindthedragons",
+      "url": "https://pypi.org/project/mindthedragons/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:solidtony-psync-plugin-artifactory",
+      "id": "pypi:tnn-toolkit",
       "metadata": {
-        "package_name": "solidtony-psync-plugin-artifactory"
+        "package_name": "tnn-toolkit"
       },
-      "published_at": "Sun, 27 Dec 2026 21:47:51 GMT",
+      "published_at": "Mon, 28 Dec 2026 05:17:39 GMT",
       "raw": {
-        "description": "JFrog Artifactory Generic Repository filesystem plugin for psync",
-        "guid": "https://pypi.org/project/solidtony-psync-plugin-artifactory/",
-        "link": "https://pypi.org/project/solidtony-psync-plugin-artifactory/",
-        "pubDate": "Sun, 27 Dec 2026 21:47:51 GMT",
-        "title": "solidtony-psync-plugin-artifactory added to PyPI"
+        "author": "hifunsk@gmail.com",
+        "description": "Verified white-box morphological neural circuits (GeoNet), SHA-256 reversible BFP16 weight ledgers, frozen-model Exact-Delta rescue, and hardware fault shields from TNN Monograph v8.",
+        "guid": "https://pypi.org/project/tnn-toolkit/",
+        "link": "https://pypi.org/project/tnn-toolkit/",
+        "pubDate": "Mon, 28 Dec 2026 05:17:39 GMT",
+        "title": "tnn-toolkit added to PyPI"
       },
       "source": "pypi",
-      "summary": "JFrog Artifactory Generic Repository filesystem plugin for psync",
-      "title": "solidtony-psync-plugin-artifactory",
-      "url": "https://pypi.org/project/solidtony-psync-plugin-artifactory/"
+      "summary": "Verified white-box morphological neural circuits (GeoNet), SHA-256 reversible BFP16 weight ledgers, frozen-model Exact-Delta rescue, and hardware fault shields from TNN Monograph v8.",
+      "title": "tnn-toolkit",
+      "url": "https://pypi.org/project/tnn-toolkit/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:massnaijaz-kasauti",
+      "id": "pypi:mezzi",
       "metadata": {
-        "package_name": "massnaijaz-kasauti"
+        "package_name": "mezzi"
       },
-      "published_at": "Sun, 27 Dec 2026 21:47:04 GMT",
+      "published_at": "Mon, 28 Dec 2026 05:15:12 GMT",
       "raw": {
-        "description": "RAG hallucination detection in Python without an LLM or API key: checks every sentence of an answer against its passages. By Massna Ijaz.",
-        "guid": "https://pypi.org/project/massnaijaz-kasauti/",
-        "link": "https://pypi.org/project/massnaijaz-kasauti/",
-        "pubDate": "Sun, 27 Dec 2026 21:47:04 GMT",
-        "title": "massnaijaz-kasauti added to PyPI"
+        "description": "Run a list of steps in dependency order and resume after a failure",
+        "guid": "https://pypi.org/project/mezzi/",
+        "link": "https://pypi.org/project/mezzi/",
+        "pubDate": "Mon, 28 Dec 2026 05:15:12 GMT",
+        "title": "mezzi added to PyPI"
       },
       "source": "pypi",
-      "summary": "RAG hallucination detection in Python without an LLM or API key: checks every sentence of an answer against its passages. By Massna Ijaz.",
-      "title": "massnaijaz-kasauti",
-      "url": "https://pypi.org/project/massnaijaz-kasauti/"
+      "summary": "Run a list of steps in dependency order and resume after a failure",
+      "title": "mezzi",
+      "url": "https://pypi.org/project/mezzi/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:winnotch",
+      "id": "pypi:trading-bot-checker",
       "metadata": {
-        "package_name": "winnotch"
+        "package_name": "trading-bot-checker"
       },
-      "published_at": "Sun, 27 Dec 2026 21:45:11 GMT",
+      "published_at": "Mon, 28 Dec 2026 05:15:09 GMT",
       "raw": {
-        "description": "A small notch at the top of your Windows screen: one task at a time, with Claude Code one click away",
-        "guid": "https://pypi.org/project/winnotch/",
-        "link": "https://pypi.org/project/winnotch/",
-        "pubDate": "Sun, 27 Dec 2026 21:45:11 GMT",
-        "title": "winnotch added to PyPI"
+        "author": "hello@0dtebot.com",
+        "description": "Offline safety scan for your own Python trading bot: finds exits that never confirm a fill, hard-coded close times that break on half days, empty position reads that 'close' positions, duplicate orders and swallowed errors.",
+        "guid": "https://pypi.org/project/trading-bot-checker/",
+        "link": "https://pypi.org/project/trading-bot-checker/",
+        "pubDate": "Mon, 28 Dec 2026 05:15:09 GMT",
+        "title": "trading-bot-checker added to PyPI"
       },
       "source": "pypi",
-      "summary": "A small notch at the top of your Windows screen: one task at a time, with Claude Code one click away",
-      "title": "winnotch",
-      "url": "https://pypi.org/project/winnotch/"
+      "summary": "Offline safety scan for your own Python trading bot: finds exits that never confirm a fill, hard-coded close times that break on half days, empty position reads that 'close' positions, duplicate orders and swallowed errors.",
+      "title": "trading-bot-checker",
+      "url": "https://pypi.org/project/trading-bot-checker/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:solidtony-psync-plugin-gitlab",
+      "id": "pypi:magist",
       "metadata": {
-        "package_name": "solidtony-psync-plugin-gitlab"
+        "package_name": "magist"
       },
-      "published_at": "Sun, 27 Dec 2026 21:44:15 GMT",
+      "published_at": "Mon, 28 Dec 2026 05:14:48 GMT",
       "raw": {
-        "description": "GitLab Generic Package Registry filesystem plugin for psync",
-        "guid": "https://pypi.org/project/solidtony-psync-plugin-gitlab/",
-        "link": "https://pypi.org/project/solidtony-psync-plugin-gitlab/",
-        "pubDate": "Sun, 27 Dec 2026 21:44:15 GMT",
-        "title": "solidtony-psync-plugin-gitlab added to PyPI"
+        "description": "Show Beads issues as a task board in the terminal",
+        "guid": "https://pypi.org/project/magist/",
+        "link": "https://pypi.org/project/magist/",
+        "pubDate": "Mon, 28 Dec 2026 05:14:48 GMT",
+        "title": "magist added to PyPI"
       },
       "source": "pypi",
-      "summary": "GitLab Generic Package Registry filesystem plugin for psync",
-      "title": "solidtony-psync-plugin-gitlab",
-      "url": "https://pypi.org/project/solidtony-psync-plugin-gitlab/"
+      "summary": "Show Beads issues as a task board in the terminal",
+      "title": "magist",
+      "url": "https://pypi.org/project/magist/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:svt-render",
+      "id": "pypi:binto",
       "metadata": {
-        "package_name": "svt-render"
+        "package_name": "binto"
       },
-      "published_at": "Sun, 27 Dec 2026 21:41:43 GMT",
+      "published_at": "Mon, 28 Dec 2026 05:13:57 GMT",
       "raw": {
-        "author": "aia@illinois.edu",
-        "description": "Python software for scientific visualizations and renderings.",
-        "guid": "https://pypi.org/project/svt-render/",
-        "link": "https://pypi.org/project/svt-render/",
-        "pubDate": "Sun, 27 Dec 2026 21:41:43 GMT",
-        "title": "svt-render added to PyPI"
+        "description": "One checked list of your self-hosted web apps, with health checks",
+        "guid": "https://pypi.org/project/binto/",
+        "link": "https://pypi.org/project/binto/",
+        "pubDate": "Mon, 28 Dec 2026 05:13:57 GMT",
+        "title": "binto added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python software for scientific visualizations and renderings.",
-      "title": "svt-render",
-      "url": "https://pypi.org/project/svt-render/"
+      "summary": "One checked list of your self-hosted web apps, with health checks",
+      "title": "binto",
+      "url": "https://pypi.org/project/binto/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:shinas-marketing-analytics-mcp",
+      "id": "pypi:yeshua",
       "metadata": {
-        "package_name": "shinas-marketing-analytics-mcp"
+        "package_name": "yeshua"
       },
-      "published_at": "Sun, 27 Dec 2026 21:41:27 GMT",
+      "published_at": "Mon, 28 Dec 2026 05:12:24 GMT",
       "raw": {
-        "description": "Read-only MCP reports for Meta Ads, Google Analytics, Google Ads and Search Console",
-        "guid": "https://pypi.org/project/shinas-marketing-analytics-mcp/",
-        "link": "https://pypi.org/project/shinas-marketing-analytics-mcp/",
-        "pubDate": "Sun, 27 Dec 2026 21:41:27 GMT",
-        "title": "shinas-marketing-analytics-mcp added to PyPI"
+        "author": "vega.frank@gmail.com",
+        "description": "Compute the Approximate Independent Dominating Set for an undirected bipartite graph encoded in DIMACS format.",
+        "guid": "https://pypi.org/project/yeshua/",
+        "link": "https://pypi.org/project/yeshua/",
+        "pubDate": "Mon, 28 Dec 2026 05:12:24 GMT",
+        "title": "Yeshua added to PyPI"
       },
       "source": "pypi",
-      "summary": "Read-only MCP reports for Meta Ads, Google Analytics, Google Ads and Search Console",
-      "title": "shinas-marketing-analytics-mcp",
-      "url": "https://pypi.org/project/shinas-marketing-analytics-mcp/"
+      "summary": "Compute the Approximate Independent Dominating Set for an undirected bipartite graph encoded in DIMACS format.",
+      "title": "yeshua",
+      "url": "https://pypi.org/project/yeshua/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51081279",
+      "metadata": {
+        "author": "cnmon",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51081279",
+        "points": 3
+      },
+      "published_at": "2026-12-28T03:24:17Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "cnmon"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Personally, I prefer LuaJIT’s FFI over <em>Python</em>’s C bindings. With LuaJIT, the code is closer to C.<p>PyTorch is mature and has a large ecosystem, however Snowmoon keeps things scrappy and gives developers more control over the internals.<p>Consider this an experimental toy."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Snowmoon – A machine learning framework in LuaJIT"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/snowmoonml/snowmoonml"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_cnmon",
+          "story_51081279",
+          "show_hn"
+        ],
+        "author": "cnmon",
+        "created_at": "2026-12-28T03:24:17Z",
+        "created_at_i": 1798428257,
+        "num_comments": 0,
+        "objectID": "51081279",
+        "points": 3,
+        "story_id": 51081279,
+        "story_text": "Personally, I prefer LuaJIT’s FFI over Python’s C bindings. With LuaJIT, the code is closer to C.<p>PyTorch is mature and has a large ecosystem, however Snowmoon keeps things scrappy and gives developers more control over the internals.<p>Consider this an experimental toy.",
+        "title": "Show HN: Snowmoon – A machine learning framework in LuaJIT",
+        "updated_at": "2026-12-28T03:51:39Z",
+        "url": "https://github.com/snowmoonml/snowmoonml"
+      },
+      "source": "hackernews",
+      "summary": "Personally, I prefer LuaJIT’s FFI over Python’s C bindings. With LuaJIT, the code is closer to C.<p>PyTorch is mature and has a large ecosystem, however Snowmoon keeps things scrappy and gives developers more control over the internals.<p>Consider this an experimental toy.",
+      "title": "Show HN: Snowmoon – A machine learning framework in LuaJIT",
+      "url": "https://github.com/snowmoonml/snowmoonml"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51081239",
+      "metadata": {
+        "author": "EricW888",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51081239",
+        "points": 2
+      },
+      "published_at": "2026-12-28T03:19:18Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "EricW888"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Show HN: Edgar-xray – Zero-dep <em>Python</em> SEC EDGAR XBRL and 10-K audit CLI"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/aw3703/edgar-xray"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_EricW888",
+          "story_51081239",
+          "show_hn"
+        ],
+        "author": "EricW888",
+        "children": [
+          51081242
+        ],
+        "created_at": "2026-12-28T03:19:18Z",
+        "created_at_i": 1798427958,
+        "num_comments": 0,
+        "objectID": "51081239",
+        "points": 2,
+        "story_id": 51081239,
+        "title": "Show HN: Edgar-xray – Zero-dep Python SEC EDGAR XBRL and 10-K audit CLI",
+        "updated_at": "2026-12-28T03:51:39Z",
+        "url": "https://github.com/aw3703/edgar-xray"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Show HN: Edgar-xray – Zero-dep Python SEC EDGAR XBRL and 10-K audit CLI",
+      "url": "https://github.com/aw3703/edgar-xray"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51081090",
+      "metadata": {
+        "author": "surprisetalk",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51081090",
+        "points": 2
+      },
+      "published_at": "2026-12-28T03:01:03Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "surprisetalk"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "GrowBikeNet: A <em>Python</em> package to grow urban bicycle networks"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/BikeNetKit/GrowBikeNet/blob/HEAD/README.md"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_surprisetalk",
+          "story_51081090"
+        ],
+        "author": "surprisetalk",
+        "created_at": "2026-12-28T03:01:03Z",
+        "created_at_i": 1798426863,
+        "num_comments": 0,
+        "objectID": "51081090",
+        "points": 2,
+        "story_id": 51081090,
+        "title": "GrowBikeNet: A Python package to grow urban bicycle networks",
+        "updated_at": "2026-12-28T03:51:39Z",
+        "url": "https://github.com/BikeNetKit/GrowBikeNet/blob/HEAD/README.md"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "GrowBikeNet: A Python package to grow urban bicycle networks",
+      "url": "https://github.com/BikeNetKit/GrowBikeNet/blob/HEAD/README.md"
     },
     {
       "analysis": {
@@ -516,7 +692,7 @@
         "author": "ndr",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=51077719",
-        "points": 1
+        "points": 2
       },
       "published_at": "2026-12-27T20:15:51Z",
       "raw": {
@@ -553,10 +729,10 @@
         "created_at_i": 1798402551,
         "num_comments": 0,
         "objectID": "51077719",
-        "points": 1,
+        "points": 2,
         "story_id": 51077719,
         "title": "Modernising Speed.python.org",
-        "updated_at": "2026-12-27T20:18:24Z",
+        "updated_at": "2026-12-27T23:38:24Z",
         "url": "https://blog.python.org/2026/12/spe-refresh/"
       },
       "source": "hackernews",
@@ -632,7 +808,7 @@
         "author": "Bluestein",
         "comments": 1,
         "hn_url": "https://news.ycombinator.com/item?id=51077334",
-        "points": 2
+        "points": 3
       },
       "published_at": "2026-12-27T19:37:27Z",
       "raw": {
@@ -669,10 +845,10 @@
         "created_at_i": 1798400247,
         "num_comments": 1,
         "objectID": "51077334",
-        "points": 2,
+        "points": 3,
         "story_id": 51077334,
         "title": "trackio is a lightweight, free experiment tracking Python library",
-        "updated_at": "2026-12-27T19:58:08Z",
+        "updated_at": "2026-12-28T03:41:41Z",
         "url": "https://huggingface.co/docs/trackio/index"
       },
       "source": "hackernews",
@@ -1460,205 +1636,6 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "hackernews:51048380",
-      "metadata": {
-        "author": "i2y",
-        "comments": 2,
-        "hn_url": "https://news.ycombinator.com/item?id=51048380",
-        "points": 2
-      },
-      "published_at": "2026-12-25T11:23:02Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "i2y"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "I wanted to run <em>Python</em> inside Go programs, to sandbox LLM-written code and to extend Go apps, without cgo or a separate <em>Python</em> install.<p>Orochi is a <em>Python</em> 3.15 interpreter in Go, largely translated from CPython's C code. The bytecode VM is different: it is register-based, with no JIT. Most of the standard library works. There is also a compiler that turns a <em>Python</em> program into a single executable.<p>I built it with AI. The output is compared with real CPython, and most of CPython's own tests pass, but not all.<p>On pyperformance it is about as fast as CPython 3.15 on average. With the compiler, 27 small programs run about 5x faster than CPython on average.<p>C extensions don't load, so NumPy and pandas don't work. But pydantic-core is ported to Go and built in, so FastAPI works.<p>For hostile code, use OS-level isolation as well as the sandbox.<p>Code: <a href=\"https://github.com/i2y/orochi\" rel=\"nofollow\">https://github.com/i2y/orochi</a>\nDocs: <a href=\"https://i2y.github.io/orochi/\" rel=\"nofollow\">https://i2y.github.io/orochi/</a>"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Show HN: Orochi – <em>Python</em> 3.15 in pure Go, with a sandbox and an AOT compiler"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://i2y.github.io/orochi/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_i2y",
-          "story_51048380",
-          "show_hn"
-        ],
-        "author": "i2y",
-        "children": [
-          51048646,
-          51050818
-        ],
-        "created_at": "2026-12-25T11:23:02Z",
-        "created_at_i": 1798197782,
-        "num_comments": 2,
-        "objectID": "51048380",
-        "points": 2,
-        "story_id": 51048380,
-        "story_text": "I wanted to run Python inside Go programs, to sandbox LLM-written code and to extend Go apps, without cgo or a separate Python install.<p>Orochi is a Python 3.15 interpreter in Go, largely translated from CPython&#x27;s C code. The bytecode VM is different: it is register-based, with no JIT. Most of the standard library works. There is also a compiler that turns a Python program into a single executable.<p>I built it with AI. The output is compared with real CPython, and most of CPython&#x27;s own tests pass, but not all.<p>On pyperformance it is about as fast as CPython 3.15 on average. With the compiler, 27 small programs run about 5x faster than CPython on average.<p>C extensions don&#x27;t load, so NumPy and pandas don&#x27;t work. But pydantic-core is ported to Go and built in, so FastAPI works.<p>For hostile code, use OS-level isolation as well as the sandbox.<p>Code: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;i2y&#x2F;orochi\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;i2y&#x2F;orochi</a>\nDocs: <a href=\"https:&#x2F;&#x2F;i2y.github.io&#x2F;orochi&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;i2y.github.io&#x2F;orochi&#x2F;</a>",
-        "title": "Show HN: Orochi – Python 3.15 in pure Go, with a sandbox and an AOT compiler",
-        "updated_at": "2026-12-26T04:54:18Z",
-        "url": "https://i2y.github.io/orochi/"
-      },
-      "source": "hackernews",
-      "summary": "I wanted to run Python inside Go programs, to sandbox LLM-written code and to extend Go apps, without cgo or a separate Python install.<p>Orochi is a Python 3.15 interpreter in Go, largely translated from CPython&#x27;s C code. The bytecode VM is different: it is register-based, with no JIT. Most of the standard library works. There is also a compiler that turns a Python program into a single executable.<p>I built it with AI. The output is compared with real CPython, and most of CPython&#x27;s own tests pass, but not all.<p>On pyperformance it is about as fast as CPython 3.15 on average. With the compiler, 27 small programs run about 5x faster than CPython on average.<p>C extensions don&#x27;t load, so NumPy and pandas don&#x27;t work. But pydantic-core is ported to Go and built in, so FastAPI works.<p>For hostile code, use OS-level isolation as well as the sandbox.<p>Code: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;i2y&#x2F;orochi\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;i2y&#x2F;orochi</a>\nDocs: <a href=\"https:&#x2F;&#x2F;i2y.github.io&#x2F;orochi&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;i2y.github.io&#x2F;orochi&#x2F;</a>",
-      "title": "Show HN: Orochi – Python 3.15 in pure Go, with a sandbox and an AOT compiler",
-      "url": "https://i2y.github.io/orochi/"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51046897",
-      "metadata": {
-        "author": "chokoswitch",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51046897",
-        "points": 5
-      },
-      "published_at": "2026-12-25T06:55:27Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "chokoswitch"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "I needed RE2 compatibility for implementing Protovalidate in Rust. While the excellent regex crate supports very similar syntax, there are enough differences to potentially trip up users if you pass RE2 patterns directly to it. ru-re2 translates the patterns and leaves the actual matching to regex. I believe there are quite a few libraries and ecosystems where users expect RE2 syntax, and I hope this can help any such project. It has extensive differential fuzz testing to ensure compatibility with other RE2 implementations.<p>Rust's regex is very fast and well maintained - I think this can be a great option for Rust projects needing RE2 support as well as existing C++ / <em>Python</em> projects using re2 or google-re2 for better performance and <em>Python</em> version compatibility."
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Show HN: Ru-re2 – RE2-compatible regex library for Rust, <em>Python</em>, C++"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/curioswitch/ru-re2"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_chokoswitch",
-          "story_51046897",
-          "show_hn"
-        ],
-        "author": "chokoswitch",
-        "children": [
-          51047620
-        ],
-        "created_at": "2026-12-25T06:55:27Z",
-        "created_at_i": 1798181727,
-        "num_comments": 0,
-        "objectID": "51046897",
-        "points": 5,
-        "story_id": 51046897,
-        "story_text": "I needed RE2 compatibility for implementing Protovalidate in Rust. While the excellent regex crate supports very similar syntax, there are enough differences to potentially trip up users if you pass RE2 patterns directly to it. ru-re2 translates the patterns and leaves the actual matching to regex. I believe there are quite a few libraries and ecosystems where users expect RE2 syntax, and I hope this can help any such project. It has extensive differential fuzz testing to ensure compatibility with other RE2 implementations.<p>Rust&#x27;s regex is very fast and well maintained - I think this can be a great option for Rust projects needing RE2 support as well as existing C++ &#x2F; Python projects using re2 or google-re2 for better performance and Python version compatibility.",
-        "title": "Show HN: Ru-re2 – RE2-compatible regex library for Rust, Python, C++",
-        "updated_at": "2026-12-25T12:22:30Z",
-        "url": "https://github.com/curioswitch/ru-re2"
-      },
-      "source": "hackernews",
-      "summary": "I needed RE2 compatibility for implementing Protovalidate in Rust. While the excellent regex crate supports very similar syntax, there are enough differences to potentially trip up users if you pass RE2 patterns directly to it. ru-re2 translates the patterns and leaves the actual matching to regex. I believe there are quite a few libraries and ecosystems where users expect RE2 syntax, and I hope this can help any such project. It has extensive differential fuzz testing to ensure compatibility with other RE2 implementations.<p>Rust&#x27;s regex is very fast and well maintained - I think this can be a great option for Rust projects needing RE2 support as well as existing C++ &#x2F; Python projects using re2 or google-re2 for better performance and Python version compatibility.",
-      "title": "Show HN: Ru-re2 – RE2-compatible regex library for Rust, Python, C++",
-      "url": "https://github.com/curioswitch/ru-re2"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51043226",
-      "metadata": {
-        "author": "OnlyMortal",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51043226",
-        "points": 2
-      },
-      "published_at": "2026-12-24T21:51:19Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "OnlyMortal"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "For the last few years I've been working on developing a custom SMB server which works with Time Machine on the Mac. It is not a Fuse FS nor uses Samba. You do not need to manually create a sparse bundle...<p>Being unemployed for a year has given me the time to actually get it done.<p>Development is on Debian and Mac with VSCode. Engine is C++20 using Boost ASIO and coroutines. Lots of gtest and <em>Python</em> testing for mounts.<p>I've released the Windows version (30 day free trial) and a Mac version is in TestFlight (will also be 30 day free trial).<p>The Windows version provides two shares, one that is straight to disk and another that uses Rabin deduplication to compress a backup on the fly. Macs on the Lan can connect to it using Windows credentials (including AD). The compressing share can also be mounted as a network drive on Windows to create a compressing &quot;network&quot; drive. Works with a couple of C++ services and a C# UI to manage the services.<p>The Mac version is similar though doesn't do direct storage (no point) and is localhost only. So, TM sees it as a SMB server and it gives you the same Rabin deduplication and compression as the Windows version. UI is Obj-C++ with the C++ engine.<p>You can get some more info here if it interests you: <a href=\"https://www.objective-apps.com\" rel=\"nofollow\">https://www.objective-apps.com</a><p>I'm the author. Let me know what you think of it."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Windows as a Time Machine Server"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://apps.microsoft.com/detail/9n57sjns06nz?hl=en-US&gl=US"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_OnlyMortal",
-          "story_51043226",
-          "show_hn"
-        ],
-        "author": "OnlyMortal",
-        "created_at": "2026-12-24T21:51:19Z",
-        "created_at_i": 1798149079,
-        "num_comments": 0,
-        "objectID": "51043226",
-        "points": 2,
-        "story_id": 51043226,
-        "story_text": "For the last few years I&#x27;ve been working on developing a custom SMB server which works with Time Machine on the Mac. It is not a Fuse FS nor uses Samba. You do not need to manually create a sparse bundle...<p>Being unemployed for a year has given me the time to actually get it done.<p>Development is on Debian and Mac with VSCode. Engine is C++20 using Boost ASIO and coroutines. Lots of gtest and Python testing for mounts.<p>I&#x27;ve released the Windows version (30 day free trial) and a Mac version is in TestFlight (will also be 30 day free trial).<p>The Windows version provides two shares, one that is straight to disk and another that uses Rabin deduplication to compress a backup on the fly. Macs on the Lan can connect to it using Windows credentials (including AD). The compressing share can also be mounted as a network drive on Windows to create a compressing &quot;network&quot; drive. Works with a couple of C++ services and a C# UI to manage the services.<p>The Mac version is similar though doesn&#x27;t do direct storage (no point) and is localhost only. So, TM sees it as a SMB server and it gives you the same Rabin deduplication and compression as the Windows version. UI is Obj-C++ with the C++ engine.<p>You can get some more info here if it interests you: <a href=\"https:&#x2F;&#x2F;www.objective-apps.com\" rel=\"nofollow\">https:&#x2F;&#x2F;www.objective-apps.com</a><p>I&#x27;m the author. Let me know what you think of it.",
-        "title": "Show HN: Windows as a Time Machine Server",
-        "updated_at": "2026-12-24T22:12:46Z",
-        "url": "https://apps.microsoft.com/detail/9n57sjns06nz?hl=en-US&gl=US"
-      },
-      "source": "hackernews",
-      "summary": "For the last few years I&#x27;ve been working on developing a custom SMB server which works with Time Machine on the Mac. It is not a Fuse FS nor uses Samba. You do not need to manually create a sparse bundle...<p>Being unemployed for a year has given me the time to actually get it done.<p>Development is on Debian and Mac with VSCode. Engine is C++20 using Boost ASIO and coroutines. Lots of gtest and Python testing for mounts.<p>I&#x27;ve released the Windows version (30 day free trial) and a Mac version is in TestFlight (will also be 30 day free trial).<p>The Windows version provides two shares, one that is straight to disk and another that uses Rabin deduplication to compress a backup on the fly. Macs on the Lan can connect to it using Windows credentials (including AD). The compressing share can also be mounted as a network drive on Windows to create a compressing &quot;network&quot; drive. Works with a couple of C++ services and a C# UI to manage the services.<p>The Mac version is similar though doesn&#x27;t do direct storage (no point) and is localhost only. So, TM sees it as a SMB server and it gives you the same Rabin deduplication and compression as the Windows version. UI is Obj-C++ with the C++ engine.<p>You can get some more info here if it interests you: <a href=\"https:&#x2F;&#x2F;www.objective-apps.com\" rel=\"nofollow\">https:&#x2F;&#x2F;www.objective-apps.com</a><p>I&#x27;m the author. Let me know what you think of it.",
-      "title": "Show HN: Windows as a Time Machine Server",
-      "url": "https://apps.microsoft.com/detail/9n57sjns06nz?hl=en-US&gl=US"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
       "id": "github-marketplace:/marketplace/actions/datamodel-code-generator",
       "metadata": {
         "listing_type": "actions"
@@ -2165,7 +2142,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-27T22:03:45.312252+00:00",
+  "generated_at": "2026-12-28T05:37:38.394899+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
