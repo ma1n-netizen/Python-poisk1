@@ -12,451 +12,631 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pysifau",
+      "id": "pypi:dbreeze",
       "metadata": {
-        "package_name": "pysifau"
+        "package_name": "dbreeze"
       },
-      "published_at": "Tue, 29 Dec 2026 01:31:16 GMT",
+      "published_at": "Tue, 29 Dec 2026 14:44:47 GMT",
       "raw": {
-        "author": "148539956+Dheebz@users.noreply.github.com",
-        "description": "Typed Python data objects for SIF AU: parse, validate and serialise XML and PESC JSON",
-        "guid": "https://pypi.org/project/pysifau/",
-        "link": "https://pypi.org/project/pysifau/",
-        "pubDate": "Tue, 29 Dec 2026 01:31:16 GMT",
-        "title": "pysifau added to PyPI"
+        "description": "Embedded transactional key-value database with BM25, vector and hybrid search",
+        "guid": "https://pypi.org/project/dbreeze/",
+        "link": "https://pypi.org/project/dbreeze/",
+        "pubDate": "Tue, 29 Dec 2026 14:44:47 GMT",
+        "title": "dbreeze added to PyPI"
       },
       "source": "pypi",
-      "summary": "Typed Python data objects for SIF AU: parse, validate and serialise XML and PESC JSON",
-      "title": "pysifau",
-      "url": "https://pypi.org/project/pysifau/"
+      "summary": "Embedded transactional key-value database with BM25, vector and hybrid search",
+      "title": "dbreeze",
+      "url": "https://pypi.org/project/dbreeze/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:cavvylab-swipespreads",
+      "id": "pypi:aerotess",
       "metadata": {
-        "package_name": "cavvylab-swipespreads"
+        "package_name": "aerotess"
       },
-      "published_at": "Tue, 29 Dec 2026 01:31:10 GMT",
+      "published_at": "Tue, 29 Dec 2026 14:43:58 GMT",
       "raw": {
-        "author": "hello@cavvylab.com",
-        "description": "Zero-dependency client for SwipeSpreads.com live FRED U.S. Prime rate and Visa/Mastercard interchange & Regulation II Durbin debit benchmarks.",
-        "guid": "https://pypi.org/project/cavvylab-swipespreads/",
-        "link": "https://pypi.org/project/cavvylab-swipespreads/",
-        "pubDate": "Tue, 29 Dec 2026 01:31:10 GMT",
-        "title": "cavvylab-swipespreads added to PyPI"
+        "description": "AeroTESS: conceptual sizing of transport aircraft from the command line, with CPACS 3.5.1 output",
+        "guid": "https://pypi.org/project/aerotess/",
+        "link": "https://pypi.org/project/aerotess/",
+        "pubDate": "Tue, 29 Dec 2026 14:43:58 GMT",
+        "title": "aerotess added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency client for SwipeSpreads.com live FRED U.S. Prime rate and Visa/Mastercard interchange & Regulation II Durbin debit benchmarks.",
-      "title": "cavvylab-swipespreads",
-      "url": "https://pypi.org/project/cavvylab-swipespreads/"
+      "summary": "AeroTESS: conceptual sizing of transport aircraft from the command line, with CPACS 3.5.1 output",
+      "title": "aerotess",
+      "url": "https://pypi.org/project/aerotess/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:cavvylab-iftarates",
+      "id": "pypi:peru-ruc-lookup",
       "metadata": {
-        "package_name": "cavvylab-iftarates"
+        "package_name": "peru-ruc-lookup"
       },
-      "published_at": "Tue, 29 Dec 2026 01:31:08 GMT",
+      "published_at": "Tue, 29 Dec 2026 14:43:46 GMT",
       "raw": {
-        "author": "hello@cavvylab.com",
-        "description": "Zero-dependency client for IFTARates.com live U.S. EIA weekly PADD diesel prices and official 48-state quarterly IFTA diesel fuel tax rates.",
-        "guid": "https://pypi.org/project/cavvylab-iftarates/",
-        "link": "https://pypi.org/project/cavvylab-iftarates/",
-        "pubDate": "Tue, 29 Dec 2026 01:31:08 GMT",
-        "title": "cavvylab-iftarates added to PyPI"
+        "description": "Python SDK for the self-hosted peru-ruc-lookup API",
+        "guid": "https://pypi.org/project/peru-ruc-lookup/",
+        "link": "https://pypi.org/project/peru-ruc-lookup/",
+        "pubDate": "Tue, 29 Dec 2026 14:43:46 GMT",
+        "title": "peru-ruc-lookup added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency client for IFTARates.com live U.S. EIA weekly PADD diesel prices and official 48-state quarterly IFTA diesel fuel tax rates.",
-      "title": "cavvylab-iftarates",
-      "url": "https://pypi.org/project/cavvylab-iftarates/"
+      "summary": "Python SDK for the self-hosted peru-ruc-lookup API",
+      "title": "peru-ruc-lookup",
+      "url": "https://pypi.org/project/peru-ruc-lookup/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:cavvylab-sweeprates",
+      "id": "pypi:sixgphy",
       "metadata": {
-        "package_name": "cavvylab-sweeprates"
+        "package_name": "sixgphy"
       },
-      "published_at": "Tue, 29 Dec 2026 01:31:07 GMT",
+      "published_at": "Tue, 29 Dec 2026 14:43:11 GMT",
       "raw": {
-        "author": "hello@cavvylab.com",
-        "description": "Zero-dependency client for SweepRates.com live NY Fed SOFR, EFFR, and U.S. 13-Week & 4-Week T-Bill benchmarks for brokerage cash-sweep audits.",
-        "guid": "https://pypi.org/project/cavvylab-sweeprates/",
-        "link": "https://pypi.org/project/cavvylab-sweeprates/",
-        "pubDate": "Tue, 29 Dec 2026 01:31:07 GMT",
-        "title": "cavvylab-sweeprates added to PyPI"
+        "description": "Bit-true Python reference library for 6G baseband PHY blocks (3GPP TS 38.211/38.212 baseline)",
+        "guid": "https://pypi.org/project/sixgphy/",
+        "link": "https://pypi.org/project/sixgphy/",
+        "pubDate": "Tue, 29 Dec 2026 14:43:11 GMT",
+        "title": "sixgphy added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency client for SweepRates.com live NY Fed SOFR, EFFR, and U.S. 13-Week & 4-Week T-Bill benchmarks for brokerage cash-sweep audits.",
-      "title": "cavvylab-sweeprates",
-      "url": "https://pypi.org/project/cavvylab-sweeprates/"
+      "summary": "Bit-true Python reference library for 6G baseband PHY blocks (3GPP TS 38.211/38.212 baseline)",
+      "title": "sixgphy",
+      "url": "https://pypi.org/project/sixgphy/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:cavvylab-wirerates",
+      "id": "pypi:fif-info-table",
       "metadata": {
-        "package_name": "cavvylab-wirerates"
+        "package_name": "fif-info-table"
       },
-      "published_at": "Tue, 29 Dec 2026 01:31:05 GMT",
+      "published_at": "Tue, 29 Dec 2026 14:43:01 GMT",
       "raw": {
-        "author": "hello@cavvylab.com",
-        "description": "Zero-dependency client for WireRates.com live international bank wire vs. FX specialist transfer quotes and ECB mid-market benchmarks.",
-        "guid": "https://pypi.org/project/cavvylab-wirerates/",
-        "link": "https://pypi.org/project/cavvylab-wirerates/",
-        "pubDate": "Tue, 29 Dec 2026 01:31:05 GMT",
-        "title": "cavvylab-wirerates added to PyPI"
+        "description": "Summarise MEG FIF file headers and quality indicators to a CSV",
+        "guid": "https://pypi.org/project/fif-info-table/",
+        "link": "https://pypi.org/project/fif-info-table/",
+        "pubDate": "Tue, 29 Dec 2026 14:43:01 GMT",
+        "title": "fif-info-table added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency client for WireRates.com live international bank wire vs. FX specialist transfer quotes and ECB mid-market benchmarks.",
-      "title": "cavvylab-wirerates",
-      "url": "https://pypi.org/project/cavvylab-wirerates/"
+      "summary": "Summarise MEG FIF file headers and quality indicators to a CSV",
+      "title": "fif-info-table",
+      "url": "https://pypi.org/project/fif-info-table/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:grimoire-lorebook",
+      "id": "pypi:blocks-and-guessing",
       "metadata": {
-        "package_name": "grimoire-lorebook"
+        "package_name": "blocks-and-guessing"
       },
-      "published_at": "Tue, 29 Dec 2026 01:30:38 GMT",
+      "published_at": "Tue, 29 Dec 2026 14:41:45 GMT",
       "raw": {
-        "author": "juha.jeronen@jamk.fi",
-        "description": "The lorebook of Raven, for other LLM frontends.",
-        "guid": "https://pypi.org/project/grimoire-lorebook/",
-        "link": "https://pypi.org/project/grimoire-lorebook/",
-        "pubDate": "Tue, 29 Dec 2026 01:30:38 GMT",
-        "title": "grimoire-lorebook added to PyPI"
+        "description": "A small image compressor: cut into squares, guess every cut, store only the mistakes",
+        "guid": "https://pypi.org/project/blocks-and-guessing/",
+        "link": "https://pypi.org/project/blocks-and-guessing/",
+        "pubDate": "Tue, 29 Dec 2026 14:41:45 GMT",
+        "title": "blocks-and-guessing added to PyPI"
       },
       "source": "pypi",
-      "summary": "The lorebook of Raven, for other LLM frontends.",
-      "title": "grimoire-lorebook",
-      "url": "https://pypi.org/project/grimoire-lorebook/"
+      "summary": "A small image compressor: cut into squares, guess every cut, store only the mistakes",
+      "title": "blocks-and-guessing",
+      "url": "https://pypi.org/project/blocks-and-guessing/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:procedo",
+      "id": "pypi:volleyballapi",
       "metadata": {
-        "package_name": "procedo"
+        "package_name": "volleyballapi"
       },
-      "published_at": "Tue, 29 Dec 2026 01:30:11 GMT",
+      "published_at": "Tue, 29 Dec 2026 14:41:42 GMT",
       "raw": {
-        "description": "An embeddable BPM workflow engine for Python — token-based kernel, standalone deployment, pluggable REST/MCP surfaces and expression functions.",
-        "guid": "https://pypi.org/project/procedo/",
-        "link": "https://pypi.org/project/procedo/",
-        "pubDate": "Tue, 29 Dec 2026 01:30:11 GMT",
-        "title": "procedo added to PyPI"
+        "description": "Official Python client for the Volleyball API: indoor and beach volleyball results, set scores, live scores, rallies, lineups, standings, players and ratings.",
+        "guid": "https://pypi.org/project/volleyballapi/",
+        "link": "https://pypi.org/project/volleyballapi/",
+        "pubDate": "Tue, 29 Dec 2026 14:41:42 GMT",
+        "title": "volleyballapi added to PyPI"
       },
       "source": "pypi",
-      "summary": "An embeddable BPM workflow engine for Python — token-based kernel, standalone deployment, pluggable REST/MCP surfaces and expression functions.",
-      "title": "procedo",
-      "url": "https://pypi.org/project/procedo/"
+      "summary": "Official Python client for the Volleyball API: indoor and beach volleyball results, set scores, live scores, rallies, lineups, standings, players and ratings.",
+      "title": "volleyballapi",
+      "url": "https://pypi.org/project/volleyballapi/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:agentconvoy",
+      "id": "pypi:evallab",
       "metadata": {
-        "package_name": "agentconvoy"
+        "package_name": "evallab"
       },
-      "published_at": "Tue, 29 Dec 2026 01:27:54 GMT",
+      "published_at": "Tue, 29 Dec 2026 14:39:43 GMT",
       "raw": {
-        "description": "A terminal dashboard to lead Claude Code, Codex and Antigravity agents across one or many machines.",
-        "guid": "https://pypi.org/project/agentconvoy/",
-        "link": "https://pypi.org/project/agentconvoy/",
-        "pubDate": "Tue, 29 Dec 2026 01:27:54 GMT",
-        "title": "agentconvoy added to PyPI"
+        "description": "Statistical LLM regression gating, execution-receipt vetoes, and LLM-judge bias calibration.",
+        "guid": "https://pypi.org/project/evallab/",
+        "link": "https://pypi.org/project/evallab/",
+        "pubDate": "Tue, 29 Dec 2026 14:39:43 GMT",
+        "title": "evallab added to PyPI"
       },
       "source": "pypi",
-      "summary": "A terminal dashboard to lead Claude Code, Codex and Antigravity agents across one or many machines.",
-      "title": "agentconvoy",
-      "url": "https://pypi.org/project/agentconvoy/"
+      "summary": "Statistical LLM regression gating, execution-receipt vetoes, and LLM-judge bias calibration.",
+      "title": "evallab",
+      "url": "https://pypi.org/project/evallab/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:mimicneoai",
+      "id": "pypi:tap-userpilot",
       "metadata": {
-        "package_name": "mimicneoai"
+        "package_name": "tap-userpilot"
       },
-      "published_at": "Tue, 29 Dec 2026 01:26:11 GMT",
+      "published_at": "Tue, 29 Dec 2026 14:37:32 GMT",
       "raw": {
-        "description": "Discover and prioritise cryptic, microbial and mutation-derived epitopes and assess potential molecular mimicry.",
-        "guid": "https://pypi.org/project/mimicneoai/",
-        "link": "https://pypi.org/project/mimicneoai/",
-        "pubDate": "Tue, 29 Dec 2026 01:26:11 GMT",
-        "title": "mimicneoai added to PyPI"
+        "author": "cyedanwaar@gmail.com",
+        "description": "Singer tap for Userpilot, built with the Meltano Singer SDK.",
+        "guid": "https://pypi.org/project/tap-userpilot/",
+        "link": "https://pypi.org/project/tap-userpilot/",
+        "pubDate": "Tue, 29 Dec 2026 14:37:32 GMT",
+        "title": "tap-userpilot added to PyPI"
       },
       "source": "pypi",
-      "summary": "Discover and prioritise cryptic, microbial and mutation-derived epitopes and assess potential molecular mimicry.",
-      "title": "mimicneoai",
-      "url": "https://pypi.org/project/mimicneoai/"
+      "summary": "Singer tap for Userpilot, built with the Meltano Singer SDK.",
+      "title": "tap-userpilot",
+      "url": "https://pypi.org/project/tap-userpilot/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:tuimoledit",
+      "id": "pypi:solidify-cli",
       "metadata": {
-        "package_name": "tuimoledit"
+        "package_name": "solidify-cli"
       },
-      "published_at": "Tue, 29 Dec 2026 01:24:21 GMT",
+      "published_at": "Tue, 29 Dec 2026 14:37:06 GMT",
       "raw": {
-        "description": "Terminal (TUI) viewer and editor for molecular structures, with vi-like keys",
-        "guid": "https://pypi.org/project/tuimoledit/",
-        "link": "https://pypi.org/project/tuimoledit/",
-        "pubDate": "Tue, 29 Dec 2026 01:24:21 GMT",
-        "title": "tuimoledit added to PyPI"
+        "description": "Spec Kit gets you building. Solidify gets you to production. A command-driven toolkit to audit, harden, and ship AI-generated codebases.",
+        "guid": "https://pypi.org/project/solidify-cli/",
+        "link": "https://pypi.org/project/solidify-cli/",
+        "pubDate": "Tue, 29 Dec 2026 14:37:06 GMT",
+        "title": "solidify-cli added to PyPI"
       },
       "source": "pypi",
-      "summary": "Terminal (TUI) viewer and editor for molecular structures, with vi-like keys",
-      "title": "tuimoledit",
-      "url": "https://pypi.org/project/tuimoledit/"
+      "summary": "Spec Kit gets you building. Solidify gets you to production. A command-driven toolkit to audit, harden, and ship AI-generated codebases.",
+      "title": "solidify-cli",
+      "url": "https://pypi.org/project/solidify-cli/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:spey-olll",
+      "id": "pypi:servercostindex-online",
       "metadata": {
-        "package_name": "spey-olll"
+        "package_name": "servercostindex-online"
       },
-      "published_at": "Tue, 29 Dec 2026 01:22:13 GMT",
+      "published_at": "Tue, 29 Dec 2026 14:37:03 GMT",
       "raw": {
-        "author": "j.araz@ucl.ac.uk",
-        "description": "OLLL plugin for spey interface",
-        "guid": "https://pypi.org/project/spey-olll/",
-        "link": "https://pypi.org/project/spey-olll/",
-        "pubDate": "Tue, 29 Dec 2026 01:22:13 GMT",
-        "title": "spey-olll added to PyPI"
+        "author": "corrections@servercostindex.online",
+        "description": "Read-only, zero-dependency 15-second Day-1 Server & GPU Truth CLI (VPS oversell, Docker-UFW leaks, CUDA/vLLM preflight, TCO math).",
+        "guid": "https://pypi.org/project/servercostindex-online/",
+        "link": "https://pypi.org/project/servercostindex-online/",
+        "pubDate": "Tue, 29 Dec 2026 14:37:03 GMT",
+        "title": "servercostindex-online added to PyPI"
       },
       "source": "pypi",
-      "summary": "OLLL plugin for spey interface",
-      "title": "spey-olll",
-      "url": "https://pypi.org/project/spey-olll/"
+      "summary": "Read-only, zero-dependency 15-second Day-1 Server & GPU Truth CLI (VPS oversell, Docker-UFW leaks, CUDA/vLLM preflight, TCO math).",
+      "title": "servercostindex-online",
+      "url": "https://pypi.org/project/servercostindex-online/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:purecore-b3",
+      "id": "pypi:barq",
       "metadata": {
-        "package_name": "purecore-b3"
+        "package_name": "barq"
       },
-      "published_at": "Tue, 29 Dec 2026 01:21:06 GMT",
+      "published_at": "Tue, 29 Dec 2026 14:36:05 GMT",
       "raw": {
-        "description": "Implementação independente, em Python, do CORE, o método de margem da câmara da B3",
-        "guid": "https://pypi.org/project/purecore-b3/",
-        "link": "https://pypi.org/project/purecore-b3/",
-        "pubDate": "Tue, 29 Dec 2026 01:21:06 GMT",
-        "title": "purecore-b3 added to PyPI"
+        "description": "High-speed hybrid Arabic diacritization (Tashkeel) engine",
+        "guid": "https://pypi.org/project/barq/",
+        "link": "https://pypi.org/project/barq/",
+        "pubDate": "Tue, 29 Dec 2026 14:36:05 GMT",
+        "title": "barq added to PyPI"
       },
       "source": "pypi",
-      "summary": "Implementação independente, em Python, do CORE, o método de margem da câmara da B3",
-      "title": "purecore-b3",
-      "url": "https://pypi.org/project/purecore-b3/"
+      "summary": "High-speed hybrid Arabic diacritization (Tashkeel) engine",
+      "title": "barq",
+      "url": "https://pypi.org/project/barq/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:xiaohongshu-rednote-mcp-cli",
+      "id": "pypi:photoai",
       "metadata": {
-        "package_name": "xiaohongshu-rednote-mcp-cli"
+        "package_name": "photoai"
       },
-      "published_at": "Tue, 29 Dec 2026 01:18:26 GMT",
+      "published_at": "Tue, 29 Dec 2026 14:35:34 GMT",
       "raw": {
-        "description": "Neutral CLI & MCP server for Xiaohongshu (RedNote) note search, comment export, Pugongying creator filtering, and brand sentiment auditing.",
-        "guid": "https://pypi.org/project/xiaohongshu-rednote-mcp-cli/",
-        "link": "https://pypi.org/project/xiaohongshu-rednote-mcp-cli/",
-        "pubDate": "Tue, 29 Dec 2026 01:18:26 GMT",
-        "title": "xiaohongshu-rednote-mcp-cli added to PyPI"
+        "author": "support@photoai.company",
+        "description": "Official PhotoAI SDK and CLI: create, edit and render designs with the PhotoAI REST API and MCP server.",
+        "guid": "https://pypi.org/project/photoai/",
+        "link": "https://pypi.org/project/photoai/",
+        "pubDate": "Tue, 29 Dec 2026 14:35:34 GMT",
+        "title": "photoai added to PyPI"
       },
       "source": "pypi",
-      "summary": "Neutral CLI & MCP server for Xiaohongshu (RedNote) note search, comment export, Pugongying creator filtering, and brand sentiment auditing.",
-      "title": "xiaohongshu-rednote-mcp-cli",
-      "url": "https://pypi.org/project/xiaohongshu-rednote-mcp-cli/"
+      "summary": "Official PhotoAI SDK and CLI: create, edit and render designs with the PhotoAI REST API and MCP server.",
+      "title": "photoai",
+      "url": "https://pypi.org/project/photoai/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pyologger",
+      "id": "pypi:easner",
       "metadata": {
-        "package_name": "pyologger"
+        "package_name": "easner"
       },
-      "published_at": "Tue, 29 Dec 2026 01:16:39 GMT",
+      "published_at": "Tue, 29 Dec 2026 14:35:14 GMT",
       "raw": {
-        "author": "jkendallbar@ucsd.edu",
-        "description": "Python package for loading, aligning, and processing multi-logger biologging data.",
-        "guid": "https://pypi.org/project/pyologger/",
-        "link": "https://pypi.org/project/pyologger/",
-        "pubDate": "Tue, 29 Dec 2026 01:16:39 GMT",
-        "title": "pyologger added to PyPI"
+        "description": "The Easner API for Python: Checkout, Banking and Connect.",
+        "guid": "https://pypi.org/project/easner/",
+        "link": "https://pypi.org/project/easner/",
+        "pubDate": "Tue, 29 Dec 2026 14:35:14 GMT",
+        "title": "easner added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python package for loading, aligning, and processing multi-logger biologging data.",
-      "title": "pyologger",
-      "url": "https://pypi.org/project/pyologger/"
+      "summary": "The Easner API for Python: Checkout, Banking and Connect.",
+      "title": "easner",
+      "url": "https://pypi.org/project/easner/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:uppercut-env-file",
+      "id": "pypi:dirhive",
       "metadata": {
-        "package_name": "uppercut-env-file"
+        "package_name": "dirhive"
       },
-      "published_at": "Tue, 29 Dec 2026 01:11:51 GMT",
+      "published_at": "Tue, 29 Dec 2026 14:32:16 GMT",
       "raw": {
-        "author": "packages@uppercut-labs.com",
-        "description": "Read named keys from a .env file with one written rule, name every key that is missing, empty or malformed, and never put a value in an error.",
-        "guid": "https://pypi.org/project/uppercut-env-file/",
-        "link": "https://pypi.org/project/uppercut-env-file/",
-        "pubDate": "Tue, 29 Dec 2026 01:11:51 GMT",
-        "title": "uppercut-env-file added to PyPI"
+        "description": "Self-hosted file manager and indexer for servers with large local disks",
+        "guid": "https://pypi.org/project/dirhive/",
+        "link": "https://pypi.org/project/dirhive/",
+        "pubDate": "Tue, 29 Dec 2026 14:32:16 GMT",
+        "title": "dirhive added to PyPI"
       },
       "source": "pypi",
-      "summary": "Read named keys from a .env file with one written rule, name every key that is missing, empty or malformed, and never put a value in an error.",
-      "title": "uppercut-env-file",
-      "url": "https://pypi.org/project/uppercut-env-file/"
+      "summary": "Self-hosted file manager and indexer for servers with large local disks",
+      "title": "dirhive",
+      "url": "https://pypi.org/project/dirhive/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:uppercut-actions-policy",
+      "id": "pypi:qodalis-cli-server-plugin-events-rabbitmq",
       "metadata": {
-        "package_name": "uppercut-actions-policy"
+        "package_name": "qodalis-cli-server-plugin-events-rabbitmq"
       },
-      "published_at": "Tue, 29 Dec 2026 01:11:49 GMT",
+      "published_at": "Tue, 29 Dec 2026 14:31:12 GMT",
       "raw": {
-        "author": "packages@uppercut-labs.com",
-        "description": "Checks GitHub Actions workflow files against a written policy: no GitHub-hosted runner in a private repository, no larger runner anywhere, no self-hosted runner in a public one, actions pinned to a commit, read-only permissions, a time limit on every job and one run per pull request.",
-        "guid": "https://pypi.org/project/uppercut-actions-policy/",
-        "link": "https://pypi.org/project/uppercut-actions-policy/",
-        "pubDate": "Tue, 29 Dec 2026 01:11:49 GMT",
-        "title": "uppercut-actions-policy added to PyPI"
+        "author": "nicolae.lupei@qodalis.com",
+        "description": "Events over RabbitMQ for Qodalis CLI servers: signed CloudEvents, broadcast between copies and delivery groups with retry queues and dead letters in the broker",
+        "guid": "https://pypi.org/project/qodalis-cli-server-plugin-events-rabbitmq/",
+        "link": "https://pypi.org/project/qodalis-cli-server-plugin-events-rabbitmq/",
+        "pubDate": "Tue, 29 Dec 2026 14:31:12 GMT",
+        "title": "qodalis-cli-server-plugin-events-rabbitmq added to PyPI"
       },
       "source": "pypi",
-      "summary": "Checks GitHub Actions workflow files against a written policy: no GitHub-hosted runner in a private repository, no larger runner anywhere, no self-hosted runner in a public one, actions pinned to a commit, read-only permissions, a time limit on every job and one run per pull request.",
-      "title": "uppercut-actions-policy",
-      "url": "https://pypi.org/project/uppercut-actions-policy/"
+      "summary": "Events over RabbitMQ for Qodalis CLI servers: signed CloudEvents, broadcast between copies and delivery groups with retry queues and dead letters in the broker",
+      "title": "qodalis-cli-server-plugin-events-rabbitmq",
+      "url": "https://pypi.org/project/qodalis-cli-server-plugin-events-rabbitmq/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:uppercut-speech-cut",
+      "id": "pypi:aestiora-b2a",
       "metadata": {
-        "package_name": "uppercut-speech-cut"
+        "package_name": "aestiora-b2a"
       },
-      "published_at": "Tue, 29 Dec 2026 01:11:47 GMT",
+      "published_at": "Tue, 29 Dec 2026 14:30:54 GMT",
       "raw": {
-        "author": "packages@uppercut-labs.com",
-        "description": "Cut pauses, repeated takes and marked parts out of a talk with frame-exact cuts in silence and short fades, keep its words, captions and chapters in time, and lay narration takes on a track or over a video.",
-        "guid": "https://pypi.org/project/uppercut-speech-cut/",
-        "link": "https://pypi.org/project/uppercut-speech-cut/",
-        "pubDate": "Tue, 29 Dec 2026 01:11:47 GMT",
-        "title": "uppercut-speech-cut added to PyPI"
+        "description": "Agent-readable B2A catalog and MCP server",
+        "guid": "https://pypi.org/project/aestiora-b2a/",
+        "link": "https://pypi.org/project/aestiora-b2a/",
+        "pubDate": "Tue, 29 Dec 2026 14:30:54 GMT",
+        "title": "aestiora-b2a added to PyPI"
       },
       "source": "pypi",
-      "summary": "Cut pauses, repeated takes and marked parts out of a talk with frame-exact cuts in silence and short fades, keep its words, captions and chapters in time, and lay narration takes on a track or over a video.",
-      "title": "uppercut-speech-cut",
-      "url": "https://pypi.org/project/uppercut-speech-cut/"
+      "summary": "Agent-readable B2A catalog and MCP server",
+      "title": "aestiora-b2a",
+      "url": "https://pypi.org/project/aestiora-b2a/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:atheneiot-gym",
+      "id": "pypi:odoo-addon-sy-crm-phonecall-salesperson",
       "metadata": {
-        "package_name": "atheneiot-gym"
+        "package_name": "odoo-addon-sy-crm-phonecall-salesperson"
       },
-      "published_at": "Tue, 29 Dec 2026 01:08:31 GMT",
+      "published_at": "Tue, 29 Dec 2026 14:30:52 GMT",
       "raw": {
-        "description": "An agentic trajectory-inference environment for cell populations: hidden-day reconstruction with optimal transport, verifiable rewards, baselines and trace-level failure attribution.",
-        "guid": "https://pypi.org/project/atheneiot-gym/",
-        "link": "https://pypi.org/project/atheneiot-gym/",
-        "pubDate": "Tue, 29 Dec 2026 01:08:31 GMT",
-        "title": "atheneiot-gym added to PyPI"
+        "description": "Assign a salesperson to CRM phone calls",
+        "guid": "https://pypi.org/project/odoo-addon-sy-crm-phonecall-salesperson/",
+        "link": "https://pypi.org/project/odoo-addon-sy-crm-phonecall-salesperson/",
+        "pubDate": "Tue, 29 Dec 2026 14:30:52 GMT",
+        "title": "odoo-addon-sy-crm-phonecall-salesperson added to PyPI"
       },
       "source": "pypi",
-      "summary": "An agentic trajectory-inference environment for cell populations: hidden-day reconstruction with optimal transport, verifiable rewards, baselines and trace-level failure attribution.",
-      "title": "atheneiot-gym",
-      "url": "https://pypi.org/project/atheneiot-gym/"
+      "summary": "Assign a salesperson to CRM phone calls",
+      "title": "odoo-addon-sy-crm-phonecall-salesperson",
+      "url": "https://pypi.org/project/odoo-addon-sy-crm-phonecall-salesperson/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:edukitai",
+      "id": "pypi:llm-behavior-eval-unqover",
       "metadata": {
-        "package_name": "edukitai"
+        "package_name": "llm-behavior-eval-unqover"
       },
-      "published_at": "Tue, 29 Dec 2026 01:01:58 GMT",
+      "published_at": "Tue, 29 Dec 2026 14:30:27 GMT",
       "raw": {
-        "description": "Create a personal learning workspace and teach with Codex",
-        "guid": "https://pypi.org/project/edukitai/",
-        "link": "https://pypi.org/project/edukitai/",
-        "pubDate": "Tue, 29 Dec 2026 01:01:58 GMT",
-        "title": "edukitai added to PyPI"
+        "author": "dev@hirundo.io",
+        "description": "Free-text UNQOVER (bias in underspecified questions) as an Inspect benchmark.",
+        "guid": "https://pypi.org/project/llm-behavior-eval-unqover/",
+        "link": "https://pypi.org/project/llm-behavior-eval-unqover/",
+        "pubDate": "Tue, 29 Dec 2026 14:30:27 GMT",
+        "title": "llm-behavior-eval-unqover added to PyPI"
       },
       "source": "pypi",
-      "summary": "Create a personal learning workspace and teach with Codex",
-      "title": "edukitai",
-      "url": "https://pypi.org/project/edukitai/"
+      "summary": "Free-text UNQOVER (bias in underspecified questions) as an Inspect benchmark.",
+      "title": "llm-behavior-eval-unqover",
+      "url": "https://pypi.org/project/llm-behavior-eval-unqover/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:stoneburner-mlir",
+      "id": "pypi:wfg",
       "metadata": {
-        "package_name": "stoneburner-mlir"
+        "package_name": "wfg"
       },
-      "published_at": "Tue, 29 Dec 2026 01:01:11 GMT",
+      "published_at": "Tue, 29 Dec 2026 14:30:05 GMT",
       "raw": {
-        "description": "Bounded MLIR pipeline search with paired Stoneburner evidence",
-        "guid": "https://pypi.org/project/stoneburner-mlir/",
-        "link": "https://pypi.org/project/stoneburner-mlir/",
-        "pubDate": "Tue, 29 Dec 2026 01:01:11 GMT",
-        "title": "stoneburner-mlir added to PyPI"
+        "description": "Wait on GitHub events via push and coalesced digests instead of polling.",
+        "guid": "https://pypi.org/project/wfg/",
+        "link": "https://pypi.org/project/wfg/",
+        "pubDate": "Tue, 29 Dec 2026 14:30:05 GMT",
+        "title": "wfg added to PyPI"
       },
       "source": "pypi",
-      "summary": "Bounded MLIR pipeline search with paired Stoneburner evidence",
-      "title": "stoneburner-mlir",
-      "url": "https://pypi.org/project/stoneburner-mlir/"
+      "summary": "Wait on GitHub events via push and coalesced digests instead of polling.",
+      "title": "wfg",
+      "url": "https://pypi.org/project/wfg/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51102639",
+      "metadata": {
+        "author": "seedts",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51102639",
+        "points": 2
+      },
+      "published_at": "2026-12-29T12:27:09Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "seedts"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Hey HN, I'm building a new kind of graph-based coding environment inspired by smalltalk. It currently supports <em>Python</em> and Js/Ts and rust will be available in next release.<p>It indexes your codebase, gives each folder, file, class and function an ID, and makes them nodes, You can attach task and docs (markdown or HTML) to any of them.<p>It also builds a call tree with static analysis. I use ty/ruff for <em>python</em> and tsrs for Js/Ts, On top of that I built a context tracker for a call resolver, so it can be context-sensitive. When the same function calls different things in different places, the tree shows the call for the path you're looking at. This makes the call tree similar to how the code in production, Like in Smalltalk, you can read and navigate your codebase as if its's running.<p>All of this is saved as files in your repo, so you can share it with your team with git.<p>- Intro video: <a href=\"https://youtu.be/mfzPQroiAvY\" rel=\"nofollow\">https://youtu.be/mfzPQroiAvY</a><p>- How to use it (focus on one function, edit just its slice of code, and add docs to it): <a href=\"https://youtu.be/RbhJRPWlEdg\" rel=\"nofollow\">https://youtu.be/RbhJRPWlEdg</a><p>- step by step Walkthrough : <a href=\"https://youtu.be/oHffaoqggZM\" rel=\"nofollow\">https://youtu.be/oHffaoqggZM</a><p>- Html docs with animated diagram: <a href=\"https://www.youtube.com/watch?v=Pb_57L2aFGQ\" rel=\"nofollow\">https://www.youtube.com/watch?v=Pb_57L2aFGQ</a>"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: V-NOC, a graph-based coding environment inspired by Smalltalk"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://www.vnoc.dev/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_seedts",
+          "story_51102639",
+          "show_hn"
+        ],
+        "author": "seedts",
+        "created_at": "2026-12-29T12:27:09Z",
+        "created_at_i": 1798547229,
+        "num_comments": 0,
+        "objectID": "51102639",
+        "points": 2,
+        "story_id": 51102639,
+        "story_text": "Hey HN, I&#x27;m building a new kind of graph-based coding environment inspired by smalltalk. It currently supports Python and Js&#x2F;Ts and rust will be available in next release.<p>It indexes your codebase, gives each folder, file, class and function an ID, and makes them nodes, You can attach task and docs (markdown or HTML) to any of them.<p>It also builds a call tree with static analysis. I use ty&#x2F;ruff for python and tsrs for Js&#x2F;Ts, On top of that I built a context tracker for a call resolver, so it can be context-sensitive. When the same function calls different things in different places, the tree shows the call for the path you&#x27;re looking at. This makes the call tree similar to how the code in production, Like in Smalltalk, you can read and navigate your codebase as if its&#x27;s running.<p>All of this is saved as files in your repo, so you can share it with your team with git.<p>- Intro video: <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;mfzPQroiAvY\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;mfzPQroiAvY</a><p>- How to use it (focus on one function, edit just its slice of code, and add docs to it): <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;RbhJRPWlEdg\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;RbhJRPWlEdg</a><p>- step by step Walkthrough : <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;oHffaoqggZM\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;oHffaoqggZM</a><p>- Html docs with animated diagram: <a href=\"https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=Pb_57L2aFGQ\" rel=\"nofollow\">https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=Pb_57L2aFGQ</a>",
+        "title": "Show HN: V-NOC, a graph-based coding environment inspired by Smalltalk",
+        "updated_at": "2026-12-29T14:03:00Z",
+        "url": "https://www.vnoc.dev/"
+      },
+      "source": "hackernews",
+      "summary": "Hey HN, I&#x27;m building a new kind of graph-based coding environment inspired by smalltalk. It currently supports Python and Js&#x2F;Ts and rust will be available in next release.<p>It indexes your codebase, gives each folder, file, class and function an ID, and makes them nodes, You can attach task and docs (markdown or HTML) to any of them.<p>It also builds a call tree with static analysis. I use ty&#x2F;ruff for python and tsrs for Js&#x2F;Ts, On top of that I built a context tracker for a call resolver, so it can be context-sensitive. When the same function calls different things in different places, the tree shows the call for the path you&#x27;re looking at. This makes the call tree similar to how the code in production, Like in Smalltalk, you can read and navigate your codebase as if its&#x27;s running.<p>All of this is saved as files in your repo, so you can share it with your team with git.<p>- Intro video: <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;mfzPQroiAvY\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;mfzPQroiAvY</a><p>- How to use it (focus on one function, edit just its slice of code, and add docs to it): <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;RbhJRPWlEdg\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;RbhJRPWlEdg</a><p>- step by step Walkthrough : <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;oHffaoqggZM\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;oHffaoqggZM</a><p>- Html docs with animated diagram: <a href=\"https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=Pb_57L2aFGQ\" rel=\"nofollow\">https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=Pb_57L2aFGQ</a>",
+      "title": "Show HN: V-NOC, a graph-based coding environment inspired by Smalltalk",
+      "url": "https://www.vnoc.dev/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51102507",
+      "metadata": {
+        "author": "halcyon-past",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51102507",
+        "points": 1
+      },
+      "published_at": "2026-12-29T12:13:03Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "halcyon-past"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Show HN: Tldextract-rs – Zero-dependency Rust drop-in for <em>Python</em>'s tldextract"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/halcyon-past/tldextract-rs"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_halcyon-past",
+          "story_51102507",
+          "show_hn"
+        ],
+        "author": "halcyon-past",
+        "children": [
+          51102509
+        ],
+        "created_at": "2026-12-29T12:13:03Z",
+        "created_at_i": 1798546383,
+        "num_comments": 0,
+        "objectID": "51102507",
+        "points": 1,
+        "story_id": 51102507,
+        "title": "Show HN: Tldextract-rs – Zero-dependency Rust drop-in for Python's tldextract",
+        "updated_at": "2026-12-29T12:17:14Z",
+        "url": "https://github.com/halcyon-past/tldextract-rs"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Show HN: Tldextract-rs – Zero-dependency Rust drop-in for Python's tldextract",
+      "url": "https://github.com/halcyon-past/tldextract-rs"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51099096",
+      "metadata": {
+        "author": "bugjoey",
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=51099096",
+        "points": 3
+      },
+      "published_at": "2026-12-29T04:56:46Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "bugjoey"
+          },
+          "story_text": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Hello folks,<p>Since 2020 I've been playing around with homebrew OS development. Now, I decided to write a unikernel from scratch, in modern C++26, and try to see if I can make a product out of it.<p>It's an attempt to become an &quot;entrepreneur&quot;. In other words, being able to write some code for a living and live with less bureaucracy. AI has been helping me with the API/Website/Tooling things and some emotional support, irony is that I started this because of it :-D.<p>The idea is basically: API receives code in the HTTP body payload, it boots Firecracker/KVM + Efimera, executes the payload and shutsdown.<p>The API/CPython is currently very limited: only the standard library without networking. Efimera implements virtio-net but it seems a bit dangerous (and expensive) to enable it at this time. :-)<p>CPython is linked directly into Efimera, no Linux inside the guest. Efimera runs isolated in a jailed Firecracker, each API request is a completely new VM. It is deployed in East US, so you should experience better latency than me in Brazil.<p><a href=\"https://utilitar.io/efimera/\" rel=\"nofollow\">https://utilitar.io/efimera/</a>\n<a href=\"https://utilitar.io/efimera/docs/\" rel=\"nofollow\">https://utilitar.io/efimera/docs/</a><p>Thank you for your time."
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Show HN: Efimera – I wrote an OS to run <em>Python</em>"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://utilitar.io/efimera"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_bugjoey",
+          "story_51099096",
+          "show_hn"
+        ],
+        "author": "bugjoey",
+        "children": [
+          51099525
+        ],
+        "created_at": "2026-12-29T04:56:46Z",
+        "created_at_i": 1798520206,
+        "num_comments": 2,
+        "objectID": "51099096",
+        "points": 3,
+        "story_id": 51099096,
+        "story_text": "Hello folks,<p>Since 2020 I&#x27;ve been playing around with homebrew OS development. Now, I decided to write a unikernel from scratch, in modern C++26, and try to see if I can make a product out of it.<p>It&#x27;s an attempt to become an &quot;entrepreneur&quot;. In other words, being able to write some code for a living and live with less bureaucracy. AI has been helping me with the API&#x2F;Website&#x2F;Tooling things and some emotional support, irony is that I started this because of it :-D.<p>The idea is basically: API receives code in the HTTP body payload, it boots Firecracker&#x2F;KVM + Efimera, executes the payload and shutsdown.<p>The API&#x2F;CPython is currently very limited: only the standard library without networking. Efimera implements virtio-net but it seems a bit dangerous (and expensive) to enable it at this time. :-)<p>CPython is linked directly into Efimera, no Linux inside the guest. Efimera runs isolated in a jailed Firecracker, each API request is a completely new VM. It is deployed in East US, so you should experience better latency than me in Brazil.<p><a href=\"https:&#x2F;&#x2F;utilitar.io&#x2F;efimera&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;utilitar.io&#x2F;efimera&#x2F;</a>\n<a href=\"https:&#x2F;&#x2F;utilitar.io&#x2F;efimera&#x2F;docs&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;utilitar.io&#x2F;efimera&#x2F;docs&#x2F;</a><p>Thank you for your time.",
+        "title": "Show HN: Efimera – I wrote an OS to run Python",
+        "updated_at": "2026-12-29T12:23:28Z",
+        "url": "https://utilitar.io/efimera"
+      },
+      "source": "hackernews",
+      "summary": "Hello folks,<p>Since 2020 I&#x27;ve been playing around with homebrew OS development. Now, I decided to write a unikernel from scratch, in modern C++26, and try to see if I can make a product out of it.<p>It&#x27;s an attempt to become an &quot;entrepreneur&quot;. In other words, being able to write some code for a living and live with less bureaucracy. AI has been helping me with the API&#x2F;Website&#x2F;Tooling things and some emotional support, irony is that I started this because of it :-D.<p>The idea is basically: API receives code in the HTTP body payload, it boots Firecracker&#x2F;KVM + Efimera, executes the payload and shutsdown.<p>The API&#x2F;CPython is currently very limited: only the standard library without networking. Efimera implements virtio-net but it seems a bit dangerous (and expensive) to enable it at this time. :-)<p>CPython is linked directly into Efimera, no Linux inside the guest. Efimera runs isolated in a jailed Firecracker, each API request is a completely new VM. It is deployed in East US, so you should experience better latency than me in Brazil.<p><a href=\"https:&#x2F;&#x2F;utilitar.io&#x2F;efimera&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;utilitar.io&#x2F;efimera&#x2F;</a>\n<a href=\"https:&#x2F;&#x2F;utilitar.io&#x2F;efimera&#x2F;docs&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;utilitar.io&#x2F;efimera&#x2F;docs&#x2F;</a><p>Thank you for your time.",
+      "title": "Show HN: Efimera – I wrote an OS to run Python",
+      "url": "https://utilitar.io/efimera"
     },
     {
       "analysis": {
@@ -466,9 +646,9 @@
       "id": "hackernews:51096102",
       "metadata": {
         "author": "ibejoeb",
-        "comments": 1,
+        "comments": 2,
         "hn_url": "https://news.ycombinator.com/item?id=51096102",
-        "points": 1
+        "points": 3
       },
       "published_at": "2026-12-28T23:13:39Z",
       "raw": {
@@ -500,17 +680,19 @@
         ],
         "author": "ibejoeb",
         "children": [
-          51096520
+          51096520,
+          51098272,
+          51098291
         ],
         "created_at": "2026-12-28T23:13:39Z",
         "created_at_i": 1798499619,
-        "num_comments": 1,
+        "num_comments": 2,
         "objectID": "51096102",
-        "points": 1,
+        "points": 3,
         "story_id": 51096102,
         "story_text": "I&#x27;ve never before gotten a refusal for anything, including network protocol reverse engineering and other things that would be considered taboo these days. Today I got three, all flagged for cybersecurity (with a helpful nudge to sign up for the trusted whatever program.)<p>- Investigate deadlock potential arising from manual lock calls through moderately sized pl&#x2F;pgsql program<p>- Investigate race condition resulting in duplicate records<p>- Investigate connection pool exhaustion condition with prisma client<p>Pretty much won&#x27;t do anything with a database beyond writing shockingly poor SQL. I haven&#x27;t done much in the database space with the models, but I&#x27;m doing an assessment of a large codebase and I figured it&#x27;d be helpful to cut through the noise.<p>This is either textbook or docs stuff. Look at resource acquisition and release order. Read the config and compare it to the reference. It&#x27;s truly horrible. Is there a new safety layer that just doesn&#x27;t understand database architecture stuff? Did my account get nerfed by the flags (because the damn thing is writing a custom numeric `round` function)? Or are OpenAI models just not capable of routine database work beyond using ORMs in javascript and python?<p>I care because it was helpful for a few days, and then poof, and I&#x27;m still on the hook for the bill. Some switch seems to have been flipped, but it&#x27;s all a big secret.",
         "title": "Ask HN: OpenAI Sol 6.2 (codex) refusal for mundane database tasks. Normal?",
-        "updated_at": "2026-12-28T23:47:14Z"
+        "updated_at": "2026-12-29T13:43:46Z"
       },
       "source": "hackernews",
       "summary": "I&#x27;ve never before gotten a refusal for anything, including network protocol reverse engineering and other things that would be considered taboo these days. Today I got three, all flagged for cybersecurity (with a helpful nudge to sign up for the trusted whatever program.)<p>- Investigate deadlock potential arising from manual lock calls through moderately sized pl&#x2F;pgsql program<p>- Investigate race condition resulting in duplicate records<p>- Investigate connection pool exhaustion condition with prisma client<p>Pretty much won&#x27;t do anything with a database beyond writing shockingly poor SQL. I haven&#x27;t done much in the database space with the models, but I&#x27;m doing an assessment of a large codebase and I figured it&#x27;d be helpful to cut through the noise.<p>This is either textbook or docs stuff. Look at resource acquisition and release order. Read the config and compare it to the reference. It&#x27;s truly horrible. Is there a new safety layer that just doesn&#x27;t understand database architecture stuff? Did my account get nerfed by the flags (because the damn thing is writing a custom numeric `round` function)? Or are OpenAI models just not capable of routine database work beyond using ORMs in javascript and python?<p>I care because it was helpful for a few days, and then poof, and I&#x27;m still on the hook for the bill. Some switch seems to have been flipped, but it&#x27;s all a big secret.",
@@ -525,9 +707,9 @@
       "id": "hackernews:51095001",
       "metadata": {
         "author": "json_bourne_",
-        "comments": 10,
+        "comments": 11,
         "hn_url": "https://news.ycombinator.com/item?id=51095001",
-        "points": 9
+        "points": 12
       },
       "published_at": "2026-12-28T21:52:42Z",
       "raw": {
@@ -560,18 +742,19 @@
         "author": "json_bourne_",
         "children": [
           51095402,
+          51095542,
           51095951,
-          51095542
+          51103512
         ],
         "created_at": "2026-12-28T21:52:42Z",
         "created_at_i": 1798494762,
-        "num_comments": 10,
+        "num_comments": 11,
         "objectID": "51095001",
-        "points": 9,
+        "points": 12,
         "story_id": 51095001,
         "story_text": "I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network.<p>After Omegle shut down, many alternatives added accounts, subscriptions or ads. And even a perfect one would still depend on one person or company to keep it running.<p>So I decided to build one where even if I shut down my website tomorrow, people could continue using the network.<p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;domegle&#x2F;domegle\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;domegle&#x2F;domegle</a><p>You don&#x27;t need to register or log in to use Domegle.<p>Domegle features<p>1. Random video chat – Connect with random strangers, exchange text messages and skip to the next person, just like the original Omegle.<p>2. Decentralized matchmaking – Each client maintains its own directory of peers and independently searches for someone to connect with. There&#x27;s no central matchmaking server.<p>3. Peer-to-peer communication – I&#x27;m using Iroh for peer discovery, matchmaking and signaling, and WebRTC for audio, video and text communication.<p>4. Cross-platform support – Currently, there are three implementations.\n   - Web – Rust, WebAssembly and JavaScript\n   - Desktop – Python and PySide6\n   - Android – Kotlin and Jetpack Compose<p>5. Self-hosting – Anyone can host their own version of the website, run a bootstrap node, or host their own Iroh relays, DNS and STUN&#x2F;TURN servers.<p>Anybody can host the website, and still connect with someone using your Android application or another person&#x27;s desktop client. You could technically have a hundred different websites running Domegle, all sharing the same pool of strangers.<p>No accounts, no ads, no subscriptions, and no built-in usage analytics.<p>The project is licensed under AGPL-3.0.<p>Domegle is 18+ only. There&#x27;s currently no moderation, reporting or content filtering. I&#x27;d love to hear your thoughts on the implementation and the idea in general. Please share any problems you encounter or suggestions you have in the replies or on GitHub.<p>Happy to answer any questions.",
         "title": "Show HN: Domegle – A decentralized, open-source Omegle alternative",
-        "updated_at": "2026-12-29T01:08:43Z"
+        "updated_at": "2026-12-29T13:34:31Z"
       },
       "source": "hackernews",
       "summary": "I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network.<p>After Omegle shut down, many alternatives added accounts, subscriptions or ads. And even a perfect one would still depend on one person or company to keep it running.<p>So I decided to build one where even if I shut down my website tomorrow, people could continue using the network.<p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;domegle&#x2F;domegle\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;domegle&#x2F;domegle</a><p>You don&#x27;t need to register or log in to use Domegle.<p>Domegle features<p>1. Random video chat – Connect with random strangers, exchange text messages and skip to the next person, just like the original Omegle.<p>2. Decentralized matchmaking – Each client maintains its own directory of peers and independently searches for someone to connect with. There&#x27;s no central matchmaking server.<p>3. Peer-to-peer communication – I&#x27;m using Iroh for peer discovery, matchmaking and signaling, and WebRTC for audio, video and text communication.<p>4. Cross-platform support – Currently, there are three implementations.\n   - Web – Rust, WebAssembly and JavaScript\n   - Desktop – Python and PySide6\n   - Android – Kotlin and Jetpack Compose<p>5. Self-hosting – Anyone can host their own version of the website, run a bootstrap node, or host their own Iroh relays, DNS and STUN&#x2F;TURN servers.<p>Anybody can host the website, and still connect with someone using your Android application or another person&#x27;s desktop client. You could technically have a hundred different websites running Domegle, all sharing the same pool of strangers.<p>No accounts, no ads, no subscriptions, and no built-in usage analytics.<p>The project is licensed under AGPL-3.0.<p>Domegle is 18+ only. There&#x27;s currently no moderation, reporting or content filtering. I&#x27;d love to hear your thoughts on the implementation and the idea in general. Please share any problems you encounter or suggestions you have in the replies or on GitHub.<p>Happy to answer any questions.",
@@ -646,7 +829,7 @@
         "author": "kuanyui",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=51089699",
-        "points": 1
+        "points": 2
       },
       "published_at": "2026-12-28T16:10:01Z",
       "raw": {
@@ -686,11 +869,11 @@
         "created_at_i": 1798474201,
         "num_comments": 0,
         "objectID": "51089699",
-        "points": 1,
+        "points": 2,
         "story_id": 51089699,
         "story_text": "KiSS (Kisekae Set System) is a format of digital paper dolls originated from Japanese anime&#x2F;manga otaku subculture and personal computer (PC-98) enthusiasts community in the 1990s.<p>In 2024, when I felt like revisiting those KiSS files, I found that all the native KiSS viewers on Linux stopped working. After struggling with them, at last, I decided to write one for my self with Qt 6&#x2F;C++ 20 from the scratch, as a real-world practice of C++. And I decided that this must be a handy and aesthetic one -- as a perfectionist, I basically craft this project like a work of art.<p>The development of QKiSS is more interesting than I&#x27;ve expected, includes but not limits to: write a parser for a palette-based image format older than me, implement a interpreter of a script language, learn the XDG specification that I&#x27;ve used for 20 years as a Linux user, research cBPF and Linux Kernel, draw lots of icons with Inkscape......At last writing C++ may cost me less than 40% time during developing this project, and the rest of time spend on drawing icon, writing Python to generate XDG icon theme, CI&#x2F;CD, translations, website and so on.<p>Perfectionist make me spend much more unreasonably massive time than I&#x27;ve expected on this project. I developed since August 2024, now it&#x27;s about 2027..., I don&#x27;t want to extend the due date anymore because I have to update the year in copyright lines. After manually writing code over 2 years, before public release, I finally introduced LLM agent for writing website, laterly assisting debug and development of the application itself. I still manually review and refactor the source code of the application, because I cannot bear some code I cannot understand appears in a codebase which is totally written and understood by me. This would be my last project which source code are mostly manually written by myself...<p>So ladies and gentlemen, QKiSS is implemented with Qt 6 &#x2F; C++, supports KISS&#x2F;GS, FKiSS 1 &amp; 2, equipped with CNF source code viewer, doc viewer, object inspector, CRT simulation, sandbox on Linux. I&#x27;ve implemented everything, as possible I can, what I expect to see in an ideal KiSS viewer.<p>QKiSS adopts GPLv3, provides pre-built binaries for Linux, Windows, and macOS, via Github Actions and openSUSE OBS. Feel free to enjoy this overengineered, silky elegant porcelain (?) toy. Oh yeah oh yeah.<p>(If you have no KiSS doll file, there&#x27;re some links of KiSS resources in the Q&amp;A of the official website of QKiSS [1]. <i>But be careful</i>, some KiSS dolls may contain NSFW and hentai materials, I cannot give any guarantee about this. If you are allergy against such contents, I don&#x27;t recommended to continue, though.)<p>[1] <a href=\"https:&#x2F;&#x2F;kuanyui.github.io&#x2F;qkiss&#x2F;#faq-sets\" rel=\"nofollow\">https:&#x2F;&#x2F;kuanyui.github.io&#x2F;qkiss&#x2F;#faq-sets</a>",
         "title": "Show HN: QKiSS – Relive the digital paper dolls of the 1990s on modern systems",
-        "updated_at": "2026-12-28T16:12:28Z",
+        "updated_at": "2026-12-29T02:58:13Z",
         "url": "https://kuanyui.github.io/qkiss/"
       },
       "source": "hackernews",
@@ -708,7 +891,7 @@
         "author": "madhushankarox",
         "comments": 1,
         "hn_url": "https://news.ycombinator.com/item?id=51087995",
-        "points": 1
+        "points": 2
       },
       "published_at": "2026-12-28T14:22:40Z",
       "raw": {
@@ -740,16 +923,17 @@
         ],
         "author": "madhushankarox",
         "children": [
-          51088374
+          51088374,
+          51100127
         ],
         "created_at": "2026-12-28T14:22:40Z",
         "created_at_i": 1798467760,
         "num_comments": 1,
         "objectID": "51087995",
-        "points": 1,
+        "points": 2,
         "story_id": 51087995,
         "title": "Show HN: Excel or Google Sheets Formula into JavaScript, Python, PHP or SQL",
-        "updated_at": "2026-12-28T14:46:57Z",
+        "updated_at": "2026-12-29T07:06:58Z",
         "url": "https://github.com/devpack-app/excel-formula-to-code"
       },
       "source": "hackernews",
@@ -803,6 +987,9 @@
           "show_hn"
         ],
         "author": "mhcurylo",
+        "children": [
+          51101921
+        ],
         "created_at": "2026-12-28T12:38:42Z",
         "created_at_i": 1798461522,
         "num_comments": 0,
@@ -811,7 +998,7 @@
         "story_id": 51086647,
         "story_text": "Ultrafine uses less memory and goes faster than other exact vector databases thanks to Int8 pruning of Int16 representation of f32 embeddings.\n(It uses the Int8 for pruning only. The survivors are rescored in Int16 representation for accuracy and determinism.)<p>I was interested in how far I could go with generative AI constrained by differential tests against a Lean 4 oracle, as well as extensive property and component tests, while writing a system outside of my comfort zone (I am a product, not a systems, engineer) and feeling I know what is going on.<p>I have really enjoyed the process, the cognitive debt is real, paying it should be fun.<p>One of the coolest things in the repo is DETERMINISM.md (tiered tests of what can affect results in a vector database).<p>Getting benchmarking right also took a lot of effort.",
         "title": "Show HN: Ultrafine – deterministic embedded vector database for Rust and Python",
-        "updated_at": "2026-12-28T12:43:12Z",
+        "updated_at": "2026-12-29T11:06:44Z",
         "url": "https://github.com/mhcurylo/ultrafine"
       },
       "source": "hackernews",
@@ -1473,186 +1660,6 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "hackernews:51069868",
-      "metadata": {
-        "author": "neehao",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51069868",
-        "points": 2
-      },
-      "published_at": "2026-12-27T03:19:48Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "neehao"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Show HN: Send typed <em>Python</em> function calls and replies as WAV files"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/gojiplus/callbywav"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_neehao",
-          "story_51069868",
-          "show_hn"
-        ],
-        "author": "neehao",
-        "created_at": "2026-12-27T03:19:48Z",
-        "created_at_i": 1798341588,
-        "num_comments": 0,
-        "objectID": "51069868",
-        "points": 2,
-        "story_id": 51069868,
-        "title": "Show HN: Send typed Python function calls and replies as WAV files",
-        "updated_at": "2026-12-27T03:22:36Z",
-        "url": "https://github.com/gojiplus/callbywav"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: Send typed Python function calls and replies as WAV files",
-      "url": "https://github.com/gojiplus/callbywav"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51068223",
-      "metadata": {
-        "author": "jincg",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=51068223",
-        "points": 2
-      },
-      "published_at": "2026-12-26T23:38:26Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "jincg"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Show HN: py4cl3 (Common Lisp ↔ <em>Python</em> bridge)"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/jcguu95/py4cl3"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_jincg",
-          "story_51068223",
-          "show_hn"
-        ],
-        "author": "jincg",
-        "children": [
-          51068224
-        ],
-        "created_at": "2026-12-26T23:38:26Z",
-        "created_at_i": 1798328306,
-        "num_comments": 1,
-        "objectID": "51068223",
-        "points": 2,
-        "story_id": 51068223,
-        "title": "Show HN: py4cl3 (Common Lisp ↔ Python bridge)",
-        "updated_at": "2026-12-27T02:54:51Z",
-        "url": "https://github.com/jcguu95/py4cl3"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: py4cl3 (Common Lisp ↔ Python bridge)",
-      "url": "https://github.com/jcguu95/py4cl3"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51065814",
-      "metadata": {
-        "author": "gweiss",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51065814",
-        "points": 1
-      },
-      "published_at": "2026-12-26T19:54:35Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "gweiss"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Hi everyone,<p>A big issue I have with AI is markdown files. I often find that it can be difficult for AI to really follow the instructions I provide consistently. For agentic coding loops, this deteriorates into loops of AI slop code that gets worse and worse as the codebase grows.<p>I built grasp ([<a href=\"https://github.com\" rel=\"nofollow\">https://github.com</a>](<a href=\"https://github.com\" rel=\"nofollow\">https://github.com</a>)) which replaces the `.md` file with `.lp` files. This allows rules to be first-class citizens in the codebase and be actionable. For a bit of background, a rule looks something like this:<p>```prolog\nviolation(&quot;no-direct-redis&quot;, File) :-\n    imports(File, &quot;redis&quot;),\n    File != &quot;app/redis_store.py&quot;.\n```<p>This is fairly simple to understand. It flags a violation if a file imports `redis` and that file isn't `app/redis_store.py`. Even better, `grasp` automatically infers rules like this from conventions your codebase already follows.<p>This structure is used to build rules which can then be programmatically checked using grasp on your codebase to provide fast and verifiable feedback. (It's also very fast!!)<p>Right now I support TypeScript, JavaScript, Go, Rust, <em>Python</em>, and Bash, and I'm looking to expand, improve, and grow the project.<p>If this sounds interesting, check it out!"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Grasp – Extract codebase .md files into actionable rules"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/GidiGumDrop/grasp"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_gweiss",
-          "story_51065814",
-          "show_hn"
-        ],
-        "author": "gweiss",
-        "children": [
-          51067455
-        ],
-        "created_at": "2026-12-26T19:54:35Z",
-        "created_at_i": 1798314875,
-        "num_comments": 0,
-        "objectID": "51065814",
-        "points": 1,
-        "story_id": 51065814,
-        "story_text": "Hi everyone,<p>A big issue I have with AI is markdown files. I often find that it can be difficult for AI to really follow the instructions I provide consistently. For agentic coding loops, this deteriorates into loops of AI slop code that gets worse and worse as the codebase grows.<p>I built grasp ([<a href=\"https:&#x2F;&#x2F;github.com\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com</a>](<a href=\"https:&#x2F;&#x2F;github.com\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com</a>)) which replaces the `.md` file with `.lp` files. This allows rules to be first-class citizens in the codebase and be actionable. For a bit of background, a rule looks something like this:<p>```prolog\nviolation(&quot;no-direct-redis&quot;, File) :-\n    imports(File, &quot;redis&quot;),\n    File != &quot;app&#x2F;redis_store.py&quot;.\n```<p>This is fairly simple to understand. It flags a violation if a file imports `redis` and that file isn&#x27;t `app&#x2F;redis_store.py`. Even better, `grasp` automatically infers rules like this from conventions your codebase already follows.<p>This structure is used to build rules which can then be programmatically checked using grasp on your codebase to provide fast and verifiable feedback. (It&#x27;s also very fast!!)<p>Right now I support TypeScript, JavaScript, Go, Rust, Python, and Bash, and I&#x27;m looking to expand, improve, and grow the project.<p>If this sounds interesting, check it out!",
-        "title": "Show HN: Grasp – Extract codebase .md files into actionable rules",
-        "updated_at": "2026-12-26T22:17:50Z",
-        "url": "https://github.com/GidiGumDrop/grasp"
-      },
-      "source": "hackernews",
-      "summary": "Hi everyone,<p>A big issue I have with AI is markdown files. I often find that it can be difficult for AI to really follow the instructions I provide consistently. For agentic coding loops, this deteriorates into loops of AI slop code that gets worse and worse as the codebase grows.<p>I built grasp ([<a href=\"https:&#x2F;&#x2F;github.com\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com</a>](<a href=\"https:&#x2F;&#x2F;github.com\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com</a>)) which replaces the `.md` file with `.lp` files. This allows rules to be first-class citizens in the codebase and be actionable. For a bit of background, a rule looks something like this:<p>```prolog\nviolation(&quot;no-direct-redis&quot;, File) :-\n    imports(File, &quot;redis&quot;),\n    File != &quot;app&#x2F;redis_store.py&quot;.\n```<p>This is fairly simple to understand. It flags a violation if a file imports `redis` and that file isn&#x27;t `app&#x2F;redis_store.py`. Even better, `grasp` automatically infers rules like this from conventions your codebase already follows.<p>This structure is used to build rules which can then be programmatically checked using grasp on your codebase to provide fast and verifiable feedback. (It&#x27;s also very fast!!)<p>Right now I support TypeScript, JavaScript, Go, Rust, Python, and Bash, and I&#x27;m looking to expand, improve, and grow the project.<p>If this sounds interesting, check it out!",
-      "title": "Show HN: Grasp – Extract codebase .md files into actionable rules",
-      "url": "https://github.com/GidiGumDrop/grasp"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
       "id": "github-marketplace:/marketplace/actions/datamodel-code-generator",
       "metadata": {
         "listing_type": "actions"
@@ -2159,7 +2166,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-29T01:42:40.687492+00:00",
+  "generated_at": "2026-12-29T14:50:36.853112+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
