@@ -12,445 +12,575 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:dbreeze",
+      "id": "pypi:tavrego-django",
       "metadata": {
-        "package_name": "dbreeze"
+        "package_name": "tavrego-django"
       },
-      "published_at": "Tue, 29 Dec 2026 14:44:47 GMT",
+      "published_at": "Tue, 29 Dec 2026 23:16:09 GMT",
       "raw": {
-        "description": "Embedded transactional key-value database with BM25, vector and hybrid search",
-        "guid": "https://pypi.org/project/dbreeze/",
-        "link": "https://pypi.org/project/dbreeze/",
-        "pubDate": "Tue, 29 Dec 2026 14:44:47 GMT",
-        "title": "dbreeze added to PyPI"
+        "description": "Version 1 Tavrego connector kit for Django: connector routes, envelope and schema checks, receipts, cookie delegation and signed change notifications.",
+        "guid": "https://pypi.org/project/tavrego-django/",
+        "link": "https://pypi.org/project/tavrego-django/",
+        "pubDate": "Tue, 29 Dec 2026 23:16:09 GMT",
+        "title": "tavrego-django added to PyPI"
       },
       "source": "pypi",
-      "summary": "Embedded transactional key-value database with BM25, vector and hybrid search",
-      "title": "dbreeze",
-      "url": "https://pypi.org/project/dbreeze/"
+      "summary": "Version 1 Tavrego connector kit for Django: connector routes, envelope and schema checks, receipts, cookie delegation and signed change notifications.",
+      "title": "tavrego-django",
+      "url": "https://pypi.org/project/tavrego-django/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:aerotess",
+      "id": "pypi:tavrego-connector",
       "metadata": {
-        "package_name": "aerotess"
+        "package_name": "tavrego-connector"
       },
-      "published_at": "Tue, 29 Dec 2026 14:43:58 GMT",
+      "published_at": "Tue, 29 Dec 2026 23:16:07 GMT",
       "raw": {
-        "description": "AeroTESS: conceptual sizing of transport aircraft from the command line, with CPACS 3.5.1 output",
-        "guid": "https://pypi.org/project/aerotess/",
-        "link": "https://pypi.org/project/aerotess/",
-        "pubDate": "Tue, 29 Dec 2026 14:43:58 GMT",
-        "title": "aerotess added to PyPI"
+        "description": "Shared Tavrego version 1 Python connector protocol",
+        "guid": "https://pypi.org/project/tavrego-connector/",
+        "link": "https://pypi.org/project/tavrego-connector/",
+        "pubDate": "Tue, 29 Dec 2026 23:16:07 GMT",
+        "title": "tavrego-connector added to PyPI"
       },
       "source": "pypi",
-      "summary": "AeroTESS: conceptual sizing of transport aircraft from the command line, with CPACS 3.5.1 output",
-      "title": "aerotess",
-      "url": "https://pypi.org/project/aerotess/"
+      "summary": "Shared Tavrego version 1 Python connector protocol",
+      "title": "tavrego-connector",
+      "url": "https://pypi.org/project/tavrego-connector/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:peru-ruc-lookup",
+      "id": "pypi:fcf-code-manager",
       "metadata": {
-        "package_name": "peru-ruc-lookup"
+        "package_name": "fcf-code-manager"
       },
-      "published_at": "Tue, 29 Dec 2026 14:43:46 GMT",
+      "published_at": "Tue, 29 Dec 2026 23:14:09 GMT",
       "raw": {
-        "description": "Python SDK for the self-hosted peru-ruc-lookup API",
-        "guid": "https://pypi.org/project/peru-ruc-lookup/",
-        "link": "https://pypi.org/project/peru-ruc-lookup/",
-        "pubDate": "Tue, 29 Dec 2026 14:43:46 GMT",
-        "title": "peru-ruc-lookup added to PyPI"
+        "author": "v.o.markin221@gmail.com",
+        "description": "CLI tool neural network client for code management",
+        "guid": "https://pypi.org/project/fcf-code-manager/",
+        "link": "https://pypi.org/project/fcf-code-manager/",
+        "pubDate": "Tue, 29 Dec 2026 23:14:09 GMT",
+        "title": "fcf-code-manager added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python SDK for the self-hosted peru-ruc-lookup API",
-      "title": "peru-ruc-lookup",
-      "url": "https://pypi.org/project/peru-ruc-lookup/"
+      "summary": "CLI tool neural network client for code management",
+      "title": "fcf-code-manager",
+      "url": "https://pypi.org/project/fcf-code-manager/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:sixgphy",
+      "id": "pypi:newrelic-sb-nrql-grammar",
       "metadata": {
-        "package_name": "sixgphy"
+        "package_name": "newrelic-sb-nrql-grammar"
       },
-      "published_at": "Tue, 29 Dec 2026 14:43:11 GMT",
+      "published_at": "Tue, 29 Dec 2026 23:13:49 GMT",
       "raw": {
-        "description": "Bit-true Python reference library for 6G baseband PHY blocks (3GPP TS 38.211/38.212 baseline)",
-        "guid": "https://pypi.org/project/sixgphy/",
-        "link": "https://pypi.org/project/sixgphy/",
-        "pubDate": "Tue, 29 Dec 2026 14:43:11 GMT",
-        "title": "sixgphy added to PyPI"
+        "author": "dev@dynova.io, martin.vuelta@gmail.com",
+        "description": "Canonical GA Lark grammars for New Relic Query Language (NRQL).",
+        "guid": "https://pypi.org/project/newrelic-sb-nrql-grammar/",
+        "link": "https://pypi.org/project/newrelic-sb-nrql-grammar/",
+        "pubDate": "Tue, 29 Dec 2026 23:13:49 GMT",
+        "title": "newrelic-sb-nrql-grammar added to PyPI"
       },
       "source": "pypi",
-      "summary": "Bit-true Python reference library for 6G baseband PHY blocks (3GPP TS 38.211/38.212 baseline)",
-      "title": "sixgphy",
-      "url": "https://pypi.org/project/sixgphy/"
+      "summary": "Canonical GA Lark grammars for New Relic Query Language (NRQL).",
+      "title": "newrelic-sb-nrql-grammar",
+      "url": "https://pypi.org/project/newrelic-sb-nrql-grammar/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:fif-info-table",
+      "id": "pypi:xitosql",
       "metadata": {
-        "package_name": "fif-info-table"
+        "package_name": "xitosql"
       },
-      "published_at": "Tue, 29 Dec 2026 14:43:01 GMT",
+      "published_at": "Tue, 29 Dec 2026 23:09:48 GMT",
       "raw": {
-        "description": "Summarise MEG FIF file headers and quality indicators to a CSV",
-        "guid": "https://pypi.org/project/fif-info-table/",
-        "link": "https://pypi.org/project/fif-info-table/",
-        "pubDate": "Tue, 29 Dec 2026 14:43:01 GMT",
-        "title": "fif-info-table added to PyPI"
+        "description": "A non-blocking MySQL driver for Xito.",
+        "guid": "https://pypi.org/project/xitosql/",
+        "link": "https://pypi.org/project/xitosql/",
+        "pubDate": "Tue, 29 Dec 2026 23:09:48 GMT",
+        "title": "xitosql added to PyPI"
       },
       "source": "pypi",
-      "summary": "Summarise MEG FIF file headers and quality indicators to a CSV",
-      "title": "fif-info-table",
-      "url": "https://pypi.org/project/fif-info-table/"
+      "summary": "A non-blocking MySQL driver for Xito.",
+      "title": "xitosql",
+      "url": "https://pypi.org/project/xitosql/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:blocks-and-guessing",
+      "id": "pypi:otelaudit",
       "metadata": {
-        "package_name": "blocks-and-guessing"
+        "package_name": "otelaudit"
       },
-      "published_at": "Tue, 29 Dec 2026 14:41:45 GMT",
+      "published_at": "Tue, 29 Dec 2026 23:07:18 GMT",
       "raw": {
-        "description": "A small image compressor: cut into squares, guess every cut, store only the mistakes",
-        "guid": "https://pypi.org/project/blocks-and-guessing/",
-        "link": "https://pypi.org/project/blocks-and-guessing/",
-        "pubDate": "Tue, 29 Dec 2026 14:41:45 GMT",
-        "title": "blocks-and-guessing added to PyPI"
+        "description": "Local-first LLM agent trace audit and fault localization tool — OTel-native, DuckDB, zero egress",
+        "guid": "https://pypi.org/project/otelaudit/",
+        "link": "https://pypi.org/project/otelaudit/",
+        "pubDate": "Tue, 29 Dec 2026 23:07:18 GMT",
+        "title": "otelaudit added to PyPI"
       },
       "source": "pypi",
-      "summary": "A small image compressor: cut into squares, guess every cut, store only the mistakes",
-      "title": "blocks-and-guessing",
-      "url": "https://pypi.org/project/blocks-and-guessing/"
+      "summary": "Local-first LLM agent trace audit and fault localization tool — OTel-native, DuckDB, zero egress",
+      "title": "otelaudit",
+      "url": "https://pypi.org/project/otelaudit/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:volleyballapi",
+      "id": "pypi:ladder-cnab240",
       "metadata": {
-        "package_name": "volleyballapi"
+        "package_name": "ladder-cnab240"
       },
-      "published_at": "Tue, 29 Dec 2026 14:41:42 GMT",
+      "published_at": "Tue, 29 Dec 2026 23:02:15 GMT",
       "raw": {
-        "description": "Official Python client for the Volleyball API: indoor and beach volleyball results, set scores, live scores, rallies, lineups, standings, players and ratings.",
-        "guid": "https://pypi.org/project/volleyballapi/",
-        "link": "https://pypi.org/project/volleyballapi/",
-        "pubDate": "Tue, 29 Dec 2026 14:41:42 GMT",
-        "title": "volleyballapi added to PyPI"
+        "description": "Geração de remessa e leitura de retorno de cobrança no padrão CNAB 240",
+        "guid": "https://pypi.org/project/ladder-cnab240/",
+        "link": "https://pypi.org/project/ladder-cnab240/",
+        "pubDate": "Tue, 29 Dec 2026 23:02:15 GMT",
+        "title": "ladder-cnab240 added to PyPI"
       },
       "source": "pypi",
-      "summary": "Official Python client for the Volleyball API: indoor and beach volleyball results, set scores, live scores, rallies, lineups, standings, players and ratings.",
-      "title": "volleyballapi",
-      "url": "https://pypi.org/project/volleyballapi/"
+      "summary": "Geração de remessa e leitura de retorno de cobrança no padrão CNAB 240",
+      "title": "ladder-cnab240",
+      "url": "https://pypi.org/project/ladder-cnab240/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:evallab",
+      "id": "pypi:evalmany-redteam",
       "metadata": {
-        "package_name": "evallab"
+        "package_name": "evalmany-redteam"
       },
-      "published_at": "Tue, 29 Dec 2026 14:39:43 GMT",
+      "published_at": "Tue, 29 Dec 2026 23:02:02 GMT",
       "raw": {
-        "description": "Statistical LLM regression gating, execution-receipt vetoes, and LLM-judge bias calibration.",
-        "guid": "https://pypi.org/project/evallab/",
-        "link": "https://pypi.org/project/evallab/",
-        "pubDate": "Tue, 29 Dec 2026 14:39:43 GMT",
-        "title": "evallab added to PyPI"
+        "description": "Rewrite red-team attack cases with fixed rules (encodings, look-alike and invisible characters, rules, stories, fake documents) and expand them into one case per transform, or give each trial its own seeded Best-of-N variant. No model calls.",
+        "guid": "https://pypi.org/project/evalmany-redteam/",
+        "link": "https://pypi.org/project/evalmany-redteam/",
+        "pubDate": "Tue, 29 Dec 2026 23:02:02 GMT",
+        "title": "evalmany-redteam added to PyPI"
       },
       "source": "pypi",
-      "summary": "Statistical LLM regression gating, execution-receipt vetoes, and LLM-judge bias calibration.",
-      "title": "evallab",
-      "url": "https://pypi.org/project/evallab/"
+      "summary": "Rewrite red-team attack cases with fixed rules (encodings, look-alike and invisible characters, rules, stories, fake documents) and expand them into one case per transform, or give each trial its own seeded Best-of-N variant. No model calls.",
+      "title": "evalmany-redteam",
+      "url": "https://pypi.org/project/evalmany-redteam/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:tap-userpilot",
+      "id": "pypi:evalmany-cases",
       "metadata": {
-        "package_name": "tap-userpilot"
+        "package_name": "evalmany-cases"
       },
-      "published_at": "Tue, 29 Dec 2026 14:37:32 GMT",
+      "published_at": "Tue, 29 Dec 2026 23:01:55 GMT",
       "raw": {
-        "author": "cyedanwaar@gmail.com",
-        "description": "Singer tap for Userpilot, built with the Meltano Singer SDK.",
-        "guid": "https://pypi.org/project/tap-userpilot/",
-        "link": "https://pypi.org/project/tap-userpilot/",
-        "pubDate": "Tue, 29 Dec 2026 14:37:32 GMT",
-        "title": "tap-userpilot added to PyPI"
+        "description": "Read evalmany eval cases from YAML and TOML files, and write drafts to YAML or JSON Lines.",
+        "guid": "https://pypi.org/project/evalmany-cases/",
+        "link": "https://pypi.org/project/evalmany-cases/",
+        "pubDate": "Tue, 29 Dec 2026 23:01:55 GMT",
+        "title": "evalmany-cases added to PyPI"
       },
       "source": "pypi",
-      "summary": "Singer tap for Userpilot, built with the Meltano Singer SDK.",
-      "title": "tap-userpilot",
-      "url": "https://pypi.org/project/tap-userpilot/"
+      "summary": "Read evalmany eval cases from YAML and TOML files, and write drafts to YAML or JSON Lines.",
+      "title": "evalmany-cases",
+      "url": "https://pypi.org/project/evalmany-cases/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:solidify-cli",
+      "id": "pypi:evalmany-replay",
       "metadata": {
-        "package_name": "solidify-cli"
+        "package_name": "evalmany-replay"
       },
-      "published_at": "Tue, 29 Dec 2026 14:37:06 GMT",
+      "published_at": "Tue, 29 Dec 2026 23:01:48 GMT",
       "raw": {
-        "description": "Spec Kit gets you building. Solidify gets you to production. A command-driven toolkit to audit, harden, and ship AI-generated codebases.",
-        "guid": "https://pypi.org/project/solidify-cli/",
-        "link": "https://pypi.org/project/solidify-cli/",
-        "pubDate": "Tue, 29 Dec 2026 14:37:06 GMT",
-        "title": "solidify-cli added to PyPI"
+        "description": "Record and replay HTTP replies through your app's transport.",
+        "guid": "https://pypi.org/project/evalmany-replay/",
+        "link": "https://pypi.org/project/evalmany-replay/",
+        "pubDate": "Tue, 29 Dec 2026 23:01:48 GMT",
+        "title": "evalmany-replay added to PyPI"
       },
       "source": "pypi",
-      "summary": "Spec Kit gets you building. Solidify gets you to production. A command-driven toolkit to audit, harden, and ship AI-generated codebases.",
-      "title": "solidify-cli",
-      "url": "https://pypi.org/project/solidify-cli/"
+      "summary": "Record and replay HTTP replies through your app's transport.",
+      "title": "evalmany-replay",
+      "url": "https://pypi.org/project/evalmany-replay/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:servercostindex-online",
+      "id": "pypi:evalmany-scorers",
       "metadata": {
-        "package_name": "servercostindex-online"
+        "package_name": "evalmany-scorers"
       },
-      "published_at": "Tue, 29 Dec 2026 14:37:03 GMT",
+      "published_at": "Tue, 29 Dec 2026 23:01:41 GMT",
       "raw": {
-        "author": "corrections@servercostindex.online",
-        "description": "Read-only, zero-dependency 15-second Day-1 Server & GPU Truth CLI (VPS oversell, Docker-UFW leaks, CUDA/vLLM preflight, TCO math).",
-        "guid": "https://pypi.org/project/servercostindex-online/",
-        "link": "https://pypi.org/project/servercostindex-online/",
-        "pubDate": "Tue, 29 Dec 2026 14:37:03 GMT",
-        "title": "servercostindex-online added to PyPI"
+        "description": "Deterministic scorers for evalmany evals.",
+        "guid": "https://pypi.org/project/evalmany-scorers/",
+        "link": "https://pypi.org/project/evalmany-scorers/",
+        "pubDate": "Tue, 29 Dec 2026 23:01:41 GMT",
+        "title": "evalmany-scorers added to PyPI"
       },
       "source": "pypi",
-      "summary": "Read-only, zero-dependency 15-second Day-1 Server & GPU Truth CLI (VPS oversell, Docker-UFW leaks, CUDA/vLLM preflight, TCO math).",
-      "title": "servercostindex-online",
-      "url": "https://pypi.org/project/servercostindex-online/"
+      "summary": "Deterministic scorers for evalmany evals.",
+      "title": "evalmany-scorers",
+      "url": "https://pypi.org/project/evalmany-scorers/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:barq",
+      "id": "pypi:tamper-lock",
       "metadata": {
-        "package_name": "barq"
+        "package_name": "tamper-lock"
       },
-      "published_at": "Tue, 29 Dec 2026 14:36:05 GMT",
+      "published_at": "Tue, 29 Dec 2026 22:59:21 GMT",
       "raw": {
-        "description": "High-speed hybrid Arabic diacritization (Tashkeel) engine",
-        "guid": "https://pypi.org/project/barq/",
-        "link": "https://pypi.org/project/barq/",
-        "pubDate": "Tue, 29 Dec 2026 14:36:05 GMT",
-        "title": "barq added to PyPI"
+        "author": "bas@nijho.lt",
+        "description": "A reactive macOS guard for unattended desktop sessions",
+        "guid": "https://pypi.org/project/tamper-lock/",
+        "link": "https://pypi.org/project/tamper-lock/",
+        "pubDate": "Tue, 29 Dec 2026 22:59:21 GMT",
+        "title": "tamper-lock added to PyPI"
       },
       "source": "pypi",
-      "summary": "High-speed hybrid Arabic diacritization (Tashkeel) engine",
-      "title": "barq",
-      "url": "https://pypi.org/project/barq/"
+      "summary": "A reactive macOS guard for unattended desktop sessions",
+      "title": "tamper-lock",
+      "url": "https://pypi.org/project/tamper-lock/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:photoai",
+      "id": "pypi:pyxbrz-scaler",
       "metadata": {
-        "package_name": "photoai"
+        "package_name": "pyxbrz-scaler"
       },
-      "published_at": "Tue, 29 Dec 2026 14:35:34 GMT",
+      "published_at": "Tue, 29 Dec 2026 22:59:03 GMT",
       "raw": {
-        "author": "support@photoai.company",
-        "description": "Official PhotoAI SDK and CLI: create, edit and render designs with the PhotoAI REST API and MCP server.",
-        "guid": "https://pypi.org/project/photoai/",
-        "link": "https://pypi.org/project/photoai/",
-        "pubDate": "Tue, 29 Dec 2026 14:35:34 GMT",
-        "title": "photoai added to PyPI"
+        "description": "Command-line xBRZ pixel-art image scaler",
+        "guid": "https://pypi.org/project/pyxbrz-scaler/",
+        "link": "https://pypi.org/project/pyxbrz-scaler/",
+        "pubDate": "Tue, 29 Dec 2026 22:59:03 GMT",
+        "title": "pyxbrz-scaler added to PyPI"
       },
       "source": "pypi",
-      "summary": "Official PhotoAI SDK and CLI: create, edit and render designs with the PhotoAI REST API and MCP server.",
-      "title": "photoai",
-      "url": "https://pypi.org/project/photoai/"
+      "summary": "Command-line xBRZ pixel-art image scaler",
+      "title": "pyxbrz-scaler",
+      "url": "https://pypi.org/project/pyxbrz-scaler/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:easner",
+      "id": "pypi:gluecksrad-online-wheel-picker",
       "metadata": {
-        "package_name": "easner"
+        "package_name": "gluecksrad-online-wheel-picker"
       },
-      "published_at": "Tue, 29 Dec 2026 14:35:14 GMT",
+      "published_at": "Tue, 29 Dec 2026 22:56:55 GMT",
       "raw": {
-        "description": "The Easner API for Python: Checkout, Banking and Connect.",
-        "guid": "https://pypi.org/project/easner/",
-        "link": "https://pypi.org/project/easner/",
-        "pubDate": "Tue, 29 Dec 2026 14:35:14 GMT",
-        "title": "easner added to PyPI"
+        "author": "umusab801@gmail.com",
+        "description": "A small wheel picker for random decisions, companion to Glücksrad Online (Berlin)",
+        "guid": "https://pypi.org/project/gluecksrad-online-wheel-picker/",
+        "link": "https://pypi.org/project/gluecksrad-online-wheel-picker/",
+        "pubDate": "Tue, 29 Dec 2026 22:56:55 GMT",
+        "title": "gluecksrad-online-wheel-picker added to PyPI"
       },
       "source": "pypi",
-      "summary": "The Easner API for Python: Checkout, Banking and Connect.",
-      "title": "easner",
-      "url": "https://pypi.org/project/easner/"
+      "summary": "A small wheel picker for random decisions, companion to Glücksrad Online (Berlin)",
+      "title": "gluecksrad-online-wheel-picker",
+      "url": "https://pypi.org/project/gluecksrad-online-wheel-picker/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:dirhive",
+      "id": "pypi:verdictan-cython",
       "metadata": {
-        "package_name": "dirhive"
+        "package_name": "verdictan-cython"
       },
-      "published_at": "Tue, 29 Dec 2026 14:32:16 GMT",
+      "published_at": "Tue, 29 Dec 2026 22:53:06 GMT",
       "raw": {
-        "description": "Self-hosted file manager and indexer for servers with large local disks",
-        "guid": "https://pypi.org/project/dirhive/",
-        "link": "https://pypi.org/project/dirhive/",
-        "pubDate": "Tue, 29 Dec 2026 14:32:16 GMT",
-        "title": "dirhive added to PyPI"
+        "description": "Cython bindings for the Verdictan gateway and API",
+        "guid": "https://pypi.org/project/verdictan-cython/",
+        "link": "https://pypi.org/project/verdictan-cython/",
+        "pubDate": "Tue, 29 Dec 2026 22:53:06 GMT",
+        "title": "verdictan-cython added to PyPI"
       },
       "source": "pypi",
-      "summary": "Self-hosted file manager and indexer for servers with large local disks",
-      "title": "dirhive",
-      "url": "https://pypi.org/project/dirhive/"
+      "summary": "Cython bindings for the Verdictan gateway and API",
+      "title": "verdictan-cython",
+      "url": "https://pypi.org/project/verdictan-cython/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:qodalis-cli-server-plugin-events-rabbitmq",
+      "id": "pypi:verdictan-hy",
       "metadata": {
-        "package_name": "qodalis-cli-server-plugin-events-rabbitmq"
+        "package_name": "verdictan-hy"
       },
-      "published_at": "Tue, 29 Dec 2026 14:31:12 GMT",
+      "published_at": "Tue, 29 Dec 2026 22:53:04 GMT",
       "raw": {
-        "author": "nicolae.lupei@qodalis.com",
-        "description": "Events over RabbitMQ for Qodalis CLI servers: signed CloudEvents, broadcast between copies and delivery groups with retry queues and dead letters in the broker",
-        "guid": "https://pypi.org/project/qodalis-cli-server-plugin-events-rabbitmq/",
-        "link": "https://pypi.org/project/qodalis-cli-server-plugin-events-rabbitmq/",
-        "pubDate": "Tue, 29 Dec 2026 14:31:12 GMT",
-        "title": "qodalis-cli-server-plugin-events-rabbitmq added to PyPI"
+        "description": "Hy bindings for the Verdictan gateway and API",
+        "guid": "https://pypi.org/project/verdictan-hy/",
+        "link": "https://pypi.org/project/verdictan-hy/",
+        "pubDate": "Tue, 29 Dec 2026 22:53:04 GMT",
+        "title": "verdictan-hy added to PyPI"
       },
       "source": "pypi",
-      "summary": "Events over RabbitMQ for Qodalis CLI servers: signed CloudEvents, broadcast between copies and delivery groups with retry queues and dead letters in the broker",
-      "title": "qodalis-cli-server-plugin-events-rabbitmq",
-      "url": "https://pypi.org/project/qodalis-cli-server-plugin-events-rabbitmq/"
+      "summary": "Hy bindings for the Verdictan gateway and API",
+      "title": "verdictan-hy",
+      "url": "https://pypi.org/project/verdictan-hy/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:aestiora-b2a",
+      "id": "pypi:verdictan-client",
       "metadata": {
-        "package_name": "aestiora-b2a"
+        "package_name": "verdictan-client"
       },
-      "published_at": "Tue, 29 Dec 2026 14:30:54 GMT",
+      "published_at": "Tue, 29 Dec 2026 22:53:02 GMT",
       "raw": {
-        "description": "Agent-readable B2A catalog and MCP server",
-        "guid": "https://pypi.org/project/aestiora-b2a/",
-        "link": "https://pypi.org/project/aestiora-b2a/",
-        "pubDate": "Tue, 29 Dec 2026 14:30:54 GMT",
-        "title": "aestiora-b2a added to PyPI"
+        "description": "Verdictan gateway and control-plane API client",
+        "guid": "https://pypi.org/project/verdictan-client/",
+        "link": "https://pypi.org/project/verdictan-client/",
+        "pubDate": "Tue, 29 Dec 2026 22:53:02 GMT",
+        "title": "verdictan-client added to PyPI"
       },
       "source": "pypi",
-      "summary": "Agent-readable B2A catalog and MCP server",
-      "title": "aestiora-b2a",
-      "url": "https://pypi.org/project/aestiora-b2a/"
+      "summary": "Verdictan gateway and control-plane API client",
+      "title": "verdictan-client",
+      "url": "https://pypi.org/project/verdictan-client/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:odoo-addon-sy-crm-phonecall-salesperson",
+      "id": "pypi:crawlora-yelp",
       "metadata": {
-        "package_name": "odoo-addon-sy-crm-phonecall-salesperson"
+        "package_name": "crawlora-yelp"
       },
-      "published_at": "Tue, 29 Dec 2026 14:30:52 GMT",
+      "published_at": "Tue, 29 Dec 2026 22:50:22 GMT",
       "raw": {
-        "description": "Assign a salesperson to CRM phone calls",
-        "guid": "https://pypi.org/project/odoo-addon-sy-crm-phonecall-salesperson/",
-        "link": "https://pypi.org/project/odoo-addon-sy-crm-phonecall-salesperson/",
-        "pubDate": "Tue, 29 Dec 2026 14:30:52 GMT",
-        "title": "odoo-addon-sy-crm-phonecall-salesperson added to PyPI"
+        "description": "Python client for Crawlora's hosted Yelp API. Access local business search, business details, reviews, menus, photos, and geocoding.",
+        "guid": "https://pypi.org/project/crawlora-yelp/",
+        "link": "https://pypi.org/project/crawlora-yelp/",
+        "pubDate": "Tue, 29 Dec 2026 22:50:22 GMT",
+        "title": "crawlora-yelp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Assign a salesperson to CRM phone calls",
-      "title": "odoo-addon-sy-crm-phonecall-salesperson",
-      "url": "https://pypi.org/project/odoo-addon-sy-crm-phonecall-salesperson/"
+      "summary": "Python client for Crawlora's hosted Yelp API. Access local business search, business details, reviews, menus, photos, and geocoding.",
+      "title": "crawlora-yelp",
+      "url": "https://pypi.org/project/crawlora-yelp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:llm-behavior-eval-unqover",
+      "id": "pypi:qqef",
       "metadata": {
-        "package_name": "llm-behavior-eval-unqover"
+        "package_name": "qqef"
       },
-      "published_at": "Tue, 29 Dec 2026 14:30:27 GMT",
+      "published_at": "Tue, 29 Dec 2026 22:49:55 GMT",
       "raw": {
-        "author": "dev@hirundo.io",
-        "description": "Free-text UNQOVER (bias in underspecified questions) as an Inspect benchmark.",
-        "guid": "https://pypi.org/project/llm-behavior-eval-unqover/",
-        "link": "https://pypi.org/project/llm-behavior-eval-unqover/",
-        "pubDate": "Tue, 29 Dec 2026 14:30:27 GMT",
-        "title": "llm-behavior-eval-unqover added to PyPI"
+        "description": "An opinionated QML formatter with sane line wrapping",
+        "guid": "https://pypi.org/project/qqef/",
+        "link": "https://pypi.org/project/qqef/",
+        "pubDate": "Tue, 29 Dec 2026 22:49:55 GMT",
+        "title": "qqef added to PyPI"
       },
       "source": "pypi",
-      "summary": "Free-text UNQOVER (bias in underspecified questions) as an Inspect benchmark.",
-      "title": "llm-behavior-eval-unqover",
-      "url": "https://pypi.org/project/llm-behavior-eval-unqover/"
+      "summary": "An opinionated QML formatter with sane line wrapping",
+      "title": "qqef",
+      "url": "https://pypi.org/project/qqef/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:wfg",
+      "id": "pypi:add-mcp",
       "metadata": {
-        "package_name": "wfg"
+        "package_name": "add-mcp"
       },
-      "published_at": "Tue, 29 Dec 2026 14:30:05 GMT",
+      "published_at": "Tue, 29 Dec 2026 22:49:38 GMT",
       "raw": {
-        "description": "Wait on GitHub events via push and coalesced digests instead of polling.",
-        "guid": "https://pypi.org/project/wfg/",
-        "link": "https://pypi.org/project/wfg/",
-        "pubDate": "Tue, 29 Dec 2026 14:30:05 GMT",
-        "title": "wfg added to PyPI"
+        "description": "Add Python, local and remote MCP servers to AI agents.",
+        "guid": "https://pypi.org/project/add-mcp/",
+        "link": "https://pypi.org/project/add-mcp/",
+        "pubDate": "Tue, 29 Dec 2026 22:49:38 GMT",
+        "title": "add-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Wait on GitHub events via push and coalesced digests instead of polling.",
-      "title": "wfg",
-      "url": "https://pypi.org/project/wfg/"
+      "summary": "Add Python, local and remote MCP servers to AI agents.",
+      "title": "add-mcp",
+      "url": "https://pypi.org/project/add-mcp/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51108917",
+      "metadata": {
+        "author": "GabeTurner06",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51108917",
+        "points": 1
+      },
+      "published_at": "2026-12-29T19:51:37Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "GabeTurner06"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "I loved how fast and easy it is to build in Desmos, but I kept running into a ceiling when I wanted to move those experiments to <em>Python</em> and learn how to build and show games machine learning projects.<p>So I built 3odesic (and the new library that powers it, threo), which brings a Desmos-style reactive canvas to <em>Python</em> running completely in the browser. Right out of the box you can:<p>- create beautiful, custom games and animations (check out &quot;Outliers&quot;)\n- build and train models with preinstalled ML primitives\n- import hundreds of libraries\n- save and share graphs with custom links\n- install threo locally and write in your own editor<p>Live app: <a href=\"https://3odesic.com\" rel=\"nofollow\">https://3odesic.com</a>\nGitHub repo: <a href=\"https://github.com/gabriel-turner2006-gif/3odesic\" rel=\"nofollow\">https://github.com/gabriel-turner2006-gif/3odesic</a><p>To run locally:<p>- pip install threo\n- threo my_script.py (use # %% to separate cells)"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Show HN: 3odesic – A Desmos-style, live <em>Python</em> playground in the browser"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://3odesic.com"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_GabeTurner06",
+          "story_51108917",
+          "show_hn"
+        ],
+        "author": "GabeTurner06",
+        "created_at": "2026-12-29T19:51:37Z",
+        "created_at_i": 1798573897,
+        "num_comments": 0,
+        "objectID": "51108917",
+        "points": 1,
+        "story_id": 51108917,
+        "story_text": "I loved how fast and easy it is to build in Desmos, but I kept running into a ceiling when I wanted to move those experiments to Python and learn how to build and show games machine learning projects.<p>So I built 3odesic (and the new library that powers it, threo), which brings a Desmos-style reactive canvas to Python running completely in the browser. Right out of the box you can:<p>- create beautiful, custom games and animations (check out &quot;Outliers&quot;)\n- build and train models with preinstalled ML primitives\n- import hundreds of libraries\n- save and share graphs with custom links\n- install threo locally and write in your own editor<p>Live app: <a href=\"https:&#x2F;&#x2F;3odesic.com\" rel=\"nofollow\">https:&#x2F;&#x2F;3odesic.com</a>\nGitHub repo: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;gabriel-turner2006-gif&#x2F;3odesic\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;gabriel-turner2006-gif&#x2F;3odesic</a><p>To run locally:<p>- pip install threo\n- threo my_script.py (use # %% to separate cells)",
+        "title": "Show HN: 3odesic – A Desmos-style, live Python playground in the browser",
+        "updated_at": "2026-12-29T19:57:01Z",
+        "url": "https://3odesic.com"
+      },
+      "source": "hackernews",
+      "summary": "I loved how fast and easy it is to build in Desmos, but I kept running into a ceiling when I wanted to move those experiments to Python and learn how to build and show games machine learning projects.<p>So I built 3odesic (and the new library that powers it, threo), which brings a Desmos-style reactive canvas to Python running completely in the browser. Right out of the box you can:<p>- create beautiful, custom games and animations (check out &quot;Outliers&quot;)\n- build and train models with preinstalled ML primitives\n- import hundreds of libraries\n- save and share graphs with custom links\n- install threo locally and write in your own editor<p>Live app: <a href=\"https:&#x2F;&#x2F;3odesic.com\" rel=\"nofollow\">https:&#x2F;&#x2F;3odesic.com</a>\nGitHub repo: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;gabriel-turner2006-gif&#x2F;3odesic\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;gabriel-turner2006-gif&#x2F;3odesic</a><p>To run locally:<p>- pip install threo\n- threo my_script.py (use # %% to separate cells)",
+      "title": "Show HN: 3odesic – A Desmos-style, live Python playground in the browser",
+      "url": "https://3odesic.com"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51105902",
+      "metadata": {
+        "author": "kimitonatsu",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51105902",
+        "points": 3
+      },
+      "published_at": "2026-12-29T16:23:10Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "kimitonatsu"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Pronunciada is an open source, offline pronunciation scoring model that runs on CPU in 31 MB. We just pushed 2.0 and it's probably finally ready to share here!<p>You can try it in your browser at <a href=\"https://pronunciada.dev/\" rel=\"nofollow\">https://pronunciada.dev/</a> (runs locally in WebAssembly, no audio gets uploaded).<p>We originally started building this for Moglearn because we didn't want to pay Azure or Chivox per request or send user recordings to a cloud API just to grade a sentence. Existing open source models were either way too big or too slow on CPU, so we kept stripping things down to see how small we could get it without killing accuracy.<p>The core weights are 31 MB: our 10 MB forced aligner (Ciada), a 20 MB scoring model built from the later layers of ZIPA, and tiny adapters for each language. On an M3 Pro CPU it runs in about 34 ms per sentence (97x real time, or 327x batched), and an earlier build ran in 84 ms on an iPhone 17 Pro Max. No GPU needed. Total size on disk is 114 MB with all 35 languages and dictionaries bundled. Works in <em>Python</em> (pip install pronunciada), C/C++, WASM/Node, Docker, and Pipecat.<p>10 languages have their own dictionaries and models right now (EN, ZH, JA, ES, FR, DE, IT, PT-BR, RU, KO) with checks for things like Mandarin tones, word stress, and Japanese vowel length. The other 25 run off spelling rules.<p>In our tests against Azure, Chivox, OpenPronounce, TonePerfect, and Lingolix, it won 119 out of 163 paired comparisons with 0 losses (44 ties), and beat Azure on all 10 core languages when we swapped a single sound in the transcript. Worth mentioning that we trained on other splits of speechocean762 and OMPAL, so it has seen those raters before while the commercial APIs ran cold.<p>Code is Apache 2.0 (ZIPA base is CC BY 4.0, and the IT/PT/RU Wiktionary dictionaries are CC BY-SA).<p>If you give the demo a try and manage to break it or get a weird score on your accent, let us know. Happy to answer questions!"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Pronunciada, offline pronunciation scoring in 31 MB (35 languages)"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/moglearn/pronunciada"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_kimitonatsu",
+          "story_51105902",
+          "show_hn"
+        ],
+        "author": "kimitonatsu",
+        "children": [
+          51106520,
+          51107655
+        ],
+        "created_at": "2026-12-29T16:23:10Z",
+        "created_at_i": 1798561390,
+        "num_comments": 1,
+        "objectID": "51105902",
+        "points": 3,
+        "story_id": 51105902,
+        "story_text": "Pronunciada is an open source, offline pronunciation scoring model that runs on CPU in 31 MB. We just pushed 2.0 and it&#x27;s probably finally ready to share here!<p>You can try it in your browser at <a href=\"https:&#x2F;&#x2F;pronunciada.dev&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;pronunciada.dev&#x2F;</a> (runs locally in WebAssembly, no audio gets uploaded).<p>We originally started building this for Moglearn because we didn&#x27;t want to pay Azure or Chivox per request or send user recordings to a cloud API just to grade a sentence. Existing open source models were either way too big or too slow on CPU, so we kept stripping things down to see how small we could get it without killing accuracy.<p>The core weights are 31 MB: our 10 MB forced aligner (Ciada), a 20 MB scoring model built from the later layers of ZIPA, and tiny adapters for each language. On an M3 Pro CPU it runs in about 34 ms per sentence (97x real time, or 327x batched), and an earlier build ran in 84 ms on an iPhone 17 Pro Max. No GPU needed. Total size on disk is 114 MB with all 35 languages and dictionaries bundled. Works in Python (pip install pronunciada), C&#x2F;C++, WASM&#x2F;Node, Docker, and Pipecat.<p>10 languages have their own dictionaries and models right now (EN, ZH, JA, ES, FR, DE, IT, PT-BR, RU, KO) with checks for things like Mandarin tones, word stress, and Japanese vowel length. The other 25 run off spelling rules.<p>In our tests against Azure, Chivox, OpenPronounce, TonePerfect, and Lingolix, it won 119 out of 163 paired comparisons with 0 losses (44 ties), and beat Azure on all 10 core languages when we swapped a single sound in the transcript. Worth mentioning that we trained on other splits of speechocean762 and OMPAL, so it has seen those raters before while the commercial APIs ran cold.<p>Code is Apache 2.0 (ZIPA base is CC BY 4.0, and the IT&#x2F;PT&#x2F;RU Wiktionary dictionaries are CC BY-SA).<p>If you give the demo a try and manage to break it or get a weird score on your accent, let us know. Happy to answer questions!",
+        "title": "Show HN: Pronunciada, offline pronunciation scoring in 31 MB (35 languages)",
+        "updated_at": "2026-12-29T19:00:34Z",
+        "url": "https://github.com/moglearn/pronunciada"
+      },
+      "source": "hackernews",
+      "summary": "Pronunciada is an open source, offline pronunciation scoring model that runs on CPU in 31 MB. We just pushed 2.0 and it&#x27;s probably finally ready to share here!<p>You can try it in your browser at <a href=\"https:&#x2F;&#x2F;pronunciada.dev&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;pronunciada.dev&#x2F;</a> (runs locally in WebAssembly, no audio gets uploaded).<p>We originally started building this for Moglearn because we didn&#x27;t want to pay Azure or Chivox per request or send user recordings to a cloud API just to grade a sentence. Existing open source models were either way too big or too slow on CPU, so we kept stripping things down to see how small we could get it without killing accuracy.<p>The core weights are 31 MB: our 10 MB forced aligner (Ciada), a 20 MB scoring model built from the later layers of ZIPA, and tiny adapters for each language. On an M3 Pro CPU it runs in about 34 ms per sentence (97x real time, or 327x batched), and an earlier build ran in 84 ms on an iPhone 17 Pro Max. No GPU needed. Total size on disk is 114 MB with all 35 languages and dictionaries bundled. Works in Python (pip install pronunciada), C&#x2F;C++, WASM&#x2F;Node, Docker, and Pipecat.<p>10 languages have their own dictionaries and models right now (EN, ZH, JA, ES, FR, DE, IT, PT-BR, RU, KO) with checks for things like Mandarin tones, word stress, and Japanese vowel length. The other 25 run off spelling rules.<p>In our tests against Azure, Chivox, OpenPronounce, TonePerfect, and Lingolix, it won 119 out of 163 paired comparisons with 0 losses (44 ties), and beat Azure on all 10 core languages when we swapped a single sound in the transcript. Worth mentioning that we trained on other splits of speechocean762 and OMPAL, so it has seen those raters before while the commercial APIs ran cold.<p>Code is Apache 2.0 (ZIPA base is CC BY 4.0, and the IT&#x2F;PT&#x2F;RU Wiktionary dictionaries are CC BY-SA).<p>If you give the demo a try and manage to break it or get a weird score on your accent, let us know. Happy to answer questions!",
+      "title": "Show HN: Pronunciada, offline pronunciation scoring in 31 MB (35 languages)",
+      "url": "https://github.com/moglearn/pronunciada"
     },
     {
       "analysis": {
@@ -462,7 +592,7 @@
         "author": "seedts",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=51102639",
-        "points": 2
+        "points": 3
       },
       "published_at": "2026-12-29T12:27:09Z",
       "raw": {
@@ -502,11 +632,11 @@
         "created_at_i": 1798547229,
         "num_comments": 0,
         "objectID": "51102639",
-        "points": 2,
+        "points": 3,
         "story_id": 51102639,
         "story_text": "Hey HN, I&#x27;m building a new kind of graph-based coding environment inspired by smalltalk. It currently supports Python and Js&#x2F;Ts and rust will be available in next release.<p>It indexes your codebase, gives each folder, file, class and function an ID, and makes them nodes, You can attach task and docs (markdown or HTML) to any of them.<p>It also builds a call tree with static analysis. I use ty&#x2F;ruff for python and tsrs for Js&#x2F;Ts, On top of that I built a context tracker for a call resolver, so it can be context-sensitive. When the same function calls different things in different places, the tree shows the call for the path you&#x27;re looking at. This makes the call tree similar to how the code in production, Like in Smalltalk, you can read and navigate your codebase as if its&#x27;s running.<p>All of this is saved as files in your repo, so you can share it with your team with git.<p>- Intro video: <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;mfzPQroiAvY\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;mfzPQroiAvY</a><p>- How to use it (focus on one function, edit just its slice of code, and add docs to it): <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;RbhJRPWlEdg\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;RbhJRPWlEdg</a><p>- step by step Walkthrough : <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;oHffaoqggZM\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;oHffaoqggZM</a><p>- Html docs with animated diagram: <a href=\"https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=Pb_57L2aFGQ\" rel=\"nofollow\">https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=Pb_57L2aFGQ</a>",
         "title": "Show HN: V-NOC, a graph-based coding environment inspired by Smalltalk",
-        "updated_at": "2026-12-29T14:03:00Z",
+        "updated_at": "2026-12-29T18:09:02Z",
         "url": "https://www.vnoc.dev/"
       },
       "source": "hackernews",
@@ -682,6 +812,7 @@
         "children": [
           51096520,
           51098272,
+          51108479,
           51098291
         ],
         "created_at": "2026-12-28T23:13:39Z",
@@ -692,7 +823,7 @@
         "story_id": 51096102,
         "story_text": "I&#x27;ve never before gotten a refusal for anything, including network protocol reverse engineering and other things that would be considered taboo these days. Today I got three, all flagged for cybersecurity (with a helpful nudge to sign up for the trusted whatever program.)<p>- Investigate deadlock potential arising from manual lock calls through moderately sized pl&#x2F;pgsql program<p>- Investigate race condition resulting in duplicate records<p>- Investigate connection pool exhaustion condition with prisma client<p>Pretty much won&#x27;t do anything with a database beyond writing shockingly poor SQL. I haven&#x27;t done much in the database space with the models, but I&#x27;m doing an assessment of a large codebase and I figured it&#x27;d be helpful to cut through the noise.<p>This is either textbook or docs stuff. Look at resource acquisition and release order. Read the config and compare it to the reference. It&#x27;s truly horrible. Is there a new safety layer that just doesn&#x27;t understand database architecture stuff? Did my account get nerfed by the flags (because the damn thing is writing a custom numeric `round` function)? Or are OpenAI models just not capable of routine database work beyond using ORMs in javascript and python?<p>I care because it was helpful for a few days, and then poof, and I&#x27;m still on the hook for the bill. Some switch seems to have been flipped, but it&#x27;s all a big secret.",
         "title": "Ask HN: OpenAI Sol 6.2 (codex) refusal for mundane database tasks. Normal?",
-        "updated_at": "2026-12-29T13:43:46Z"
+        "updated_at": "2026-12-29T19:21:32Z"
       },
       "source": "hackernews",
       "summary": "I&#x27;ve never before gotten a refusal for anything, including network protocol reverse engineering and other things that would be considered taboo these days. Today I got three, all flagged for cybersecurity (with a helpful nudge to sign up for the trusted whatever program.)<p>- Investigate deadlock potential arising from manual lock calls through moderately sized pl&#x2F;pgsql program<p>- Investigate race condition resulting in duplicate records<p>- Investigate connection pool exhaustion condition with prisma client<p>Pretty much won&#x27;t do anything with a database beyond writing shockingly poor SQL. I haven&#x27;t done much in the database space with the models, but I&#x27;m doing an assessment of a large codebase and I figured it&#x27;d be helpful to cut through the noise.<p>This is either textbook or docs stuff. Look at resource acquisition and release order. Read the config and compare it to the reference. It&#x27;s truly horrible. Is there a new safety layer that just doesn&#x27;t understand database architecture stuff? Did my account get nerfed by the flags (because the damn thing is writing a custom numeric `round` function)? Or are OpenAI models just not capable of routine database work beyond using ORMs in javascript and python?<p>I care because it was helpful for a few days, and then poof, and I&#x27;m still on the hook for the bill. Some switch seems to have been flipped, but it&#x27;s all a big secret.",
@@ -707,7 +838,7 @@
       "id": "hackernews:51095001",
       "metadata": {
         "author": "json_bourne_",
-        "comments": 11,
+        "comments": 12,
         "hn_url": "https://news.ycombinator.com/item?id=51095001",
         "points": 12
       },
@@ -748,13 +879,13 @@
         ],
         "created_at": "2026-12-28T21:52:42Z",
         "created_at_i": 1798494762,
-        "num_comments": 11,
+        "num_comments": 12,
         "objectID": "51095001",
         "points": 12,
         "story_id": 51095001,
         "story_text": "I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network.<p>After Omegle shut down, many alternatives added accounts, subscriptions or ads. And even a perfect one would still depend on one person or company to keep it running.<p>So I decided to build one where even if I shut down my website tomorrow, people could continue using the network.<p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;domegle&#x2F;domegle\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;domegle&#x2F;domegle</a><p>You don&#x27;t need to register or log in to use Domegle.<p>Domegle features<p>1. Random video chat – Connect with random strangers, exchange text messages and skip to the next person, just like the original Omegle.<p>2. Decentralized matchmaking – Each client maintains its own directory of peers and independently searches for someone to connect with. There&#x27;s no central matchmaking server.<p>3. Peer-to-peer communication – I&#x27;m using Iroh for peer discovery, matchmaking and signaling, and WebRTC for audio, video and text communication.<p>4. Cross-platform support – Currently, there are three implementations.\n   - Web – Rust, WebAssembly and JavaScript\n   - Desktop – Python and PySide6\n   - Android – Kotlin and Jetpack Compose<p>5. Self-hosting – Anyone can host their own version of the website, run a bootstrap node, or host their own Iroh relays, DNS and STUN&#x2F;TURN servers.<p>Anybody can host the website, and still connect with someone using your Android application or another person&#x27;s desktop client. You could technically have a hundred different websites running Domegle, all sharing the same pool of strangers.<p>No accounts, no ads, no subscriptions, and no built-in usage analytics.<p>The project is licensed under AGPL-3.0.<p>Domegle is 18+ only. There&#x27;s currently no moderation, reporting or content filtering. I&#x27;d love to hear your thoughts on the implementation and the idea in general. Please share any problems you encounter or suggestions you have in the replies or on GitHub.<p>Happy to answer any questions.",
         "title": "Show HN: Domegle – A decentralized, open-source Omegle alternative",
-        "updated_at": "2026-12-29T13:34:31Z"
+        "updated_at": "2026-12-29T16:34:45Z"
       },
       "source": "hackernews",
       "summary": "I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network.<p>After Omegle shut down, many alternatives added accounts, subscriptions or ads. And even a perfect one would still depend on one person or company to keep it running.<p>So I decided to build one where even if I shut down my website tomorrow, people could continue using the network.<p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;domegle&#x2F;domegle\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;domegle&#x2F;domegle</a><p>You don&#x27;t need to register or log in to use Domegle.<p>Domegle features<p>1. Random video chat – Connect with random strangers, exchange text messages and skip to the next person, just like the original Omegle.<p>2. Decentralized matchmaking – Each client maintains its own directory of peers and independently searches for someone to connect with. There&#x27;s no central matchmaking server.<p>3. Peer-to-peer communication – I&#x27;m using Iroh for peer discovery, matchmaking and signaling, and WebRTC for audio, video and text communication.<p>4. Cross-platform support – Currently, there are three implementations.\n   - Web – Rust, WebAssembly and JavaScript\n   - Desktop – Python and PySide6\n   - Android – Kotlin and Jetpack Compose<p>5. Self-hosting – Anyone can host their own version of the website, run a bootstrap node, or host their own Iroh relays, DNS and STUN&#x2F;TURN servers.<p>Anybody can host the website, and still connect with someone using your Android application or another person&#x27;s desktop client. You could technically have a hundred different websites running Domegle, all sharing the same pool of strangers.<p>No accounts, no ads, no subscriptions, and no built-in usage analytics.<p>The project is licensed under AGPL-3.0.<p>Domegle is 18+ only. There&#x27;s currently no moderation, reporting or content filtering. I&#x27;d love to hear your thoughts on the implementation and the idea in general. Please share any problems you encounter or suggestions you have in the replies or on GitHub.<p>Happy to answer any questions.",
@@ -771,7 +902,7 @@
         "author": "freelaptops",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=51094846",
-        "points": 2
+        "points": 3
       },
       "published_at": "2026-12-28T21:43:04Z",
       "raw": {
@@ -808,10 +939,10 @@
         "created_at_i": 1798494184,
         "num_comments": 0,
         "objectID": "51094846",
-        "points": 2,
+        "points": 3,
         "story_id": 51094846,
         "title": "Bare-metal GPS: From Python to FPGA [video]",
-        "updated_at": "2026-12-28T22:16:14Z",
+        "updated_at": "2026-12-29T16:55:14Z",
         "url": "https://media.ccc.de/v/40c3-3162-bare-metal-gps-hello-satellite-learning-signal-processing-in-python-all-the-way-down-to-the-fpga"
       },
       "source": "hackernews",
@@ -1189,7 +1320,7 @@
       "id": "hackernews:51081279",
       "metadata": {
         "author": "cnmon",
-        "comments": 1,
+        "comments": 2,
         "hn_url": "https://news.ycombinator.com/item?id=51081279",
         "points": 4
       },
@@ -1232,13 +1363,13 @@
         ],
         "created_at": "2026-12-28T03:24:17Z",
         "created_at_i": 1798428257,
-        "num_comments": 1,
+        "num_comments": 2,
         "objectID": "51081279",
         "points": 4,
         "story_id": 51081279,
         "story_text": "Personally, I prefer LuaJIT’s FFI over Python’s C bindings. With LuaJIT, the code is closer to C.<p>PyTorch is mature and has a large ecosystem, however Snowmoon keeps things scrappy and gives developers more control over the internals.<p>Consider this an experimental toy.",
         "title": "Show HN: Snowmoon – A machine learning framework in LuaJIT",
-        "updated_at": "2026-12-28T22:35:28Z",
+        "updated_at": "2026-12-29T19:48:30Z",
         "url": "https://github.com/snowmoonml/snowmoonml"
       },
       "source": "hackernews",
@@ -1531,129 +1662,6 @@
       "summary": "",
       "title": "Local-first 5-agent hypothesis loop for Obsidian, pure Python stdlib",
       "url": "https://github.com/jmeitz-claw/hypothesis-swarm-obsidian"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51077334",
-      "metadata": {
-        "author": "Bluestein",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=51077334",
-        "points": 3
-      },
-      "published_at": "2026-12-27T19:37:27Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Bluestein"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "trackio is a lightweight, free experiment tracking <em>Python</em> library"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://huggingface.co/docs/trackio/index"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_Bluestein",
-          "story_51077334"
-        ],
-        "author": "Bluestein",
-        "children": [
-          51077531
-        ],
-        "created_at": "2026-12-27T19:37:27Z",
-        "created_at_i": 1798400247,
-        "num_comments": 1,
-        "objectID": "51077334",
-        "points": 3,
-        "story_id": 51077334,
-        "title": "trackio is a lightweight, free experiment tracking Python library",
-        "updated_at": "2026-12-28T03:41:41Z",
-        "url": "https://huggingface.co/docs/trackio/index"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "trackio is a lightweight, free experiment tracking Python library",
-      "url": "https://huggingface.co/docs/trackio/index"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51074767",
-      "metadata": {
-        "author": "DigitalDynosaur",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=51074767",
-        "points": 1
-      },
-      "published_at": "2026-12-27T15:25:04Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "DigitalDynosaur"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Yeufonic is a web app to generate music and optionally video. The user can put in as much or as little of their own talent as they wish. I wrote this as a previously active Suno user who is also a songwriter and got fed up with the limitations, and basically wanted something I could run locally and without any arbitrary restrictions. It's since been expanded to offer things like karaoke, music videos, and audio processing, and yue2.cpp for those who don't like the idea of ComfyUI as the engine (I partly wanted to create Yeufonic as I also don't like ComfyUI's spaghetti wiring paradigm).<p>Mostly written in <em>Python</em> at the backend and RUST for audio DSP.<p>YuE2 itself is a pretty cool song generator but it was a bit limiting in output. Yeufonic has various features to push the audio generation away from generic repetitive loops. It can get pretty wacky if pushed all the way, which I guess some people may still tap their feet to. You can also modify the score via MIDI/piano roll/ABC if you wanted to get into the weeds.<p>Music video examples: <a href=\"https://yeufonic.com/videos/\" rel=\"nofollow\">https://yeufonic.com/videos/</a>\nAudio examples: <a href=\"https://yeufonic.com/examples/\" rel=\"nofollow\">https://yeufonic.com/examples/</a><p>Hardware &amp; licensing:<p>- Runs on Windows, Linux with NVIDIA GPU (native installers or Docker), and macOS (Apple Silicon via Metal, though slower than NVIDIA).<p>- The code is available for free non-commercial personal use like the upstream YuE2 weights, which are CC BY-NC 4.0."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Yeufonic – Local AI music studio with an editable score (YuE2)"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/yeufonic/yeufonic"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_DigitalDynosaur",
-          "story_51074767",
-          "show_hn"
-        ],
-        "author": "DigitalDynosaur",
-        "children": [
-          51074840
-        ],
-        "created_at": "2026-12-27T15:25:04Z",
-        "created_at_i": 1798385104,
-        "num_comments": 1,
-        "objectID": "51074767",
-        "points": 1,
-        "story_id": 51074767,
-        "story_text": "Yeufonic is a web app to generate music and optionally video. The user can put in as much or as little of their own talent as they wish. I wrote this as a previously active Suno user who is also a songwriter and got fed up with the limitations, and basically wanted something I could run locally and without any arbitrary restrictions. It&#x27;s since been expanded to offer things like karaoke, music videos, and audio processing, and yue2.cpp for those who don&#x27;t like the idea of ComfyUI as the engine (I partly wanted to create Yeufonic as I also don&#x27;t like ComfyUI&#x27;s spaghetti wiring paradigm).<p>Mostly written in Python at the backend and RUST for audio DSP.<p>YuE2 itself is a pretty cool song generator but it was a bit limiting in output. Yeufonic has various features to push the audio generation away from generic repetitive loops. It can get pretty wacky if pushed all the way, which I guess some people may still tap their feet to. You can also modify the score via MIDI&#x2F;piano roll&#x2F;ABC if you wanted to get into the weeds.<p>Music video examples: <a href=\"https:&#x2F;&#x2F;yeufonic.com&#x2F;videos&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;yeufonic.com&#x2F;videos&#x2F;</a>\nAudio examples: <a href=\"https:&#x2F;&#x2F;yeufonic.com&#x2F;examples&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;yeufonic.com&#x2F;examples&#x2F;</a><p>Hardware &amp; licensing:<p>- Runs on Windows, Linux with NVIDIA GPU (native installers or Docker), and macOS (Apple Silicon via Metal, though slower than NVIDIA).<p>- The code is available for free non-commercial personal use like the upstream YuE2 weights, which are CC BY-NC 4.0.",
-        "title": "Show HN: Yeufonic – Local AI music studio with an editable score (YuE2)",
-        "updated_at": "2026-12-27T15:53:53Z",
-        "url": "https://github.com/yeufonic/yeufonic"
-      },
-      "source": "hackernews",
-      "summary": "Yeufonic is a web app to generate music and optionally video. The user can put in as much or as little of their own talent as they wish. I wrote this as a previously active Suno user who is also a songwriter and got fed up with the limitations, and basically wanted something I could run locally and without any arbitrary restrictions. It&#x27;s since been expanded to offer things like karaoke, music videos, and audio processing, and yue2.cpp for those who don&#x27;t like the idea of ComfyUI as the engine (I partly wanted to create Yeufonic as I also don&#x27;t like ComfyUI&#x27;s spaghetti wiring paradigm).<p>Mostly written in Python at the backend and RUST for audio DSP.<p>YuE2 itself is a pretty cool song generator but it was a bit limiting in output. Yeufonic has various features to push the audio generation away from generic repetitive loops. It can get pretty wacky if pushed all the way, which I guess some people may still tap their feet to. You can also modify the score via MIDI&#x2F;piano roll&#x2F;ABC if you wanted to get into the weeds.<p>Music video examples: <a href=\"https:&#x2F;&#x2F;yeufonic.com&#x2F;videos&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;yeufonic.com&#x2F;videos&#x2F;</a>\nAudio examples: <a href=\"https:&#x2F;&#x2F;yeufonic.com&#x2F;examples&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;yeufonic.com&#x2F;examples&#x2F;</a><p>Hardware &amp; licensing:<p>- Runs on Windows, Linux with NVIDIA GPU (native installers or Docker), and macOS (Apple Silicon via Metal, though slower than NVIDIA).<p>- The code is available for free non-commercial personal use like the upstream YuE2 weights, which are CC BY-NC 4.0.",
-      "title": "Show HN: Yeufonic – Local AI music studio with an editable score (YuE2)",
-      "url": "https://github.com/yeufonic/yeufonic"
     },
     {
       "analysis": {
@@ -2166,7 +2174,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-29T14:50:36.853112+00:00",
+  "generated_at": "2026-12-29T23:21:05.073788+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
