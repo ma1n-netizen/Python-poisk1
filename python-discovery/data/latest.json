@@ -12,444 +12,849 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:tracetape",
+      "id": "pypi:evalmany-report-otel",
       "metadata": {
-        "package_name": "tracetape"
+        "package_name": "evalmany-report-otel"
       },
-      "published_at": "Wed, 30 Dec 2026 11:50:47 GMT",
+      "published_at": "Wed, 30 Dec 2026 23:15:44 GMT",
       "raw": {
-        "description": "Record agent traces once. Replay offline. Diff behavior.",
-        "guid": "https://pypi.org/project/tracetape/",
-        "link": "https://pypi.org/project/tracetape/",
-        "pubDate": "Wed, 30 Dec 2026 11:50:47 GMT",
-        "title": "tracetape added to PyPI"
+        "description": "Send evalmany eval runs as OpenTelemetry spans through your app's own tracer provider.",
+        "guid": "https://pypi.org/project/evalmany-report-otel/",
+        "link": "https://pypi.org/project/evalmany-report-otel/",
+        "pubDate": "Wed, 30 Dec 2026 23:15:44 GMT",
+        "title": "evalmany-report-otel added to PyPI"
       },
       "source": "pypi",
-      "summary": "Record agent traces once. Replay offline. Diff behavior.",
-      "title": "tracetape",
-      "url": "https://pypi.org/project/tracetape/"
+      "summary": "Send evalmany eval runs as OpenTelemetry spans through your app's own tracer provider.",
+      "title": "evalmany-report-otel",
+      "url": "https://pypi.org/project/evalmany-report-otel/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:reductq",
+      "id": "pypi:evalmany-report-mlflow",
       "metadata": {
-        "package_name": "reductq"
+        "package_name": "evalmany-report-mlflow"
       },
-      "published_at": "Wed, 30 Dec 2026 11:50:29 GMT",
+      "published_at": "Wed, 30 Dec 2026 23:15:37 GMT",
       "raw": {
-        "description": "Embedded query engine for robot and physical AI data. Early release: time alignment only.",
-        "guid": "https://pypi.org/project/reductq/",
-        "link": "https://pypi.org/project/reductq/",
-        "pubDate": "Wed, 30 Dec 2026 11:50:29 GMT",
-        "title": "reductq added to PyPI"
+        "description": "Send evalmany eval runs to MLflow (open source or Databricks) with the standard library only.",
+        "guid": "https://pypi.org/project/evalmany-report-mlflow/",
+        "link": "https://pypi.org/project/evalmany-report-mlflow/",
+        "pubDate": "Wed, 30 Dec 2026 23:15:37 GMT",
+        "title": "evalmany-report-mlflow added to PyPI"
       },
       "source": "pypi",
-      "summary": "Embedded query engine for robot and physical AI data. Early release: time alignment only.",
-      "title": "reductq",
-      "url": "https://pypi.org/project/reductq/"
+      "summary": "Send evalmany eval runs to MLflow (open source or Databricks) with the standard library only.",
+      "title": "evalmany-report-mlflow",
+      "url": "https://pypi.org/project/evalmany-report-mlflow/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:watchtower-ai",
+      "id": "pypi:wallet-tools-mcp",
       "metadata": {
-        "package_name": "watchtower-ai"
+        "package_name": "wallet-tools-mcp"
       },
-      "published_at": "Wed, 30 Dec 2026 11:49:55 GMT",
+      "published_at": "Wed, 30 Dec 2026 23:15:37 GMT",
       "raw": {
-        "author": "info@bastionlabsecurity.com",
-        "description": "Zero-dependency CLI scanner for Shadow AI, model checkpoints, MCP server configs, and hardcoded AI secrets.",
-        "guid": "https://pypi.org/project/watchtower-ai/",
-        "link": "https://pypi.org/project/watchtower-ai/",
-        "pubDate": "Wed, 30 Dec 2026 11:49:55 GMT",
-        "title": "watchtower-ai added to PyPI"
+        "description": "None",
+        "guid": "https://pypi.org/project/wallet-tools-mcp/",
+        "link": "https://pypi.org/project/wallet-tools-mcp/",
+        "pubDate": "Wed, 30 Dec 2026 23:15:37 GMT",
+        "title": "wallet_tools_mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency CLI scanner for Shadow AI, model checkpoints, MCP server configs, and hardcoded AI secrets.",
-      "title": "watchtower-ai",
-      "url": "https://pypi.org/project/watchtower-ai/"
+      "summary": "None",
+      "title": "wallet-tools-mcp",
+      "url": "https://pypi.org/project/wallet-tools-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:mantissa-gru",
+      "id": "pypi:okx-wallet-mcp",
       "metadata": {
-        "package_name": "mantissa-gru"
+        "package_name": "okx-wallet-mcp"
       },
-      "published_at": "Wed, 30 Dec 2026 11:45:52 GMT",
+      "published_at": "Wed, 30 Dec 2026 23:15:33 GMT",
       "raw": {
-        "description": "A gated recurrent unit (GRU) and a character-level language model on the mantissa C engine",
-        "guid": "https://pypi.org/project/mantissa-gru/",
-        "link": "https://pypi.org/project/mantissa-gru/",
-        "pubDate": "Wed, 30 Dec 2026 11:45:52 GMT",
-        "title": "mantissa-gru added to PyPI"
+        "description": "None",
+        "guid": "https://pypi.org/project/okx-wallet-mcp/",
+        "link": "https://pypi.org/project/okx-wallet-mcp/",
+        "pubDate": "Wed, 30 Dec 2026 23:15:33 GMT",
+        "title": "okx_wallet_mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "A gated recurrent unit (GRU) and a character-level language model on the mantissa C engine",
-      "title": "mantissa-gru",
-      "url": "https://pypi.org/project/mantissa-gru/"
+      "summary": "None",
+      "title": "okx-wallet-mcp",
+      "url": "https://pypi.org/project/okx-wallet-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:subactor-twin-graph",
+      "id": "pypi:phantom-wallet-mcp",
       "metadata": {
-        "package_name": "subactor-twin-graph"
+        "package_name": "phantom-wallet-mcp"
       },
-      "published_at": "Wed, 30 Dec 2026 11:44:54 GMT",
+      "published_at": "Wed, 30 Dec 2026 23:15:29 GMT",
       "raw": {
-        "description": "Review conditional dependency graphs against offline evidence snapshots",
-        "guid": "https://pypi.org/project/subactor-twin-graph/",
-        "link": "https://pypi.org/project/subactor-twin-graph/",
-        "pubDate": "Wed, 30 Dec 2026 11:44:54 GMT",
-        "title": "subactor-twin-graph added to PyPI"
+        "description": "None",
+        "guid": "https://pypi.org/project/phantom-wallet-mcp/",
+        "link": "https://pypi.org/project/phantom-wallet-mcp/",
+        "pubDate": "Wed, 30 Dec 2026 23:15:29 GMT",
+        "title": "phantom_wallet_mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Review conditional dependency graphs against offline evidence snapshots",
-      "title": "subactor-twin-graph",
-      "url": "https://pypi.org/project/subactor-twin-graph/"
+      "summary": "None",
+      "title": "phantom-wallet-mcp",
+      "url": "https://pypi.org/project/phantom-wallet-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:mantissa-rnn",
+      "id": "pypi:metamask-wallet-mcp",
       "metadata": {
-        "package_name": "mantissa-rnn"
+        "package_name": "metamask-wallet-mcp"
       },
-      "published_at": "Wed, 30 Dec 2026 11:43:44 GMT",
+      "published_at": "Wed, 30 Dec 2026 23:14:25 GMT",
       "raw": {
-        "description": "A simple recurrent network and a character-level language model on the mantissa C engine",
-        "guid": "https://pypi.org/project/mantissa-rnn/",
-        "link": "https://pypi.org/project/mantissa-rnn/",
-        "pubDate": "Wed, 30 Dec 2026 11:43:44 GMT",
-        "title": "mantissa-rnn added to PyPI"
+        "description": "None",
+        "guid": "https://pypi.org/project/metamask-wallet-mcp/",
+        "link": "https://pypi.org/project/metamask-wallet-mcp/",
+        "pubDate": "Wed, 30 Dec 2026 23:14:25 GMT",
+        "title": "metamask_wallet_mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "A simple recurrent network and a character-level language model on the mantissa C engine",
-      "title": "mantissa-rnn",
-      "url": "https://pypi.org/project/mantissa-rnn/"
+      "summary": "None",
+      "title": "metamask-wallet-mcp",
+      "url": "https://pypi.org/project/metamask-wallet-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:fastapi-saml2-client",
+      "id": "pypi:wagtail-birchseek",
       "metadata": {
-        "package_name": "fastapi-saml2-client"
+        "package_name": "wagtail-birchseek"
       },
-      "published_at": "Wed, 30 Dec 2026 11:36:54 GMT",
+      "published_at": "Wed, 30 Dec 2026 23:12:34 GMT",
       "raw": {
-        "author": "adamkadaban@gmail.com",
-        "description": "SAML 2.0 single sign-on for FastAPI",
-        "guid": "https://pypi.org/project/fastapi-saml2-client/",
-        "link": "https://pypi.org/project/fastapi-saml2-client/",
-        "pubDate": "Wed, 30 Dec 2026 11:36:54 GMT",
-        "title": "fastapi-saml2-client added to PyPI"
+        "author": "contact@birchseek.com",
+        "description": "Saves SEO articles from BirchSeek as Wagtail pages, with images, tags, SEO fields and structured data. Needs a paid BirchSeek plan.",
+        "guid": "https://pypi.org/project/wagtail-birchseek/",
+        "link": "https://pypi.org/project/wagtail-birchseek/",
+        "pubDate": "Wed, 30 Dec 2026 23:12:34 GMT",
+        "title": "wagtail-birchseek added to PyPI"
       },
       "source": "pypi",
-      "summary": "SAML 2.0 single sign-on for FastAPI",
-      "title": "fastapi-saml2-client",
-      "url": "https://pypi.org/project/fastapi-saml2-client/"
+      "summary": "Saves SEO articles from BirchSeek as Wagtail pages, with images, tags, SEO fields and structured data. Needs a paid BirchSeek plan.",
+      "title": "wagtail-birchseek",
+      "url": "https://pypi.org/project/wagtail-birchseek/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pip-vm-hostserve",
+      "id": "pypi:kbdclean",
       "metadata": {
-        "package_name": "pip-vm-hostserve"
+        "package_name": "kbdclean"
       },
-      "published_at": "Wed, 30 Dec 2026 11:36:38 GMT",
+      "published_at": "Wed, 30 Dec 2026 23:10:33 GMT",
       "raw": {
-        "description": "Have the host open a listening socket for a program in a jail (a container), through one unix socket, with a policy and your approval",
-        "guid": "https://pypi.org/project/pip-vm-hostserve/",
-        "link": "https://pypi.org/project/pip-vm-hostserve/",
-        "pubDate": "Wed, 30 Dec 2026 11:36:38 GMT",
-        "title": "pip-vm-hostserve added to PyPI"
+        "author": "dgunchev@gmail.com",
+        "description": "Grab all keyboards for safe physical cleaning",
+        "guid": "https://pypi.org/project/kbdclean/",
+        "link": "https://pypi.org/project/kbdclean/",
+        "pubDate": "Wed, 30 Dec 2026 23:10:33 GMT",
+        "title": "kbdclean added to PyPI"
       },
       "source": "pypi",
-      "summary": "Have the host open a listening socket for a program in a jail (a container), through one unix socket, with a policy and your approval",
-      "title": "pip-vm-hostserve",
-      "url": "https://pypi.org/project/pip-vm-hostserve/"
+      "summary": "Grab all keyboards for safe physical cleaning",
+      "title": "kbdclean",
+      "url": "https://pypi.org/project/kbdclean/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:korvena-edge",
+      "id": "pypi:khatm",
       "metadata": {
-        "package_name": "korvena-edge"
+        "package_name": "khatm"
       },
-      "published_at": "Wed, 30 Dec 2026 11:33:10 GMT",
+      "published_at": "Wed, 30 Dec 2026 23:10:13 GMT",
       "raw": {
-        "description": "On-device operator AI for machines: every action the model picks is checked against your limits and rules before it runs.",
-        "guid": "https://pypi.org/project/korvena-edge/",
-        "link": "https://pypi.org/project/korvena-edge/",
-        "pubDate": "Wed, 30 Dec 2026 11:33:10 GMT",
-        "title": "korvena-edge added to PyPI"
+        "description": "Khatm signature API client and webhook verification",
+        "guid": "https://pypi.org/project/khatm/",
+        "link": "https://pypi.org/project/khatm/",
+        "pubDate": "Wed, 30 Dec 2026 23:10:13 GMT",
+        "title": "khatm added to PyPI"
       },
       "source": "pypi",
-      "summary": "On-device operator AI for machines: every action the model picks is checked against your limits and rules before it runs.",
-      "title": "korvena-edge",
-      "url": "https://pypi.org/project/korvena-edge/"
+      "summary": "Khatm signature API client and webhook verification",
+      "title": "khatm",
+      "url": "https://pypi.org/project/khatm/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:minimindslab-json-null-prune",
+      "id": "pypi:pynumbra",
       "metadata": {
-        "package_name": "minimindslab-json-null-prune"
+        "package_name": "pynumbra"
       },
-      "published_at": "Wed, 30 Dec 2026 11:32:32 GMT",
+      "published_at": "Wed, 30 Dec 2026 23:02:04 GMT",
       "raw": {
-        "description": "Recursively remove null, empty-string, and optionally empty-container values from JSON-compatible Python objects with stable, deterministic output.",
-        "guid": "https://pypi.org/project/minimindslab-json-null-prune/",
-        "link": "https://pypi.org/project/minimindslab-json-null-prune/",
-        "pubDate": "Wed, 30 Dec 2026 11:32:32 GMT",
-        "title": "minimindslab-json-null-prune added to PyPI"
+        "author": "amirminaa@gmail.com",
+        "description": "Model-agnostic scientific infrastructure for biomedical AI research (research use only).",
+        "guid": "https://pypi.org/project/pynumbra/",
+        "link": "https://pypi.org/project/pynumbra/",
+        "pubDate": "Wed, 30 Dec 2026 23:02:04 GMT",
+        "title": "pynumbra added to PyPI"
       },
       "source": "pypi",
-      "summary": "Recursively remove null, empty-string, and optionally empty-container values from JSON-compatible Python objects with stable, deterministic output.",
-      "title": "minimindslab-json-null-prune",
-      "url": "https://pypi.org/project/minimindslab-json-null-prune/"
+      "summary": "Model-agnostic scientific infrastructure for biomedical AI research (research use only).",
+      "title": "pynumbra",
+      "url": "https://pypi.org/project/pynumbra/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:tritandb",
+      "id": "pypi:nagg",
       "metadata": {
-        "package_name": "tritandb"
+        "package_name": "nagg"
       },
-      "published_at": "Wed, 30 Dec 2026 11:31:54 GMT",
+      "published_at": "Wed, 30 Dec 2026 23:01:27 GMT",
       "raw": {
-        "description": "TritanDB: a fast, compact time-series database, embedded in Python",
-        "guid": "https://pypi.org/project/tritandb/",
-        "link": "https://pypi.org/project/tritandb/",
-        "pubDate": "Wed, 30 Dec 2026 11:31:54 GMT",
-        "title": "tritandb added to PyPI"
+        "author": "frazer@frazermclean.co.uk",
+        "description": "A linter and formatter for GDScript, written in Rust",
+        "guid": "https://pypi.org/project/nagg/",
+        "link": "https://pypi.org/project/nagg/",
+        "pubDate": "Wed, 30 Dec 2026 23:01:27 GMT",
+        "title": "nagg added to PyPI"
       },
       "source": "pypi",
-      "summary": "TritanDB: a fast, compact time-series database, embedded in Python",
-      "title": "tritandb",
-      "url": "https://pypi.org/project/tritandb/"
+      "summary": "A linter and formatter for GDScript, written in Rust",
+      "title": "nagg",
+      "url": "https://pypi.org/project/nagg/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:eth-xmss-vrf-gpu",
+      "id": "pypi:quoin-devtools",
       "metadata": {
-        "package_name": "eth-xmss-vrf-gpu"
+        "package_name": "quoin-devtools"
       },
-      "published_at": "Wed, 30 Dec 2026 11:31:17 GMT",
+      "published_at": "Wed, 30 Dec 2026 23:01:17 GMT",
       "raw": {
-        "description": "GPU-accelerated leanXMSS and leanVRF key generation for eth-xmss-vrf via WebGPU (wgpu)",
-        "guid": "https://pypi.org/project/eth-xmss-vrf-gpu/",
-        "link": "https://pypi.org/project/eth-xmss-vrf-gpu/",
-        "pubDate": "Wed, 30 Dec 2026 11:31:17 GMT",
-        "title": "eth-xmss-vrf-gpu added to PyPI"
+        "description": "Shared development and CI tooling: migration lint, CI parity, verify/PostgreSQL runners, OpenAPI/versioning/client helpers and test database guards.",
+        "guid": "https://pypi.org/project/quoin-devtools/",
+        "link": "https://pypi.org/project/quoin-devtools/",
+        "pubDate": "Wed, 30 Dec 2026 23:01:17 GMT",
+        "title": "quoin-devtools added to PyPI"
       },
       "source": "pypi",
-      "summary": "GPU-accelerated leanXMSS and leanVRF key generation for eth-xmss-vrf via WebGPU (wgpu)",
-      "title": "eth-xmss-vrf-gpu",
-      "url": "https://pypi.org/project/eth-xmss-vrf-gpu/"
+      "summary": "Shared development and CI tooling: migration lint, CI parity, verify/PostgreSQL runners, OpenAPI/versioning/client helpers and test database guards.",
+      "title": "quoin-devtools",
+      "url": "https://pypi.org/project/quoin-devtools/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:s-organiser",
+      "id": "pypi:quoin-web",
       "metadata": {
-        "package_name": "s-organiser"
+        "package_name": "quoin-web"
       },
-      "published_at": "Wed, 30 Dec 2026 11:24:57 GMT",
+      "published_at": "Wed, 30 Dec 2026 23:01:16 GMT",
       "raw": {
-        "description": "Safe, reversible file organizer for Windows",
-        "guid": "https://pypi.org/project/s-organiser/",
-        "link": "https://pypi.org/project/s-organiser/",
-        "pubDate": "Wed, 30 Dec 2026 11:24:57 GMT",
-        "title": "s-organiser added to PyPI"
+        "description": "Shared structured logging, secret redaction, request-id correlation and RFC 9457 problem envelopes, with an optional FastAPI adapter.",
+        "guid": "https://pypi.org/project/quoin-web/",
+        "link": "https://pypi.org/project/quoin-web/",
+        "pubDate": "Wed, 30 Dec 2026 23:01:16 GMT",
+        "title": "quoin-web added to PyPI"
       },
       "source": "pypi",
-      "summary": "Safe, reversible file organizer for Windows",
-      "title": "s-organiser",
-      "url": "https://pypi.org/project/s-organiser/"
+      "summary": "Shared structured logging, secret redaction, request-id correlation and RFC 9457 problem envelopes, with an optional FastAPI adapter.",
+      "title": "quoin-web",
+      "url": "https://pypi.org/project/quoin-web/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:um-datamodel-update-runtime",
+      "id": "pypi:quoin-client",
       "metadata": {
-        "package_name": "um-datamodel-update-runtime"
+        "package_name": "quoin-client"
       },
-      "published_at": "Wed, 30 Dec 2026 11:23:12 GMT",
+      "published_at": "Wed, 30 Dec 2026 23:01:15 GMT",
       "raw": {
-        "description": "This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.",
-        "guid": "https://pypi.org/project/um-datamodel-update-runtime/",
-        "link": "https://pypi.org/project/um-datamodel-update-runtime/",
-        "pubDate": "Wed, 30 Dec 2026 11:23:12 GMT",
-        "title": "um-datamodel-update-runtime added to PyPI"
+        "description": "Shared Python client runtime for the Quoin ecosystem: transport, retry, operation execution, plugins, pagination, errors and testing helpers.",
+        "guid": "https://pypi.org/project/quoin-client/",
+        "link": "https://pypi.org/project/quoin-client/",
+        "pubDate": "Wed, 30 Dec 2026 23:01:15 GMT",
+        "title": "quoin-client added to PyPI"
       },
       "source": "pypi",
-      "summary": "This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.",
-      "title": "um-datamodel-update-runtime",
-      "url": "https://pypi.org/project/um-datamodel-update-runtime/"
+      "summary": "Shared Python client runtime for the Quoin ecosystem: transport, retry, operation execution, plugins, pagination, errors and testing helpers.",
+      "title": "quoin-client",
+      "url": "https://pypi.org/project/quoin-client/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:um-datamodel-uds-sequence-tmc",
+      "id": "pypi:infera-sec",
       "metadata": {
-        "package_name": "um-datamodel-uds-sequence-tmc"
+        "package_name": "infera-sec"
       },
-      "published_at": "Wed, 30 Dec 2026 11:23:10 GMT",
+      "published_at": "Wed, 30 Dec 2026 23:00:45 GMT",
       "raw": {
-        "description": "This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.",
-        "guid": "https://pypi.org/project/um-datamodel-uds-sequence-tmc/",
-        "link": "https://pypi.org/project/um-datamodel-uds-sequence-tmc/",
-        "pubDate": "Wed, 30 Dec 2026 11:23:10 GMT",
-        "title": "um-datamodel-uds-sequence-tmc added to PyPI"
+        "description": "Offline deterministic static security scanner for Cloud AI & LLM infrastructure.",
+        "guid": "https://pypi.org/project/infera-sec/",
+        "link": "https://pypi.org/project/infera-sec/",
+        "pubDate": "Wed, 30 Dec 2026 23:00:45 GMT",
+        "title": "infera-sec added to PyPI"
       },
       "source": "pypi",
-      "summary": "This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.",
-      "title": "um-datamodel-uds-sequence-tmc",
-      "url": "https://pypi.org/project/um-datamodel-uds-sequence-tmc/"
+      "summary": "Offline deterministic static security scanner for Cloud AI & LLM infrastructure.",
+      "title": "infera-sec",
+      "url": "https://pypi.org/project/infera-sec/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:occ-datamodel-runtime",
+      "id": "pypi:vatuta",
       "metadata": {
-        "package_name": "occ-datamodel-runtime"
+        "package_name": "vatuta"
       },
-      "published_at": "Wed, 30 Dec 2026 11:23:09 GMT",
+      "published_at": "Wed, 30 Dec 2026 23:00:37 GMT",
       "raw": {
-        "description": "This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.",
-        "guid": "https://pypi.org/project/occ-datamodel-runtime/",
-        "link": "https://pypi.org/project/occ-datamodel-runtime/",
-        "pubDate": "Wed, 30 Dec 2026 11:23:09 GMT",
-        "title": "occ-datamodel-runtime added to PyPI"
+        "author": "juanfran.adame@gmail.com",
+        "description": "Personal AI Assistant",
+        "guid": "https://pypi.org/project/vatuta/",
+        "link": "https://pypi.org/project/vatuta/",
+        "pubDate": "Wed, 30 Dec 2026 23:00:37 GMT",
+        "title": "vatuta added to PyPI"
       },
       "source": "pypi",
-      "summary": "This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.",
-      "title": "occ-datamodel-runtime",
-      "url": "https://pypi.org/project/occ-datamodel-runtime/"
+      "summary": "Personal AI Assistant",
+      "title": "vatuta",
+      "url": "https://pypi.org/project/vatuta/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:fsp-tls",
+      "id": "pypi:bpy-compat",
       "metadata": {
-        "package_name": "fsp-tls"
+        "package_name": "bpy-compat"
       },
-      "published_at": "Wed, 30 Dec 2026 11:23:07 GMT",
+      "published_at": "Wed, 30 Dec 2026 23:00:20 GMT",
       "raw": {
-        "description": "This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.",
-        "guid": "https://pypi.org/project/fsp-tls/",
-        "link": "https://pypi.org/project/fsp-tls/",
-        "pubDate": "Wed, 30 Dec 2026 11:23:07 GMT",
-        "title": "fsp-tls added to PyPI"
+        "description": "Check which Blender versions an add-on really works with, without running Blender",
+        "guid": "https://pypi.org/project/bpy-compat/",
+        "link": "https://pypi.org/project/bpy-compat/",
+        "pubDate": "Wed, 30 Dec 2026 23:00:20 GMT",
+        "title": "bpy-compat added to PyPI"
       },
       "source": "pypi",
-      "summary": "This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.",
-      "title": "fsp-tls",
-      "url": "https://pypi.org/project/fsp-tls/"
+      "summary": "Check which Blender versions an add-on really works with, without running Blender",
+      "title": "bpy-compat",
+      "url": "https://pypi.org/project/bpy-compat/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:foca-plugin-tes-metrics-usage",
+      "id": "pypi:trypatch",
       "metadata": {
-        "package_name": "foca-plugin-tes-metrics-usage"
+        "package_name": "trypatch"
       },
-      "published_at": "Wed, 30 Dec 2026 11:20:45 GMT",
+      "published_at": "Wed, 30 Dec 2026 23:00:17 GMT",
       "raw": {
-        "author": "cloud-service@elixir-europe.org",
-        "description": "FOCA gateway plugin that measures the CPU time, peak memory and block I/O of TES executors from inside their containers",
-        "guid": "https://pypi.org/project/foca-plugin-tes-metrics-usage/",
-        "link": "https://pypi.org/project/foca-plugin-tes-metrics-usage/",
-        "pubDate": "Wed, 30 Dec 2026 11:20:45 GMT",
-        "title": "foca-plugin-tes-metrics-usage added to PyPI"
+        "author": "sandi@trypatch.dev",
+        "description": "Recovers failed function calls at runtime",
+        "guid": "https://pypi.org/project/trypatch/",
+        "link": "https://pypi.org/project/trypatch/",
+        "pubDate": "Wed, 30 Dec 2026 23:00:17 GMT",
+        "title": "trypatch added to PyPI"
       },
       "source": "pypi",
-      "summary": "FOCA gateway plugin that measures the CPU time, peak memory and block I/O of TES executors from inside their containers",
-      "title": "foca-plugin-tes-metrics-usage",
-      "url": "https://pypi.org/project/foca-plugin-tes-metrics-usage/"
+      "summary": "Recovers failed function calls at runtime",
+      "title": "trypatch",
+      "url": "https://pypi.org/project/trypatch/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:portus-pay-fees",
+      "id": "pypi:ibm-watson-quotes",
       "metadata": {
-        "package_name": "portus-pay-fees"
+        "package_name": "ibm-watson-quotes"
       },
-      "published_at": "Wed, 30 Dec 2026 11:19:29 GMT",
+      "published_at": "Wed, 30 Dec 2026 22:58:45 GMT",
       "raw": {
-        "description": "Zero-dependency Python calculator and CLI for digital-product payment fees (Whop, Stripe Managed Payments, Paddle, Shopify, Lemon Squeezy 2027 shutdown, Gumroad, Patreon).",
-        "guid": "https://pypi.org/project/portus-pay-fees/",
-        "link": "https://pypi.org/project/portus-pay-fees/",
-        "pubDate": "Wed, 30 Dec 2026 11:19:29 GMT",
-        "title": "portus-pay-fees added to PyPI"
+        "description": "Famous quotes from Thomas Watson and other IBMers.",
+        "guid": "https://pypi.org/project/ibm-watson-quotes/",
+        "link": "https://pypi.org/project/ibm-watson-quotes/",
+        "pubDate": "Wed, 30 Dec 2026 22:58:45 GMT",
+        "title": "ibm-watson-quotes added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency Python calculator and CLI for digital-product payment fees (Whop, Stripe Managed Payments, Paddle, Shopify, Lemon Squeezy 2027 shutdown, Gumroad, Patreon).",
-      "title": "portus-pay-fees",
-      "url": "https://pypi.org/project/portus-pay-fees/"
+      "summary": "Famous quotes from Thomas Watson and other IBMers.",
+      "title": "ibm-watson-quotes",
+      "url": "https://pypi.org/project/ibm-watson-quotes/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:gikyapi-langchain",
+      "id": "pypi:keyorix",
       "metadata": {
-        "package_name": "gikyapi-langchain"
+        "package_name": "keyorix"
       },
-      "published_at": "Wed, 30 Dec 2026 11:16:52 GMT",
+      "published_at": "Wed, 30 Dec 2026 22:52:39 GMT",
       "raw": {
-        "author": "support@gikyapi.com",
-        "description": "LangChain tools & agent integration for Giky API (gikyapi.com) — generate AI videos, images, 3D assets, and music across 54 live models.",
-        "guid": "https://pypi.org/project/gikyapi-langchain/",
-        "link": "https://pypi.org/project/gikyapi-langchain/",
-        "pubDate": "Wed, 30 Dec 2026 11:16:52 GMT",
-        "title": "gikyapi-langchain added to PyPI"
+        "description": "Python client for Keyorix — lightweight on-premise secrets manager",
+        "guid": "https://pypi.org/project/keyorix/",
+        "link": "https://pypi.org/project/keyorix/",
+        "pubDate": "Wed, 30 Dec 2026 22:52:39 GMT",
+        "title": "keyorix added to PyPI"
       },
       "source": "pypi",
-      "summary": "LangChain tools & agent integration for Giky API (gikyapi.com) — generate AI videos, images, 3D assets, and music across 54 live models.",
-      "title": "gikyapi-langchain",
-      "url": "https://pypi.org/project/gikyapi-langchain/"
+      "summary": "Python client for Keyorix — lightweight on-premise secrets manager",
+      "title": "keyorix",
+      "url": "https://pypi.org/project/keyorix/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51124840",
+      "metadata": {
+        "author": "carodgers",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51124840",
+        "points": 2
+      },
+      "published_at": "2026-12-30T21:42:48Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "carodgers"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "A theorem prover in the style of Lean, in 2k lines of <em>Python</em>"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/BitPusher16/lean-min"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_carodgers",
+          "story_51124840"
+        ],
+        "author": "carodgers",
+        "children": [
+          51124844
+        ],
+        "created_at": "2026-12-30T21:42:48Z",
+        "created_at_i": 1798666968,
+        "num_comments": 1,
+        "objectID": "51124840",
+        "points": 2,
+        "story_id": 51124840,
+        "title": "A theorem prover in the style of Lean, in 2k lines of Python",
+        "updated_at": "2026-12-30T21:53:35Z",
+        "url": "https://github.com/BitPusher16/lean-min"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "A theorem prover in the style of Lean, in 2k lines of Python",
+      "url": "https://github.com/BitPusher16/lean-min"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51123407",
+      "metadata": {
+        "author": "handfuloflight",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51123407",
+        "points": 1
+      },
+      "published_at": "2026-12-30T19:52:15Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "handfuloflight"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Spool: Messaging for AI agent swarms in Rust and <em>Python</em>"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/matt-quant-heads-io/spool"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_handfuloflight",
+          "story_51123407"
+        ],
+        "author": "handfuloflight",
+        "created_at": "2026-12-30T19:52:15Z",
+        "created_at_i": 1798660335,
+        "num_comments": 0,
+        "objectID": "51123407",
+        "points": 1,
+        "story_id": 51123407,
+        "title": "Spool: Messaging for AI agent swarms in Rust and Python",
+        "updated_at": "2026-12-30T19:53:35Z",
+        "url": "https://github.com/matt-quant-heads-io/spool"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Spool: Messaging for AI agent swarms in Rust and Python",
+      "url": "https://github.com/matt-quant-heads-io/spool"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51121330",
+      "metadata": {
+        "author": "prompt_compress",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51121330",
+        "points": 1
+      },
+      "published_at": "2026-12-30T17:18:21Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "prompt_compress"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "St-skills: 83 offline agent skills, <em>Python</em> stdlib only, no API keys"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/Stason1985/st-skills"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_prompt_compress",
+          "story_51121330"
+        ],
+        "author": "prompt_compress",
+        "children": [
+          51121331
+        ],
+        "created_at": "2026-12-30T17:18:21Z",
+        "created_at_i": 1798651101,
+        "num_comments": 0,
+        "objectID": "51121330",
+        "points": 1,
+        "story_id": 51121330,
+        "title": "St-skills: 83 offline agent skills, Python stdlib only, no API keys",
+        "updated_at": "2026-12-30T17:20:49Z",
+        "url": "https://github.com/Stason1985/st-skills"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "St-skills: 83 offline agent skills, Python stdlib only, no API keys",
+      "url": "https://github.com/Stason1985/st-skills"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51120386",
+      "metadata": {
+        "author": "ercharvat",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51120386",
+        "points": 1
+      },
+      "published_at": "2026-12-30T15:59:26Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "ercharvat"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "An optimizing <em>Python</em> compiler for a 4-bit computer with 16 bytes of memory"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://haqr.eu/strange/td4/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_ercharvat",
+          "story_51120386"
+        ],
+        "author": "ercharvat",
+        "created_at": "2026-12-30T15:59:26Z",
+        "created_at_i": 1798646366,
+        "num_comments": 0,
+        "objectID": "51120386",
+        "points": 1,
+        "story_id": 51120386,
+        "title": "An optimizing Python compiler for a 4-bit computer with 16 bytes of memory",
+        "updated_at": "2026-12-30T16:02:19Z",
+        "url": "https://haqr.eu/strange/td4/"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "An optimizing Python compiler for a 4-bit computer with 16 bytes of memory",
+      "url": "https://haqr.eu/strange/td4/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51120078",
+      "metadata": {
+        "author": "xabarquti",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51120078",
+        "points": 4
+      },
+      "published_at": "2026-12-30T15:36:53Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "xabarquti"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Show HN: Mpl-rs – Static 2D plotting in Rust (PNG/SVG/PDF) with <em>Python</em> bindings"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/MuhammadSadiyev/mpl-rs"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_xabarquti",
+          "story_51120078",
+          "show_hn"
+        ],
+        "author": "xabarquti",
+        "children": [
+          51120084
+        ],
+        "created_at": "2026-12-30T15:36:53Z",
+        "created_at_i": 1798645013,
+        "num_comments": 0,
+        "objectID": "51120078",
+        "points": 4,
+        "story_id": 51120078,
+        "title": "Show HN: Mpl-rs – Static 2D plotting in Rust (PNG/SVG/PDF) with Python bindings",
+        "updated_at": "2026-12-30T23:00:35Z",
+        "url": "https://github.com/MuhammadSadiyev/mpl-rs"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Show HN: Mpl-rs – Static 2D plotting in Rust (PNG/SVG/PDF) with Python bindings",
+      "url": "https://github.com/MuhammadSadiyev/mpl-rs"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51119965",
+      "metadata": {
+        "author": "tabs_and_coffee",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51119965",
+        "points": 1
+      },
+      "published_at": "2026-12-30T15:27:08Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "tabs_and_coffee"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "I wanted to share this in case anyone else would get use/value out of it. I put it together the other week after a scare with one of my wife's shared albums and concerns about how the albums would be handled going forward with the recent MacOS 27 updates. In MacOS 27 shared albums now support new features like full resolution uploads but at the cost of new albums counting against iCloud storage. Old albums are still exempt for now but I did not want to take a risk of that changing in the coming months.<p>The library itself is vanilla <em>Python</em>, HTML, CSS, and Javascript. It will download all media and create a db of your albums along with any likes, captions and comments. There's a built in viewer to locally host the library. It uses Apples own APIs exposed in icloud.com/photos. A few interesting finds about Apple's API when building this out:<p>- Every single call is a POST<p>- Albums live on numbered servers. Hit the wrong one and you get HTTP status 330, which isn't in any standard, with the right server's name in the reply (`X-Apple-MMe-Host`). Don't confuse it with Chrome's &quot;Error 330&quot;: that's an unrelated browser error that just happens to share the number.<p>- Dates count from 2001, Apple's own epoch, not 1970.<p>- Comments only carry a person ID. To get names you have to fetch the member list, which also hands back everyone's email and phone numbers. PartingClouds keeps the names and throws the rest away.<p>- ~1 minute tax on big albums: On a big album, every listing request costs about a minute no matter how many items you ask for. It works out to roughly 60 seconds up front, plus about 0.07 seconds per item regardless if you asked for 50 items or 500.<p>I hope someone gets use out of this, as far as I know there's not currently any official way to extract your albums along with all the comment and like info."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Partingclouds a tool for getting your data out of Apple Shared Albums"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/basecommit/partingclouds"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_tabs_and_coffee",
+          "story_51119965",
+          "show_hn"
+        ],
+        "author": "tabs_and_coffee",
+        "created_at": "2026-12-30T15:27:08Z",
+        "created_at_i": 1798644428,
+        "num_comments": 0,
+        "objectID": "51119965",
+        "points": 1,
+        "story_id": 51119965,
+        "story_text": "I wanted to share this in case anyone else would get use&#x2F;value out of it. I put it together the other week after a scare with one of my wife&#x27;s shared albums and concerns about how the albums would be handled going forward with the recent MacOS 27 updates. In MacOS 27 shared albums now support new features like full resolution uploads but at the cost of new albums counting against iCloud storage. Old albums are still exempt for now but I did not want to take a risk of that changing in the coming months.<p>The library itself is vanilla Python, HTML, CSS, and Javascript. It will download all media and create a db of your albums along with any likes, captions and comments. There&#x27;s a built in viewer to locally host the library. It uses Apples own APIs exposed in icloud.com&#x2F;photos. A few interesting finds about Apple&#x27;s API when building this out:<p>- Every single call is a POST<p>- Albums live on numbered servers. Hit the wrong one and you get HTTP status 330, which isn&#x27;t in any standard, with the right server&#x27;s name in the reply (`X-Apple-MMe-Host`). Don&#x27;t confuse it with Chrome&#x27;s &quot;Error 330&quot;: that&#x27;s an unrelated browser error that just happens to share the number.<p>- Dates count from 2001, Apple&#x27;s own epoch, not 1970.<p>- Comments only carry a person ID. To get names you have to fetch the member list, which also hands back everyone&#x27;s email and phone numbers. PartingClouds keeps the names and throws the rest away.<p>- ~1 minute tax on big albums: On a big album, every listing request costs about a minute no matter how many items you ask for. It works out to roughly 60 seconds up front, plus about 0.07 seconds per item regardless if you asked for 50 items or 500.<p>I hope someone gets use out of this, as far as I know there&#x27;s not currently any official way to extract your albums along with all the comment and like info.",
+        "title": "Show HN: Partingclouds a tool for getting your data out of Apple Shared Albums",
+        "updated_at": "2026-12-30T15:34:48Z",
+        "url": "https://github.com/basecommit/partingclouds"
+      },
+      "source": "hackernews",
+      "summary": "I wanted to share this in case anyone else would get use&#x2F;value out of it. I put it together the other week after a scare with one of my wife&#x27;s shared albums and concerns about how the albums would be handled going forward with the recent MacOS 27 updates. In MacOS 27 shared albums now support new features like full resolution uploads but at the cost of new albums counting against iCloud storage. Old albums are still exempt for now but I did not want to take a risk of that changing in the coming months.<p>The library itself is vanilla Python, HTML, CSS, and Javascript. It will download all media and create a db of your albums along with any likes, captions and comments. There&#x27;s a built in viewer to locally host the library. It uses Apples own APIs exposed in icloud.com&#x2F;photos. A few interesting finds about Apple&#x27;s API when building this out:<p>- Every single call is a POST<p>- Albums live on numbered servers. Hit the wrong one and you get HTTP status 330, which isn&#x27;t in any standard, with the right server&#x27;s name in the reply (`X-Apple-MMe-Host`). Don&#x27;t confuse it with Chrome&#x27;s &quot;Error 330&quot;: that&#x27;s an unrelated browser error that just happens to share the number.<p>- Dates count from 2001, Apple&#x27;s own epoch, not 1970.<p>- Comments only carry a person ID. To get names you have to fetch the member list, which also hands back everyone&#x27;s email and phone numbers. PartingClouds keeps the names and throws the rest away.<p>- ~1 minute tax on big albums: On a big album, every listing request costs about a minute no matter how many items you ask for. It works out to roughly 60 seconds up front, plus about 0.07 seconds per item regardless if you asked for 50 items or 500.<p>I hope someone gets use out of this, as far as I know there&#x27;s not currently any official way to extract your albums along with all the comment and like info.",
+      "title": "Show HN: Partingclouds a tool for getting your data out of Apple Shared Albums",
+      "url": "https://github.com/basecommit/partingclouds"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51119807",
+      "metadata": {
+        "author": "YashrajMiyatra",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51119807",
+        "points": 2
+      },
+      "published_at": "2026-12-30T15:12:59Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "YashrajMiyatra"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Show HN: MicroTorch – N-dimensional autograd, transformer primitives in <em>Python</em>"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/YashrajMiyatra/microtorch"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_YashrajMiyatra",
+          "story_51119807",
+          "show_hn"
+        ],
+        "author": "YashrajMiyatra",
+        "created_at": "2026-12-30T15:12:59Z",
+        "created_at_i": 1798643579,
+        "num_comments": 0,
+        "objectID": "51119807",
+        "points": 2,
+        "story_id": 51119807,
+        "title": "Show HN: MicroTorch – N-dimensional autograd, transformer primitives in Python",
+        "updated_at": "2026-12-30T15:43:48Z",
+        "url": "https://github.com/YashrajMiyatra/microtorch"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Show HN: MicroTorch – N-dimensional autograd, transformer primitives in Python",
+      "url": "https://github.com/YashrajMiyatra/microtorch"
     },
     {
       "analysis": {
@@ -461,7 +866,7 @@
         "author": "nanocoh",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=51118465",
-        "points": 1
+        "points": 2
       },
       "published_at": "2026-12-30T13:08:08Z",
       "raw": {
@@ -501,11 +906,11 @@
         "created_at_i": 1798636088,
         "num_comments": 0,
         "objectID": "51118465",
-        "points": 1,
+        "points": 2,
         "story_id": 51118465,
         "story_text": "We are adding formal property checking support through SVA to kepler-formal, our Apache 2 open source formal verification tool for chip design.<p>Built for scaling to industrial grade designs and support advanced R&amp;D projects in addition to automatic flows such as CI&#x2F;CD regressions and agentic chip design, all without any license limitations.<p>It is early and we are looking for your feedback for what works, what breaks, what is missing and any other suggestions you might have, so feel free to post issues on our github repo. We would love to hear your opinion!<p>Also available in python through pip install kepler-formal<p>Docs: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;keplertech&#x2F;kepler-formal&#x2F;blob&#x2F;main&#x2F;docs&#x2F;property-checking.md\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;keplertech&#x2F;kepler-formal&#x2F;blob&#x2F;main&#x2F;docs&#x2F;p...</a>",
         "title": "Show HN: Open-source formal property verification(FPV) for chip design",
-        "updated_at": "2026-12-30T13:09:03Z",
+        "updated_at": "2026-12-30T14:50:18Z",
         "url": "https://github.com/keplertech/kepler-formal"
       },
       "source": "hackernews",
@@ -1061,7 +1466,7 @@
         "story_id": 51095001,
         "story_text": "I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network.<p>After Omegle shut down, many alternatives added accounts, subscriptions or ads. And even a perfect one would still depend on one person or company to keep it running.<p>So I decided to build one where even if I shut down my website tomorrow, people could continue using the network.<p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;domegle&#x2F;domegle\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;domegle&#x2F;domegle</a><p>You don&#x27;t need to register or log in to use Domegle.<p>Domegle features<p>1. Random video chat – Connect with random strangers, exchange text messages and skip to the next person, just like the original Omegle.<p>2. Decentralized matchmaking – Each client maintains its own directory of peers and independently searches for someone to connect with. There&#x27;s no central matchmaking server.<p>3. Peer-to-peer communication – I&#x27;m using Iroh for peer discovery, matchmaking and signaling, and WebRTC for audio, video and text communication.<p>4. Cross-platform support – Currently, there are three implementations.\n   - Web – Rust, WebAssembly and JavaScript\n   - Desktop – Python and PySide6\n   - Android – Kotlin and Jetpack Compose<p>5. Self-hosting – Anyone can host their own version of the website, run a bootstrap node, or host their own Iroh relays, DNS and STUN&#x2F;TURN servers.<p>Anybody can host the website, and still connect with someone using your Android application or another person&#x27;s desktop client. You could technically have a hundred different websites running Domegle, all sharing the same pool of strangers.<p>No accounts, no ads, no subscriptions, and no built-in usage analytics.<p>The project is licensed under AGPL-3.0.<p>Domegle is 18+ only. There&#x27;s currently no moderation, reporting or content filtering. I&#x27;d love to hear your thoughts on the implementation and the idea in general. Please share any problems you encounter or suggestions you have in the replies or on GitHub.<p>Happy to answer any questions.",
         "title": "Show HN: Domegle – A decentralized, open-source Omegle alternative",
-        "updated_at": "2026-12-30T12:29:47Z"
+        "updated_at": "2026-12-30T18:36:35Z"
       },
       "source": "hackernews",
       "summary": "I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network.<p>After Omegle shut down, many alternatives added accounts, subscriptions or ads. And even a perfect one would still depend on one person or company to keep it running.<p>So I decided to build one where even if I shut down my website tomorrow, people could continue using the network.<p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;domegle&#x2F;domegle\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;domegle&#x2F;domegle</a><p>You don&#x27;t need to register or log in to use Domegle.<p>Domegle features<p>1. Random video chat – Connect with random strangers, exchange text messages and skip to the next person, just like the original Omegle.<p>2. Decentralized matchmaking – Each client maintains its own directory of peers and independently searches for someone to connect with. There&#x27;s no central matchmaking server.<p>3. Peer-to-peer communication – I&#x27;m using Iroh for peer discovery, matchmaking and signaling, and WebRTC for audio, video and text communication.<p>4. Cross-platform support – Currently, there are three implementations.\n   - Web – Rust, WebAssembly and JavaScript\n   - Desktop – Python and PySide6\n   - Android – Kotlin and Jetpack Compose<p>5. Self-hosting – Anyone can host their own version of the website, run a bootstrap node, or host their own Iroh relays, DNS and STUN&#x2F;TURN servers.<p>Anybody can host the website, and still connect with someone using your Android application or another person&#x27;s desktop client. You could technically have a hundred different websites running Domegle, all sharing the same pool of strangers.<p>No accounts, no ads, no subscriptions, and no built-in usage analytics.<p>The project is licensed under AGPL-3.0.<p>Domegle is 18+ only. There&#x27;s currently no moderation, reporting or content filtering. I&#x27;d love to hear your thoughts on the implementation and the idea in general. Please share any problems you encounter or suggestions you have in the replies or on GitHub.<p>Happy to answer any questions.",
@@ -1250,426 +1655,6 @@
       "summary": "",
       "title": "Show HN: Excel or Google Sheets Formula into JavaScript, Python, PHP or SQL",
       "url": "https://github.com/devpack-app/excel-formula-to-code"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51086647",
-      "metadata": {
-        "author": "mhcurylo",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51086647",
-        "points": 1
-      },
-      "published_at": "2026-12-28T12:38:42Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "mhcurylo"
-          },
-          "story_text": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Ultrafine uses less memory and goes faster than other exact vector databases thanks to Int8 pruning of Int16 representation of f32 embeddings.\n(It uses the Int8 for pruning only. The survivors are rescored in Int16 representation for accuracy and determinism.)<p>I was interested in how far I could go with generative AI constrained by differential tests against a Lean 4 oracle, as well as extensive property and component tests, while writing a system outside of my comfort zone (I am a product, not a systems, engineer) and feeling I know what is going on.<p>I have really enjoyed the process, the cognitive debt is real, paying it should be fun.<p>One of the coolest things in the repo is DETERMINISM.md (tiered tests of what can affect results in a vector database).<p>Getting benchmarking right also took a lot of effort."
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Show HN: Ultrafine – deterministic embedded vector database for Rust and <em>Python</em>"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/mhcurylo/ultrafine"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_mhcurylo",
-          "story_51086647",
-          "show_hn"
-        ],
-        "author": "mhcurylo",
-        "children": [
-          51101921
-        ],
-        "created_at": "2026-12-28T12:38:42Z",
-        "created_at_i": 1798461522,
-        "num_comments": 0,
-        "objectID": "51086647",
-        "points": 1,
-        "story_id": 51086647,
-        "story_text": "Ultrafine uses less memory and goes faster than other exact vector databases thanks to Int8 pruning of Int16 representation of f32 embeddings.\n(It uses the Int8 for pruning only. The survivors are rescored in Int16 representation for accuracy and determinism.)<p>I was interested in how far I could go with generative AI constrained by differential tests against a Lean 4 oracle, as well as extensive property and component tests, while writing a system outside of my comfort zone (I am a product, not a systems, engineer) and feeling I know what is going on.<p>I have really enjoyed the process, the cognitive debt is real, paying it should be fun.<p>One of the coolest things in the repo is DETERMINISM.md (tiered tests of what can affect results in a vector database).<p>Getting benchmarking right also took a lot of effort.",
-        "title": "Show HN: Ultrafine – deterministic embedded vector database for Rust and Python",
-        "updated_at": "2026-12-29T11:06:44Z",
-        "url": "https://github.com/mhcurylo/ultrafine"
-      },
-      "source": "hackernews",
-      "summary": "Ultrafine uses less memory and goes faster than other exact vector databases thanks to Int8 pruning of Int16 representation of f32 embeddings.\n(It uses the Int8 for pruning only. The survivors are rescored in Int16 representation for accuracy and determinism.)<p>I was interested in how far I could go with generative AI constrained by differential tests against a Lean 4 oracle, as well as extensive property and component tests, while writing a system outside of my comfort zone (I am a product, not a systems, engineer) and feeling I know what is going on.<p>I have really enjoyed the process, the cognitive debt is real, paying it should be fun.<p>One of the coolest things in the repo is DETERMINISM.md (tiered tests of what can affect results in a vector database).<p>Getting benchmarking right also took a lot of effort.",
-      "title": "Show HN: Ultrafine – deterministic embedded vector database for Rust and Python",
-      "url": "https://github.com/mhcurylo/ultrafine"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51085554",
-      "metadata": {
-        "author": "eigenBasis",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51085554",
-        "points": 1
-      },
-      "published_at": "2026-12-28T11:07:44Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "eigenBasis"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "<em>Python</em> Libraries for Structured LLM Outputs"
-          },
-          "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "https://www.kdnuggets.com/top-6-<em>python</em>-libraries-for-structured-llm-outputs"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_eigenBasis",
-          "story_51085554"
-        ],
-        "author": "eigenBasis",
-        "created_at": "2026-12-28T11:07:44Z",
-        "created_at_i": 1798456064,
-        "num_comments": 0,
-        "objectID": "51085554",
-        "points": 1,
-        "story_id": 51085554,
-        "title": "Python Libraries for Structured LLM Outputs",
-        "updated_at": "2026-12-28T11:08:56Z",
-        "url": "https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Python Libraries for Structured LLM Outputs",
-      "url": "https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51084967",
-      "metadata": {
-        "author": "unicoded",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51084967",
-        "points": 2
-      },
-      "published_at": "2026-12-28T10:14:28Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "unicoded"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Show HN: I wrote a Linux <em>Python</em> driver for my USB dental X-ray sensor"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/Sliicy/open-iray-sensor"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_unicoded",
-          "story_51084967",
-          "show_hn"
-        ],
-        "author": "unicoded",
-        "created_at": "2026-12-28T10:14:28Z",
-        "created_at_i": 1798452868,
-        "num_comments": 0,
-        "objectID": "51084967",
-        "points": 2,
-        "story_id": 51084967,
-        "title": "Show HN: I wrote a Linux Python driver for my USB dental X-ray sensor",
-        "updated_at": "2026-12-28T11:07:58Z",
-        "url": "https://github.com/Sliicy/open-iray-sensor"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: I wrote a Linux Python driver for my USB dental X-ray sensor",
-      "url": "https://github.com/Sliicy/open-iray-sensor"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51082708",
-      "metadata": {
-        "author": "lsc7",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51082708",
-        "points": 1
-      },
-      "published_at": "2026-12-28T06:18:45Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "lsc7"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Show HN: Zero-dep <em>Python</em> ATS resume linter, AI fact-diff, and 19 MIT templates"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/poetsc/ats-resume-templates"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_lsc7",
-          "story_51082708",
-          "show_hn"
-        ],
-        "author": "lsc7",
-        "children": [
-          51082713,
-          51083143,
-          51083039
-        ],
-        "created_at": "2026-12-28T06:18:45Z",
-        "created_at_i": 1798438725,
-        "num_comments": 0,
-        "objectID": "51082708",
-        "points": 1,
-        "story_id": 51082708,
-        "title": "Show HN: Zero-dep Python ATS resume linter, AI fact-diff, and 19 MIT templates",
-        "updated_at": "2026-12-28T09:10:40Z",
-        "url": "https://github.com/poetsc/ats-resume-templates"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: Zero-dep Python ATS resume linter, AI fact-diff, and 19 MIT templates",
-      "url": "https://github.com/poetsc/ats-resume-templates"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51081279",
-      "metadata": {
-        "author": "cnmon",
-        "comments": 2,
-        "hn_url": "https://news.ycombinator.com/item?id=51081279",
-        "points": 4
-      },
-      "published_at": "2026-12-28T03:24:17Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "cnmon"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Personally, I prefer LuaJIT’s FFI over <em>Python</em>’s C bindings. With LuaJIT, the code is closer to C.<p>PyTorch is mature and has a large ecosystem, however Snowmoon keeps things scrappy and gives developers more control over the internals.<p>Consider this an experimental toy."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Snowmoon – A machine learning framework in LuaJIT"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/snowmoonml/snowmoonml"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_cnmon",
-          "story_51081279",
-          "show_hn"
-        ],
-        "author": "cnmon",
-        "children": [
-          51095590
-        ],
-        "created_at": "2026-12-28T03:24:17Z",
-        "created_at_i": 1798428257,
-        "num_comments": 2,
-        "objectID": "51081279",
-        "points": 4,
-        "story_id": 51081279,
-        "story_text": "Personally, I prefer LuaJIT’s FFI over Python’s C bindings. With LuaJIT, the code is closer to C.<p>PyTorch is mature and has a large ecosystem, however Snowmoon keeps things scrappy and gives developers more control over the internals.<p>Consider this an experimental toy.",
-        "title": "Show HN: Snowmoon – A machine learning framework in LuaJIT",
-        "updated_at": "2026-12-29T19:48:30Z",
-        "url": "https://github.com/snowmoonml/snowmoonml"
-      },
-      "source": "hackernews",
-      "summary": "Personally, I prefer LuaJIT’s FFI over Python’s C bindings. With LuaJIT, the code is closer to C.<p>PyTorch is mature and has a large ecosystem, however Snowmoon keeps things scrappy and gives developers more control over the internals.<p>Consider this an experimental toy.",
-      "title": "Show HN: Snowmoon – A machine learning framework in LuaJIT",
-      "url": "https://github.com/snowmoonml/snowmoonml"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51081239",
-      "metadata": {
-        "author": "EricW888",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51081239",
-        "points": 3
-      },
-      "published_at": "2026-12-28T03:19:18Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "EricW888"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Show HN: Edgar-xray – Zero-dep <em>Python</em> SEC EDGAR XBRL and 10-K audit CLI"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/aw3703/edgar-xray"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_EricW888",
-          "story_51081239",
-          "show_hn"
-        ],
-        "author": "EricW888",
-        "children": [
-          51084282,
-          51081242
-        ],
-        "created_at": "2026-12-28T03:19:18Z",
-        "created_at_i": 1798427958,
-        "num_comments": 0,
-        "objectID": "51081239",
-        "points": 3,
-        "story_id": 51081239,
-        "title": "Show HN: Edgar-xray – Zero-dep Python SEC EDGAR XBRL and 10-K audit CLI",
-        "updated_at": "2026-12-28T18:04:44Z",
-        "url": "https://github.com/aw3703/edgar-xray"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: Edgar-xray – Zero-dep Python SEC EDGAR XBRL and 10-K audit CLI",
-      "url": "https://github.com/aw3703/edgar-xray"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51081090",
-      "metadata": {
-        "author": "surprisetalk",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51081090",
-        "points": 2
-      },
-      "published_at": "2026-12-28T03:01:03Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "surprisetalk"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "GrowBikeNet: A <em>Python</em> package to grow urban bicycle networks"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/BikeNetKit/GrowBikeNet/blob/HEAD/README.md"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_surprisetalk",
-          "story_51081090"
-        ],
-        "author": "surprisetalk",
-        "created_at": "2026-12-28T03:01:03Z",
-        "created_at_i": 1798426863,
-        "num_comments": 0,
-        "objectID": "51081090",
-        "points": 2,
-        "story_id": 51081090,
-        "title": "GrowBikeNet: A Python package to grow urban bicycle networks",
-        "updated_at": "2026-12-28T03:51:39Z",
-        "url": "https://github.com/BikeNetKit/GrowBikeNet/blob/HEAD/README.md"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "GrowBikeNet: A Python package to grow urban bicycle networks",
-      "url": "https://github.com/BikeNetKit/GrowBikeNet/blob/HEAD/README.md"
     },
     {
       "analysis": {
@@ -2182,7 +2167,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-30T13:58:03.606668+00:00",
+  "generated_at": "2026-12-30T23:30:45.099979+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
