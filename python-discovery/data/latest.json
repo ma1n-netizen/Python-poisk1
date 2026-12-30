@@ -12,444 +12,616 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:tavrego-django",
+      "id": "pypi:biu-x402",
       "metadata": {
-        "package_name": "tavrego-django"
+        "package_name": "biu-x402"
       },
-      "published_at": "Tue, 29 Dec 2026 23:16:09 GMT",
+      "published_at": "Wed, 30 Dec 2026 05:35:39 GMT",
       "raw": {
-        "description": "Version 1 Tavrego connector kit for Django: connector routes, envelope and schema checks, receipts, cookie delegation and signed change notifications.",
-        "guid": "https://pypi.org/project/tavrego-django/",
-        "link": "https://pypi.org/project/tavrego-django/",
-        "pubDate": "Tue, 29 Dec 2026 23:16:09 GMT",
-        "title": "tavrego-django added to PyPI"
+        "description": "Zero-dependency Python SDK for the BIU x402 settlement verifier: unified prepay-check + verify-payment super-tools and replay guard, for LangChain/CrewAI/FastAPI/OpenAI Agents/PydanticAI.",
+        "guid": "https://pypi.org/project/biu-x402/",
+        "link": "https://pypi.org/project/biu-x402/",
+        "pubDate": "Wed, 30 Dec 2026 05:35:39 GMT",
+        "title": "biu-x402 added to PyPI"
       },
       "source": "pypi",
-      "summary": "Version 1 Tavrego connector kit for Django: connector routes, envelope and schema checks, receipts, cookie delegation and signed change notifications.",
-      "title": "tavrego-django",
-      "url": "https://pypi.org/project/tavrego-django/"
+      "summary": "Zero-dependency Python SDK for the BIU x402 settlement verifier: unified prepay-check + verify-payment super-tools and replay guard, for LangChain/CrewAI/FastAPI/OpenAI Agents/PydanticAI.",
+      "title": "biu-x402",
+      "url": "https://pypi.org/project/biu-x402/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:tavrego-connector",
+      "id": "pypi:freeshift",
       "metadata": {
-        "package_name": "tavrego-connector"
+        "package_name": "freeshift"
       },
-      "published_at": "Tue, 29 Dec 2026 23:16:07 GMT",
+      "published_at": "Wed, 30 Dec 2026 05:34:43 GMT",
       "raw": {
-        "description": "Shared Tavrego version 1 Python connector protocol",
-        "guid": "https://pypi.org/project/tavrego-connector/",
-        "link": "https://pypi.org/project/tavrego-connector/",
-        "pubDate": "Tue, 29 Dec 2026 23:16:07 GMT",
-        "title": "tavrego-connector added to PyPI"
+        "description": "A night shift for coding agents: test-gated task queue, model-pool fallback on 429, Docker sandbox, and offline local-model lab.",
+        "guid": "https://pypi.org/project/freeshift/",
+        "link": "https://pypi.org/project/freeshift/",
+        "pubDate": "Wed, 30 Dec 2026 05:34:43 GMT",
+        "title": "freeshift added to PyPI"
       },
       "source": "pypi",
-      "summary": "Shared Tavrego version 1 Python connector protocol",
-      "title": "tavrego-connector",
-      "url": "https://pypi.org/project/tavrego-connector/"
+      "summary": "A night shift for coding agents: test-gated task queue, model-pool fallback on 429, Docker sandbox, and offline local-model lab.",
+      "title": "freeshift",
+      "url": "https://pypi.org/project/freeshift/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:fcf-code-manager",
+      "id": "pypi:auto-house",
       "metadata": {
-        "package_name": "fcf-code-manager"
+        "package_name": "auto-house"
       },
-      "published_at": "Tue, 29 Dec 2026 23:14:09 GMT",
+      "published_at": "Wed, 30 Dec 2026 05:32:44 GMT",
       "raw": {
-        "author": "v.o.markin221@gmail.com",
-        "description": "CLI tool neural network client for code management",
-        "guid": "https://pypi.org/project/fcf-code-manager/",
-        "link": "https://pypi.org/project/fcf-code-manager/",
-        "pubDate": "Tue, 29 Dec 2026 23:14:09 GMT",
-        "title": "fcf-code-manager added to PyPI"
+        "description": "AutoHouse Python @ah structural annotation and zero-overhead runtime metadata helpers ( from auto_house import ah )",
+        "guid": "https://pypi.org/project/auto-house/",
+        "link": "https://pypi.org/project/auto-house/",
+        "pubDate": "Wed, 30 Dec 2026 05:32:44 GMT",
+        "title": "auto-house added to PyPI"
       },
       "source": "pypi",
-      "summary": "CLI tool neural network client for code management",
-      "title": "fcf-code-manager",
-      "url": "https://pypi.org/project/fcf-code-manager/"
+      "summary": "AutoHouse Python @ah structural annotation and zero-overhead runtime metadata helpers ( from auto_house import ah )",
+      "title": "auto-house",
+      "url": "https://pypi.org/project/auto-house/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:newrelic-sb-nrql-grammar",
+      "id": "pypi:mane-fuzz",
       "metadata": {
-        "package_name": "newrelic-sb-nrql-grammar"
+        "package_name": "mane-fuzz"
       },
-      "published_at": "Tue, 29 Dec 2026 23:13:49 GMT",
+      "published_at": "Wed, 30 Dec 2026 05:32:19 GMT",
       "raw": {
-        "author": "dev@dynova.io, martin.vuelta@gmail.com",
-        "description": "Canonical GA Lark grammars for New Relic Query Language (NRQL).",
-        "guid": "https://pypi.org/project/newrelic-sb-nrql-grammar/",
-        "link": "https://pypi.org/project/newrelic-sb-nrql-grammar/",
-        "pubDate": "Tue, 29 Dec 2026 23:13:49 GMT",
-        "title": "newrelic-sb-nrql-grammar added to PyPI"
+        "description": "Autonomous evolutionary AI users powered by Novelty Search (NSLC) that explore your agent, uncover unpredictable multi-turn bugs, and file reproducible GitHub Issues before your users do",
+        "guid": "https://pypi.org/project/mane-fuzz/",
+        "link": "https://pypi.org/project/mane-fuzz/",
+        "pubDate": "Wed, 30 Dec 2026 05:32:19 GMT",
+        "title": "mane-fuzz added to PyPI"
       },
       "source": "pypi",
-      "summary": "Canonical GA Lark grammars for New Relic Query Language (NRQL).",
-      "title": "newrelic-sb-nrql-grammar",
-      "url": "https://pypi.org/project/newrelic-sb-nrql-grammar/"
+      "summary": "Autonomous evolutionary AI users powered by Novelty Search (NSLC) that explore your agent, uncover unpredictable multi-turn bugs, and file reproducible GitHub Issues before your users do",
+      "title": "mane-fuzz",
+      "url": "https://pypi.org/project/mane-fuzz/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:xitosql",
+      "id": "pypi:autessa-webinars",
       "metadata": {
-        "package_name": "xitosql"
+        "package_name": "autessa-webinars"
       },
-      "published_at": "Tue, 29 Dec 2026 23:09:48 GMT",
+      "published_at": "Wed, 30 Dec 2026 05:30:33 GMT",
       "raw": {
-        "description": "A non-blocking MySQL driver for Xito.",
-        "guid": "https://pypi.org/project/xitosql/",
-        "link": "https://pypi.org/project/xitosql/",
-        "pubDate": "Tue, 29 Dec 2026 23:09:48 GMT",
-        "title": "xitosql added to PyPI"
+        "description": "Reserved by Autessa for an upcoming package.",
+        "guid": "https://pypi.org/project/autessa-webinars/",
+        "link": "https://pypi.org/project/autessa-webinars/",
+        "pubDate": "Wed, 30 Dec 2026 05:30:33 GMT",
+        "title": "autessa-webinars added to PyPI"
       },
       "source": "pypi",
-      "summary": "A non-blocking MySQL driver for Xito.",
-      "title": "xitosql",
-      "url": "https://pypi.org/project/xitosql/"
+      "summary": "Reserved by Autessa for an upcoming package.",
+      "title": "autessa-webinars",
+      "url": "https://pypi.org/project/autessa-webinars/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:otelaudit",
+      "id": "pypi:pyzest",
       "metadata": {
-        "package_name": "otelaudit"
+        "package_name": "pyzest"
       },
-      "published_at": "Tue, 29 Dec 2026 23:07:18 GMT",
+      "published_at": "Wed, 30 Dec 2026 05:28:00 GMT",
       "raw": {
-        "description": "Local-first LLM agent trace audit and fault localization tool — OTel-native, DuckDB, zero egress",
-        "guid": "https://pypi.org/project/otelaudit/",
-        "link": "https://pypi.org/project/otelaudit/",
-        "pubDate": "Tue, 29 Dec 2026 23:07:18 GMT",
-        "title": "otelaudit added to PyPI"
+        "description": "Run Python tests through Rustest with automatic or explicit worker counts",
+        "guid": "https://pypi.org/project/pyzest/",
+        "link": "https://pypi.org/project/pyzest/",
+        "pubDate": "Wed, 30 Dec 2026 05:28:00 GMT",
+        "title": "pyzest added to PyPI"
       },
       "source": "pypi",
-      "summary": "Local-first LLM agent trace audit and fault localization tool — OTel-native, DuckDB, zero egress",
-      "title": "otelaudit",
-      "url": "https://pypi.org/project/otelaudit/"
+      "summary": "Run Python tests through Rustest with automatic or explicit worker counts",
+      "title": "pyzest",
+      "url": "https://pypi.org/project/pyzest/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:ladder-cnab240",
+      "id": "pypi:minimindslab-path-relative-depth",
       "metadata": {
-        "package_name": "ladder-cnab240"
+        "package_name": "minimindslab-path-relative-depth"
       },
-      "published_at": "Tue, 29 Dec 2026 23:02:15 GMT",
+      "published_at": "Wed, 30 Dec 2026 05:27:24 GMT",
       "raw": {
-        "description": "Geração de remessa e leitura de retorno de cobrança no padrão CNAB 240",
-        "guid": "https://pypi.org/project/ladder-cnab240/",
-        "link": "https://pypi.org/project/ladder-cnab240/",
-        "pubDate": "Tue, 29 Dec 2026 23:02:15 GMT",
-        "title": "ladder-cnab240 added to PyPI"
+        "description": "Compute the relative directory depth change between two POSIX-style paths or path lists, using only lexical normalization and parent/child segment counting.",
+        "guid": "https://pypi.org/project/minimindslab-path-relative-depth/",
+        "link": "https://pypi.org/project/minimindslab-path-relative-depth/",
+        "pubDate": "Wed, 30 Dec 2026 05:27:24 GMT",
+        "title": "minimindslab-path-relative-depth added to PyPI"
       },
       "source": "pypi",
-      "summary": "Geração de remessa e leitura de retorno de cobrança no padrão CNAB 240",
-      "title": "ladder-cnab240",
-      "url": "https://pypi.org/project/ladder-cnab240/"
+      "summary": "Compute the relative directory depth change between two POSIX-style paths or path lists, using only lexical normalization and parent/child segment counting.",
+      "title": "minimindslab-path-relative-depth",
+      "url": "https://pypi.org/project/minimindslab-path-relative-depth/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:evalmany-redteam",
+      "id": "pypi:servo-workflow",
       "metadata": {
-        "package_name": "evalmany-redteam"
+        "package_name": "servo-workflow"
       },
-      "published_at": "Tue, 29 Dec 2026 23:02:02 GMT",
+      "published_at": "Wed, 30 Dec 2026 05:22:14 GMT",
       "raw": {
-        "description": "Rewrite red-team attack cases with fixed rules (encodings, look-alike and invisible characters, rules, stories, fake documents) and expand them into one case per transform, or give each trial its own seeded Best-of-N variant. No model calls.",
-        "guid": "https://pypi.org/project/evalmany-redteam/",
-        "link": "https://pypi.org/project/evalmany-redteam/",
-        "pubDate": "Tue, 29 Dec 2026 23:02:02 GMT",
-        "title": "evalmany-redteam added to PyPI"
+        "description": "The Python helper for workflow scripts of the Servo coding agent, which ships with Servo",
+        "guid": "https://pypi.org/project/servo-workflow/",
+        "link": "https://pypi.org/project/servo-workflow/",
+        "pubDate": "Wed, 30 Dec 2026 05:22:14 GMT",
+        "title": "servo-workflow added to PyPI"
       },
       "source": "pypi",
-      "summary": "Rewrite red-team attack cases with fixed rules (encodings, look-alike and invisible characters, rules, stories, fake documents) and expand them into one case per transform, or give each trial its own seeded Best-of-N variant. No model calls.",
-      "title": "evalmany-redteam",
-      "url": "https://pypi.org/project/evalmany-redteam/"
+      "summary": "The Python helper for workflow scripts of the Servo coding agent, which ships with Servo",
+      "title": "servo-workflow",
+      "url": "https://pypi.org/project/servo-workflow/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:evalmany-cases",
+      "id": "pypi:pyroboquant",
       "metadata": {
-        "package_name": "evalmany-cases"
+        "package_name": "pyroboquant"
       },
-      "published_at": "Tue, 29 Dec 2026 23:01:55 GMT",
+      "published_at": "Wed, 30 Dec 2026 05:18:39 GMT",
       "raw": {
-        "description": "Read evalmany eval cases from YAML and TOML files, and write drafts to YAML or JSON Lines.",
-        "guid": "https://pypi.org/project/evalmany-cases/",
-        "link": "https://pypi.org/project/evalmany-cases/",
-        "pubDate": "Tue, 29 Dec 2026 23:01:55 GMT",
-        "title": "evalmany-cases added to PyPI"
+        "description": "RoboInfer 离线量化、校准、产物校验与评测工具",
+        "guid": "https://pypi.org/project/pyroboquant/",
+        "link": "https://pypi.org/project/pyroboquant/",
+        "pubDate": "Wed, 30 Dec 2026 05:18:39 GMT",
+        "title": "pyroboquant added to PyPI"
       },
       "source": "pypi",
-      "summary": "Read evalmany eval cases from YAML and TOML files, and write drafts to YAML or JSON Lines.",
-      "title": "evalmany-cases",
-      "url": "https://pypi.org/project/evalmany-cases/"
+      "summary": "RoboInfer 离线量化、校准、产物校验与评测工具",
+      "title": "pyroboquant",
+      "url": "https://pypi.org/project/pyroboquant/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:evalmany-replay",
+      "id": "pypi:microtools-orgs",
       "metadata": {
-        "package_name": "evalmany-replay"
+        "package_name": "microtools-orgs"
       },
-      "published_at": "Tue, 29 Dec 2026 23:01:48 GMT",
+      "published_at": "Wed, 30 Dec 2026 05:18:39 GMT",
       "raw": {
-        "description": "Record and replay HTTP replies through your app's transport.",
-        "guid": "https://pypi.org/project/evalmany-replay/",
-        "link": "https://pypi.org/project/evalmany-replay/",
-        "pubDate": "Tue, 29 Dec 2026 23:01:48 GMT",
-        "title": "evalmany-replay added to PyPI"
+        "description": "Organizations, memberships, and invitations plugin for Microtools.",
+        "guid": "https://pypi.org/project/microtools-orgs/",
+        "link": "https://pypi.org/project/microtools-orgs/",
+        "pubDate": "Wed, 30 Dec 2026 05:18:39 GMT",
+        "title": "microtools-orgs added to PyPI"
       },
       "source": "pypi",
-      "summary": "Record and replay HTTP replies through your app's transport.",
-      "title": "evalmany-replay",
-      "url": "https://pypi.org/project/evalmany-replay/"
+      "summary": "Organizations, memberships, and invitations plugin for Microtools.",
+      "title": "microtools-orgs",
+      "url": "https://pypi.org/project/microtools-orgs/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:evalmany-scorers",
+      "id": "pypi:microtools-billing",
       "metadata": {
-        "package_name": "evalmany-scorers"
+        "package_name": "microtools-billing"
       },
-      "published_at": "Tue, 29 Dec 2026 23:01:41 GMT",
+      "published_at": "Wed, 30 Dec 2026 05:18:23 GMT",
       "raw": {
-        "description": "Deterministic scorers for evalmany evals.",
-        "guid": "https://pypi.org/project/evalmany-scorers/",
-        "link": "https://pypi.org/project/evalmany-scorers/",
-        "pubDate": "Tue, 29 Dec 2026 23:01:41 GMT",
-        "title": "evalmany-scorers added to PyPI"
+        "description": "Plans, subscriptions, and payment provider ports plugin for Microtools.",
+        "guid": "https://pypi.org/project/microtools-billing/",
+        "link": "https://pypi.org/project/microtools-billing/",
+        "pubDate": "Wed, 30 Dec 2026 05:18:23 GMT",
+        "title": "microtools-billing added to PyPI"
       },
       "source": "pypi",
-      "summary": "Deterministic scorers for evalmany evals.",
-      "title": "evalmany-scorers",
-      "url": "https://pypi.org/project/evalmany-scorers/"
+      "summary": "Plans, subscriptions, and payment provider ports plugin for Microtools.",
+      "title": "microtools-billing",
+      "url": "https://pypi.org/project/microtools-billing/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:tamper-lock",
+      "id": "pypi:microtools-auth",
       "metadata": {
-        "package_name": "tamper-lock"
+        "package_name": "microtools-auth"
       },
-      "published_at": "Tue, 29 Dec 2026 22:59:21 GMT",
+      "published_at": "Wed, 30 Dec 2026 05:18:12 GMT",
       "raw": {
-        "author": "bas@nijho.lt",
-        "description": "A reactive macOS guard for unattended desktop sessions",
-        "guid": "https://pypi.org/project/tamper-lock/",
-        "link": "https://pypi.org/project/tamper-lock/",
-        "pubDate": "Tue, 29 Dec 2026 22:59:21 GMT",
-        "title": "tamper-lock added to PyPI"
+        "description": "Extended authentication flows (magic links, API keys) for Microtools.",
+        "guid": "https://pypi.org/project/microtools-auth/",
+        "link": "https://pypi.org/project/microtools-auth/",
+        "pubDate": "Wed, 30 Dec 2026 05:18:12 GMT",
+        "title": "microtools-auth added to PyPI"
       },
       "source": "pypi",
-      "summary": "A reactive macOS guard for unattended desktop sessions",
-      "title": "tamper-lock",
-      "url": "https://pypi.org/project/tamper-lock/"
+      "summary": "Extended authentication flows (magic links, API keys) for Microtools.",
+      "title": "microtools-auth",
+      "url": "https://pypi.org/project/microtools-auth/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pyxbrz-scaler",
+      "id": "pypi:microtools-audit",
       "metadata": {
-        "package_name": "pyxbrz-scaler"
+        "package_name": "microtools-audit"
       },
-      "published_at": "Tue, 29 Dec 2026 22:59:03 GMT",
+      "published_at": "Wed, 30 Dec 2026 05:18:00 GMT",
       "raw": {
-        "description": "Command-line xBRZ pixel-art image scaler",
-        "guid": "https://pypi.org/project/pyxbrz-scaler/",
-        "link": "https://pypi.org/project/pyxbrz-scaler/",
-        "pubDate": "Tue, 29 Dec 2026 22:59:03 GMT",
-        "title": "pyxbrz-scaler added to PyPI"
+        "description": "Immutable audit trail plugin for Microtools.",
+        "guid": "https://pypi.org/project/microtools-audit/",
+        "link": "https://pypi.org/project/microtools-audit/",
+        "pubDate": "Wed, 30 Dec 2026 05:18:00 GMT",
+        "title": "microtools-audit added to PyPI"
       },
       "source": "pypi",
-      "summary": "Command-line xBRZ pixel-art image scaler",
-      "title": "pyxbrz-scaler",
-      "url": "https://pypi.org/project/pyxbrz-scaler/"
+      "summary": "Immutable audit trail plugin for Microtools.",
+      "title": "microtools-audit",
+      "url": "https://pypi.org/project/microtools-audit/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:gluecksrad-online-wheel-picker",
+      "id": "pypi:bloodgraph",
       "metadata": {
-        "package_name": "gluecksrad-online-wheel-picker"
+        "package_name": "bloodgraph"
       },
-      "published_at": "Tue, 29 Dec 2026 22:56:55 GMT",
+      "published_at": "Wed, 30 Dec 2026 05:17:02 GMT",
       "raw": {
-        "author": "umusab801@gmail.com",
-        "description": "A small wheel picker for random decisions, companion to Glücksrad Online (Berlin)",
-        "guid": "https://pypi.org/project/gluecksrad-online-wheel-picker/",
-        "link": "https://pypi.org/project/gluecksrad-online-wheel-picker/",
-        "pubDate": "Tue, 29 Dec 2026 22:56:55 GMT",
-        "title": "gluecksrad-online-wheel-picker added to PyPI"
+        "description": "Fast network analysis: PageRank, communities, centrality and more, on graphs up to 100M+ edges",
+        "guid": "https://pypi.org/project/bloodgraph/",
+        "link": "https://pypi.org/project/bloodgraph/",
+        "pubDate": "Wed, 30 Dec 2026 05:17:02 GMT",
+        "title": "bloodgraph added to PyPI"
       },
       "source": "pypi",
-      "summary": "A small wheel picker for random decisions, companion to Glücksrad Online (Berlin)",
-      "title": "gluecksrad-online-wheel-picker",
-      "url": "https://pypi.org/project/gluecksrad-online-wheel-picker/"
+      "summary": "Fast network analysis: PageRank, communities, centrality and more, on graphs up to 100M+ edges",
+      "title": "bloodgraph",
+      "url": "https://pypi.org/project/bloodgraph/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:verdictan-cython",
+      "id": "pypi:parse-zhex",
       "metadata": {
-        "package_name": "verdictan-cython"
+        "package_name": "parse-zhex"
       },
-      "published_at": "Tue, 29 Dec 2026 22:53:06 GMT",
+      "published_at": "Wed, 30 Dec 2026 05:13:10 GMT",
       "raw": {
-        "description": "Cython bindings for the Verdictan gateway and API",
-        "guid": "https://pypi.org/project/verdictan-cython/",
-        "link": "https://pypi.org/project/verdictan-cython/",
-        "pubDate": "Tue, 29 Dec 2026 22:53:06 GMT",
-        "title": "verdictan-cython added to PyPI"
+        "author": "contato@zerohex.com.br",
+        "description": "Parser para arquivos .zhex (formato ZEROHEX), com corpo INI compatível com parse_ini_string do PHP",
+        "guid": "https://pypi.org/project/parse-zhex/",
+        "link": "https://pypi.org/project/parse-zhex/",
+        "pubDate": "Wed, 30 Dec 2026 05:13:10 GMT",
+        "title": "parse-zhex added to PyPI"
       },
       "source": "pypi",
-      "summary": "Cython bindings for the Verdictan gateway and API",
-      "title": "verdictan-cython",
-      "url": "https://pypi.org/project/verdictan-cython/"
+      "summary": "Parser para arquivos .zhex (formato ZEROHEX), com corpo INI compatível com parse_ini_string do PHP",
+      "title": "parse-zhex",
+      "url": "https://pypi.org/project/parse-zhex/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:verdictan-hy",
+      "id": "pypi:mistune-toc",
       "metadata": {
-        "package_name": "verdictan-hy"
+        "package_name": "mistune-toc"
       },
-      "published_at": "Tue, 29 Dec 2026 22:53:04 GMT",
+      "published_at": "Wed, 30 Dec 2026 05:13:03 GMT",
       "raw": {
-        "description": "Hy bindings for the Verdictan gateway and API",
-        "guid": "https://pypi.org/project/verdictan-hy/",
-        "link": "https://pypi.org/project/verdictan-hy/",
-        "pubDate": "Tue, 29 Dec 2026 22:53:04 GMT",
-        "title": "verdictan-hy added to PyPI"
+        "description": "Table of contents plugin for mistune, analogous to the [TOC] extension of Python-Markdown",
+        "guid": "https://pypi.org/project/mistune-toc/",
+        "link": "https://pypi.org/project/mistune-toc/",
+        "pubDate": "Wed, 30 Dec 2026 05:13:03 GMT",
+        "title": "mistune-toc added to PyPI"
       },
       "source": "pypi",
-      "summary": "Hy bindings for the Verdictan gateway and API",
-      "title": "verdictan-hy",
-      "url": "https://pypi.org/project/verdictan-hy/"
+      "summary": "Table of contents plugin for mistune, analogous to the [TOC] extension of Python-Markdown",
+      "title": "mistune-toc",
+      "url": "https://pypi.org/project/mistune-toc/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:verdictan-client",
+      "id": "pypi:orthotile",
       "metadata": {
-        "package_name": "verdictan-client"
+        "package_name": "orthotile"
       },
-      "published_at": "Tue, 29 Dec 2026 22:53:02 GMT",
+      "published_at": "Wed, 30 Dec 2026 05:12:37 GMT",
       "raw": {
-        "description": "Verdictan gateway and control-plane API client",
-        "guid": "https://pypi.org/project/verdictan-client/",
-        "link": "https://pypi.org/project/verdictan-client/",
-        "pubDate": "Tue, 29 Dec 2026 22:53:02 GMT",
-        "title": "verdictan-client added to PyPI"
+        "author": "abhi.una12@gmail.com",
+        "description": "A python library for splitting high-res Orthomosaic TIFF images into tiles for Computer Vision tasks, and stitching them back.",
+        "guid": "https://pypi.org/project/orthotile/",
+        "link": "https://pypi.org/project/orthotile/",
+        "pubDate": "Wed, 30 Dec 2026 05:12:37 GMT",
+        "title": "orthotile added to PyPI"
       },
       "source": "pypi",
-      "summary": "Verdictan gateway and control-plane API client",
-      "title": "verdictan-client",
-      "url": "https://pypi.org/project/verdictan-client/"
+      "summary": "A python library for splitting high-res Orthomosaic TIFF images into tiles for Computer Vision tasks, and stitching them back.",
+      "title": "orthotile",
+      "url": "https://pypi.org/project/orthotile/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:crawlora-yelp",
+      "id": "pypi:uvlight",
       "metadata": {
-        "package_name": "crawlora-yelp"
+        "package_name": "uvlight"
       },
-      "published_at": "Tue, 29 Dec 2026 22:50:22 GMT",
+      "published_at": "Wed, 30 Dec 2026 05:03:26 GMT",
       "raw": {
-        "description": "Python client for Crawlora's hosted Yelp API. Access local business search, business details, reviews, menus, photos, and geocoding.",
-        "guid": "https://pypi.org/project/crawlora-yelp/",
-        "link": "https://pypi.org/project/crawlora-yelp/",
-        "pubDate": "Tue, 29 Dec 2026 22:50:22 GMT",
-        "title": "crawlora-yelp added to PyPI"
+        "description": "Detect spoofing, smuggling and path attacks hidden in text",
+        "guid": "https://pypi.org/project/uvlight/",
+        "link": "https://pypi.org/project/uvlight/",
+        "pubDate": "Wed, 30 Dec 2026 05:03:26 GMT",
+        "title": "uvlight added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python client for Crawlora's hosted Yelp API. Access local business search, business details, reviews, menus, photos, and geocoding.",
-      "title": "crawlora-yelp",
-      "url": "https://pypi.org/project/crawlora-yelp/"
+      "summary": "Detect spoofing, smuggling and path attacks hidden in text",
+      "title": "uvlight",
+      "url": "https://pypi.org/project/uvlight/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:qqef",
+      "id": "pypi:room-water-damage-cost",
       "metadata": {
-        "package_name": "qqef"
+        "package_name": "room-water-damage-cost"
       },
-      "published_at": "Tue, 29 Dec 2026 22:49:55 GMT",
+      "published_at": "Wed, 30 Dec 2026 04:59:37 GMT",
       "raw": {
-        "description": "An opinionated QML formatter with sane line wrapping",
-        "guid": "https://pypi.org/project/qqef/",
-        "link": "https://pypi.org/project/qqef/",
-        "pubDate": "Tue, 29 Dec 2026 22:49:55 GMT",
-        "title": "qqef added to PyPI"
+        "description": "Per-room water damage restoration cost estimator and drying timeline calculator.",
+        "guid": "https://pypi.org/project/room-water-damage-cost/",
+        "link": "https://pypi.org/project/room-water-damage-cost/",
+        "pubDate": "Wed, 30 Dec 2026 04:59:37 GMT",
+        "title": "room-water-damage-cost added to PyPI"
       },
       "source": "pypi",
-      "summary": "An opinionated QML formatter with sane line wrapping",
-      "title": "qqef",
-      "url": "https://pypi.org/project/qqef/"
+      "summary": "Per-room water damage restoration cost estimator and drying timeline calculator.",
+      "title": "room-water-damage-cost",
+      "url": "https://pypi.org/project/room-water-damage-cost/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:add-mcp",
+      "id": "pypi:wayfern-sdk",
       "metadata": {
-        "package_name": "add-mcp"
+        "package_name": "wayfern-sdk"
       },
-      "published_at": "Tue, 29 Dec 2026 22:49:38 GMT",
+      "published_at": "Wed, 30 Dec 2026 04:59:35 GMT",
       "raw": {
-        "description": "Add Python, local and remote MCP servers to AI agents.",
-        "guid": "https://pypi.org/project/add-mcp/",
-        "link": "https://pypi.org/project/add-mcp/",
-        "pubDate": "Tue, 29 Dec 2026 22:49:38 GMT",
-        "title": "add-mcp added to PyPI"
+        "author": "contact@wayfern.com",
+        "description": "Client for the Wayfern API: scrape, crawl, search, extract and monitor websites, with anti-detect browsers, from Python.",
+        "guid": "https://pypi.org/project/wayfern-sdk/",
+        "link": "https://pypi.org/project/wayfern-sdk/",
+        "pubDate": "Wed, 30 Dec 2026 04:59:35 GMT",
+        "title": "wayfern-sdk added to PyPI"
       },
       "source": "pypi",
-      "summary": "Add Python, local and remote MCP servers to AI agents.",
-      "title": "add-mcp",
-      "url": "https://pypi.org/project/add-mcp/"
+      "summary": "Client for the Wayfern API: scrape, crawl, search, extract and monitor websites, with anti-detect browsers, from Python.",
+      "title": "wayfern-sdk",
+      "url": "https://pypi.org/project/wayfern-sdk/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51113952",
+      "metadata": {
+        "author": "bugjoey",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51113952",
+        "points": 3
+      },
+      "published_at": "2026-12-30T03:28:02Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "bugjoey"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "A C++26 kernel with one job: run <em>Python</em> and quit"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://utilitar.io/blog/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_bugjoey",
+          "story_51113952"
+        ],
+        "author": "bugjoey",
+        "children": [
+          51113953
+        ],
+        "created_at": "2026-12-30T03:28:02Z",
+        "created_at_i": 1798601282,
+        "num_comments": 0,
+        "objectID": "51113952",
+        "points": 3,
+        "story_id": 51113952,
+        "title": "A C++26 kernel with one job: run Python and quit",
+        "updated_at": "2026-12-30T04:47:31Z",
+        "url": "https://utilitar.io/blog/"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "A C++26 kernel with one job: run Python and quit",
+      "url": "https://utilitar.io/blog/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51113653",
+      "metadata": {
+        "author": "iPythoning",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51113653",
+        "points": 1
+      },
+      "published_at": "2026-12-30T02:49:59Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "<em>iPython</em>ing"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: PulseAgent AX Audit – Free check if AI agents can parse your site"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://pulseagent.io/leaderboard"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_iPythoning",
+          "story_51113653",
+          "show_hn"
+        ],
+        "author": "iPythoning",
+        "children": [
+          51114138,
+          51113654
+        ],
+        "created_at": "2026-12-30T02:49:59Z",
+        "created_at_i": 1798598999,
+        "num_comments": 0,
+        "objectID": "51113653",
+        "points": 1,
+        "story_id": 51113653,
+        "title": "Show HN: PulseAgent AX Audit – Free check if AI agents can parse your site",
+        "updated_at": "2026-12-30T03:54:31Z",
+        "url": "https://pulseagent.io/leaderboard"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Show HN: PulseAgent AX Audit – Free check if AI agents can parse your site",
+      "url": "https://pulseagent.io/leaderboard"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51112256",
+      "metadata": {
+        "author": "muragekibicho",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51112256",
+        "points": 1
+      },
+      "published_at": "2026-12-30T00:03:45Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "muragekibicho"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "F4 Algorithm for Grobner Basis Reduction in <em>Python</em>"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://leetarxiv.substack.com/p/f4-algorithm-for-grobner-basis-reduction"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_muragekibicho",
+          "story_51112256"
+        ],
+        "author": "muragekibicho",
+        "created_at": "2026-12-30T00:03:45Z",
+        "created_at_i": 1798589025,
+        "num_comments": 0,
+        "objectID": "51112256",
+        "points": 1,
+        "story_id": 51112256,
+        "title": "F4 Algorithm for Grobner Basis Reduction in Python",
+        "updated_at": "2026-12-30T01:44:16Z",
+        "url": "https://leetarxiv.substack.com/p/f4-algorithm-for-grobner-basis-reduction"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "F4 Algorithm for Grobner Basis Reduction in Python",
+      "url": "https://leetarxiv.substack.com/p/f4-algorithm-for-grobner-basis-reduction"
     },
     {
       "analysis": {
@@ -996,6 +1168,9 @@
           "show_hn"
         ],
         "author": "kuanyui",
+        "children": [
+          51114844
+        ],
         "created_at": "2026-12-28T16:10:01Z",
         "created_at_i": 1798474201,
         "num_comments": 0,
@@ -1004,7 +1179,7 @@
         "story_id": 51089699,
         "story_text": "KiSS (Kisekae Set System) is a format of digital paper dolls originated from Japanese anime&#x2F;manga otaku subculture and personal computer (PC-98) enthusiasts community in the 1990s.<p>In 2024, when I felt like revisiting those KiSS files, I found that all the native KiSS viewers on Linux stopped working. After struggling with them, at last, I decided to write one for my self with Qt 6&#x2F;C++ 20 from the scratch, as a real-world practice of C++. And I decided that this must be a handy and aesthetic one -- as a perfectionist, I basically craft this project like a work of art.<p>The development of QKiSS is more interesting than I&#x27;ve expected, includes but not limits to: write a parser for a palette-based image format older than me, implement a interpreter of a script language, learn the XDG specification that I&#x27;ve used for 20 years as a Linux user, research cBPF and Linux Kernel, draw lots of icons with Inkscape......At last writing C++ may cost me less than 40% time during developing this project, and the rest of time spend on drawing icon, writing Python to generate XDG icon theme, CI&#x2F;CD, translations, website and so on.<p>Perfectionist make me spend much more unreasonably massive time than I&#x27;ve expected on this project. I developed since August 2024, now it&#x27;s about 2027..., I don&#x27;t want to extend the due date anymore because I have to update the year in copyright lines. After manually writing code over 2 years, before public release, I finally introduced LLM agent for writing website, laterly assisting debug and development of the application itself. I still manually review and refactor the source code of the application, because I cannot bear some code I cannot understand appears in a codebase which is totally written and understood by me. This would be my last project which source code are mostly manually written by myself...<p>So ladies and gentlemen, QKiSS is implemented with Qt 6 &#x2F; C++, supports KISS&#x2F;GS, FKiSS 1 &amp; 2, equipped with CNF source code viewer, doc viewer, object inspector, CRT simulation, sandbox on Linux. I&#x27;ve implemented everything, as possible I can, what I expect to see in an ideal KiSS viewer.<p>QKiSS adopts GPLv3, provides pre-built binaries for Linux, Windows, and macOS, via Github Actions and openSUSE OBS. Feel free to enjoy this overengineered, silky elegant porcelain (?) toy. Oh yeah oh yeah.<p>(If you have no KiSS doll file, there&#x27;re some links of KiSS resources in the Q&amp;A of the official website of QKiSS [1]. <i>But be careful</i>, some KiSS dolls may contain NSFW and hentai materials, I cannot give any guarantee about this. If you are allergy against such contents, I don&#x27;t recommended to continue, though.)<p>[1] <a href=\"https:&#x2F;&#x2F;kuanyui.github.io&#x2F;qkiss&#x2F;#faq-sets\" rel=\"nofollow\">https:&#x2F;&#x2F;kuanyui.github.io&#x2F;qkiss&#x2F;#faq-sets</a>",
         "title": "Show HN: QKiSS – Relive the digital paper dolls of the 1990s on modern systems",
-        "updated_at": "2026-12-29T02:58:13Z",
+        "updated_at": "2026-12-30T05:33:31Z",
         "url": "https://kuanyui.github.io/qkiss/"
       },
       "source": "hackernews",
@@ -1491,177 +1666,6 @@
       "summary": "",
       "title": "GrowBikeNet: A Python package to grow urban bicycle networks",
       "url": "https://github.com/BikeNetKit/GrowBikeNet/blob/HEAD/README.md"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51078413",
-      "metadata": {
-        "author": "PaulHoule",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51078413",
-        "points": 1
-      },
-      "published_at": "2026-12-27T21:30:35Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "PaulHoule"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Late-bound argument defaults for <em>Python</em>"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://lwn.net/Articles/1112333/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_PaulHoule",
-          "story_51078413"
-        ],
-        "author": "PaulHoule",
-        "created_at": "2026-12-27T21:30:35Z",
-        "created_at_i": 1798407035,
-        "num_comments": 0,
-        "objectID": "51078413",
-        "points": 1,
-        "story_id": 51078413,
-        "title": "Late-bound argument defaults for Python",
-        "updated_at": "2026-12-27T21:31:56Z",
-        "url": "https://lwn.net/Articles/1112333/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Late-bound argument defaults for Python",
-      "url": "https://lwn.net/Articles/1112333/"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51077719",
-      "metadata": {
-        "author": "ndr",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51077719",
-        "points": 2
-      },
-      "published_at": "2026-12-27T20:15:51Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "ndr"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Modernising Speed.<em>python</em>.org"
-          },
-          "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "https://blog.<em>python</em>.org/2026/12/spe-refresh/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_ndr",
-          "story_51077719"
-        ],
-        "author": "ndr",
-        "created_at": "2026-12-27T20:15:51Z",
-        "created_at_i": 1798402551,
-        "num_comments": 0,
-        "objectID": "51077719",
-        "points": 2,
-        "story_id": 51077719,
-        "title": "Modernising Speed.python.org",
-        "updated_at": "2026-12-27T23:38:24Z",
-        "url": "https://blog.python.org/2026/12/spe-refresh/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Modernising Speed.python.org",
-      "url": "https://blog.python.org/2026/12/spe-refresh/"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51077479",
-      "metadata": {
-        "author": "meitzcraft7",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51077479",
-        "points": 1
-      },
-      "published_at": "2026-12-27T19:51:43Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "meitzcraft7"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Local-first 5-agent hypothesis loop for Obsidian, pure <em>Python</em> stdlib"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/jmeitz-claw/hypothesis-swarm-obsidian"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_meitzcraft7",
-          "story_51077479"
-        ],
-        "author": "meitzcraft7",
-        "children": [
-          51077480
-        ],
-        "created_at": "2026-12-27T19:51:43Z",
-        "created_at_i": 1798401103,
-        "num_comments": 0,
-        "objectID": "51077479",
-        "points": 1,
-        "story_id": 51077479,
-        "title": "Local-first 5-agent hypothesis loop for Obsidian, pure Python stdlib",
-        "updated_at": "2026-12-27T19:52:39Z",
-        "url": "https://github.com/jmeitz-claw/hypothesis-swarm-obsidian"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Local-first 5-agent hypothesis loop for Obsidian, pure Python stdlib",
-      "url": "https://github.com/jmeitz-claw/hypothesis-swarm-obsidian"
     },
     {
       "analysis": {
@@ -2174,7 +2178,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-29T23:21:05.073788+00:00",
+  "generated_at": "2026-12-30T05:44:00.378005+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
