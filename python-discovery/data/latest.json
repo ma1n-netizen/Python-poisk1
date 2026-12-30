@@ -12,443 +12,506 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:biu-x402",
+      "id": "pypi:tracetape",
       "metadata": {
-        "package_name": "biu-x402"
+        "package_name": "tracetape"
       },
-      "published_at": "Wed, 30 Dec 2026 05:35:39 GMT",
+      "published_at": "Wed, 30 Dec 2026 11:50:47 GMT",
       "raw": {
-        "description": "Zero-dependency Python SDK for the BIU x402 settlement verifier: unified prepay-check + verify-payment super-tools and replay guard, for LangChain/CrewAI/FastAPI/OpenAI Agents/PydanticAI.",
-        "guid": "https://pypi.org/project/biu-x402/",
-        "link": "https://pypi.org/project/biu-x402/",
-        "pubDate": "Wed, 30 Dec 2026 05:35:39 GMT",
-        "title": "biu-x402 added to PyPI"
+        "description": "Record agent traces once. Replay offline. Diff behavior.",
+        "guid": "https://pypi.org/project/tracetape/",
+        "link": "https://pypi.org/project/tracetape/",
+        "pubDate": "Wed, 30 Dec 2026 11:50:47 GMT",
+        "title": "tracetape added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency Python SDK for the BIU x402 settlement verifier: unified prepay-check + verify-payment super-tools and replay guard, for LangChain/CrewAI/FastAPI/OpenAI Agents/PydanticAI.",
-      "title": "biu-x402",
-      "url": "https://pypi.org/project/biu-x402/"
+      "summary": "Record agent traces once. Replay offline. Diff behavior.",
+      "title": "tracetape",
+      "url": "https://pypi.org/project/tracetape/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:freeshift",
+      "id": "pypi:reductq",
       "metadata": {
-        "package_name": "freeshift"
+        "package_name": "reductq"
       },
-      "published_at": "Wed, 30 Dec 2026 05:34:43 GMT",
+      "published_at": "Wed, 30 Dec 2026 11:50:29 GMT",
       "raw": {
-        "description": "A night shift for coding agents: test-gated task queue, model-pool fallback on 429, Docker sandbox, and offline local-model lab.",
-        "guid": "https://pypi.org/project/freeshift/",
-        "link": "https://pypi.org/project/freeshift/",
-        "pubDate": "Wed, 30 Dec 2026 05:34:43 GMT",
-        "title": "freeshift added to PyPI"
+        "description": "Embedded query engine for robot and physical AI data. Early release: time alignment only.",
+        "guid": "https://pypi.org/project/reductq/",
+        "link": "https://pypi.org/project/reductq/",
+        "pubDate": "Wed, 30 Dec 2026 11:50:29 GMT",
+        "title": "reductq added to PyPI"
       },
       "source": "pypi",
-      "summary": "A night shift for coding agents: test-gated task queue, model-pool fallback on 429, Docker sandbox, and offline local-model lab.",
-      "title": "freeshift",
-      "url": "https://pypi.org/project/freeshift/"
+      "summary": "Embedded query engine for robot and physical AI data. Early release: time alignment only.",
+      "title": "reductq",
+      "url": "https://pypi.org/project/reductq/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:auto-house",
+      "id": "pypi:watchtower-ai",
       "metadata": {
-        "package_name": "auto-house"
+        "package_name": "watchtower-ai"
       },
-      "published_at": "Wed, 30 Dec 2026 05:32:44 GMT",
+      "published_at": "Wed, 30 Dec 2026 11:49:55 GMT",
       "raw": {
-        "description": "AutoHouse Python @ah structural annotation and zero-overhead runtime metadata helpers ( from auto_house import ah )",
-        "guid": "https://pypi.org/project/auto-house/",
-        "link": "https://pypi.org/project/auto-house/",
-        "pubDate": "Wed, 30 Dec 2026 05:32:44 GMT",
-        "title": "auto-house added to PyPI"
+        "author": "info@bastionlabsecurity.com",
+        "description": "Zero-dependency CLI scanner for Shadow AI, model checkpoints, MCP server configs, and hardcoded AI secrets.",
+        "guid": "https://pypi.org/project/watchtower-ai/",
+        "link": "https://pypi.org/project/watchtower-ai/",
+        "pubDate": "Wed, 30 Dec 2026 11:49:55 GMT",
+        "title": "watchtower-ai added to PyPI"
       },
       "source": "pypi",
-      "summary": "AutoHouse Python @ah structural annotation and zero-overhead runtime metadata helpers ( from auto_house import ah )",
-      "title": "auto-house",
-      "url": "https://pypi.org/project/auto-house/"
+      "summary": "Zero-dependency CLI scanner for Shadow AI, model checkpoints, MCP server configs, and hardcoded AI secrets.",
+      "title": "watchtower-ai",
+      "url": "https://pypi.org/project/watchtower-ai/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:mane-fuzz",
+      "id": "pypi:mantissa-gru",
       "metadata": {
-        "package_name": "mane-fuzz"
+        "package_name": "mantissa-gru"
       },
-      "published_at": "Wed, 30 Dec 2026 05:32:19 GMT",
+      "published_at": "Wed, 30 Dec 2026 11:45:52 GMT",
       "raw": {
-        "description": "Autonomous evolutionary AI users powered by Novelty Search (NSLC) that explore your agent, uncover unpredictable multi-turn bugs, and file reproducible GitHub Issues before your users do",
-        "guid": "https://pypi.org/project/mane-fuzz/",
-        "link": "https://pypi.org/project/mane-fuzz/",
-        "pubDate": "Wed, 30 Dec 2026 05:32:19 GMT",
-        "title": "mane-fuzz added to PyPI"
+        "description": "A gated recurrent unit (GRU) and a character-level language model on the mantissa C engine",
+        "guid": "https://pypi.org/project/mantissa-gru/",
+        "link": "https://pypi.org/project/mantissa-gru/",
+        "pubDate": "Wed, 30 Dec 2026 11:45:52 GMT",
+        "title": "mantissa-gru added to PyPI"
       },
       "source": "pypi",
-      "summary": "Autonomous evolutionary AI users powered by Novelty Search (NSLC) that explore your agent, uncover unpredictable multi-turn bugs, and file reproducible GitHub Issues before your users do",
-      "title": "mane-fuzz",
-      "url": "https://pypi.org/project/mane-fuzz/"
+      "summary": "A gated recurrent unit (GRU) and a character-level language model on the mantissa C engine",
+      "title": "mantissa-gru",
+      "url": "https://pypi.org/project/mantissa-gru/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:autessa-webinars",
+      "id": "pypi:subactor-twin-graph",
       "metadata": {
-        "package_name": "autessa-webinars"
+        "package_name": "subactor-twin-graph"
       },
-      "published_at": "Wed, 30 Dec 2026 05:30:33 GMT",
+      "published_at": "Wed, 30 Dec 2026 11:44:54 GMT",
       "raw": {
-        "description": "Reserved by Autessa for an upcoming package.",
-        "guid": "https://pypi.org/project/autessa-webinars/",
-        "link": "https://pypi.org/project/autessa-webinars/",
-        "pubDate": "Wed, 30 Dec 2026 05:30:33 GMT",
-        "title": "autessa-webinars added to PyPI"
+        "description": "Review conditional dependency graphs against offline evidence snapshots",
+        "guid": "https://pypi.org/project/subactor-twin-graph/",
+        "link": "https://pypi.org/project/subactor-twin-graph/",
+        "pubDate": "Wed, 30 Dec 2026 11:44:54 GMT",
+        "title": "subactor-twin-graph added to PyPI"
       },
       "source": "pypi",
-      "summary": "Reserved by Autessa for an upcoming package.",
-      "title": "autessa-webinars",
-      "url": "https://pypi.org/project/autessa-webinars/"
+      "summary": "Review conditional dependency graphs against offline evidence snapshots",
+      "title": "subactor-twin-graph",
+      "url": "https://pypi.org/project/subactor-twin-graph/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pyzest",
+      "id": "pypi:mantissa-rnn",
       "metadata": {
-        "package_name": "pyzest"
+        "package_name": "mantissa-rnn"
       },
-      "published_at": "Wed, 30 Dec 2026 05:28:00 GMT",
+      "published_at": "Wed, 30 Dec 2026 11:43:44 GMT",
       "raw": {
-        "description": "Run Python tests through Rustest with automatic or explicit worker counts",
-        "guid": "https://pypi.org/project/pyzest/",
-        "link": "https://pypi.org/project/pyzest/",
-        "pubDate": "Wed, 30 Dec 2026 05:28:00 GMT",
-        "title": "pyzest added to PyPI"
+        "description": "A simple recurrent network and a character-level language model on the mantissa C engine",
+        "guid": "https://pypi.org/project/mantissa-rnn/",
+        "link": "https://pypi.org/project/mantissa-rnn/",
+        "pubDate": "Wed, 30 Dec 2026 11:43:44 GMT",
+        "title": "mantissa-rnn added to PyPI"
       },
       "source": "pypi",
-      "summary": "Run Python tests through Rustest with automatic or explicit worker counts",
-      "title": "pyzest",
-      "url": "https://pypi.org/project/pyzest/"
+      "summary": "A simple recurrent network and a character-level language model on the mantissa C engine",
+      "title": "mantissa-rnn",
+      "url": "https://pypi.org/project/mantissa-rnn/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:minimindslab-path-relative-depth",
+      "id": "pypi:fastapi-saml2-client",
       "metadata": {
-        "package_name": "minimindslab-path-relative-depth"
+        "package_name": "fastapi-saml2-client"
       },
-      "published_at": "Wed, 30 Dec 2026 05:27:24 GMT",
+      "published_at": "Wed, 30 Dec 2026 11:36:54 GMT",
       "raw": {
-        "description": "Compute the relative directory depth change between two POSIX-style paths or path lists, using only lexical normalization and parent/child segment counting.",
-        "guid": "https://pypi.org/project/minimindslab-path-relative-depth/",
-        "link": "https://pypi.org/project/minimindslab-path-relative-depth/",
-        "pubDate": "Wed, 30 Dec 2026 05:27:24 GMT",
-        "title": "minimindslab-path-relative-depth added to PyPI"
+        "author": "adamkadaban@gmail.com",
+        "description": "SAML 2.0 single sign-on for FastAPI",
+        "guid": "https://pypi.org/project/fastapi-saml2-client/",
+        "link": "https://pypi.org/project/fastapi-saml2-client/",
+        "pubDate": "Wed, 30 Dec 2026 11:36:54 GMT",
+        "title": "fastapi-saml2-client added to PyPI"
       },
       "source": "pypi",
-      "summary": "Compute the relative directory depth change between two POSIX-style paths or path lists, using only lexical normalization and parent/child segment counting.",
-      "title": "minimindslab-path-relative-depth",
-      "url": "https://pypi.org/project/minimindslab-path-relative-depth/"
+      "summary": "SAML 2.0 single sign-on for FastAPI",
+      "title": "fastapi-saml2-client",
+      "url": "https://pypi.org/project/fastapi-saml2-client/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:servo-workflow",
+      "id": "pypi:pip-vm-hostserve",
       "metadata": {
-        "package_name": "servo-workflow"
+        "package_name": "pip-vm-hostserve"
       },
-      "published_at": "Wed, 30 Dec 2026 05:22:14 GMT",
+      "published_at": "Wed, 30 Dec 2026 11:36:38 GMT",
       "raw": {
-        "description": "The Python helper for workflow scripts of the Servo coding agent, which ships with Servo",
-        "guid": "https://pypi.org/project/servo-workflow/",
-        "link": "https://pypi.org/project/servo-workflow/",
-        "pubDate": "Wed, 30 Dec 2026 05:22:14 GMT",
-        "title": "servo-workflow added to PyPI"
+        "description": "Have the host open a listening socket for a program in a jail (a container), through one unix socket, with a policy and your approval",
+        "guid": "https://pypi.org/project/pip-vm-hostserve/",
+        "link": "https://pypi.org/project/pip-vm-hostserve/",
+        "pubDate": "Wed, 30 Dec 2026 11:36:38 GMT",
+        "title": "pip-vm-hostserve added to PyPI"
       },
       "source": "pypi",
-      "summary": "The Python helper for workflow scripts of the Servo coding agent, which ships with Servo",
-      "title": "servo-workflow",
-      "url": "https://pypi.org/project/servo-workflow/"
+      "summary": "Have the host open a listening socket for a program in a jail (a container), through one unix socket, with a policy and your approval",
+      "title": "pip-vm-hostserve",
+      "url": "https://pypi.org/project/pip-vm-hostserve/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pyroboquant",
+      "id": "pypi:korvena-edge",
       "metadata": {
-        "package_name": "pyroboquant"
+        "package_name": "korvena-edge"
       },
-      "published_at": "Wed, 30 Dec 2026 05:18:39 GMT",
+      "published_at": "Wed, 30 Dec 2026 11:33:10 GMT",
       "raw": {
-        "description": "RoboInfer 离线量化、校准、产物校验与评测工具",
-        "guid": "https://pypi.org/project/pyroboquant/",
-        "link": "https://pypi.org/project/pyroboquant/",
-        "pubDate": "Wed, 30 Dec 2026 05:18:39 GMT",
-        "title": "pyroboquant added to PyPI"
+        "description": "On-device operator AI for machines: every action the model picks is checked against your limits and rules before it runs.",
+        "guid": "https://pypi.org/project/korvena-edge/",
+        "link": "https://pypi.org/project/korvena-edge/",
+        "pubDate": "Wed, 30 Dec 2026 11:33:10 GMT",
+        "title": "korvena-edge added to PyPI"
       },
       "source": "pypi",
-      "summary": "RoboInfer 离线量化、校准、产物校验与评测工具",
-      "title": "pyroboquant",
-      "url": "https://pypi.org/project/pyroboquant/"
+      "summary": "On-device operator AI for machines: every action the model picks is checked against your limits and rules before it runs.",
+      "title": "korvena-edge",
+      "url": "https://pypi.org/project/korvena-edge/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:microtools-orgs",
+      "id": "pypi:minimindslab-json-null-prune",
       "metadata": {
-        "package_name": "microtools-orgs"
+        "package_name": "minimindslab-json-null-prune"
       },
-      "published_at": "Wed, 30 Dec 2026 05:18:39 GMT",
+      "published_at": "Wed, 30 Dec 2026 11:32:32 GMT",
       "raw": {
-        "description": "Organizations, memberships, and invitations plugin for Microtools.",
-        "guid": "https://pypi.org/project/microtools-orgs/",
-        "link": "https://pypi.org/project/microtools-orgs/",
-        "pubDate": "Wed, 30 Dec 2026 05:18:39 GMT",
-        "title": "microtools-orgs added to PyPI"
+        "description": "Recursively remove null, empty-string, and optionally empty-container values from JSON-compatible Python objects with stable, deterministic output.",
+        "guid": "https://pypi.org/project/minimindslab-json-null-prune/",
+        "link": "https://pypi.org/project/minimindslab-json-null-prune/",
+        "pubDate": "Wed, 30 Dec 2026 11:32:32 GMT",
+        "title": "minimindslab-json-null-prune added to PyPI"
       },
       "source": "pypi",
-      "summary": "Organizations, memberships, and invitations plugin for Microtools.",
-      "title": "microtools-orgs",
-      "url": "https://pypi.org/project/microtools-orgs/"
+      "summary": "Recursively remove null, empty-string, and optionally empty-container values from JSON-compatible Python objects with stable, deterministic output.",
+      "title": "minimindslab-json-null-prune",
+      "url": "https://pypi.org/project/minimindslab-json-null-prune/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:microtools-billing",
+      "id": "pypi:tritandb",
       "metadata": {
-        "package_name": "microtools-billing"
+        "package_name": "tritandb"
       },
-      "published_at": "Wed, 30 Dec 2026 05:18:23 GMT",
+      "published_at": "Wed, 30 Dec 2026 11:31:54 GMT",
       "raw": {
-        "description": "Plans, subscriptions, and payment provider ports plugin for Microtools.",
-        "guid": "https://pypi.org/project/microtools-billing/",
-        "link": "https://pypi.org/project/microtools-billing/",
-        "pubDate": "Wed, 30 Dec 2026 05:18:23 GMT",
-        "title": "microtools-billing added to PyPI"
+        "description": "TritanDB: a fast, compact time-series database, embedded in Python",
+        "guid": "https://pypi.org/project/tritandb/",
+        "link": "https://pypi.org/project/tritandb/",
+        "pubDate": "Wed, 30 Dec 2026 11:31:54 GMT",
+        "title": "tritandb added to PyPI"
       },
       "source": "pypi",
-      "summary": "Plans, subscriptions, and payment provider ports plugin for Microtools.",
-      "title": "microtools-billing",
-      "url": "https://pypi.org/project/microtools-billing/"
+      "summary": "TritanDB: a fast, compact time-series database, embedded in Python",
+      "title": "tritandb",
+      "url": "https://pypi.org/project/tritandb/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:microtools-auth",
+      "id": "pypi:eth-xmss-vrf-gpu",
       "metadata": {
-        "package_name": "microtools-auth"
+        "package_name": "eth-xmss-vrf-gpu"
       },
-      "published_at": "Wed, 30 Dec 2026 05:18:12 GMT",
+      "published_at": "Wed, 30 Dec 2026 11:31:17 GMT",
       "raw": {
-        "description": "Extended authentication flows (magic links, API keys) for Microtools.",
-        "guid": "https://pypi.org/project/microtools-auth/",
-        "link": "https://pypi.org/project/microtools-auth/",
-        "pubDate": "Wed, 30 Dec 2026 05:18:12 GMT",
-        "title": "microtools-auth added to PyPI"
+        "description": "GPU-accelerated leanXMSS and leanVRF key generation for eth-xmss-vrf via WebGPU (wgpu)",
+        "guid": "https://pypi.org/project/eth-xmss-vrf-gpu/",
+        "link": "https://pypi.org/project/eth-xmss-vrf-gpu/",
+        "pubDate": "Wed, 30 Dec 2026 11:31:17 GMT",
+        "title": "eth-xmss-vrf-gpu added to PyPI"
       },
       "source": "pypi",
-      "summary": "Extended authentication flows (magic links, API keys) for Microtools.",
-      "title": "microtools-auth",
-      "url": "https://pypi.org/project/microtools-auth/"
+      "summary": "GPU-accelerated leanXMSS and leanVRF key generation for eth-xmss-vrf via WebGPU (wgpu)",
+      "title": "eth-xmss-vrf-gpu",
+      "url": "https://pypi.org/project/eth-xmss-vrf-gpu/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:microtools-audit",
+      "id": "pypi:s-organiser",
       "metadata": {
-        "package_name": "microtools-audit"
+        "package_name": "s-organiser"
       },
-      "published_at": "Wed, 30 Dec 2026 05:18:00 GMT",
+      "published_at": "Wed, 30 Dec 2026 11:24:57 GMT",
       "raw": {
-        "description": "Immutable audit trail plugin for Microtools.",
-        "guid": "https://pypi.org/project/microtools-audit/",
-        "link": "https://pypi.org/project/microtools-audit/",
-        "pubDate": "Wed, 30 Dec 2026 05:18:00 GMT",
-        "title": "microtools-audit added to PyPI"
+        "description": "Safe, reversible file organizer for Windows",
+        "guid": "https://pypi.org/project/s-organiser/",
+        "link": "https://pypi.org/project/s-organiser/",
+        "pubDate": "Wed, 30 Dec 2026 11:24:57 GMT",
+        "title": "s-organiser added to PyPI"
       },
       "source": "pypi",
-      "summary": "Immutable audit trail plugin for Microtools.",
-      "title": "microtools-audit",
-      "url": "https://pypi.org/project/microtools-audit/"
+      "summary": "Safe, reversible file organizer for Windows",
+      "title": "s-organiser",
+      "url": "https://pypi.org/project/s-organiser/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:bloodgraph",
+      "id": "pypi:um-datamodel-update-runtime",
       "metadata": {
-        "package_name": "bloodgraph"
+        "package_name": "um-datamodel-update-runtime"
       },
-      "published_at": "Wed, 30 Dec 2026 05:17:02 GMT",
+      "published_at": "Wed, 30 Dec 2026 11:23:12 GMT",
       "raw": {
-        "description": "Fast network analysis: PageRank, communities, centrality and more, on graphs up to 100M+ edges",
-        "guid": "https://pypi.org/project/bloodgraph/",
-        "link": "https://pypi.org/project/bloodgraph/",
-        "pubDate": "Wed, 30 Dec 2026 05:17:02 GMT",
-        "title": "bloodgraph added to PyPI"
+        "description": "This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.",
+        "guid": "https://pypi.org/project/um-datamodel-update-runtime/",
+        "link": "https://pypi.org/project/um-datamodel-update-runtime/",
+        "pubDate": "Wed, 30 Dec 2026 11:23:12 GMT",
+        "title": "um-datamodel-update-runtime added to PyPI"
       },
       "source": "pypi",
-      "summary": "Fast network analysis: PageRank, communities, centrality and more, on graphs up to 100M+ edges",
-      "title": "bloodgraph",
-      "url": "https://pypi.org/project/bloodgraph/"
+      "summary": "This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.",
+      "title": "um-datamodel-update-runtime",
+      "url": "https://pypi.org/project/um-datamodel-update-runtime/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:parse-zhex",
+      "id": "pypi:um-datamodel-uds-sequence-tmc",
       "metadata": {
-        "package_name": "parse-zhex"
+        "package_name": "um-datamodel-uds-sequence-tmc"
       },
-      "published_at": "Wed, 30 Dec 2026 05:13:10 GMT",
+      "published_at": "Wed, 30 Dec 2026 11:23:10 GMT",
       "raw": {
-        "author": "contato@zerohex.com.br",
-        "description": "Parser para arquivos .zhex (formato ZEROHEX), com corpo INI compatível com parse_ini_string do PHP",
-        "guid": "https://pypi.org/project/parse-zhex/",
-        "link": "https://pypi.org/project/parse-zhex/",
-        "pubDate": "Wed, 30 Dec 2026 05:13:10 GMT",
-        "title": "parse-zhex added to PyPI"
+        "description": "This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.",
+        "guid": "https://pypi.org/project/um-datamodel-uds-sequence-tmc/",
+        "link": "https://pypi.org/project/um-datamodel-uds-sequence-tmc/",
+        "pubDate": "Wed, 30 Dec 2026 11:23:10 GMT",
+        "title": "um-datamodel-uds-sequence-tmc added to PyPI"
       },
       "source": "pypi",
-      "summary": "Parser para arquivos .zhex (formato ZEROHEX), com corpo INI compatível com parse_ini_string do PHP",
-      "title": "parse-zhex",
-      "url": "https://pypi.org/project/parse-zhex/"
+      "summary": "This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.",
+      "title": "um-datamodel-uds-sequence-tmc",
+      "url": "https://pypi.org/project/um-datamodel-uds-sequence-tmc/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:mistune-toc",
+      "id": "pypi:occ-datamodel-runtime",
       "metadata": {
-        "package_name": "mistune-toc"
+        "package_name": "occ-datamodel-runtime"
       },
-      "published_at": "Wed, 30 Dec 2026 05:13:03 GMT",
+      "published_at": "Wed, 30 Dec 2026 11:23:09 GMT",
       "raw": {
-        "description": "Table of contents plugin for mistune, analogous to the [TOC] extension of Python-Markdown",
-        "guid": "https://pypi.org/project/mistune-toc/",
-        "link": "https://pypi.org/project/mistune-toc/",
-        "pubDate": "Wed, 30 Dec 2026 05:13:03 GMT",
-        "title": "mistune-toc added to PyPI"
+        "description": "This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.",
+        "guid": "https://pypi.org/project/occ-datamodel-runtime/",
+        "link": "https://pypi.org/project/occ-datamodel-runtime/",
+        "pubDate": "Wed, 30 Dec 2026 11:23:09 GMT",
+        "title": "occ-datamodel-runtime added to PyPI"
       },
       "source": "pypi",
-      "summary": "Table of contents plugin for mistune, analogous to the [TOC] extension of Python-Markdown",
-      "title": "mistune-toc",
-      "url": "https://pypi.org/project/mistune-toc/"
+      "summary": "This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.",
+      "title": "occ-datamodel-runtime",
+      "url": "https://pypi.org/project/occ-datamodel-runtime/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:orthotile",
+      "id": "pypi:fsp-tls",
       "metadata": {
-        "package_name": "orthotile"
+        "package_name": "fsp-tls"
       },
-      "published_at": "Wed, 30 Dec 2026 05:12:37 GMT",
+      "published_at": "Wed, 30 Dec 2026 11:23:07 GMT",
       "raw": {
-        "author": "abhi.una12@gmail.com",
-        "description": "A python library for splitting high-res Orthomosaic TIFF images into tiles for Computer Vision tasks, and stitching them back.",
-        "guid": "https://pypi.org/project/orthotile/",
-        "link": "https://pypi.org/project/orthotile/",
-        "pubDate": "Wed, 30 Dec 2026 05:12:37 GMT",
-        "title": "orthotile added to PyPI"
+        "description": "This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.",
+        "guid": "https://pypi.org/project/fsp-tls/",
+        "link": "https://pypi.org/project/fsp-tls/",
+        "pubDate": "Wed, 30 Dec 2026 11:23:07 GMT",
+        "title": "fsp-tls added to PyPI"
       },
       "source": "pypi",
-      "summary": "A python library for splitting high-res Orthomosaic TIFF images into tiles for Computer Vision tasks, and stitching them back.",
-      "title": "orthotile",
-      "url": "https://pypi.org/project/orthotile/"
+      "summary": "This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.",
+      "title": "fsp-tls",
+      "url": "https://pypi.org/project/fsp-tls/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:uvlight",
+      "id": "pypi:foca-plugin-tes-metrics-usage",
       "metadata": {
-        "package_name": "uvlight"
+        "package_name": "foca-plugin-tes-metrics-usage"
       },
-      "published_at": "Wed, 30 Dec 2026 05:03:26 GMT",
+      "published_at": "Wed, 30 Dec 2026 11:20:45 GMT",
       "raw": {
-        "description": "Detect spoofing, smuggling and path attacks hidden in text",
-        "guid": "https://pypi.org/project/uvlight/",
-        "link": "https://pypi.org/project/uvlight/",
-        "pubDate": "Wed, 30 Dec 2026 05:03:26 GMT",
-        "title": "uvlight added to PyPI"
+        "author": "cloud-service@elixir-europe.org",
+        "description": "FOCA gateway plugin that measures the CPU time, peak memory and block I/O of TES executors from inside their containers",
+        "guid": "https://pypi.org/project/foca-plugin-tes-metrics-usage/",
+        "link": "https://pypi.org/project/foca-plugin-tes-metrics-usage/",
+        "pubDate": "Wed, 30 Dec 2026 11:20:45 GMT",
+        "title": "foca-plugin-tes-metrics-usage added to PyPI"
       },
       "source": "pypi",
-      "summary": "Detect spoofing, smuggling and path attacks hidden in text",
-      "title": "uvlight",
-      "url": "https://pypi.org/project/uvlight/"
+      "summary": "FOCA gateway plugin that measures the CPU time, peak memory and block I/O of TES executors from inside their containers",
+      "title": "foca-plugin-tes-metrics-usage",
+      "url": "https://pypi.org/project/foca-plugin-tes-metrics-usage/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:room-water-damage-cost",
+      "id": "pypi:portus-pay-fees",
       "metadata": {
-        "package_name": "room-water-damage-cost"
+        "package_name": "portus-pay-fees"
       },
-      "published_at": "Wed, 30 Dec 2026 04:59:37 GMT",
+      "published_at": "Wed, 30 Dec 2026 11:19:29 GMT",
       "raw": {
-        "description": "Per-room water damage restoration cost estimator and drying timeline calculator.",
-        "guid": "https://pypi.org/project/room-water-damage-cost/",
-        "link": "https://pypi.org/project/room-water-damage-cost/",
-        "pubDate": "Wed, 30 Dec 2026 04:59:37 GMT",
-        "title": "room-water-damage-cost added to PyPI"
+        "description": "Zero-dependency Python calculator and CLI for digital-product payment fees (Whop, Stripe Managed Payments, Paddle, Shopify, Lemon Squeezy 2027 shutdown, Gumroad, Patreon).",
+        "guid": "https://pypi.org/project/portus-pay-fees/",
+        "link": "https://pypi.org/project/portus-pay-fees/",
+        "pubDate": "Wed, 30 Dec 2026 11:19:29 GMT",
+        "title": "portus-pay-fees added to PyPI"
       },
       "source": "pypi",
-      "summary": "Per-room water damage restoration cost estimator and drying timeline calculator.",
-      "title": "room-water-damage-cost",
-      "url": "https://pypi.org/project/room-water-damage-cost/"
+      "summary": "Zero-dependency Python calculator and CLI for digital-product payment fees (Whop, Stripe Managed Payments, Paddle, Shopify, Lemon Squeezy 2027 shutdown, Gumroad, Patreon).",
+      "title": "portus-pay-fees",
+      "url": "https://pypi.org/project/portus-pay-fees/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:wayfern-sdk",
+      "id": "pypi:gikyapi-langchain",
       "metadata": {
-        "package_name": "wayfern-sdk"
+        "package_name": "gikyapi-langchain"
       },
-      "published_at": "Wed, 30 Dec 2026 04:59:35 GMT",
+      "published_at": "Wed, 30 Dec 2026 11:16:52 GMT",
       "raw": {
-        "author": "contact@wayfern.com",
-        "description": "Client for the Wayfern API: scrape, crawl, search, extract and monitor websites, with anti-detect browsers, from Python.",
-        "guid": "https://pypi.org/project/wayfern-sdk/",
-        "link": "https://pypi.org/project/wayfern-sdk/",
-        "pubDate": "Wed, 30 Dec 2026 04:59:35 GMT",
-        "title": "wayfern-sdk added to PyPI"
+        "author": "support@gikyapi.com",
+        "description": "LangChain tools & agent integration for Giky API (gikyapi.com) — generate AI videos, images, 3D assets, and music across 54 live models.",
+        "guid": "https://pypi.org/project/gikyapi-langchain/",
+        "link": "https://pypi.org/project/gikyapi-langchain/",
+        "pubDate": "Wed, 30 Dec 2026 11:16:52 GMT",
+        "title": "gikyapi-langchain added to PyPI"
       },
       "source": "pypi",
-      "summary": "Client for the Wayfern API: scrape, crawl, search, extract and monitor websites, with anti-detect browsers, from Python.",
-      "title": "wayfern-sdk",
-      "url": "https://pypi.org/project/wayfern-sdk/"
+      "summary": "LangChain tools & agent integration for Giky API (gikyapi.com) — generate AI videos, images, 3D assets, and music across 54 live models.",
+      "title": "gikyapi-langchain",
+      "url": "https://pypi.org/project/gikyapi-langchain/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51118465",
+      "metadata": {
+        "author": "nanocoh",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51118465",
+        "points": 1
+      },
+      "published_at": "2026-12-30T13:08:08Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "nanocoh"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "We are adding formal property checking support through SVA to kepler-formal, our Apache 2 open source formal verification tool for chip design.<p>Built for scaling to industrial grade designs and support advanced R&amp;D projects in addition to automatic flows such as CI/CD regressions and agentic chip design, all without any license limitations.<p>It is early and we are looking for your feedback for what works, what breaks, what is missing and any other suggestions you might have, so feel free to post issues on our github repo. We would love to hear your opinion!<p>Also available in <em>python</em> through pip install kepler-formal<p>Docs: <a href=\"https://github.com/keplertech/kepler-formal/blob/main/docs/property-checking.md\" rel=\"nofollow\">https://github.com/keplertech/kepler-formal/blob/main/docs/p...</a>"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Open-source formal property verification(FPV) for chip design"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/keplertech/kepler-formal"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_nanocoh",
+          "story_51118465",
+          "show_hn"
+        ],
+        "author": "nanocoh",
+        "created_at": "2026-12-30T13:08:08Z",
+        "created_at_i": 1798636088,
+        "num_comments": 0,
+        "objectID": "51118465",
+        "points": 1,
+        "story_id": 51118465,
+        "story_text": "We are adding formal property checking support through SVA to kepler-formal, our Apache 2 open source formal verification tool for chip design.<p>Built for scaling to industrial grade designs and support advanced R&amp;D projects in addition to automatic flows such as CI&#x2F;CD regressions and agentic chip design, all without any license limitations.<p>It is early and we are looking for your feedback for what works, what breaks, what is missing and any other suggestions you might have, so feel free to post issues on our github repo. We would love to hear your opinion!<p>Also available in python through pip install kepler-formal<p>Docs: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;keplertech&#x2F;kepler-formal&#x2F;blob&#x2F;main&#x2F;docs&#x2F;property-checking.md\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;keplertech&#x2F;kepler-formal&#x2F;blob&#x2F;main&#x2F;docs&#x2F;p...</a>",
+        "title": "Show HN: Open-source formal property verification(FPV) for chip design",
+        "updated_at": "2026-12-30T13:09:03Z",
+        "url": "https://github.com/keplertech/kepler-formal"
+      },
+      "source": "hackernews",
+      "summary": "We are adding formal property checking support through SVA to kepler-formal, our Apache 2 open source formal verification tool for chip design.<p>Built for scaling to industrial grade designs and support advanced R&amp;D projects in addition to automatic flows such as CI&#x2F;CD regressions and agentic chip design, all without any license limitations.<p>It is early and we are looking for your feedback for what works, what breaks, what is missing and any other suggestions you might have, so feel free to post issues on our github repo. We would love to hear your opinion!<p>Also available in python through pip install kepler-formal<p>Docs: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;keplertech&#x2F;kepler-formal&#x2F;blob&#x2F;main&#x2F;docs&#x2F;property-checking.md\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;keplertech&#x2F;kepler-formal&#x2F;blob&#x2F;main&#x2F;docs&#x2F;p...</a>",
+      "title": "Show HN: Open-source formal property verification(FPV) for chip design",
+      "url": "https://github.com/keplertech/kepler-formal"
     },
     {
       "analysis": {
@@ -507,66 +570,6 @@
       "summary": "",
       "title": "A C++26 kernel with one job: run Python and quit",
       "url": "https://utilitar.io/blog/"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51113653",
-      "metadata": {
-        "author": "iPythoning",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51113653",
-        "points": 1
-      },
-      "published_at": "2026-12-30T02:49:59Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "<em>iPython</em>ing"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: PulseAgent AX Audit – Free check if AI agents can parse your site"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://pulseagent.io/leaderboard"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_iPythoning",
-          "story_51113653",
-          "show_hn"
-        ],
-        "author": "iPythoning",
-        "children": [
-          51114138,
-          51113654
-        ],
-        "created_at": "2026-12-30T02:49:59Z",
-        "created_at_i": 1798598999,
-        "num_comments": 0,
-        "objectID": "51113653",
-        "points": 1,
-        "story_id": 51113653,
-        "title": "Show HN: PulseAgent AX Audit – Free check if AI agents can parse your site",
-        "updated_at": "2026-12-30T03:54:31Z",
-        "url": "https://pulseagent.io/leaderboard"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: PulseAgent AX Audit – Free check if AI agents can parse your site",
-      "url": "https://pulseagent.io/leaderboard"
     },
     {
       "analysis": {
@@ -995,7 +998,7 @@
         "story_id": 51096102,
         "story_text": "I&#x27;ve never before gotten a refusal for anything, including network protocol reverse engineering and other things that would be considered taboo these days. Today I got three, all flagged for cybersecurity (with a helpful nudge to sign up for the trusted whatever program.)<p>- Investigate deadlock potential arising from manual lock calls through moderately sized pl&#x2F;pgsql program<p>- Investigate race condition resulting in duplicate records<p>- Investigate connection pool exhaustion condition with prisma client<p>Pretty much won&#x27;t do anything with a database beyond writing shockingly poor SQL. I haven&#x27;t done much in the database space with the models, but I&#x27;m doing an assessment of a large codebase and I figured it&#x27;d be helpful to cut through the noise.<p>This is either textbook or docs stuff. Look at resource acquisition and release order. Read the config and compare it to the reference. It&#x27;s truly horrible. Is there a new safety layer that just doesn&#x27;t understand database architecture stuff? Did my account get nerfed by the flags (because the damn thing is writing a custom numeric `round` function)? Or are OpenAI models just not capable of routine database work beyond using ORMs in javascript and python?<p>I care because it was helpful for a few days, and then poof, and I&#x27;m still on the hook for the bill. Some switch seems to have been flipped, but it&#x27;s all a big secret.",
         "title": "Ask HN: OpenAI Sol 6.2 (codex) refusal for mundane database tasks. Normal?",
-        "updated_at": "2026-12-29T19:21:32Z"
+        "updated_at": "2026-12-30T12:37:47Z"
       },
       "source": "hackernews",
       "summary": "I&#x27;ve never before gotten a refusal for anything, including network protocol reverse engineering and other things that would be considered taboo these days. Today I got three, all flagged for cybersecurity (with a helpful nudge to sign up for the trusted whatever program.)<p>- Investigate deadlock potential arising from manual lock calls through moderately sized pl&#x2F;pgsql program<p>- Investigate race condition resulting in duplicate records<p>- Investigate connection pool exhaustion condition with prisma client<p>Pretty much won&#x27;t do anything with a database beyond writing shockingly poor SQL. I haven&#x27;t done much in the database space with the models, but I&#x27;m doing an assessment of a large codebase and I figured it&#x27;d be helpful to cut through the noise.<p>This is either textbook or docs stuff. Look at resource acquisition and release order. Read the config and compare it to the reference. It&#x27;s truly horrible. Is there a new safety layer that just doesn&#x27;t understand database architecture stuff? Did my account get nerfed by the flags (because the damn thing is writing a custom numeric `round` function)? Or are OpenAI models just not capable of routine database work beyond using ORMs in javascript and python?<p>I care because it was helpful for a few days, and then poof, and I&#x27;m still on the hook for the bill. Some switch seems to have been flipped, but it&#x27;s all a big secret.",
@@ -1012,7 +1015,7 @@
         "author": "json_bourne_",
         "comments": 12,
         "hn_url": "https://news.ycombinator.com/item?id=51095001",
-        "points": 12
+        "points": 13
       },
       "published_at": "2026-12-28T21:52:42Z",
       "raw": {
@@ -1047,17 +1050,18 @@
           51095402,
           51095542,
           51095951,
+          51118005,
           51103512
         ],
         "created_at": "2026-12-28T21:52:42Z",
         "created_at_i": 1798494762,
         "num_comments": 12,
         "objectID": "51095001",
-        "points": 12,
+        "points": 13,
         "story_id": 51095001,
         "story_text": "I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network.<p>After Omegle shut down, many alternatives added accounts, subscriptions or ads. And even a perfect one would still depend on one person or company to keep it running.<p>So I decided to build one where even if I shut down my website tomorrow, people could continue using the network.<p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;domegle&#x2F;domegle\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;domegle&#x2F;domegle</a><p>You don&#x27;t need to register or log in to use Domegle.<p>Domegle features<p>1. Random video chat – Connect with random strangers, exchange text messages and skip to the next person, just like the original Omegle.<p>2. Decentralized matchmaking – Each client maintains its own directory of peers and independently searches for someone to connect with. There&#x27;s no central matchmaking server.<p>3. Peer-to-peer communication – I&#x27;m using Iroh for peer discovery, matchmaking and signaling, and WebRTC for audio, video and text communication.<p>4. Cross-platform support – Currently, there are three implementations.\n   - Web – Rust, WebAssembly and JavaScript\n   - Desktop – Python and PySide6\n   - Android – Kotlin and Jetpack Compose<p>5. Self-hosting – Anyone can host their own version of the website, run a bootstrap node, or host their own Iroh relays, DNS and STUN&#x2F;TURN servers.<p>Anybody can host the website, and still connect with someone using your Android application or another person&#x27;s desktop client. You could technically have a hundred different websites running Domegle, all sharing the same pool of strangers.<p>No accounts, no ads, no subscriptions, and no built-in usage analytics.<p>The project is licensed under AGPL-3.0.<p>Domegle is 18+ only. There&#x27;s currently no moderation, reporting or content filtering. I&#x27;d love to hear your thoughts on the implementation and the idea in general. Please share any problems you encounter or suggestions you have in the replies or on GitHub.<p>Happy to answer any questions.",
         "title": "Show HN: Domegle – A decentralized, open-source Omegle alternative",
-        "updated_at": "2026-12-29T16:34:45Z"
+        "updated_at": "2026-12-30T12:29:47Z"
       },
       "source": "hackernews",
       "summary": "I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network.<p>After Omegle shut down, many alternatives added accounts, subscriptions or ads. And even a perfect one would still depend on one person or company to keep it running.<p>So I decided to build one where even if I shut down my website tomorrow, people could continue using the network.<p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;domegle&#x2F;domegle\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;domegle&#x2F;domegle</a><p>You don&#x27;t need to register or log in to use Domegle.<p>Domegle features<p>1. Random video chat – Connect with random strangers, exchange text messages and skip to the next person, just like the original Omegle.<p>2. Decentralized matchmaking – Each client maintains its own directory of peers and independently searches for someone to connect with. There&#x27;s no central matchmaking server.<p>3. Peer-to-peer communication – I&#x27;m using Iroh for peer discovery, matchmaking and signaling, and WebRTC for audio, video and text communication.<p>4. Cross-platform support – Currently, there are three implementations.\n   - Web – Rust, WebAssembly and JavaScript\n   - Desktop – Python and PySide6\n   - Android – Kotlin and Jetpack Compose<p>5. Self-hosting – Anyone can host their own version of the website, run a bootstrap node, or host their own Iroh relays, DNS and STUN&#x2F;TURN servers.<p>Anybody can host the website, and still connect with someone using your Android application or another person&#x27;s desktop client. You could technically have a hundred different websites running Domegle, all sharing the same pool of strangers.<p>No accounts, no ads, no subscriptions, and no built-in usage analytics.<p>The project is licensed under AGPL-3.0.<p>Domegle is 18+ only. There&#x27;s currently no moderation, reporting or content filtering. I&#x27;d love to hear your thoughts on the implementation and the idea in general. Please share any problems you encounter or suggestions you have in the replies or on GitHub.<p>Happy to answer any questions.",
@@ -1772,31 +1776,6 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "github-marketplace:/marketplace/actions/python-semantic-release",
-      "metadata": {
-        "listing_type": "actions"
-      },
-      "published_at": null,
-      "raw": {
-        "color": "f66a0a",
-        "description": "Automated Releases via SemVer and Commit Message Conventions\n",
-        "iconSvg": null,
-        "id": 42890,
-        "isVerifiedOwner": false,
-        "name": "Python Semantic Release",
-        "slug": "python-semantic-release",
-        "type": "repository_action"
-      },
-      "source": "github_marketplace",
-      "summary": "Automated Releases via SemVer and Commit Message Conventions",
-      "title": "Python Semantic Release",
-      "url": "https://github.com/marketplace/actions/python-semantic-release"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
       "id": "github-marketplace:/marketplace/actions/skylos-python-sast-dead-code-detection-pr-gate",
       "metadata": {
         "listing_type": "actions"
@@ -1816,6 +1795,31 @@
       "summary": "SAST, dead code detection, secrets scanning, and PR gating for Python, TypeScript, Java, and Go",
       "title": "Skylos - Python SAST, Dead Code Detection & PR Gate",
       "url": "https://github.com/marketplace/actions/skylos-python-sast-dead-code-detection-pr-gate"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "github-marketplace:/marketplace/actions/python-semantic-release",
+      "metadata": {
+        "listing_type": "actions"
+      },
+      "published_at": null,
+      "raw": {
+        "color": "f66a0a",
+        "description": "Automated Releases via SemVer and Commit Message Conventions\n",
+        "iconSvg": null,
+        "id": 42890,
+        "isVerifiedOwner": false,
+        "name": "Python Semantic Release",
+        "slug": "python-semantic-release",
+        "type": "repository_action"
+      },
+      "source": "github_marketplace",
+      "summary": "Automated Releases via SemVer and Commit Message Conventions",
+      "title": "Python Semantic Release",
+      "url": "https://github.com/marketplace/actions/python-semantic-release"
     },
     {
       "analysis": {
@@ -2178,7 +2182,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-30T05:44:00.378005+00:00",
+  "generated_at": "2026-12-30T13:58:03.606668+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
