@@ -12,446 +12,513 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:evalmany-report-otel",
+      "id": "pypi:tempmailotp-ci",
       "metadata": {
-        "package_name": "evalmany-report-otel"
+        "package_name": "tempmailotp-ci"
       },
-      "published_at": "Wed, 30 Dec 2026 23:15:44 GMT",
+      "published_at": "Thu, 31 Dec 2026 05:27:57 GMT",
       "raw": {
-        "description": "Send evalmany eval runs as OpenTelemetry spans through your app's own tracer provider.",
-        "guid": "https://pypi.org/project/evalmany-report-otel/",
-        "link": "https://pypi.org/project/evalmany-report-otel/",
-        "pubDate": "Wed, 30 Dec 2026 23:15:44 GMT",
-        "title": "evalmany-report-otel added to PyPI"
+        "author": "ops@tempmailotp.com",
+        "description": "Zero-dependency CLI and Playwright/Cypress helper library for CI/CD email OTP extraction, offline RFC 5322 MIME parsing, and live TempMailOTP sandbox/inbox testing.",
+        "guid": "https://pypi.org/project/tempmailotp-ci/",
+        "link": "https://pypi.org/project/tempmailotp-ci/",
+        "pubDate": "Thu, 31 Dec 2026 05:27:57 GMT",
+        "title": "tempmailotp-ci added to PyPI"
       },
       "source": "pypi",
-      "summary": "Send evalmany eval runs as OpenTelemetry spans through your app's own tracer provider.",
-      "title": "evalmany-report-otel",
-      "url": "https://pypi.org/project/evalmany-report-otel/"
+      "summary": "Zero-dependency CLI and Playwright/Cypress helper library for CI/CD email OTP extraction, offline RFC 5322 MIME parsing, and live TempMailOTP sandbox/inbox testing.",
+      "title": "tempmailotp-ci",
+      "url": "https://pypi.org/project/tempmailotp-ci/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:evalmany-report-mlflow",
+      "id": "pypi:ai-compute-cost-bench",
       "metadata": {
-        "package_name": "evalmany-report-mlflow"
+        "package_name": "ai-compute-cost-bench"
       },
-      "published_at": "Wed, 30 Dec 2026 23:15:37 GMT",
+      "published_at": "Thu, 31 Dec 2026 05:27:53 GMT",
       "raw": {
-        "description": "Send evalmany eval runs to MLflow (open source or Databricks) with the standard library only.",
-        "guid": "https://pypi.org/project/evalmany-report-mlflow/",
-        "link": "https://pypi.org/project/evalmany-report-mlflow/",
-        "pubDate": "Wed, 30 Dec 2026 23:15:37 GMT",
-        "title": "evalmany-report-mlflow added to PyPI"
+        "author": "support@buyaiplans.com",
+        "description": "Open-source CLI and verified benchmark dataset (59 AI plans & Cloud GPUs: H100, H200, A100, L4, Colab CCU, RunPod, Vast.ai, Lambda) for modeling API vs flat-subscription break-even and VRAM economics.",
+        "guid": "https://pypi.org/project/ai-compute-cost-bench/",
+        "link": "https://pypi.org/project/ai-compute-cost-bench/",
+        "pubDate": "Thu, 31 Dec 2026 05:27:53 GMT",
+        "title": "ai-compute-cost-bench added to PyPI"
       },
       "source": "pypi",
-      "summary": "Send evalmany eval runs to MLflow (open source or Databricks) with the standard library only.",
-      "title": "evalmany-report-mlflow",
-      "url": "https://pypi.org/project/evalmany-report-mlflow/"
+      "summary": "Open-source CLI and verified benchmark dataset (59 AI plans & Cloud GPUs: H100, H200, A100, L4, Colab CCU, RunPod, Vast.ai, Lambda) for modeling API vs flat-subscription break-even and VRAM economics.",
+      "title": "ai-compute-cost-bench",
+      "url": "https://pypi.org/project/ai-compute-cost-bench/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:wallet-tools-mcp",
+      "id": "pypi:types-aiobotocore-continuum",
       "metadata": {
-        "package_name": "wallet-tools-mcp"
+        "package_name": "types-aiobotocore-continuum"
       },
-      "published_at": "Wed, 30 Dec 2026 23:15:37 GMT",
+      "published_at": "Thu, 31 Dec 2026 05:27:51 GMT",
       "raw": {
-        "description": "None",
-        "guid": "https://pypi.org/project/wallet-tools-mcp/",
-        "link": "https://pypi.org/project/wallet-tools-mcp/",
-        "pubDate": "Wed, 30 Dec 2026 23:15:37 GMT",
-        "title": "wallet_tools_mcp added to PyPI"
+        "author": "vlad.emelianov.nz@gmail.com",
+        "description": "Type annotations for aiobotocore Continuum 3.11.0 service generated with mypy-boto3-builder 8.12.0",
+        "guid": "https://pypi.org/project/types-aiobotocore-continuum/",
+        "link": "https://pypi.org/project/types-aiobotocore-continuum/",
+        "pubDate": "Thu, 31 Dec 2026 05:27:51 GMT",
+        "title": "types-aiobotocore-continuum added to PyPI"
       },
       "source": "pypi",
-      "summary": "None",
-      "title": "wallet-tools-mcp",
-      "url": "https://pypi.org/project/wallet-tools-mcp/"
+      "summary": "Type annotations for aiobotocore Continuum 3.11.0 service generated with mypy-boto3-builder 8.12.0",
+      "title": "types-aiobotocore-continuum",
+      "url": "https://pypi.org/project/types-aiobotocore-continuum/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:okx-wallet-mcp",
+      "id": "pypi:types-aiobotocore-context",
       "metadata": {
-        "package_name": "okx-wallet-mcp"
+        "package_name": "types-aiobotocore-context"
       },
-      "published_at": "Wed, 30 Dec 2026 23:15:33 GMT",
+      "published_at": "Thu, 31 Dec 2026 05:27:51 GMT",
       "raw": {
-        "description": "None",
-        "guid": "https://pypi.org/project/okx-wallet-mcp/",
-        "link": "https://pypi.org/project/okx-wallet-mcp/",
-        "pubDate": "Wed, 30 Dec 2026 23:15:33 GMT",
-        "title": "okx_wallet_mcp added to PyPI"
+        "author": "vlad.emelianov.nz@gmail.com",
+        "description": "Type annotations for aiobotocore Context 3.11.0 service generated with mypy-boto3-builder 8.12.0",
+        "guid": "https://pypi.org/project/types-aiobotocore-context/",
+        "link": "https://pypi.org/project/types-aiobotocore-context/",
+        "pubDate": "Thu, 31 Dec 2026 05:27:51 GMT",
+        "title": "types-aiobotocore-context added to PyPI"
       },
       "source": "pypi",
-      "summary": "None",
-      "title": "okx-wallet-mcp",
-      "url": "https://pypi.org/project/okx-wallet-mcp/"
+      "summary": "Type annotations for aiobotocore Context 3.11.0 service generated with mypy-boto3-builder 8.12.0",
+      "title": "types-aiobotocore-context",
+      "url": "https://pypi.org/project/types-aiobotocore-context/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:phantom-wallet-mcp",
+      "id": "pypi:types-aiobotocore-connectscheduling",
       "metadata": {
-        "package_name": "phantom-wallet-mcp"
+        "package_name": "types-aiobotocore-connectscheduling"
       },
-      "published_at": "Wed, 30 Dec 2026 23:15:29 GMT",
+      "published_at": "Thu, 31 Dec 2026 05:27:51 GMT",
       "raw": {
-        "description": "None",
-        "guid": "https://pypi.org/project/phantom-wallet-mcp/",
-        "link": "https://pypi.org/project/phantom-wallet-mcp/",
-        "pubDate": "Wed, 30 Dec 2026 23:15:29 GMT",
-        "title": "phantom_wallet_mcp added to PyPI"
+        "author": "vlad.emelianov.nz@gmail.com",
+        "description": "Type annotations for aiobotocore ConnectScheduling 3.11.0 service generated with mypy-boto3-builder 8.12.0",
+        "guid": "https://pypi.org/project/types-aiobotocore-connectscheduling/",
+        "link": "https://pypi.org/project/types-aiobotocore-connectscheduling/",
+        "pubDate": "Thu, 31 Dec 2026 05:27:51 GMT",
+        "title": "types-aiobotocore-connectscheduling added to PyPI"
       },
       "source": "pypi",
-      "summary": "None",
-      "title": "phantom-wallet-mcp",
-      "url": "https://pypi.org/project/phantom-wallet-mcp/"
+      "summary": "Type annotations for aiobotocore ConnectScheduling 3.11.0 service generated with mypy-boto3-builder 8.12.0",
+      "title": "types-aiobotocore-connectscheduling",
+      "url": "https://pypi.org/project/types-aiobotocore-connectscheduling/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:metamask-wallet-mcp",
+      "id": "pypi:types-aiobotocore-cloudextensions",
       "metadata": {
-        "package_name": "metamask-wallet-mcp"
+        "package_name": "types-aiobotocore-cloudextensions"
       },
-      "published_at": "Wed, 30 Dec 2026 23:14:25 GMT",
+      "published_at": "Thu, 31 Dec 2026 05:27:49 GMT",
       "raw": {
-        "description": "None",
-        "guid": "https://pypi.org/project/metamask-wallet-mcp/",
-        "link": "https://pypi.org/project/metamask-wallet-mcp/",
-        "pubDate": "Wed, 30 Dec 2026 23:14:25 GMT",
-        "title": "metamask_wallet_mcp added to PyPI"
+        "author": "vlad.emelianov.nz@gmail.com",
+        "description": "Type annotations for aiobotocore CloudExtensions 3.11.0 service generated with mypy-boto3-builder 8.12.0",
+        "guid": "https://pypi.org/project/types-aiobotocore-cloudextensions/",
+        "link": "https://pypi.org/project/types-aiobotocore-cloudextensions/",
+        "pubDate": "Thu, 31 Dec 2026 05:27:49 GMT",
+        "title": "types-aiobotocore-cloudextensions added to PyPI"
       },
       "source": "pypi",
-      "summary": "None",
-      "title": "metamask-wallet-mcp",
-      "url": "https://pypi.org/project/metamask-wallet-mcp/"
+      "summary": "Type annotations for aiobotocore CloudExtensions 3.11.0 service generated with mypy-boto3-builder 8.12.0",
+      "title": "types-aiobotocore-cloudextensions",
+      "url": "https://pypi.org/project/types-aiobotocore-cloudextensions/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:wagtail-birchseek",
+      "id": "pypi:types-aiobotocore-backup-external",
       "metadata": {
-        "package_name": "wagtail-birchseek"
+        "package_name": "types-aiobotocore-backup-external"
       },
-      "published_at": "Wed, 30 Dec 2026 23:12:34 GMT",
+      "published_at": "Thu, 31 Dec 2026 05:27:48 GMT",
       "raw": {
-        "author": "contact@birchseek.com",
-        "description": "Saves SEO articles from BirchSeek as Wagtail pages, with images, tags, SEO fields and structured data. Needs a paid BirchSeek plan.",
-        "guid": "https://pypi.org/project/wagtail-birchseek/",
-        "link": "https://pypi.org/project/wagtail-birchseek/",
-        "pubDate": "Wed, 30 Dec 2026 23:12:34 GMT",
-        "title": "wagtail-birchseek added to PyPI"
+        "author": "vlad.emelianov.nz@gmail.com",
+        "description": "Type annotations for aiobotocore BackupExternal 3.11.0 service generated with mypy-boto3-builder 8.12.0",
+        "guid": "https://pypi.org/project/types-aiobotocore-backup-external/",
+        "link": "https://pypi.org/project/types-aiobotocore-backup-external/",
+        "pubDate": "Thu, 31 Dec 2026 05:27:48 GMT",
+        "title": "types-aiobotocore-backup-external added to PyPI"
       },
       "source": "pypi",
-      "summary": "Saves SEO articles from BirchSeek as Wagtail pages, with images, tags, SEO fields and structured data. Needs a paid BirchSeek plan.",
-      "title": "wagtail-birchseek",
-      "url": "https://pypi.org/project/wagtail-birchseek/"
+      "summary": "Type annotations for aiobotocore BackupExternal 3.11.0 service generated with mypy-boto3-builder 8.12.0",
+      "title": "types-aiobotocore-backup-external",
+      "url": "https://pypi.org/project/types-aiobotocore-backup-external/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:kbdclean",
+      "id": "pypi:jindai",
       "metadata": {
-        "package_name": "kbdclean"
+        "package_name": "jindai"
       },
-      "published_at": "Wed, 30 Dec 2026 23:10:33 GMT",
+      "published_at": "Thu, 31 Dec 2026 05:25:57 GMT",
       "raw": {
-        "author": "dgunchev@gmail.com",
-        "description": "Grab all keyboards for safe physical cleaning",
-        "guid": "https://pypi.org/project/kbdclean/",
-        "link": "https://pypi.org/project/kbdclean/",
-        "pubDate": "Wed, 30 Dec 2026 23:10:33 GMT",
-        "title": "kbdclean added to PyPI"
+        "description": "jindai 津逮 — software bridge pattern operator: GUI software to stateful CLI + skill doc, single-file pure stdlib with an escaping layer",
+        "guid": "https://pypi.org/project/jindai/",
+        "link": "https://pypi.org/project/jindai/",
+        "pubDate": "Thu, 31 Dec 2026 05:25:57 GMT",
+        "title": "jindai added to PyPI"
       },
       "source": "pypi",
-      "summary": "Grab all keyboards for safe physical cleaning",
-      "title": "kbdclean",
-      "url": "https://pypi.org/project/kbdclean/"
+      "summary": "jindai 津逮 — software bridge pattern operator: GUI software to stateful CLI + skill doc, single-file pure stdlib with an escaping layer",
+      "title": "jindai",
+      "url": "https://pypi.org/project/jindai/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:khatm",
+      "id": "pypi:gaussbook-mcp",
       "metadata": {
-        "package_name": "khatm"
+        "package_name": "gaussbook-mcp"
       },
-      "published_at": "Wed, 30 Dec 2026 23:10:13 GMT",
+      "published_at": "Thu, 31 Dec 2026 05:24:54 GMT",
       "raw": {
-        "description": "Khatm signature API client and webhook verification",
-        "guid": "https://pypi.org/project/khatm/",
-        "link": "https://pypi.org/project/khatm/",
-        "pubDate": "Wed, 30 Dec 2026 23:10:13 GMT",
-        "title": "khatm added to PyPI"
+        "author": "founder@gaussbook.com",
+        "description": "Model Context Protocol (MCP) server for vendor-customer bill offsets, Multi-LLC intercompany eliminations, ABL cross-aging diagnostics, and GAAP Account 2190 journal entries across QuickBooks, Xero, NetSuite, and Zoho Books.",
+        "guid": "https://pypi.org/project/gaussbook-mcp/",
+        "link": "https://pypi.org/project/gaussbook-mcp/",
+        "pubDate": "Thu, 31 Dec 2026 05:24:54 GMT",
+        "title": "gaussbook-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Khatm signature API client and webhook verification",
-      "title": "khatm",
-      "url": "https://pypi.org/project/khatm/"
+      "summary": "Model Context Protocol (MCP) server for vendor-customer bill offsets, Multi-LLC intercompany eliminations, ABL cross-aging diagnostics, and GAAP Account 2190 journal entries across QuickBooks, Xero, NetSuite, and Zoho Books.",
+      "title": "gaussbook-mcp",
+      "url": "https://pypi.org/project/gaussbook-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pynumbra",
+      "id": "pypi:thinkairson",
       "metadata": {
-        "package_name": "pynumbra"
+        "package_name": "thinkairson"
       },
-      "published_at": "Wed, 30 Dec 2026 23:02:04 GMT",
+      "published_at": "Thu, 31 Dec 2026 05:24:28 GMT",
       "raw": {
-        "author": "amirminaa@gmail.com",
-        "description": "Model-agnostic scientific infrastructure for biomedical AI research (research use only).",
-        "guid": "https://pypi.org/project/pynumbra/",
-        "link": "https://pypi.org/project/pynumbra/",
-        "pubDate": "Wed, 30 Dec 2026 23:02:04 GMT",
-        "title": "pynumbra added to PyPI"
+        "description": "Local-first, model-independent research engine with traceable evidence.",
+        "guid": "https://pypi.org/project/thinkairson/",
+        "link": "https://pypi.org/project/thinkairson/",
+        "pubDate": "Thu, 31 Dec 2026 05:24:28 GMT",
+        "title": "thinkairson added to PyPI"
       },
       "source": "pypi",
-      "summary": "Model-agnostic scientific infrastructure for biomedical AI research (research use only).",
-      "title": "pynumbra",
-      "url": "https://pypi.org/project/pynumbra/"
+      "summary": "Local-first, model-independent research engine with traceable evidence.",
+      "title": "thinkairson",
+      "url": "https://pypi.org/project/thinkairson/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:nagg",
+      "id": "pypi:vulndex",
       "metadata": {
-        "package_name": "nagg"
+        "package_name": "vulndex"
       },
-      "published_at": "Wed, 30 Dec 2026 23:01:27 GMT",
+      "published_at": "Thu, 31 Dec 2026 05:23:49 GMT",
       "raw": {
-        "author": "frazer@frazermclean.co.uk",
-        "description": "A linter and formatter for GDScript, written in Rust",
-        "guid": "https://pypi.org/project/nagg/",
-        "link": "https://pypi.org/project/nagg/",
-        "pubDate": "Wed, 30 Dec 2026 23:01:27 GMT",
-        "title": "nagg added to PyPI"
+        "description": "Open-source vulnerability scanner that queries NVD, OSV.dev, and GitHub Advisory",
+        "guid": "https://pypi.org/project/vulndex/",
+        "link": "https://pypi.org/project/vulndex/",
+        "pubDate": "Thu, 31 Dec 2026 05:23:49 GMT",
+        "title": "vulndex added to PyPI"
       },
       "source": "pypi",
-      "summary": "A linter and formatter for GDScript, written in Rust",
-      "title": "nagg",
-      "url": "https://pypi.org/project/nagg/"
+      "summary": "Open-source vulnerability scanner that queries NVD, OSV.dev, and GitHub Advisory",
+      "title": "vulndex",
+      "url": "https://pypi.org/project/vulndex/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:quoin-devtools",
+      "id": "pypi:fi-instrumentation-langchain-core",
       "metadata": {
-        "package_name": "quoin-devtools"
+        "package_name": "fi-instrumentation-langchain-core"
       },
-      "published_at": "Wed, 30 Dec 2026 23:01:17 GMT",
+      "published_at": "Thu, 31 Dec 2026 05:19:26 GMT",
       "raw": {
-        "description": "Shared development and CI tooling: migration lint, CI parity, verify/PostgreSQL runners, OpenAPI/versioning/client helpers and test database guards.",
-        "guid": "https://pypi.org/project/quoin-devtools/",
-        "link": "https://pypi.org/project/quoin-devtools/",
-        "pubDate": "Wed, 30 Dec 2026 23:01:17 GMT",
-        "title": "quoin-devtools added to PyPI"
+        "author": "no-reply@futureagi.com",
+        "description": "Reserved by Future AGI. There is no package under this name; install traceAI-langchain instead.",
+        "guid": "https://pypi.org/project/fi-instrumentation-langchain-core/",
+        "link": "https://pypi.org/project/fi-instrumentation-langchain-core/",
+        "pubDate": "Thu, 31 Dec 2026 05:19:26 GMT",
+        "title": "fi-instrumentation-langchain-core added to PyPI"
       },
       "source": "pypi",
-      "summary": "Shared development and CI tooling: migration lint, CI parity, verify/PostgreSQL runners, OpenAPI/versioning/client helpers and test database guards.",
-      "title": "quoin-devtools",
-      "url": "https://pypi.org/project/quoin-devtools/"
+      "summary": "Reserved by Future AGI. There is no package under this name; install traceAI-langchain instead.",
+      "title": "fi-instrumentation-langchain-core",
+      "url": "https://pypi.org/project/fi-instrumentation-langchain-core/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:quoin-web",
+      "id": "pypi:fi-instrumentation-langchain",
       "metadata": {
-        "package_name": "quoin-web"
+        "package_name": "fi-instrumentation-langchain"
       },
-      "published_at": "Wed, 30 Dec 2026 23:01:16 GMT",
+      "published_at": "Thu, 31 Dec 2026 05:19:25 GMT",
       "raw": {
-        "description": "Shared structured logging, secret redaction, request-id correlation and RFC 9457 problem envelopes, with an optional FastAPI adapter.",
-        "guid": "https://pypi.org/project/quoin-web/",
-        "link": "https://pypi.org/project/quoin-web/",
-        "pubDate": "Wed, 30 Dec 2026 23:01:16 GMT",
-        "title": "quoin-web added to PyPI"
+        "author": "no-reply@futureagi.com",
+        "description": "Reserved by Future AGI. There is no package under this name; install traceAI-langchain instead.",
+        "guid": "https://pypi.org/project/fi-instrumentation-langchain/",
+        "link": "https://pypi.org/project/fi-instrumentation-langchain/",
+        "pubDate": "Thu, 31 Dec 2026 05:19:25 GMT",
+        "title": "fi-instrumentation-langchain added to PyPI"
       },
       "source": "pypi",
-      "summary": "Shared structured logging, secret redaction, request-id correlation and RFC 9457 problem envelopes, with an optional FastAPI adapter.",
-      "title": "quoin-web",
-      "url": "https://pypi.org/project/quoin-web/"
+      "summary": "Reserved by Future AGI. There is no package under this name; install traceAI-langchain instead.",
+      "title": "fi-instrumentation-langchain",
+      "url": "https://pypi.org/project/fi-instrumentation-langchain/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:quoin-client",
+      "id": "pypi:fi-instrumentation",
       "metadata": {
-        "package_name": "quoin-client"
+        "package_name": "fi-instrumentation"
       },
-      "published_at": "Wed, 30 Dec 2026 23:01:15 GMT",
+      "published_at": "Thu, 31 Dec 2026 05:19:24 GMT",
       "raw": {
-        "description": "Shared Python client runtime for the Quoin ecosystem: transport, retry, operation execution, plugins, pagination, errors and testing helpers.",
-        "guid": "https://pypi.org/project/quoin-client/",
-        "link": "https://pypi.org/project/quoin-client/",
-        "pubDate": "Wed, 30 Dec 2026 23:01:15 GMT",
-        "title": "quoin-client added to PyPI"
+        "author": "no-reply@futureagi.com",
+        "description": "Reserved by Future AGI. There is no package under this name; install fi-instrumentation-otel instead.",
+        "guid": "https://pypi.org/project/fi-instrumentation/",
+        "link": "https://pypi.org/project/fi-instrumentation/",
+        "pubDate": "Thu, 31 Dec 2026 05:19:24 GMT",
+        "title": "fi-instrumentation added to PyPI"
       },
       "source": "pypi",
-      "summary": "Shared Python client runtime for the Quoin ecosystem: transport, retry, operation execution, plugins, pagination, errors and testing helpers.",
-      "title": "quoin-client",
-      "url": "https://pypi.org/project/quoin-client/"
+      "summary": "Reserved by Future AGI. There is no package under this name; install fi-instrumentation-otel instead.",
+      "title": "fi-instrumentation",
+      "url": "https://pypi.org/project/fi-instrumentation/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:infera-sec",
+      "id": "pypi:fi-evals",
       "metadata": {
-        "package_name": "infera-sec"
+        "package_name": "fi-evals"
       },
-      "published_at": "Wed, 30 Dec 2026 23:00:45 GMT",
+      "published_at": "Thu, 31 Dec 2026 05:19:23 GMT",
       "raw": {
-        "description": "Offline deterministic static security scanner for Cloud AI & LLM infrastructure.",
-        "guid": "https://pypi.org/project/infera-sec/",
-        "link": "https://pypi.org/project/infera-sec/",
-        "pubDate": "Wed, 30 Dec 2026 23:00:45 GMT",
-        "title": "infera-sec added to PyPI"
+        "author": "no-reply@futureagi.com",
+        "description": "Reserved by Future AGI. There is no package under this name; install agent-learning-kit instead.",
+        "guid": "https://pypi.org/project/fi-evals/",
+        "link": "https://pypi.org/project/fi-evals/",
+        "pubDate": "Thu, 31 Dec 2026 05:19:23 GMT",
+        "title": "fi-evals added to PyPI"
       },
       "source": "pypi",
-      "summary": "Offline deterministic static security scanner for Cloud AI & LLM infrastructure.",
-      "title": "infera-sec",
-      "url": "https://pypi.org/project/infera-sec/"
+      "summary": "Reserved by Future AGI. There is no package under this name; install agent-learning-kit instead.",
+      "title": "fi-evals",
+      "url": "https://pypi.org/project/fi-evals/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:vatuta",
+      "id": "pypi:torca-cli",
       "metadata": {
-        "package_name": "vatuta"
+        "package_name": "torca-cli"
       },
-      "published_at": "Wed, 30 Dec 2026 23:00:37 GMT",
+      "published_at": "Thu, 31 Dec 2026 05:18:28 GMT",
       "raw": {
-        "author": "juanfran.adame@gmail.com",
-        "description": "Personal AI Assistant",
-        "guid": "https://pypi.org/project/vatuta/",
-        "link": "https://pypi.org/project/vatuta/",
-        "pubDate": "Wed, 30 Dec 2026 23:00:37 GMT",
-        "title": "vatuta added to PyPI"
+        "description": "Ticket orchestration for AI coding agents, built on Prefect.",
+        "guid": "https://pypi.org/project/torca-cli/",
+        "link": "https://pypi.org/project/torca-cli/",
+        "pubDate": "Thu, 31 Dec 2026 05:18:28 GMT",
+        "title": "torca-cli added to PyPI"
       },
       "source": "pypi",
-      "summary": "Personal AI Assistant",
-      "title": "vatuta",
-      "url": "https://pypi.org/project/vatuta/"
+      "summary": "Ticket orchestration for AI coding agents, built on Prefect.",
+      "title": "torca-cli",
+      "url": "https://pypi.org/project/torca-cli/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:bpy-compat",
+      "id": "pypi:atheon-sdk",
       "metadata": {
-        "package_name": "bpy-compat"
+        "package_name": "atheon-sdk"
       },
-      "published_at": "Wed, 30 Dec 2026 23:00:20 GMT",
+      "published_at": "Thu, 31 Dec 2026 05:16:53 GMT",
       "raw": {
-        "description": "Check which Blender versions an add-on really works with, without running Blender",
-        "guid": "https://pypi.org/project/bpy-compat/",
-        "link": "https://pypi.org/project/bpy-compat/",
-        "pubDate": "Wed, 30 Dec 2026 23:00:20 GMT",
-        "title": "bpy-compat added to PyPI"
+        "description": "Read-only Python client for Atheon ontology services",
+        "guid": "https://pypi.org/project/atheon-sdk/",
+        "link": "https://pypi.org/project/atheon-sdk/",
+        "pubDate": "Thu, 31 Dec 2026 05:16:53 GMT",
+        "title": "atheon-sdk added to PyPI"
       },
       "source": "pypi",
-      "summary": "Check which Blender versions an add-on really works with, without running Blender",
-      "title": "bpy-compat",
-      "url": "https://pypi.org/project/bpy-compat/"
+      "summary": "Read-only Python client for Atheon ontology services",
+      "title": "atheon-sdk",
+      "url": "https://pypi.org/project/atheon-sdk/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:trypatch",
+      "id": "pypi:tokxray",
       "metadata": {
-        "package_name": "trypatch"
+        "package_name": "tokxray"
       },
-      "published_at": "Wed, 30 Dec 2026 23:00:17 GMT",
+      "published_at": "Thu, 31 Dec 2026 05:16:44 GMT",
       "raw": {
-        "author": "sandi@trypatch.dev",
-        "description": "Recovers failed function calls at runtime",
-        "guid": "https://pypi.org/project/trypatch/",
-        "link": "https://pypi.org/project/trypatch/",
-        "pubDate": "Wed, 30 Dec 2026 23:00:17 GMT",
-        "title": "trypatch added to PyPI"
+        "author": "100451453+haonan-ai@users.noreply.github.com",
+        "description": "Zero-dependency local-first Coding Agent token economics X-Ray: pinpoint O(N^2) context explosions, prompt-cache breaks, hidden reasoning-token inflation, and noisy tool-output amplification in JSONL session logs.",
+        "guid": "https://pypi.org/project/tokxray/",
+        "link": "https://pypi.org/project/tokxray/",
+        "pubDate": "Thu, 31 Dec 2026 05:16:44 GMT",
+        "title": "tokxray added to PyPI"
       },
       "source": "pypi",
-      "summary": "Recovers failed function calls at runtime",
-      "title": "trypatch",
-      "url": "https://pypi.org/project/trypatch/"
+      "summary": "Zero-dependency local-first Coding Agent token economics X-Ray: pinpoint O(N^2) context explosions, prompt-cache breaks, hidden reasoning-token inflation, and noisy tool-output amplification in JSONL session logs.",
+      "title": "tokxray",
+      "url": "https://pypi.org/project/tokxray/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:ibm-watson-quotes",
+      "id": "pypi:ai-content-studio",
       "metadata": {
-        "package_name": "ibm-watson-quotes"
+        "package_name": "ai-content-studio"
       },
-      "published_at": "Wed, 30 Dec 2026 22:58:45 GMT",
+      "published_at": "Thu, 31 Dec 2026 05:14:35 GMT",
       "raw": {
-        "description": "Famous quotes from Thomas Watson and other IBMers.",
-        "guid": "https://pypi.org/project/ibm-watson-quotes/",
-        "link": "https://pypi.org/project/ibm-watson-quotes/",
-        "pubDate": "Wed, 30 Dec 2026 22:58:45 GMT",
-        "title": "ibm-watson-quotes added to PyPI"
+        "author": "abrorkushshiyev@gmail.com",
+        "description": "From a topic to a finished film: AI script, images or video per scene, narration, FFmpeg montage and publishing to YouTube and Instagram.",
+        "guid": "https://pypi.org/project/ai-content-studio/",
+        "link": "https://pypi.org/project/ai-content-studio/",
+        "pubDate": "Thu, 31 Dec 2026 05:14:35 GMT",
+        "title": "ai-content-studio added to PyPI"
       },
       "source": "pypi",
-      "summary": "Famous quotes from Thomas Watson and other IBMers.",
-      "title": "ibm-watson-quotes",
-      "url": "https://pypi.org/project/ibm-watson-quotes/"
+      "summary": "From a topic to a finished film: AI script, images or video per scene, narration, FFmpeg montage and publishing to YouTube and Instagram.",
+      "title": "ai-content-studio",
+      "url": "https://pypi.org/project/ai-content-studio/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:keyorix",
+      "id": "pypi:backsimlabs",
       "metadata": {
-        "package_name": "keyorix"
+        "package_name": "backsimlabs"
       },
-      "published_at": "Wed, 30 Dec 2026 22:52:39 GMT",
+      "published_at": "Thu, 31 Dec 2026 05:12:02 GMT",
       "raw": {
-        "description": "Python client for Keyorix — lightweight on-premise secrets manager",
-        "guid": "https://pypi.org/project/keyorix/",
-        "link": "https://pypi.org/project/keyorix/",
-        "pubDate": "Wed, 30 Dec 2026 22:52:39 GMT",
-        "title": "keyorix added to PyPI"
+        "description": "Technical indicators, market data cleaned into bars, and the client of the stops-only API.",
+        "guid": "https://pypi.org/project/backsimlabs/",
+        "link": "https://pypi.org/project/backsimlabs/",
+        "pubDate": "Thu, 31 Dec 2026 05:12:02 GMT",
+        "title": "backsimlabs added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python client for Keyorix — lightweight on-premise secrets manager",
-      "title": "keyorix",
-      "url": "https://pypi.org/project/keyorix/"
+      "summary": "Technical indicators, market data cleaned into bars, and the client of the stops-only API.",
+      "title": "backsimlabs",
+      "url": "https://pypi.org/project/backsimlabs/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51126369",
+      "metadata": {
+        "author": "checkmatesoluti",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51126369",
+        "points": 6
+      },
+      "published_at": "2026-12-30T23:50:58Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "checkmatesoluti"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "In October, Anthropic showed that the NIST elliptic-curve seeds were lrand48 output seeded from Unix timestamps, after noticing that every 32-bit word of some seeds had its top bit clear - the signature of a 31-bit generator stored in 32-bit slots. I applied the same observation to a different NSA artefact: the KEA key-exchange example in the SKIPJACK and KEA Algorithm Specifications (v2.0, 29 May 1998), page 19, which gives four 160-bit exponents ra, rb, xa, xb.<p>All twenty 32-bit words of the four values have bit 31 clear (p ≈ 2⁻¹⁶ for uniform values below q). Solving each value as its own LCG gave an odd generator (0x6E067F11, 0x56651C2C mod 2³¹) and three unexplained seeds - which turned out to be consecutive states of the plain BSD rand() LCG, x ← 1103515245·x + 12345 mod 2³¹, ending at 1. The &quot;generator&quot; was rand() composed four times. In full: the four values are rand() calls 1–20 from a fresh process, never seeded, dealt round-robin one word per call (call 1 → ra word 1, call 2 → rb word 1, call 3 → xa, call 4 → xb, call 5 → ra word 2, …). The first output, 0x41C67EA6 = 1103527590, is the number every C programmer has seen from an unseeded rand() on BSD-derived systems, and it is printed as the last word of ra. The variant is 4.3BSD's rand.c (full state returned, randx = 1), which rules out glibc and the SVR4 family and places the program on a BSD-lineage machine.<p><em>python</em><p>M = 1 &lt;&lt; 31\nV = {'ra': 0x6201dd56237c228a3f54bc7e794bdf3241c67ea6,\n     'rb': 0x52bfa1d72f1cf0fb0ff6d5df15fb7483167eb0e7,\n     'xa': 0x62319ac47de145180abd322c59e2b6002781e494,\n     'xb': 0x63decdad4487eb7131dff4f51cfbae39446b9b3d}\nx, w = 1, {k: [] for k in V}\nfor call in range(20):\n    x = (1103515245 * x + 12345) % M\n    w[['ra', 'rb', 'xa', 'xb'][call % 4]].append(x)\nfor k, v in V.items():\n    assert sum(w[k][i] &lt;&lt; (32 * i) for i in range(5)) == v, k\nprint(&quot;all four regenerated from rand() with default seed 1&quot;)\nWhat it does and doesn't mean: no security impact - test-vector keys are public by construction and KEA is long withdrawn. It is a second NSA artefact from the 1990s shown to be plain C-library randomness, this time with the seed itself recovered, and the interleaving is a useful lesson for anyone sweeping generators against published constants. It does not explain the one NIST seed still open, B-163: rand() doesn't produce it under any stride, packing or seed, and neither does anything else I've tried (ledger in a companion repo). The KEA spec's own p and q are also not from this stream.<p>Prior-work check: the values have been copied around since 1998 (Cryptome, Curtin's transcription, Plumb's implementation notes, library test suites) but I found no analysis of their origin and no prior mention of the 1103527590 link. If anyone knows of one, I'd like to cite it. Independent reproduction welcome, it's the script above.<p>https://github.com/checkmate-automate/certicom-seed-provenance/tree/main/kea"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_checkmatesoluti",
+          "story_51126369",
+          "ask_hn"
+        ],
+        "author": "checkmatesoluti",
+        "children": [
+          51126370
+        ],
+        "created_at": "2026-12-30T23:50:58Z",
+        "created_at_i": 1798674658,
+        "num_comments": 0,
+        "objectID": "51126369",
+        "points": 6,
+        "story_id": 51126369,
+        "story_text": "In October, Anthropic showed that the NIST elliptic-curve seeds were lrand48 output seeded from Unix timestamps, after noticing that every 32-bit word of some seeds had its top bit clear - the signature of a 31-bit generator stored in 32-bit slots. I applied the same observation to a different NSA artefact: the KEA key-exchange example in the SKIPJACK and KEA Algorithm Specifications (v2.0, 29 May 1998), page 19, which gives four 160-bit exponents ra, rb, xa, xb.<p>All twenty 32-bit words of the four values have bit 31 clear (p ≈ 2⁻¹⁶ for uniform values below q). Solving each value as its own LCG gave an odd generator (0x6E067F11, 0x56651C2C mod 2³¹) and three unexplained seeds - which turned out to be consecutive states of the plain BSD rand() LCG, x ← 1103515245·x + 12345 mod 2³¹, ending at 1. The &quot;generator&quot; was rand() composed four times. In full: the four values are rand() calls 1–20 from a fresh process, never seeded, dealt round-robin one word per call (call 1 → ra word 1, call 2 → rb word 1, call 3 → xa, call 4 → xb, call 5 → ra word 2, …). The first output, 0x41C67EA6 = 1103527590, is the number every C programmer has seen from an unseeded rand() on BSD-derived systems, and it is printed as the last word of ra. The variant is 4.3BSD&#x27;s rand.c (full state returned, randx = 1), which rules out glibc and the SVR4 family and places the program on a BSD-lineage machine.<p>python<p>M = 1 &lt;&lt; 31\nV = {&#x27;ra&#x27;: 0x6201dd56237c228a3f54bc7e794bdf3241c67ea6,\n     &#x27;rb&#x27;: 0x52bfa1d72f1cf0fb0ff6d5df15fb7483167eb0e7,\n     &#x27;xa&#x27;: 0x62319ac47de145180abd322c59e2b6002781e494,\n     &#x27;xb&#x27;: 0x63decdad4487eb7131dff4f51cfbae39446b9b3d}\nx, w = 1, {k: [] for k in V}\nfor call in range(20):\n    x = (1103515245 * x + 12345) % M\n    w[[&#x27;ra&#x27;, &#x27;rb&#x27;, &#x27;xa&#x27;, &#x27;xb&#x27;][call % 4]].append(x)\nfor k, v in V.items():\n    assert sum(w[k][i] &lt;&lt; (32 * i) for i in range(5)) == v, k\nprint(&quot;all four regenerated from rand() with default seed 1&quot;)\nWhat it does and doesn&#x27;t mean: no security impact - test-vector keys are public by construction and KEA is long withdrawn. It is a second NSA artefact from the 1990s shown to be plain C-library randomness, this time with the seed itself recovered, and the interleaving is a useful lesson for anyone sweeping generators against published constants. It does not explain the one NIST seed still open, B-163: rand() doesn&#x27;t produce it under any stride, packing or seed, and neither does anything else I&#x27;ve tried (ledger in a companion repo). The KEA spec&#x27;s own p and q are also not from this stream.<p>Prior-work check: the values have been copied around since 1998 (Cryptome, Curtin&#x27;s transcription, Plumb&#x27;s implementation notes, library test suites) but I found no analysis of their origin and no prior mention of the 1103527590 link. If anyone knows of one, I&#x27;d like to cite it. Independent reproduction welcome, it&#x27;s the script above.<p>https:&#x2F;&#x2F;github.com&#x2F;checkmate-automate&#x2F;certicom-seed-provenance&#x2F;tree&#x2F;main&#x2F;kea",
+        "title": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys",
+        "updated_at": "2026-12-31T04:47:05Z"
+      },
+      "source": "hackernews",
+      "summary": "In October, Anthropic showed that the NIST elliptic-curve seeds were lrand48 output seeded from Unix timestamps, after noticing that every 32-bit word of some seeds had its top bit clear - the signature of a 31-bit generator stored in 32-bit slots. I applied the same observation to a different NSA artefact: the KEA key-exchange example in the SKIPJACK and KEA Algorithm Specifications (v2.0, 29 May 1998), page 19, which gives four 160-bit exponents ra, rb, xa, xb.<p>All twenty 32-bit words of the four values have bit 31 clear (p ≈ 2⁻¹⁶ for uniform values below q). Solving each value as its own LCG gave an odd generator (0x6E067F11, 0x56651C2C mod 2³¹) and three unexplained seeds - which turned out to be consecutive states of the plain BSD rand() LCG, x ← 1103515245·x + 12345 mod 2³¹, ending at 1. The &quot;generator&quot; was rand() composed four times. In full: the four values are rand() calls 1–20 from a fresh process, never seeded, dealt round-robin one word per call (call 1 → ra word 1, call 2 → rb word 1, call 3 → xa, call 4 → xb, call 5 → ra word 2, …). The first output, 0x41C67EA6 = 1103527590, is the number every C programmer has seen from an unseeded rand() on BSD-derived systems, and it is printed as the last word of ra. The variant is 4.3BSD&#x27;s rand.c (full state returned, randx = 1), which rules out glibc and the SVR4 family and places the program on a BSD-lineage machine.<p>python<p>M = 1 &lt;&lt; 31\nV = {&#x27;ra&#x27;: 0x6201dd56237c228a3f54bc7e794bdf3241c67ea6,\n     &#x27;rb&#x27;: 0x52bfa1d72f1cf0fb0ff6d5df15fb7483167eb0e7,\n     &#x27;xa&#x27;: 0x62319ac47de145180abd322c59e2b6002781e494,\n     &#x27;xb&#x27;: 0x63decdad4487eb7131dff4f51cfbae39446b9b3d}\nx, w = 1, {k: [] for k in V}\nfor call in range(20):\n    x = (1103515245 * x + 12345) % M\n    w[[&#x27;ra&#x27;, &#x27;rb&#x27;, &#x27;xa&#x27;, &#x27;xb&#x27;][call % 4]].append(x)\nfor k, v in V.items():\n    assert sum(w[k][i] &lt;&lt; (32 * i) for i in range(5)) == v, k\nprint(&quot;all four regenerated from rand() with default seed 1&quot;)\nWhat it does and doesn&#x27;t mean: no security impact - test-vector keys are public by construction and KEA is long withdrawn. It is a second NSA artefact from the 1990s shown to be plain C-library randomness, this time with the seed itself recovered, and the interleaving is a useful lesson for anyone sweeping generators against published constants. It does not explain the one NIST seed still open, B-163: rand() doesn&#x27;t produce it under any stride, packing or seed, and neither does anything else I&#x27;ve tried (ledger in a companion repo). The KEA spec&#x27;s own p and q are also not from this stream.<p>Prior-work check: the values have been copied around since 1998 (Cryptome, Curtin&#x27;s transcription, Plumb&#x27;s implementation notes, library test suites) but I found no analysis of their origin and no prior mention of the 1103527590 link. If anyone knows of one, I&#x27;d like to cite it. Independent reproduction welcome, it&#x27;s the script above.<p>https:&#x2F;&#x2F;github.com&#x2F;checkmate-automate&#x2F;certicom-seed-provenance&#x2F;tree&#x2F;main&#x2F;kea",
+      "title": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys",
+      "url": "https://news.ycombinator.com/item?id=51126369"
     },
     {
       "analysis": {
@@ -463,7 +530,7 @@
         "author": "carodgers",
         "comments": 1,
         "hn_url": "https://news.ycombinator.com/item?id=51124840",
-        "points": 2
+        "points": 3
       },
       "published_at": "2026-12-30T21:42:48Z",
       "raw": {
@@ -500,10 +567,10 @@
         "created_at_i": 1798666968,
         "num_comments": 1,
         "objectID": "51124840",
-        "points": 2,
+        "points": 3,
         "story_id": 51124840,
         "title": "A theorem prover in the style of Lean, in 2k lines of Python",
-        "updated_at": "2026-12-30T21:53:35Z",
+        "updated_at": "2026-12-31T03:42:51Z",
         "url": "https://github.com/BitPusher16/lean-min"
       },
       "source": "hackernews",
@@ -1601,66 +1668,6 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "hackernews:51087995",
-      "metadata": {
-        "author": "madhushankarox",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=51087995",
-        "points": 2
-      },
-      "published_at": "2026-12-28T14:22:40Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "madhushankarox"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Show HN: Excel or Google Sheets Formula into JavaScript, <em>Python</em>, PHP or SQL"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/devpack-app/excel-formula-to-code"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_madhushankarox",
-          "story_51087995",
-          "show_hn"
-        ],
-        "author": "madhushankarox",
-        "children": [
-          51088374,
-          51100127
-        ],
-        "created_at": "2026-12-28T14:22:40Z",
-        "created_at_i": 1798467760,
-        "num_comments": 1,
-        "objectID": "51087995",
-        "points": 2,
-        "story_id": 51087995,
-        "title": "Show HN: Excel or Google Sheets Formula into JavaScript, Python, PHP or SQL",
-        "updated_at": "2026-12-29T07:06:58Z",
-        "url": "https://github.com/devpack-app/excel-formula-to-code"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: Excel or Google Sheets Formula into JavaScript, Python, PHP or SQL",
-      "url": "https://github.com/devpack-app/excel-formula-to-code"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
       "id": "github-marketplace:/marketplace/actions/datamodel-code-generator",
       "metadata": {
         "listing_type": "actions"
@@ -2167,7 +2174,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-30T23:30:45.099979+00:00",
+  "generated_at": "2026-12-31T05:45:57.315188+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
