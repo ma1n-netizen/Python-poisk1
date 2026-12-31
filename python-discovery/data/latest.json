@@ -1,6 +1,6 @@
 {
   "analyzer": {
-    "error": "Ollama request failed: timed out",
+    "error": "Model omitted or returned invalid analysis for 54 finding(s).",
     "model": "qwen2.5:0.5b",
     "provider": "ollama",
     "status": "error"
@@ -9,455 +9,623 @@
   "findings": [
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
-      "id": "pypi:agentsku-ucp-core",
+      "id": "pypi:mirapgl",
       "metadata": {
-        "package_name": "agentsku-ucp-core"
+        "package_name": "mirapgl"
       },
-      "published_at": "Thu, 31 Dec 2026 14:05:06 GMT",
+      "published_at": "Thu, 31 Dec 2026 23:12:04 GMT",
       "raw": {
-        "description": "Python client for the Universal Commerce Protocol (UCP 2026-08-25): discovery and negotiation, MCP and REST transports, SSRF-safe profile fetching, and tolerant parsing of real store replies.",
-        "guid": "https://pypi.org/project/agentsku-ucp-core/",
-        "link": "https://pypi.org/project/agentsku-ucp-core/",
-        "pubDate": "Thu, 31 Dec 2026 14:05:06 GMT",
-        "title": "agentsku-ucp-core added to PyPI"
+        "description": "MiraPGL — Safety-Critical Domain Engineering Language, Verifier, VM, AOT Rust Compiler, and IDE Workbench",
+        "guid": "https://pypi.org/project/mirapgl/",
+        "link": "https://pypi.org/project/mirapgl/",
+        "pubDate": "Thu, 31 Dec 2026 23:12:04 GMT",
+        "title": "mirapgl added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python client for the Universal Commerce Protocol (UCP 2026-08-25): discovery and negotiation, MCP and REST transports, SSRF-safe profile fetching, and tolerant parsing of real store replies.",
-      "title": "agentsku-ucp-core",
-      "url": "https://pypi.org/project/agentsku-ucp-core/"
+      "summary": "MiraPGL — Safety-Critical Domain Engineering Language, Verifier, VM, AOT Rust Compiler, and IDE Workbench",
+      "title": "mirapgl",
+      "url": "https://pypi.org/project/mirapgl/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
-      "id": "pypi:sci-drawing-workflow",
+      "id": "pypi:pyavermedia",
       "metadata": {
-        "package_name": "sci-drawing-workflow"
+        "package_name": "pyavermedia"
       },
-      "published_at": "Thu, 31 Dec 2026 14:04:44 GMT",
+      "published_at": "Thu, 31 Dec 2026 23:09:07 GMT",
       "raw": {
-        "description": "AI coding agent end-to-end scientific figure creation: prompt -> 2D/2.5D/real-3D original assets -> native editable SVG/PPTX -> publication delivery",
-        "guid": "https://pypi.org/project/sci-drawing-workflow/",
-        "link": "https://pypi.org/project/sci-drawing-workflow/",
-        "pubDate": "Thu, 31 Dec 2026 14:04:44 GMT",
-        "title": "sci-drawing-workflow added to PyPI"
+        "description": "Linux GC553G2 controls and frame-accounted V4L2 recording",
+        "guid": "https://pypi.org/project/pyavermedia/",
+        "link": "https://pypi.org/project/pyavermedia/",
+        "pubDate": "Thu, 31 Dec 2026 23:09:07 GMT",
+        "title": "pyavermedia added to PyPI"
       },
       "source": "pypi",
-      "summary": "AI coding agent end-to-end scientific figure creation: prompt -> 2D/2.5D/real-3D original assets -> native editable SVG/PPTX -> publication delivery",
-      "title": "sci-drawing-workflow",
-      "url": "https://pypi.org/project/sci-drawing-workflow/"
+      "summary": "Linux GC553G2 controls and frame-accounted V4L2 recording",
+      "title": "pyavermedia",
+      "url": "https://pypi.org/project/pyavermedia/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
-      "id": "pypi:langchain-scrapebeaver",
+      "id": "pypi:sphinxext-book",
       "metadata": {
-        "package_name": "langchain-scrapebeaver"
+        "package_name": "sphinxext-book"
       },
-      "published_at": "Thu, 31 Dec 2026 14:03:30 GMT",
+      "published_at": "Thu, 31 Dec 2026 23:07:45 GMT",
       "raw": {
-        "author": "dev@scrapebeaver.com",
-        "description": "LangChain tools for ScrapeBeaver: live Google Search, News, Images, Videos and AI Overview results, and answers from ChatGPT, Gemini and Meta AI with their sources",
-        "guid": "https://pypi.org/project/langchain-scrapebeaver/",
-        "link": "https://pypi.org/project/langchain-scrapebeaver/",
-        "pubDate": "Thu, 31 Dec 2026 14:03:30 GMT",
-        "title": "langchain-scrapebeaver added to PyPI"
+        "author": "me@inqi.me",
+        "description": "Print your Sphinx docs as a PDF, as a report or a book, with Chrome, Chromium or Edge instead of LaTeX. No formulas yet.",
+        "guid": "https://pypi.org/project/sphinxext-book/",
+        "link": "https://pypi.org/project/sphinxext-book/",
+        "pubDate": "Thu, 31 Dec 2026 23:07:45 GMT",
+        "title": "sphinxext-book added to PyPI"
       },
       "source": "pypi",
-      "summary": "LangChain tools for ScrapeBeaver: live Google Search, News, Images, Videos and AI Overview results, and answers from ChatGPT, Gemini and Meta AI with their sources",
-      "title": "langchain-scrapebeaver",
-      "url": "https://pypi.org/project/langchain-scrapebeaver/"
+      "summary": "Print your Sphinx docs as a PDF, as a report or a book, with Chrome, Chromium or Edge instead of LaTeX. No formulas yet.",
+      "title": "sphinxext-book",
+      "url": "https://pypi.org/project/sphinxext-book/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
-      "id": "pypi:counterarc",
+      "id": "pypi:antwire",
       "metadata": {
-        "package_name": "counterarc"
+        "package_name": "antwire"
       },
-      "published_at": "Thu, 31 Dec 2026 14:02:40 GMT",
+      "published_at": "Thu, 31 Dec 2026 23:07:23 GMT",
       "raw": {
-        "author": "j.drenovcanin@gmail.com",
-        "description": "Domain-general online epistemic agent runtime with env plugins, self-play league and isolated harness evolution.",
-        "guid": "https://pypi.org/project/counterarc/",
-        "link": "https://pypi.org/project/counterarc/",
-        "pubDate": "Thu, 31 Dec 2026 14:02:40 GMT",
-        "title": "counterarc added to PyPI"
+        "description": "AntWire: Epistemic Wire Protocol & Total Policy DSL — Root-CA attested Ed25519, E2E X25519/AES-256-GCM, cross-family & source independence, stagnation guard, and EU AI Act traceability for multi-model AI.",
+        "guid": "https://pypi.org/project/antwire/",
+        "link": "https://pypi.org/project/antwire/",
+        "pubDate": "Thu, 31 Dec 2026 23:07:23 GMT",
+        "title": "antwire added to PyPI"
       },
       "source": "pypi",
-      "summary": "Domain-general online epistemic agent runtime with env plugins, self-play league and isolated harness evolution.",
-      "title": "counterarc",
-      "url": "https://pypi.org/project/counterarc/"
+      "summary": "AntWire: Epistemic Wire Protocol & Total Policy DSL — Root-CA attested Ed25519, E2E X25519/AES-256-GCM, cross-family & source independence, stagnation guard, and EU AI Act traceability for multi-model AI.",
+      "title": "antwire",
+      "url": "https://pypi.org/project/antwire/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
-      "id": "pypi:testguard",
+      "id": "pypi:bearing-register",
       "metadata": {
-        "package_name": "testguard"
+        "package_name": "bearing-register"
       },
-      "published_at": "Thu, 31 Dec 2026 13:57:20 GMT",
+      "published_at": "Thu, 31 Dec 2026 23:06:11 GMT",
       "raw": {
-        "description": "Stops AI coding agents from making tests pass by weakening the Python tests",
-        "guid": "https://pypi.org/project/testguard/",
-        "link": "https://pypi.org/project/testguard/",
-        "pubDate": "Thu, 31 Dec 2026 13:57:20 GMT",
-        "title": "testguard added to PyPI"
+        "description": "Open-source, GRC-as-code risk register",
+        "guid": "https://pypi.org/project/bearing-register/",
+        "link": "https://pypi.org/project/bearing-register/",
+        "pubDate": "Thu, 31 Dec 2026 23:06:11 GMT",
+        "title": "bearing-register added to PyPI"
       },
       "source": "pypi",
-      "summary": "Stops AI coding agents from making tests pass by weakening the Python tests",
-      "title": "testguard",
-      "url": "https://pypi.org/project/testguard/"
+      "summary": "Open-source, GRC-as-code risk register",
+      "title": "bearing-register",
+      "url": "https://pypi.org/project/bearing-register/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
-      "id": "pypi:asv-fossil",
+      "id": "pypi:openteam",
       "metadata": {
-        "package_name": "asv-fossil"
+        "package_name": "openteam"
       },
-      "published_at": "Thu, 31 Dec 2026 13:55:13 GMT",
+      "published_at": "Thu, 31 Dec 2026 23:05:44 GMT",
       "raw": {
-        "author": "packages@mesotron.dev",
-        "description": "Local Fossil SCM repository plugin (dvcs = 'fossil') for Airspeed Velocity.",
-        "guid": "https://pypi.org/project/asv-fossil/",
-        "link": "https://pypi.org/project/asv-fossil/",
-        "pubDate": "Thu, 31 Dec 2026 13:55:13 GMT",
-        "title": "asv-fossil added to PyPI"
+        "description": "Your human and AI team: Claude Code, Codex, Antigravity and other agents work together on your project, with the subscriptions you have.",
+        "guid": "https://pypi.org/project/openteam/",
+        "link": "https://pypi.org/project/openteam/",
+        "pubDate": "Thu, 31 Dec 2026 23:05:44 GMT",
+        "title": "openteam added to PyPI"
       },
       "source": "pypi",
-      "summary": "Local Fossil SCM repository plugin (dvcs = 'fossil') for Airspeed Velocity.",
-      "title": "asv-fossil",
-      "url": "https://pypi.org/project/asv-fossil/"
+      "summary": "Your human and AI team: Claude Code, Codex, Antigravity and other agents work together on your project, with the subscriptions you have.",
+      "title": "openteam",
+      "url": "https://pypi.org/project/openteam/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
-      "id": "pypi:walkscape",
+      "id": "pypi:brestur",
       "metadata": {
-        "package_name": "walkscape"
+        "package_name": "brestur"
       },
-      "published_at": "Thu, 31 Dec 2026 13:54:09 GMT",
+      "published_at": "Thu, 31 Dec 2026 22:53:22 GMT",
       "raw": {
-        "author": "gabriele.filomena@liverpool.ac.uk",
-        "description": "Pedestrian networks from OpenStreetMap, and measures along them",
-        "guid": "https://pypi.org/project/walkscape/",
-        "link": "https://pypi.org/project/walkscape/",
-        "pubDate": "Thu, 31 Dec 2026 13:54:09 GMT",
-        "title": "walkscape added to PyPI"
+        "description": "A Python-scriptable load testing tool (Go binary wrapper)",
+        "guid": "https://pypi.org/project/brestur/",
+        "link": "https://pypi.org/project/brestur/",
+        "pubDate": "Thu, 31 Dec 2026 22:53:22 GMT",
+        "title": "brestur added to PyPI"
       },
       "source": "pypi",
-      "summary": "Pedestrian networks from OpenStreetMap, and measures along them",
-      "title": "walkscape",
-      "url": "https://pypi.org/project/walkscape/"
+      "summary": "A Python-scriptable load testing tool (Go binary wrapper)",
+      "title": "brestur",
+      "url": "https://pypi.org/project/brestur/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
-      "id": "pypi:jkt48connect",
+      "id": "pypi:jax-llvm",
       "metadata": {
-        "package_name": "jkt48connect"
+        "package_name": "jax-llvm"
       },
-      "published_at": "Thu, 31 Dec 2026 13:53:16 GMT",
+      "published_at": "Thu, 31 Dec 2026 22:53:00 GMT",
       "raw": {
-        "description": "Modul resmi JKT48Connect untuk Python. Cukup pakai API key.",
-        "guid": "https://pypi.org/project/jkt48connect/",
-        "link": "https://pypi.org/project/jkt48connect/",
-        "pubDate": "Thu, 31 Dec 2026 13:53:16 GMT",
-        "title": "jkt48connect added to PyPI"
+        "description": "Compiles the programs of JAX for CPUs with LLVM and divides their loops among threads",
+        "guid": "https://pypi.org/project/jax-llvm/",
+        "link": "https://pypi.org/project/jax-llvm/",
+        "pubDate": "Thu, 31 Dec 2026 22:53:00 GMT",
+        "title": "jax-llvm added to PyPI"
       },
       "source": "pypi",
-      "summary": "Modul resmi JKT48Connect untuk Python. Cukup pakai API key.",
-      "title": "jkt48connect",
-      "url": "https://pypi.org/project/jkt48connect/"
+      "summary": "Compiles the programs of JAX for CPUs with LLVM and divides their loops among threads",
+      "title": "jax-llvm",
+      "url": "https://pypi.org/project/jax-llvm/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
-      "id": "pypi:tinyasr-indic",
+      "id": "pypi:syllabundle",
       "metadata": {
-        "package_name": "tinyasr-indic"
+        "package_name": "syllabundle"
       },
-      "published_at": "Thu, 31 Dec 2026 13:50:55 GMT",
+      "published_at": "Thu, 31 Dec 2026 22:50:29 GMT",
       "raw": {
-        "description": "On-device speech to text for Indian languages, built on Telegram's tinyasr",
-        "guid": "https://pypi.org/project/tinyasr-indic/",
-        "link": "https://pypi.org/project/tinyasr-indic/",
-        "pubDate": "Thu, 31 Dec 2026 13:50:55 GMT",
-        "title": "tinyasr-indic added to PyPI"
+        "description": "Your Columbia CourseWorks (Canvas) courses as tidy folders, with one list of what is due next",
+        "guid": "https://pypi.org/project/syllabundle/",
+        "link": "https://pypi.org/project/syllabundle/",
+        "pubDate": "Thu, 31 Dec 2026 22:50:29 GMT",
+        "title": "syllabundle added to PyPI"
       },
       "source": "pypi",
-      "summary": "On-device speech to text for Indian languages, built on Telegram's tinyasr",
-      "title": "tinyasr-indic",
-      "url": "https://pypi.org/project/tinyasr-indic/"
+      "summary": "Your Columbia CourseWorks (Canvas) courses as tidy folders, with one list of what is due next",
+      "title": "syllabundle",
+      "url": "https://pypi.org/project/syllabundle/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
-      "id": "pypi:tinyasr-indic-models-south",
+      "id": "pypi:astrea-hx",
       "metadata": {
-        "package_name": "tinyasr-indic-models-south"
+        "package_name": "astrea-hx"
       },
-      "published_at": "Thu, 31 Dec 2026 13:50:32 GMT",
+      "published_at": "Thu, 31 Dec 2026 22:49:46 GMT",
       "raw": {
-        "description": "Speech models for tinyasr-indic: Tamil, Telugu, Kannada, Malayalam and English",
-        "guid": "https://pypi.org/project/tinyasr-indic-models-south/",
-        "link": "https://pypi.org/project/tinyasr-indic-models-south/",
-        "pubDate": "Thu, 31 Dec 2026 13:50:32 GMT",
-        "title": "tinyasr-indic-models-south added to PyPI"
+        "description": "Astrea — strict and fast HTML templating engine for Python",
+        "guid": "https://pypi.org/project/astrea-hx/",
+        "link": "https://pypi.org/project/astrea-hx/",
+        "pubDate": "Thu, 31 Dec 2026 22:49:46 GMT",
+        "title": "astrea-hx added to PyPI"
       },
       "source": "pypi",
-      "summary": "Speech models for tinyasr-indic: Tamil, Telugu, Kannada, Malayalam and English",
-      "title": "tinyasr-indic-models-south",
-      "url": "https://pypi.org/project/tinyasr-indic-models-south/"
+      "summary": "Astrea — strict and fast HTML templating engine for Python",
+      "title": "astrea-hx",
+      "url": "https://pypi.org/project/astrea-hx/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
-      "id": "pypi:tinyasr-indic-models-north",
+      "id": "pypi:jamie-swarm",
       "metadata": {
-        "package_name": "tinyasr-indic-models-north"
+        "package_name": "jamie-swarm"
       },
-      "published_at": "Thu, 31 Dec 2026 13:49:59 GMT",
+      "published_at": "Thu, 31 Dec 2026 22:48:37 GMT",
       "raw": {
-        "description": "Speech models for tinyasr-indic: Hindi, Marathi, Urdu, Bengali, Gujarati, Punjabi, Odia and Assamese, and speech and language detection",
-        "guid": "https://pypi.org/project/tinyasr-indic-models-north/",
-        "link": "https://pypi.org/project/tinyasr-indic-models-north/",
-        "pubDate": "Thu, 31 Dec 2026 13:49:59 GMT",
-        "title": "tinyasr-indic-models-north added to PyPI"
+        "description": "Model-agnostic, closed-loop Active Defense & Hardening Swarm",
+        "guid": "https://pypi.org/project/jamie-swarm/",
+        "link": "https://pypi.org/project/jamie-swarm/",
+        "pubDate": "Thu, 31 Dec 2026 22:48:37 GMT",
+        "title": "jamie-swarm added to PyPI"
       },
       "source": "pypi",
-      "summary": "Speech models for tinyasr-indic: Hindi, Marathi, Urdu, Bengali, Gujarati, Punjabi, Odia and Assamese, and speech and language detection",
-      "title": "tinyasr-indic-models-north",
-      "url": "https://pypi.org/project/tinyasr-indic-models-north/"
+      "summary": "Model-agnostic, closed-loop Active Defense & Hardening Swarm",
+      "title": "jamie-swarm",
+      "url": "https://pypi.org/project/jamie-swarm/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
-      "id": "pypi:batchrift",
+      "id": "pypi:gw-mf-engine",
       "metadata": {
-        "package_name": "batchrift"
+        "package_name": "gw-mf-engine"
       },
-      "published_at": "Thu, 31 Dec 2026 13:46:24 GMT",
+      "published_at": "Thu, 31 Dec 2026 22:47:50 GMT",
       "raw": {
-        "description": "Find the batch boundary that changes the output of an incremental dbt model.",
-        "guid": "https://pypi.org/project/batchrift/",
-        "link": "https://pypi.org/project/batchrift/",
-        "pubDate": "Thu, 31 Dec 2026 13:46:24 GMT",
-        "title": "batchrift added to PyPI"
+        "description": "Multi-detector matched filtering for GWOSC strain with FFTW, AMD HIP or NVIDIA CUDA",
+        "guid": "https://pypi.org/project/gw-mf-engine/",
+        "link": "https://pypi.org/project/gw-mf-engine/",
+        "pubDate": "Thu, 31 Dec 2026 22:47:50 GMT",
+        "title": "gw-mf-engine added to PyPI"
       },
       "source": "pypi",
-      "summary": "Find the batch boundary that changes the output of an incremental dbt model.",
-      "title": "batchrift",
-      "url": "https://pypi.org/project/batchrift/"
+      "summary": "Multi-detector matched filtering for GWOSC strain with FFTW, AMD HIP or NVIDIA CUDA",
+      "title": "gw-mf-engine",
+      "url": "https://pypi.org/project/gw-mf-engine/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
-      "id": "pypi:memento-vaultsync",
+      "id": "pypi:stagerail",
       "metadata": {
-        "package_name": "memento-vaultsync"
+        "package_name": "stagerail"
       },
-      "published_at": "Thu, 31 Dec 2026 13:46:02 GMT",
+      "published_at": "Thu, 31 Dec 2026 22:46:44 GMT",
       "raw": {
-        "author": "arnavp.jgn@gmail.com",
-        "description": "CLI to automate Obsidian vaults synced with Syncthing and backed up to GitHub",
-        "guid": "https://pypi.org/project/memento-vaultsync/",
-        "link": "https://pypi.org/project/memento-vaultsync/",
-        "pubDate": "Thu, 31 Dec 2026 13:46:02 GMT",
-        "title": "memento-vaultsync added to PyPI"
+        "description": "Stage every ticket. Guard every transition. A configuration-driven agentic software factory orchestrator.",
+        "guid": "https://pypi.org/project/stagerail/",
+        "link": "https://pypi.org/project/stagerail/",
+        "pubDate": "Thu, 31 Dec 2026 22:46:44 GMT",
+        "title": "stagerail added to PyPI"
       },
       "source": "pypi",
-      "summary": "CLI to automate Obsidian vaults synced with Syncthing and backed up to GitHub",
-      "title": "memento-vaultsync",
-      "url": "https://pypi.org/project/memento-vaultsync/"
+      "summary": "Stage every ticket. Guard every transition. A configuration-driven agentic software factory orchestrator.",
+      "title": "stagerail",
+      "url": "https://pypi.org/project/stagerail/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
-      "id": "pypi:majraos",
+      "id": "pypi:smolagents-chronovm",
       "metadata": {
-        "package_name": "majraos"
+        "package_name": "smolagents-chronovm"
       },
-      "published_at": "Thu, 31 Dec 2026 13:45:51 GMT",
+      "published_at": "Thu, 31 Dec 2026 22:44:43 GMT",
       "raw": {
-        "description": "Majra Python SDK & Ibis backend plugin for federated SQL, DataFrames, and Volumes",
-        "guid": "https://pypi.org/project/majraos/",
-        "link": "https://pypi.org/project/majraos/",
-        "pubDate": "Thu, 31 Dec 2026 13:45:51 GMT",
-        "title": "majraos added to PyPI"
+        "author": "akul@medexfinance.com",
+        "description": "ChronoVM bare-metal Linux 6.12 KVM microVM RemotePythonExecutor & Tool for Hugging Face smolagents",
+        "guid": "https://pypi.org/project/smolagents-chronovm/",
+        "link": "https://pypi.org/project/smolagents-chronovm/",
+        "pubDate": "Thu, 31 Dec 2026 22:44:43 GMT",
+        "title": "smolagents-chronovm added to PyPI"
       },
       "source": "pypi",
-      "summary": "Majra Python SDK & Ibis backend plugin for federated SQL, DataFrames, and Volumes",
-      "title": "majraos",
-      "url": "https://pypi.org/project/majraos/"
+      "summary": "ChronoVM bare-metal Linux 6.12 KVM microVM RemotePythonExecutor & Tool for Hugging Face smolagents",
+      "title": "smolagents-chronovm",
+      "url": "https://pypi.org/project/smolagents-chronovm/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
-      "id": "pypi:majra",
+      "id": "pypi:unbuned",
       "metadata": {
-        "package_name": "majra"
+        "package_name": "unbuned"
       },
-      "published_at": "Thu, 31 Dec 2026 13:45:50 GMT",
+      "published_at": "Thu, 31 Dec 2026 22:40:58 GMT",
       "raw": {
-        "description": "Majra Python SDK & Ibis backend plugin for federated SQL, DataFrames, and Volumes",
-        "guid": "https://pypi.org/project/majra/",
-        "link": "https://pypi.org/project/majra/",
-        "pubDate": "Thu, 31 Dec 2026 13:45:50 GMT",
-        "title": "majra added to PyPI"
+        "description": "Reverse the JavaScript inside Bun executables, Bun AOT builds, Electron apps and obfuscated scripts. Zero dependencies.",
+        "guid": "https://pypi.org/project/unbuned/",
+        "link": "https://pypi.org/project/unbuned/",
+        "pubDate": "Thu, 31 Dec 2026 22:40:58 GMT",
+        "title": "unbuned added to PyPI"
       },
       "source": "pypi",
-      "summary": "Majra Python SDK & Ibis backend plugin for federated SQL, DataFrames, and Volumes",
-      "title": "majra",
-      "url": "https://pypi.org/project/majra/"
+      "summary": "Reverse the JavaScript inside Bun executables, Bun AOT builds, Electron apps and obfuscated scripts. Zero dependencies.",
+      "title": "unbuned",
+      "url": "https://pypi.org/project/unbuned/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
-      "id": "pypi:autoscout",
+      "id": "pypi:crawlora-reverb",
       "metadata": {
-        "package_name": "autoscout"
+        "package_name": "crawlora-reverb"
       },
-      "published_at": "Thu, 31 Dec 2026 13:43:44 GMT",
+      "published_at": "Thu, 31 Dec 2026 22:40:42 GMT",
       "raw": {
-        "description": "Football scouting and analytics platform using pannadata data",
-        "guid": "https://pypi.org/project/autoscout/",
-        "link": "https://pypi.org/project/autoscout/",
-        "pubDate": "Thu, 31 Dec 2026 13:43:44 GMT",
-        "title": "autoscout added to PyPI"
+        "description": "Python client for Crawlora's hosted Reverb API. Access musical instrument listings, categories, shops, and price guides.",
+        "guid": "https://pypi.org/project/crawlora-reverb/",
+        "link": "https://pypi.org/project/crawlora-reverb/",
+        "pubDate": "Thu, 31 Dec 2026 22:40:42 GMT",
+        "title": "crawlora-reverb added to PyPI"
       },
       "source": "pypi",
-      "summary": "Football scouting and analytics platform using pannadata data",
-      "title": "autoscout",
-      "url": "https://pypi.org/project/autoscout/"
+      "summary": "Python client for Crawlora's hosted Reverb API. Access musical instrument listings, categories, shops, and price guides.",
+      "title": "crawlora-reverb",
+      "url": "https://pypi.org/project/crawlora-reverb/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
-      "id": "pypi:assistant-gateway",
+      "id": "pypi:purpleguard",
       "metadata": {
-        "package_name": "assistant-gateway"
+        "package_name": "purpleguard"
       },
-      "published_at": "Thu, 31 Dec 2026 13:41:59 GMT",
+      "published_at": "Thu, 31 Dec 2026 22:37:39 GMT",
       "raw": {
-        "author": "mihirkkarandikar@gmail.com",
-        "description": "Assistant gateway for orchestrating AI agents with FastAPI and Celery",
-        "guid": "https://pypi.org/project/assistant-gateway/",
-        "link": "https://pypi.org/project/assistant-gateway/",
-        "pubDate": "Thu, 31 Dec 2026 13:41:59 GMT",
-        "title": "assistant-gateway added to PyPI"
+        "description": "Local-first deterministic AppSec (7 engines: SAST, Secrets, IaC, SCA, DAST, IAST, Pentest) + model-agnostic code review.",
+        "guid": "https://pypi.org/project/purpleguard/",
+        "link": "https://pypi.org/project/purpleguard/",
+        "pubDate": "Thu, 31 Dec 2026 22:37:39 GMT",
+        "title": "purpleguard added to PyPI"
       },
       "source": "pypi",
-      "summary": "Assistant gateway for orchestrating AI agents with FastAPI and Celery",
-      "title": "assistant-gateway",
-      "url": "https://pypi.org/project/assistant-gateway/"
+      "summary": "Local-first deterministic AppSec (7 engines: SAST, Secrets, IaC, SCA, DAST, IAST, Pentest) + model-agnostic code review.",
+      "title": "purpleguard",
+      "url": "https://pypi.org/project/purpleguard/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
-      "id": "pypi:django-maishapay",
+      "id": "pypi:crewai-chronovm",
       "metadata": {
-        "package_name": "django-maishapay"
+        "package_name": "crewai-chronovm"
       },
-      "published_at": "Thu, 31 Dec 2026 13:39:50 GMT",
+      "published_at": "Thu, 31 Dec 2026 22:33:13 GMT",
       "raw": {
-        "author": "support@maishapay.online",
-        "description": "Package Django officiel pour la gateway MaishaPay : Mobile Money, carte bancaire, transferts B2C, statut et solde",
-        "guid": "https://pypi.org/project/django-maishapay/",
-        "link": "https://pypi.org/project/django-maishapay/",
-        "pubDate": "Thu, 31 Dec 2026 13:39:50 GMT",
-        "title": "django-maishapay added to PyPI"
+        "author": "akul@medexfinance.com",
+        "description": "ChronoVM bare-metal Linux 6.12 KVM microVM sandbox tools for CrewAI agents & swarms",
+        "guid": "https://pypi.org/project/crewai-chronovm/",
+        "link": "https://pypi.org/project/crewai-chronovm/",
+        "pubDate": "Thu, 31 Dec 2026 22:33:13 GMT",
+        "title": "crewai-chronovm added to PyPI"
       },
       "source": "pypi",
-      "summary": "Package Django officiel pour la gateway MaishaPay : Mobile Money, carte bancaire, transferts B2C, statut et solde",
-      "title": "django-maishapay",
-      "url": "https://pypi.org/project/django-maishapay/"
+      "summary": "ChronoVM bare-metal Linux 6.12 KVM microVM sandbox tools for CrewAI agents & swarms",
+      "title": "crewai-chronovm",
+      "url": "https://pypi.org/project/crewai-chronovm/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
-      "id": "pypi:mcp-registry-lite",
+      "id": "pypi:orderbook-engine",
       "metadata": {
-        "package_name": "mcp-registry-lite"
+        "package_name": "orderbook-engine"
       },
-      "published_at": "Thu, 31 Dec 2026 13:39:13 GMT",
+      "published_at": "Thu, 31 Dec 2026 22:31:07 GMT",
       "raw": {
-        "description": "A lightweight MCP registry: one JSON file is the whole catalog, with a read-only discovery API on top.",
-        "guid": "https://pypi.org/project/mcp-registry-lite/",
-        "link": "https://pypi.org/project/mcp-registry-lite/",
-        "pubDate": "Thu, 31 Dec 2026 13:39:13 GMT",
-        "title": "mcp-registry-lite added to PyPI"
+        "author": "syashwanth87@gmail.com",
+        "description": "Python bindings for orderBookEngine — high-performance NASDAQ ITCH protocol parser",
+        "guid": "https://pypi.org/project/orderbook-engine/",
+        "link": "https://pypi.org/project/orderbook-engine/",
+        "pubDate": "Thu, 31 Dec 2026 22:31:07 GMT",
+        "title": "orderbook-engine added to PyPI"
       },
       "source": "pypi",
-      "summary": "A lightweight MCP registry: one JSON file is the whole catalog, with a read-only discovery API on top.",
-      "title": "mcp-registry-lite",
-      "url": "https://pypi.org/project/mcp-registry-lite/"
+      "summary": "Python bindings for orderBookEngine — high-performance NASDAQ ITCH protocol parser",
+      "title": "orderbook-engine",
+      "url": "https://pypi.org/project/orderbook-engine/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
-      "id": "pypi:ctnerf",
+      "id": "pypi:tiny-fts",
       "metadata": {
-        "package_name": "ctnerf"
+        "package_name": "tiny-fts"
       },
-      "published_at": "Thu, 31 Dec 2026 13:38:56 GMT",
+      "published_at": "Thu, 31 Dec 2026 22:30:00 GMT",
       "raw": {
-        "author": "qianhy23@mails.tsinghua.edu.cn",
-        "description": "A NeRF-based CT reconstruction package",
-        "guid": "https://pypi.org/project/ctnerf/",
-        "link": "https://pypi.org/project/ctnerf/",
-        "pubDate": "Thu, 31 Dec 2026 13:38:56 GMT",
-        "title": "ctnerf added to PyPI"
+        "description": "Add full text search to your Python project in three lines, without a server",
+        "guid": "https://pypi.org/project/tiny-fts/",
+        "link": "https://pypi.org/project/tiny-fts/",
+        "pubDate": "Thu, 31 Dec 2026 22:30:00 GMT",
+        "title": "tiny-fts added to PyPI"
       },
       "source": "pypi",
-      "summary": "A NeRF-based CT reconstruction package",
-      "title": "ctnerf",
-      "url": "https://pypi.org/project/ctnerf/"
+      "summary": "Add full text search to your Python project in three lines, without a server",
+      "title": "tiny-fts",
+      "url": "https://pypi.org/project/tiny-fts/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "status": "error"
+      },
+      "id": "hackernews:51139502",
+      "metadata": {
+        "author": "theanonymousone",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51139502",
+        "points": 1
+      },
+      "published_at": "2026-12-31T22:14:57Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "theanonymousone"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "TD4, a complete 4-bit computer with 16 bytes of memory and a <em>Python</em> compiler"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://haqr.eu/strange/td4/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_theanonymousone",
+          "story_51139502"
+        ],
+        "author": "theanonymousone",
+        "created_at": "2026-12-31T22:14:57Z",
+        "created_at_i": 1798755297,
+        "num_comments": 0,
+        "objectID": "51139502",
+        "points": 1,
+        "story_id": 51139502,
+        "title": "TD4, a complete 4-bit computer with 16 bytes of memory and a Python compiler",
+        "updated_at": "2026-12-31T22:15:38Z",
+        "url": "https://haqr.eu/strange/td4/"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "TD4, a complete 4-bit computer with 16 bytes of memory and a Python compiler",
+      "url": "https://haqr.eu/strange/td4/"
+    },
+    {
+      "analysis": {
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "status": "error"
+      },
+      "id": "hackernews:51135683",
+      "metadata": {
+        "author": "peter_d_sherman",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51135683",
+        "points": 2
+      },
+      "published_at": "2026-12-31T17:16:46Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "peter_d_sherman"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Taichi Lang – High-performance parallel programming in <em>Python</em>"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://www.taichi-lang.org/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_peter_d_sherman",
+          "story_51135683"
+        ],
+        "author": "peter_d_sherman",
+        "created_at": "2026-12-31T17:16:46Z",
+        "created_at_i": 1798737406,
+        "num_comments": 0,
+        "objectID": "51135683",
+        "points": 2,
+        "story_id": 51135683,
+        "title": "Taichi Lang – High-performance parallel programming in Python",
+        "updated_at": "2026-12-31T17:24:37Z",
+        "url": "https://www.taichi-lang.org/"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Taichi Lang – High-performance parallel programming in Python",
+      "url": "https://www.taichi-lang.org/"
+    },
+    {
+      "analysis": {
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "status": "error"
+      },
+      "id": "hackernews:51134705",
+      "metadata": {
+        "author": "yckanishk",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51134705",
+        "points": 4
+      },
+      "published_at": "2026-12-31T16:10:35Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "yckanishk"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "hi hn,<p>i have been working on symbolic ai for a while now and there is a question i wanted to explore.<p>if i already know what the digits 0 through 9 look like, how far can i get on mnist without ever training on a single image?<p>turns out 98.80%.<p>say you and i both write the digit 3 on a piece of paper. there is a very good chance that our 3s look considerably different. however, i would probably have to make fewer changes to my 3 to make it look like yours than i would have to make to my 8.<p>so i took 39 drawings of the 10 digits, specified as a bunch of coordinates, and for every image i let each of these drawings deform to fit the handwriting. whichever requires the least deformation wins.<p>the idea of using deformable models for digit recognition goes back to at least revow, williams and hinton (1996).<p>i also have a 609 byte implementation in APL which gets 98.97% although the drawings in this case were tuned on training images.<p>interestingly enough, this entire thing started as a code golfing exercise.<p>a few days back i came across miles cranmer's tweet about getting 95% on mnist in 154 bytes of <em>python</em> and wanted to see how much further i could push it.<p>i ended up attempting 10 different variations of the problem, including 95.06% in 77 bytes and 99.05% in 376 bytes of jelly, weights included.<p>there is also an empty file which gets 95.24% for reasons that should be fairly obvious once you look at the interpreter.<p>some of the golfed entries were selected based on test scores. i have marked these individually in the readme along with the logs.<p>i used claude opus 5.6 for this and built on a lot of other people's work, credited in the repo.<p>i am particularly interested in finding out if anyone here has attempted something similar with a larger character set.<p>i wonder how much of the information we learn from thousands of examples of a character can reasonably be specified by someone who already knows how to write it.<p>i have a rather peculiar obsession with figuring out how little information is actually required to do something intelligent."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: 98.8% on MNIST with 39 hand-drawn templates and no training"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/kanishkpaul/mnistiny"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_yckanishk",
+          "story_51134705",
+          "show_hn"
+        ],
+        "author": "yckanishk",
+        "created_at": "2026-12-31T16:10:35Z",
+        "created_at_i": 1798733435,
+        "num_comments": 0,
+        "objectID": "51134705",
+        "points": 4,
+        "story_id": 51134705,
+        "story_text": "hi hn,<p>i have been working on symbolic ai for a while now and there is a question i wanted to explore.<p>if i already know what the digits 0 through 9 look like, how far can i get on mnist without ever training on a single image?<p>turns out 98.80%.<p>say you and i both write the digit 3 on a piece of paper. there is a very good chance that our 3s look considerably different. however, i would probably have to make fewer changes to my 3 to make it look like yours than i would have to make to my 8.<p>so i took 39 drawings of the 10 digits, specified as a bunch of coordinates, and for every image i let each of these drawings deform to fit the handwriting. whichever requires the least deformation wins.<p>the idea of using deformable models for digit recognition goes back to at least revow, williams and hinton (1996).<p>i also have a 609 byte implementation in APL which gets 98.97% although the drawings in this case were tuned on training images.<p>interestingly enough, this entire thing started as a code golfing exercise.<p>a few days back i came across miles cranmer&#x27;s tweet about getting 95% on mnist in 154 bytes of python and wanted to see how much further i could push it.<p>i ended up attempting 10 different variations of the problem, including 95.06% in 77 bytes and 99.05% in 376 bytes of jelly, weights included.<p>there is also an empty file which gets 95.24% for reasons that should be fairly obvious once you look at the interpreter.<p>some of the golfed entries were selected based on test scores. i have marked these individually in the readme along with the logs.<p>i used claude opus 5.6 for this and built on a lot of other people&#x27;s work, credited in the repo.<p>i am particularly interested in finding out if anyone here has attempted something similar with a larger character set.<p>i wonder how much of the information we learn from thousands of examples of a character can reasonably be specified by someone who already knows how to write it.<p>i have a rather peculiar obsession with figuring out how little information is actually required to do something intelligent.",
+        "title": "Show HN: 98.8% on MNIST with 39 hand-drawn templates and no training",
+        "updated_at": "2026-12-31T16:17:38Z",
+        "url": "https://github.com/kanishkpaul/mnistiny"
+      },
+      "source": "hackernews",
+      "summary": "hi hn,<p>i have been working on symbolic ai for a while now and there is a question i wanted to explore.<p>if i already know what the digits 0 through 9 look like, how far can i get on mnist without ever training on a single image?<p>turns out 98.80%.<p>say you and i both write the digit 3 on a piece of paper. there is a very good chance that our 3s look considerably different. however, i would probably have to make fewer changes to my 3 to make it look like yours than i would have to make to my 8.<p>so i took 39 drawings of the 10 digits, specified as a bunch of coordinates, and for every image i let each of these drawings deform to fit the handwriting. whichever requires the least deformation wins.<p>the idea of using deformable models for digit recognition goes back to at least revow, williams and hinton (1996).<p>i also have a 609 byte implementation in APL which gets 98.97% although the drawings in this case were tuned on training images.<p>interestingly enough, this entire thing started as a code golfing exercise.<p>a few days back i came across miles cranmer&#x27;s tweet about getting 95% on mnist in 154 bytes of python and wanted to see how much further i could push it.<p>i ended up attempting 10 different variations of the problem, including 95.06% in 77 bytes and 99.05% in 376 bytes of jelly, weights included.<p>there is also an empty file which gets 95.24% for reasons that should be fairly obvious once you look at the interpreter.<p>some of the golfed entries were selected based on test scores. i have marked these individually in the readme along with the logs.<p>i used claude opus 5.6 for this and built on a lot of other people&#x27;s work, credited in the repo.<p>i am particularly interested in finding out if anyone here has attempted something similar with a larger character set.<p>i wonder how much of the information we learn from thousands of examples of a character can reasonably be specified by someone who already knows how to write it.<p>i have a rather peculiar obsession with figuring out how little information is actually required to do something intelligent.",
+      "title": "Show HN: 98.8% on MNIST with 39 hand-drawn templates and no training",
+      "url": "https://github.com/kanishkpaul/mnistiny"
+    },
+    {
+      "analysis": {
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51132438",
@@ -465,7 +633,7 @@
         "author": "inmortaliumpheo",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=51132438",
-        "points": 2
+        "points": 3
       },
       "published_at": "2026-12-31T13:25:11Z",
       "raw": {
@@ -503,10 +671,10 @@
         "created_at_i": 1798723511,
         "num_comments": 0,
         "objectID": "51132438",
-        "points": 2,
+        "points": 3,
         "story_id": 51132438,
         "title": "Show HN: Mayon – Python-syntax compiled language in Rust using Cranelift",
-        "updated_at": "2026-12-31T13:35:37Z",
+        "updated_at": "2026-12-31T16:12:08Z",
         "url": "https://github.com/BALAVIGNESHDOSTRIX/mayon-lang"
       },
       "source": "hackernews",
@@ -516,7 +684,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51131845",
@@ -574,7 +742,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51126369",
@@ -634,7 +802,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51124840",
@@ -692,7 +860,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51123407",
@@ -747,7 +915,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51121330",
@@ -805,7 +973,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51120386",
@@ -860,7 +1028,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51120078",
@@ -919,7 +1087,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51119965",
@@ -981,7 +1149,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51119807",
@@ -1037,7 +1205,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51118465",
@@ -1103,7 +1271,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51113952",
@@ -1161,7 +1329,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51112256",
@@ -1216,7 +1384,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51108917",
@@ -1281,7 +1449,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51105902",
@@ -1347,7 +1515,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51102639",
@@ -1409,7 +1577,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "hackernews:51102507",
@@ -1468,197 +1636,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51099096",
-      "metadata": {
-        "author": "bugjoey",
-        "comments": 2,
-        "hn_url": "https://news.ycombinator.com/item?id=51099096",
-        "points": 3
-      },
-      "published_at": "2026-12-29T04:56:46Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "bugjoey"
-          },
-          "story_text": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Hello folks,<p>Since 2020 I've been playing around with homebrew OS development. Now, I decided to write a unikernel from scratch, in modern C++26, and try to see if I can make a product out of it.<p>It's an attempt to become an &quot;entrepreneur&quot;. In other words, being able to write some code for a living and live with less bureaucracy. AI has been helping me with the API/Website/Tooling things and some emotional support, irony is that I started this because of it :-D.<p>The idea is basically: API receives code in the HTTP body payload, it boots Firecracker/KVM + Efimera, executes the payload and shutsdown.<p>The API/CPython is currently very limited: only the standard library without networking. Efimera implements virtio-net but it seems a bit dangerous (and expensive) to enable it at this time. :-)<p>CPython is linked directly into Efimera, no Linux inside the guest. Efimera runs isolated in a jailed Firecracker, each API request is a completely new VM. It is deployed in East US, so you should experience better latency than me in Brazil.<p><a href=\"https://utilitar.io/efimera/\" rel=\"nofollow\">https://utilitar.io/efimera/</a>\n<a href=\"https://utilitar.io/efimera/docs/\" rel=\"nofollow\">https://utilitar.io/efimera/docs/</a><p>Thank you for your time."
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Show HN: Efimera – I wrote an OS to run <em>Python</em>"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://utilitar.io/efimera"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_bugjoey",
-          "story_51099096",
-          "show_hn"
-        ],
-        "author": "bugjoey",
-        "children": [
-          51099525
-        ],
-        "created_at": "2026-12-29T04:56:46Z",
-        "created_at_i": 1798520206,
-        "num_comments": 2,
-        "objectID": "51099096",
-        "points": 3,
-        "story_id": 51099096,
-        "story_text": "Hello folks,<p>Since 2020 I&#x27;ve been playing around with homebrew OS development. Now, I decided to write a unikernel from scratch, in modern C++26, and try to see if I can make a product out of it.<p>It&#x27;s an attempt to become an &quot;entrepreneur&quot;. In other words, being able to write some code for a living and live with less bureaucracy. AI has been helping me with the API&#x2F;Website&#x2F;Tooling things and some emotional support, irony is that I started this because of it :-D.<p>The idea is basically: API receives code in the HTTP body payload, it boots Firecracker&#x2F;KVM + Efimera, executes the payload and shutsdown.<p>The API&#x2F;CPython is currently very limited: only the standard library without networking. Efimera implements virtio-net but it seems a bit dangerous (and expensive) to enable it at this time. :-)<p>CPython is linked directly into Efimera, no Linux inside the guest. Efimera runs isolated in a jailed Firecracker, each API request is a completely new VM. It is deployed in East US, so you should experience better latency than me in Brazil.<p><a href=\"https:&#x2F;&#x2F;utilitar.io&#x2F;efimera&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;utilitar.io&#x2F;efimera&#x2F;</a>\n<a href=\"https:&#x2F;&#x2F;utilitar.io&#x2F;efimera&#x2F;docs&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;utilitar.io&#x2F;efimera&#x2F;docs&#x2F;</a><p>Thank you for your time.",
-        "title": "Show HN: Efimera – I wrote an OS to run Python",
-        "updated_at": "2026-12-29T12:23:28Z",
-        "url": "https://utilitar.io/efimera"
-      },
-      "source": "hackernews",
-      "summary": "Hello folks,<p>Since 2020 I&#x27;ve been playing around with homebrew OS development. Now, I decided to write a unikernel from scratch, in modern C++26, and try to see if I can make a product out of it.<p>It&#x27;s an attempt to become an &quot;entrepreneur&quot;. In other words, being able to write some code for a living and live with less bureaucracy. AI has been helping me with the API&#x2F;Website&#x2F;Tooling things and some emotional support, irony is that I started this because of it :-D.<p>The idea is basically: API receives code in the HTTP body payload, it boots Firecracker&#x2F;KVM + Efimera, executes the payload and shutsdown.<p>The API&#x2F;CPython is currently very limited: only the standard library without networking. Efimera implements virtio-net but it seems a bit dangerous (and expensive) to enable it at this time. :-)<p>CPython is linked directly into Efimera, no Linux inside the guest. Efimera runs isolated in a jailed Firecracker, each API request is a completely new VM. It is deployed in East US, so you should experience better latency than me in Brazil.<p><a href=\"https:&#x2F;&#x2F;utilitar.io&#x2F;efimera&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;utilitar.io&#x2F;efimera&#x2F;</a>\n<a href=\"https:&#x2F;&#x2F;utilitar.io&#x2F;efimera&#x2F;docs&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;utilitar.io&#x2F;efimera&#x2F;docs&#x2F;</a><p>Thank you for your time.",
-      "title": "Show HN: Efimera – I wrote an OS to run Python",
-      "url": "https://utilitar.io/efimera"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51096102",
-      "metadata": {
-        "author": "ibejoeb",
-        "comments": 2,
-        "hn_url": "https://news.ycombinator.com/item?id=51096102",
-        "points": 3
-      },
-      "published_at": "2026-12-28T23:13:39Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "ibejoeb"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "I've never before gotten a refusal for anything, including network protocol reverse engineering and other things that would be considered taboo these days. Today I got three, all flagged for cybersecurity (with a helpful nudge to sign up for the trusted whatever program.)<p>- Investigate deadlock potential arising from manual lock calls through moderately sized pl/pgsql program<p>- Investigate race condition resulting in duplicate records<p>- Investigate connection pool exhaustion condition with prisma client<p>Pretty much won't do anything with a database beyond writing shockingly poor SQL. I haven't done much in the database space with the models, but I'm doing an assessment of a large codebase and I figured it'd be helpful to cut through the noise.<p>This is either textbook or docs stuff. Look at resource acquisition and release order. Read the config and compare it to the reference. It's truly horrible. Is there a new safety layer that just doesn't understand database architecture stuff? Did my account get nerfed by the flags (because the damn thing is writing a custom numeric `round` function)? Or are OpenAI models just not capable of routine database work beyond using ORMs in javascript and <em>python</em>?<p>I care because it was helpful for a few days, and then poof, and I'm still on the hook for the bill. Some switch seems to have been flipped, but it's all a big secret."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Ask HN: OpenAI Sol 6.2 (codex) refusal for mundane database tasks. Normal?"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_ibejoeb",
-          "story_51096102",
-          "ask_hn"
-        ],
-        "author": "ibejoeb",
-        "children": [
-          51096520,
-          51098272,
-          51108479,
-          51098291
-        ],
-        "created_at": "2026-12-28T23:13:39Z",
-        "created_at_i": 1798499619,
-        "num_comments": 2,
-        "objectID": "51096102",
-        "points": 3,
-        "story_id": 51096102,
-        "story_text": "I&#x27;ve never before gotten a refusal for anything, including network protocol reverse engineering and other things that would be considered taboo these days. Today I got three, all flagged for cybersecurity (with a helpful nudge to sign up for the trusted whatever program.)<p>- Investigate deadlock potential arising from manual lock calls through moderately sized pl&#x2F;pgsql program<p>- Investigate race condition resulting in duplicate records<p>- Investigate connection pool exhaustion condition with prisma client<p>Pretty much won&#x27;t do anything with a database beyond writing shockingly poor SQL. I haven&#x27;t done much in the database space with the models, but I&#x27;m doing an assessment of a large codebase and I figured it&#x27;d be helpful to cut through the noise.<p>This is either textbook or docs stuff. Look at resource acquisition and release order. Read the config and compare it to the reference. It&#x27;s truly horrible. Is there a new safety layer that just doesn&#x27;t understand database architecture stuff? Did my account get nerfed by the flags (because the damn thing is writing a custom numeric `round` function)? Or are OpenAI models just not capable of routine database work beyond using ORMs in javascript and python?<p>I care because it was helpful for a few days, and then poof, and I&#x27;m still on the hook for the bill. Some switch seems to have been flipped, but it&#x27;s all a big secret.",
-        "title": "Ask HN: OpenAI Sol 6.2 (codex) refusal for mundane database tasks. Normal?",
-        "updated_at": "2026-12-31T13:13:36Z"
-      },
-      "source": "hackernews",
-      "summary": "I&#x27;ve never before gotten a refusal for anything, including network protocol reverse engineering and other things that would be considered taboo these days. Today I got three, all flagged for cybersecurity (with a helpful nudge to sign up for the trusted whatever program.)<p>- Investigate deadlock potential arising from manual lock calls through moderately sized pl&#x2F;pgsql program<p>- Investigate race condition resulting in duplicate records<p>- Investigate connection pool exhaustion condition with prisma client<p>Pretty much won&#x27;t do anything with a database beyond writing shockingly poor SQL. I haven&#x27;t done much in the database space with the models, but I&#x27;m doing an assessment of a large codebase and I figured it&#x27;d be helpful to cut through the noise.<p>This is either textbook or docs stuff. Look at resource acquisition and release order. Read the config and compare it to the reference. It&#x27;s truly horrible. Is there a new safety layer that just doesn&#x27;t understand database architecture stuff? Did my account get nerfed by the flags (because the damn thing is writing a custom numeric `round` function)? Or are OpenAI models just not capable of routine database work beyond using ORMs in javascript and python?<p>I care because it was helpful for a few days, and then poof, and I&#x27;m still on the hook for the bill. Some switch seems to have been flipped, but it&#x27;s all a big secret.",
-      "title": "Ask HN: OpenAI Sol 6.2 (codex) refusal for mundane database tasks. Normal?",
-      "url": "https://news.ycombinator.com/item?id=51096102"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51095001",
-      "metadata": {
-        "author": "json_bourne_",
-        "comments": 12,
-        "hn_url": "https://news.ycombinator.com/item?id=51095001",
-        "points": 13
-      },
-      "published_at": "2026-12-28T21:52:42Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "json_bourne_"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network.<p>After Omegle shut down, many alternatives added accounts, subscriptions or ads. And even a perfect one would still depend on one person or company to keep it running.<p>So I decided to build one where even if I shut down my website tomorrow, people could continue using the network.<p>GitHub: <a href=\"https://github.com/domegle/domegle\" rel=\"nofollow\">https://github.com/domegle/domegle</a><p>You don't need to register or log in to use Domegle.<p>Domegle features<p>1. Random video chat – Connect with random strangers, exchange text messages and skip to the next person, just like the original Omegle.<p>2. Decentralized matchmaking – Each client maintains its own directory of peers and independently searches for someone to connect with. There's no central matchmaking server.<p>3. Peer-to-peer communication – I'm using Iroh for peer discovery, matchmaking and signaling, and WebRTC for audio, video and text communication.<p>4. Cross-platform support – Currently, there are three implementations.\n   - Web – Rust, WebAssembly and JavaScript\n   - Desktop – <em>Python</em> and PySide6\n   - Android – Kotlin and Jetpack Compose<p>5. Self-hosting – Anyone can host their own version of the website, run a bootstrap node, or host their own Iroh relays, DNS and STUN/TURN servers.<p>Anybody can host the website, and still connect with someone using your Android application or another person's desktop client. You could technically have a hundred different websites running Domegle, all sharing the same pool of strangers.<p>No accounts, no ads, no subscriptions, and no built-in usage analytics.<p>The project is licensed under AGPL-3.0.<p>Domegle is 18+ only. There's currently no moderation, reporting or content filtering. I'd love to hear your thoughts on the implementation and the idea in general. Please share any problems you encounter or suggestions you have in the replies or on GitHub.<p>Happy to answer any questions."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Domegle – A decentralized, open-source Omegle alternative"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_json_bourne_",
-          "story_51095001",
-          "show_hn"
-        ],
-        "author": "json_bourne_",
-        "children": [
-          51095402,
-          51095542,
-          51095951,
-          51118005,
-          51103512
-        ],
-        "created_at": "2026-12-28T21:52:42Z",
-        "created_at_i": 1798494762,
-        "num_comments": 12,
-        "objectID": "51095001",
-        "points": 13,
-        "story_id": 51095001,
-        "story_text": "I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network.<p>After Omegle shut down, many alternatives added accounts, subscriptions or ads. And even a perfect one would still depend on one person or company to keep it running.<p>So I decided to build one where even if I shut down my website tomorrow, people could continue using the network.<p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;domegle&#x2F;domegle\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;domegle&#x2F;domegle</a><p>You don&#x27;t need to register or log in to use Domegle.<p>Domegle features<p>1. Random video chat – Connect with random strangers, exchange text messages and skip to the next person, just like the original Omegle.<p>2. Decentralized matchmaking – Each client maintains its own directory of peers and independently searches for someone to connect with. There&#x27;s no central matchmaking server.<p>3. Peer-to-peer communication – I&#x27;m using Iroh for peer discovery, matchmaking and signaling, and WebRTC for audio, video and text communication.<p>4. Cross-platform support – Currently, there are three implementations.\n   - Web – Rust, WebAssembly and JavaScript\n   - Desktop – Python and PySide6\n   - Android – Kotlin and Jetpack Compose<p>5. Self-hosting – Anyone can host their own version of the website, run a bootstrap node, or host their own Iroh relays, DNS and STUN&#x2F;TURN servers.<p>Anybody can host the website, and still connect with someone using your Android application or another person&#x27;s desktop client. You could technically have a hundred different websites running Domegle, all sharing the same pool of strangers.<p>No accounts, no ads, no subscriptions, and no built-in usage analytics.<p>The project is licensed under AGPL-3.0.<p>Domegle is 18+ only. There&#x27;s currently no moderation, reporting or content filtering. I&#x27;d love to hear your thoughts on the implementation and the idea in general. Please share any problems you encounter or suggestions you have in the replies or on GitHub.<p>Happy to answer any questions.",
-        "title": "Show HN: Domegle – A decentralized, open-source Omegle alternative",
-        "updated_at": "2026-12-30T18:36:35Z"
-      },
-      "source": "hackernews",
-      "summary": "I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network.<p>After Omegle shut down, many alternatives added accounts, subscriptions or ads. And even a perfect one would still depend on one person or company to keep it running.<p>So I decided to build one where even if I shut down my website tomorrow, people could continue using the network.<p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;domegle&#x2F;domegle\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;domegle&#x2F;domegle</a><p>You don&#x27;t need to register or log in to use Domegle.<p>Domegle features<p>1. Random video chat – Connect with random strangers, exchange text messages and skip to the next person, just like the original Omegle.<p>2. Decentralized matchmaking – Each client maintains its own directory of peers and independently searches for someone to connect with. There&#x27;s no central matchmaking server.<p>3. Peer-to-peer communication – I&#x27;m using Iroh for peer discovery, matchmaking and signaling, and WebRTC for audio, video and text communication.<p>4. Cross-platform support – Currently, there are three implementations.\n   - Web – Rust, WebAssembly and JavaScript\n   - Desktop – Python and PySide6\n   - Android – Kotlin and Jetpack Compose<p>5. Self-hosting – Anyone can host their own version of the website, run a bootstrap node, or host their own Iroh relays, DNS and STUN&#x2F;TURN servers.<p>Anybody can host the website, and still connect with someone using your Android application or another person&#x27;s desktop client. You could technically have a hundred different websites running Domegle, all sharing the same pool of strangers.<p>No accounts, no ads, no subscriptions, and no built-in usage analytics.<p>The project is licensed under AGPL-3.0.<p>Domegle is 18+ only. There&#x27;s currently no moderation, reporting or content filtering. I&#x27;d love to hear your thoughts on the implementation and the idea in general. Please share any problems you encounter or suggestions you have in the replies or on GitHub.<p>Happy to answer any questions.",
-      "title": "Show HN: Domegle – A decentralized, open-source Omegle alternative",
-      "url": "https://news.ycombinator.com/item?id=51095001"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/datamodel-code-generator",
@@ -1683,7 +1661,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/wemake-python-styleguide",
@@ -1708,7 +1686,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/setup-python",
@@ -1733,7 +1711,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/pypi-publish",
@@ -1758,7 +1736,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/skylos-python-sast-dead-code-detection-pr-gate",
@@ -1783,7 +1761,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/python-semantic-release",
@@ -1808,7 +1786,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/publish-test-results",
@@ -1833,7 +1811,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/python-poetry-action",
@@ -1858,7 +1836,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/pycharm-python-security-scanner",
@@ -1883,7 +1861,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/ruff-action",
@@ -1908,7 +1886,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/travis-ci",
@@ -1934,7 +1912,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/django-doctor",
@@ -1960,7 +1938,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/metabob-app",
@@ -1986,7 +1964,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/pep-8-speaks",
@@ -2012,7 +1990,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/pullapprove",
@@ -2038,7 +2016,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/helipod-app",
@@ -2064,7 +2042,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/myget",
@@ -2090,7 +2068,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/codeflash-ai",
@@ -2116,7 +2094,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/watchman-pypi",
@@ -2142,7 +2120,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/bemu-chat",
@@ -2167,7 +2145,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-31T14:11:53.199487+00:00",
+  "generated_at": "2026-12-31T23:22:03.132149+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
