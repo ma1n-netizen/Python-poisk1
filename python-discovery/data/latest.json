@@ -12,454 +12,565 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:tempmailotp-ci",
+      "id": "pypi:agentsku-ucp-core",
       "metadata": {
-        "package_name": "tempmailotp-ci"
+        "package_name": "agentsku-ucp-core"
       },
-      "published_at": "Thu, 31 Dec 2026 05:27:57 GMT",
+      "published_at": "Thu, 31 Dec 2026 14:05:06 GMT",
       "raw": {
-        "author": "ops@tempmailotp.com",
-        "description": "Zero-dependency CLI and Playwright/Cypress helper library for CI/CD email OTP extraction, offline RFC 5322 MIME parsing, and live TempMailOTP sandbox/inbox testing.",
-        "guid": "https://pypi.org/project/tempmailotp-ci/",
-        "link": "https://pypi.org/project/tempmailotp-ci/",
-        "pubDate": "Thu, 31 Dec 2026 05:27:57 GMT",
-        "title": "tempmailotp-ci added to PyPI"
+        "description": "Python client for the Universal Commerce Protocol (UCP 2026-08-25): discovery and negotiation, MCP and REST transports, SSRF-safe profile fetching, and tolerant parsing of real store replies.",
+        "guid": "https://pypi.org/project/agentsku-ucp-core/",
+        "link": "https://pypi.org/project/agentsku-ucp-core/",
+        "pubDate": "Thu, 31 Dec 2026 14:05:06 GMT",
+        "title": "agentsku-ucp-core added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency CLI and Playwright/Cypress helper library for CI/CD email OTP extraction, offline RFC 5322 MIME parsing, and live TempMailOTP sandbox/inbox testing.",
-      "title": "tempmailotp-ci",
-      "url": "https://pypi.org/project/tempmailotp-ci/"
+      "summary": "Python client for the Universal Commerce Protocol (UCP 2026-08-25): discovery and negotiation, MCP and REST transports, SSRF-safe profile fetching, and tolerant parsing of real store replies.",
+      "title": "agentsku-ucp-core",
+      "url": "https://pypi.org/project/agentsku-ucp-core/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:ai-compute-cost-bench",
+      "id": "pypi:sci-drawing-workflow",
       "metadata": {
-        "package_name": "ai-compute-cost-bench"
+        "package_name": "sci-drawing-workflow"
       },
-      "published_at": "Thu, 31 Dec 2026 05:27:53 GMT",
+      "published_at": "Thu, 31 Dec 2026 14:04:44 GMT",
       "raw": {
-        "author": "support@buyaiplans.com",
-        "description": "Open-source CLI and verified benchmark dataset (59 AI plans & Cloud GPUs: H100, H200, A100, L4, Colab CCU, RunPod, Vast.ai, Lambda) for modeling API vs flat-subscription break-even and VRAM economics.",
-        "guid": "https://pypi.org/project/ai-compute-cost-bench/",
-        "link": "https://pypi.org/project/ai-compute-cost-bench/",
-        "pubDate": "Thu, 31 Dec 2026 05:27:53 GMT",
-        "title": "ai-compute-cost-bench added to PyPI"
+        "description": "AI coding agent end-to-end scientific figure creation: prompt -> 2D/2.5D/real-3D original assets -> native editable SVG/PPTX -> publication delivery",
+        "guid": "https://pypi.org/project/sci-drawing-workflow/",
+        "link": "https://pypi.org/project/sci-drawing-workflow/",
+        "pubDate": "Thu, 31 Dec 2026 14:04:44 GMT",
+        "title": "sci-drawing-workflow added to PyPI"
       },
       "source": "pypi",
-      "summary": "Open-source CLI and verified benchmark dataset (59 AI plans & Cloud GPUs: H100, H200, A100, L4, Colab CCU, RunPod, Vast.ai, Lambda) for modeling API vs flat-subscription break-even and VRAM economics.",
-      "title": "ai-compute-cost-bench",
-      "url": "https://pypi.org/project/ai-compute-cost-bench/"
+      "summary": "AI coding agent end-to-end scientific figure creation: prompt -> 2D/2.5D/real-3D original assets -> native editable SVG/PPTX -> publication delivery",
+      "title": "sci-drawing-workflow",
+      "url": "https://pypi.org/project/sci-drawing-workflow/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:types-aiobotocore-continuum",
+      "id": "pypi:langchain-scrapebeaver",
       "metadata": {
-        "package_name": "types-aiobotocore-continuum"
+        "package_name": "langchain-scrapebeaver"
       },
-      "published_at": "Thu, 31 Dec 2026 05:27:51 GMT",
+      "published_at": "Thu, 31 Dec 2026 14:03:30 GMT",
       "raw": {
-        "author": "vlad.emelianov.nz@gmail.com",
-        "description": "Type annotations for aiobotocore Continuum 3.11.0 service generated with mypy-boto3-builder 8.12.0",
-        "guid": "https://pypi.org/project/types-aiobotocore-continuum/",
-        "link": "https://pypi.org/project/types-aiobotocore-continuum/",
-        "pubDate": "Thu, 31 Dec 2026 05:27:51 GMT",
-        "title": "types-aiobotocore-continuum added to PyPI"
+        "author": "dev@scrapebeaver.com",
+        "description": "LangChain tools for ScrapeBeaver: live Google Search, News, Images, Videos and AI Overview results, and answers from ChatGPT, Gemini and Meta AI with their sources",
+        "guid": "https://pypi.org/project/langchain-scrapebeaver/",
+        "link": "https://pypi.org/project/langchain-scrapebeaver/",
+        "pubDate": "Thu, 31 Dec 2026 14:03:30 GMT",
+        "title": "langchain-scrapebeaver added to PyPI"
       },
       "source": "pypi",
-      "summary": "Type annotations for aiobotocore Continuum 3.11.0 service generated with mypy-boto3-builder 8.12.0",
-      "title": "types-aiobotocore-continuum",
-      "url": "https://pypi.org/project/types-aiobotocore-continuum/"
+      "summary": "LangChain tools for ScrapeBeaver: live Google Search, News, Images, Videos and AI Overview results, and answers from ChatGPT, Gemini and Meta AI with their sources",
+      "title": "langchain-scrapebeaver",
+      "url": "https://pypi.org/project/langchain-scrapebeaver/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:types-aiobotocore-context",
+      "id": "pypi:counterarc",
       "metadata": {
-        "package_name": "types-aiobotocore-context"
+        "package_name": "counterarc"
       },
-      "published_at": "Thu, 31 Dec 2026 05:27:51 GMT",
+      "published_at": "Thu, 31 Dec 2026 14:02:40 GMT",
       "raw": {
-        "author": "vlad.emelianov.nz@gmail.com",
-        "description": "Type annotations for aiobotocore Context 3.11.0 service generated with mypy-boto3-builder 8.12.0",
-        "guid": "https://pypi.org/project/types-aiobotocore-context/",
-        "link": "https://pypi.org/project/types-aiobotocore-context/",
-        "pubDate": "Thu, 31 Dec 2026 05:27:51 GMT",
-        "title": "types-aiobotocore-context added to PyPI"
+        "author": "j.drenovcanin@gmail.com",
+        "description": "Domain-general online epistemic agent runtime with env plugins, self-play league and isolated harness evolution.",
+        "guid": "https://pypi.org/project/counterarc/",
+        "link": "https://pypi.org/project/counterarc/",
+        "pubDate": "Thu, 31 Dec 2026 14:02:40 GMT",
+        "title": "counterarc added to PyPI"
       },
       "source": "pypi",
-      "summary": "Type annotations for aiobotocore Context 3.11.0 service generated with mypy-boto3-builder 8.12.0",
-      "title": "types-aiobotocore-context",
-      "url": "https://pypi.org/project/types-aiobotocore-context/"
+      "summary": "Domain-general online epistemic agent runtime with env plugins, self-play league and isolated harness evolution.",
+      "title": "counterarc",
+      "url": "https://pypi.org/project/counterarc/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:types-aiobotocore-connectscheduling",
+      "id": "pypi:testguard",
       "metadata": {
-        "package_name": "types-aiobotocore-connectscheduling"
+        "package_name": "testguard"
       },
-      "published_at": "Thu, 31 Dec 2026 05:27:51 GMT",
+      "published_at": "Thu, 31 Dec 2026 13:57:20 GMT",
       "raw": {
-        "author": "vlad.emelianov.nz@gmail.com",
-        "description": "Type annotations for aiobotocore ConnectScheduling 3.11.0 service generated with mypy-boto3-builder 8.12.0",
-        "guid": "https://pypi.org/project/types-aiobotocore-connectscheduling/",
-        "link": "https://pypi.org/project/types-aiobotocore-connectscheduling/",
-        "pubDate": "Thu, 31 Dec 2026 05:27:51 GMT",
-        "title": "types-aiobotocore-connectscheduling added to PyPI"
+        "description": "Stops AI coding agents from making tests pass by weakening the Python tests",
+        "guid": "https://pypi.org/project/testguard/",
+        "link": "https://pypi.org/project/testguard/",
+        "pubDate": "Thu, 31 Dec 2026 13:57:20 GMT",
+        "title": "testguard added to PyPI"
       },
       "source": "pypi",
-      "summary": "Type annotations for aiobotocore ConnectScheduling 3.11.0 service generated with mypy-boto3-builder 8.12.0",
-      "title": "types-aiobotocore-connectscheduling",
-      "url": "https://pypi.org/project/types-aiobotocore-connectscheduling/"
+      "summary": "Stops AI coding agents from making tests pass by weakening the Python tests",
+      "title": "testguard",
+      "url": "https://pypi.org/project/testguard/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:types-aiobotocore-cloudextensions",
+      "id": "pypi:asv-fossil",
       "metadata": {
-        "package_name": "types-aiobotocore-cloudextensions"
+        "package_name": "asv-fossil"
       },
-      "published_at": "Thu, 31 Dec 2026 05:27:49 GMT",
+      "published_at": "Thu, 31 Dec 2026 13:55:13 GMT",
       "raw": {
-        "author": "vlad.emelianov.nz@gmail.com",
-        "description": "Type annotations for aiobotocore CloudExtensions 3.11.0 service generated with mypy-boto3-builder 8.12.0",
-        "guid": "https://pypi.org/project/types-aiobotocore-cloudextensions/",
-        "link": "https://pypi.org/project/types-aiobotocore-cloudextensions/",
-        "pubDate": "Thu, 31 Dec 2026 05:27:49 GMT",
-        "title": "types-aiobotocore-cloudextensions added to PyPI"
+        "author": "packages@mesotron.dev",
+        "description": "Local Fossil SCM repository plugin (dvcs = 'fossil') for Airspeed Velocity.",
+        "guid": "https://pypi.org/project/asv-fossil/",
+        "link": "https://pypi.org/project/asv-fossil/",
+        "pubDate": "Thu, 31 Dec 2026 13:55:13 GMT",
+        "title": "asv-fossil added to PyPI"
       },
       "source": "pypi",
-      "summary": "Type annotations for aiobotocore CloudExtensions 3.11.0 service generated with mypy-boto3-builder 8.12.0",
-      "title": "types-aiobotocore-cloudextensions",
-      "url": "https://pypi.org/project/types-aiobotocore-cloudextensions/"
+      "summary": "Local Fossil SCM repository plugin (dvcs = 'fossil') for Airspeed Velocity.",
+      "title": "asv-fossil",
+      "url": "https://pypi.org/project/asv-fossil/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:types-aiobotocore-backup-external",
+      "id": "pypi:walkscape",
       "metadata": {
-        "package_name": "types-aiobotocore-backup-external"
+        "package_name": "walkscape"
       },
-      "published_at": "Thu, 31 Dec 2026 05:27:48 GMT",
+      "published_at": "Thu, 31 Dec 2026 13:54:09 GMT",
       "raw": {
-        "author": "vlad.emelianov.nz@gmail.com",
-        "description": "Type annotations for aiobotocore BackupExternal 3.11.0 service generated with mypy-boto3-builder 8.12.0",
-        "guid": "https://pypi.org/project/types-aiobotocore-backup-external/",
-        "link": "https://pypi.org/project/types-aiobotocore-backup-external/",
-        "pubDate": "Thu, 31 Dec 2026 05:27:48 GMT",
-        "title": "types-aiobotocore-backup-external added to PyPI"
+        "author": "gabriele.filomena@liverpool.ac.uk",
+        "description": "Pedestrian networks from OpenStreetMap, and measures along them",
+        "guid": "https://pypi.org/project/walkscape/",
+        "link": "https://pypi.org/project/walkscape/",
+        "pubDate": "Thu, 31 Dec 2026 13:54:09 GMT",
+        "title": "walkscape added to PyPI"
       },
       "source": "pypi",
-      "summary": "Type annotations for aiobotocore BackupExternal 3.11.0 service generated with mypy-boto3-builder 8.12.0",
-      "title": "types-aiobotocore-backup-external",
-      "url": "https://pypi.org/project/types-aiobotocore-backup-external/"
+      "summary": "Pedestrian networks from OpenStreetMap, and measures along them",
+      "title": "walkscape",
+      "url": "https://pypi.org/project/walkscape/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:jindai",
+      "id": "pypi:jkt48connect",
       "metadata": {
-        "package_name": "jindai"
+        "package_name": "jkt48connect"
       },
-      "published_at": "Thu, 31 Dec 2026 05:25:57 GMT",
+      "published_at": "Thu, 31 Dec 2026 13:53:16 GMT",
       "raw": {
-        "description": "jindai 津逮 — software bridge pattern operator: GUI software to stateful CLI + skill doc, single-file pure stdlib with an escaping layer",
-        "guid": "https://pypi.org/project/jindai/",
-        "link": "https://pypi.org/project/jindai/",
-        "pubDate": "Thu, 31 Dec 2026 05:25:57 GMT",
-        "title": "jindai added to PyPI"
+        "description": "Modul resmi JKT48Connect untuk Python. Cukup pakai API key.",
+        "guid": "https://pypi.org/project/jkt48connect/",
+        "link": "https://pypi.org/project/jkt48connect/",
+        "pubDate": "Thu, 31 Dec 2026 13:53:16 GMT",
+        "title": "jkt48connect added to PyPI"
       },
       "source": "pypi",
-      "summary": "jindai 津逮 — software bridge pattern operator: GUI software to stateful CLI + skill doc, single-file pure stdlib with an escaping layer",
-      "title": "jindai",
-      "url": "https://pypi.org/project/jindai/"
+      "summary": "Modul resmi JKT48Connect untuk Python. Cukup pakai API key.",
+      "title": "jkt48connect",
+      "url": "https://pypi.org/project/jkt48connect/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:gaussbook-mcp",
+      "id": "pypi:tinyasr-indic",
       "metadata": {
-        "package_name": "gaussbook-mcp"
+        "package_name": "tinyasr-indic"
       },
-      "published_at": "Thu, 31 Dec 2026 05:24:54 GMT",
+      "published_at": "Thu, 31 Dec 2026 13:50:55 GMT",
       "raw": {
-        "author": "founder@gaussbook.com",
-        "description": "Model Context Protocol (MCP) server for vendor-customer bill offsets, Multi-LLC intercompany eliminations, ABL cross-aging diagnostics, and GAAP Account 2190 journal entries across QuickBooks, Xero, NetSuite, and Zoho Books.",
-        "guid": "https://pypi.org/project/gaussbook-mcp/",
-        "link": "https://pypi.org/project/gaussbook-mcp/",
-        "pubDate": "Thu, 31 Dec 2026 05:24:54 GMT",
-        "title": "gaussbook-mcp added to PyPI"
+        "description": "On-device speech to text for Indian languages, built on Telegram's tinyasr",
+        "guid": "https://pypi.org/project/tinyasr-indic/",
+        "link": "https://pypi.org/project/tinyasr-indic/",
+        "pubDate": "Thu, 31 Dec 2026 13:50:55 GMT",
+        "title": "tinyasr-indic added to PyPI"
       },
       "source": "pypi",
-      "summary": "Model Context Protocol (MCP) server for vendor-customer bill offsets, Multi-LLC intercompany eliminations, ABL cross-aging diagnostics, and GAAP Account 2190 journal entries across QuickBooks, Xero, NetSuite, and Zoho Books.",
-      "title": "gaussbook-mcp",
-      "url": "https://pypi.org/project/gaussbook-mcp/"
+      "summary": "On-device speech to text for Indian languages, built on Telegram's tinyasr",
+      "title": "tinyasr-indic",
+      "url": "https://pypi.org/project/tinyasr-indic/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:thinkairson",
+      "id": "pypi:tinyasr-indic-models-south",
       "metadata": {
-        "package_name": "thinkairson"
+        "package_name": "tinyasr-indic-models-south"
       },
-      "published_at": "Thu, 31 Dec 2026 05:24:28 GMT",
+      "published_at": "Thu, 31 Dec 2026 13:50:32 GMT",
       "raw": {
-        "description": "Local-first, model-independent research engine with traceable evidence.",
-        "guid": "https://pypi.org/project/thinkairson/",
-        "link": "https://pypi.org/project/thinkairson/",
-        "pubDate": "Thu, 31 Dec 2026 05:24:28 GMT",
-        "title": "thinkairson added to PyPI"
+        "description": "Speech models for tinyasr-indic: Tamil, Telugu, Kannada, Malayalam and English",
+        "guid": "https://pypi.org/project/tinyasr-indic-models-south/",
+        "link": "https://pypi.org/project/tinyasr-indic-models-south/",
+        "pubDate": "Thu, 31 Dec 2026 13:50:32 GMT",
+        "title": "tinyasr-indic-models-south added to PyPI"
       },
       "source": "pypi",
-      "summary": "Local-first, model-independent research engine with traceable evidence.",
-      "title": "thinkairson",
-      "url": "https://pypi.org/project/thinkairson/"
+      "summary": "Speech models for tinyasr-indic: Tamil, Telugu, Kannada, Malayalam and English",
+      "title": "tinyasr-indic-models-south",
+      "url": "https://pypi.org/project/tinyasr-indic-models-south/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:vulndex",
+      "id": "pypi:tinyasr-indic-models-north",
       "metadata": {
-        "package_name": "vulndex"
+        "package_name": "tinyasr-indic-models-north"
       },
-      "published_at": "Thu, 31 Dec 2026 05:23:49 GMT",
+      "published_at": "Thu, 31 Dec 2026 13:49:59 GMT",
       "raw": {
-        "description": "Open-source vulnerability scanner that queries NVD, OSV.dev, and GitHub Advisory",
-        "guid": "https://pypi.org/project/vulndex/",
-        "link": "https://pypi.org/project/vulndex/",
-        "pubDate": "Thu, 31 Dec 2026 05:23:49 GMT",
-        "title": "vulndex added to PyPI"
+        "description": "Speech models for tinyasr-indic: Hindi, Marathi, Urdu, Bengali, Gujarati, Punjabi, Odia and Assamese, and speech and language detection",
+        "guid": "https://pypi.org/project/tinyasr-indic-models-north/",
+        "link": "https://pypi.org/project/tinyasr-indic-models-north/",
+        "pubDate": "Thu, 31 Dec 2026 13:49:59 GMT",
+        "title": "tinyasr-indic-models-north added to PyPI"
       },
       "source": "pypi",
-      "summary": "Open-source vulnerability scanner that queries NVD, OSV.dev, and GitHub Advisory",
-      "title": "vulndex",
-      "url": "https://pypi.org/project/vulndex/"
+      "summary": "Speech models for tinyasr-indic: Hindi, Marathi, Urdu, Bengali, Gujarati, Punjabi, Odia and Assamese, and speech and language detection",
+      "title": "tinyasr-indic-models-north",
+      "url": "https://pypi.org/project/tinyasr-indic-models-north/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:fi-instrumentation-langchain-core",
+      "id": "pypi:batchrift",
       "metadata": {
-        "package_name": "fi-instrumentation-langchain-core"
+        "package_name": "batchrift"
       },
-      "published_at": "Thu, 31 Dec 2026 05:19:26 GMT",
+      "published_at": "Thu, 31 Dec 2026 13:46:24 GMT",
       "raw": {
-        "author": "no-reply@futureagi.com",
-        "description": "Reserved by Future AGI. There is no package under this name; install traceAI-langchain instead.",
-        "guid": "https://pypi.org/project/fi-instrumentation-langchain-core/",
-        "link": "https://pypi.org/project/fi-instrumentation-langchain-core/",
-        "pubDate": "Thu, 31 Dec 2026 05:19:26 GMT",
-        "title": "fi-instrumentation-langchain-core added to PyPI"
+        "description": "Find the batch boundary that changes the output of an incremental dbt model.",
+        "guid": "https://pypi.org/project/batchrift/",
+        "link": "https://pypi.org/project/batchrift/",
+        "pubDate": "Thu, 31 Dec 2026 13:46:24 GMT",
+        "title": "batchrift added to PyPI"
       },
       "source": "pypi",
-      "summary": "Reserved by Future AGI. There is no package under this name; install traceAI-langchain instead.",
-      "title": "fi-instrumentation-langchain-core",
-      "url": "https://pypi.org/project/fi-instrumentation-langchain-core/"
+      "summary": "Find the batch boundary that changes the output of an incremental dbt model.",
+      "title": "batchrift",
+      "url": "https://pypi.org/project/batchrift/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:fi-instrumentation-langchain",
+      "id": "pypi:memento-vaultsync",
       "metadata": {
-        "package_name": "fi-instrumentation-langchain"
+        "package_name": "memento-vaultsync"
       },
-      "published_at": "Thu, 31 Dec 2026 05:19:25 GMT",
+      "published_at": "Thu, 31 Dec 2026 13:46:02 GMT",
       "raw": {
-        "author": "no-reply@futureagi.com",
-        "description": "Reserved by Future AGI. There is no package under this name; install traceAI-langchain instead.",
-        "guid": "https://pypi.org/project/fi-instrumentation-langchain/",
-        "link": "https://pypi.org/project/fi-instrumentation-langchain/",
-        "pubDate": "Thu, 31 Dec 2026 05:19:25 GMT",
-        "title": "fi-instrumentation-langchain added to PyPI"
+        "author": "arnavp.jgn@gmail.com",
+        "description": "CLI to automate Obsidian vaults synced with Syncthing and backed up to GitHub",
+        "guid": "https://pypi.org/project/memento-vaultsync/",
+        "link": "https://pypi.org/project/memento-vaultsync/",
+        "pubDate": "Thu, 31 Dec 2026 13:46:02 GMT",
+        "title": "memento-vaultsync added to PyPI"
       },
       "source": "pypi",
-      "summary": "Reserved by Future AGI. There is no package under this name; install traceAI-langchain instead.",
-      "title": "fi-instrumentation-langchain",
-      "url": "https://pypi.org/project/fi-instrumentation-langchain/"
+      "summary": "CLI to automate Obsidian vaults synced with Syncthing and backed up to GitHub",
+      "title": "memento-vaultsync",
+      "url": "https://pypi.org/project/memento-vaultsync/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:fi-instrumentation",
+      "id": "pypi:majraos",
       "metadata": {
-        "package_name": "fi-instrumentation"
+        "package_name": "majraos"
       },
-      "published_at": "Thu, 31 Dec 2026 05:19:24 GMT",
+      "published_at": "Thu, 31 Dec 2026 13:45:51 GMT",
       "raw": {
-        "author": "no-reply@futureagi.com",
-        "description": "Reserved by Future AGI. There is no package under this name; install fi-instrumentation-otel instead.",
-        "guid": "https://pypi.org/project/fi-instrumentation/",
-        "link": "https://pypi.org/project/fi-instrumentation/",
-        "pubDate": "Thu, 31 Dec 2026 05:19:24 GMT",
-        "title": "fi-instrumentation added to PyPI"
+        "description": "Majra Python SDK & Ibis backend plugin for federated SQL, DataFrames, and Volumes",
+        "guid": "https://pypi.org/project/majraos/",
+        "link": "https://pypi.org/project/majraos/",
+        "pubDate": "Thu, 31 Dec 2026 13:45:51 GMT",
+        "title": "majraos added to PyPI"
       },
       "source": "pypi",
-      "summary": "Reserved by Future AGI. There is no package under this name; install fi-instrumentation-otel instead.",
-      "title": "fi-instrumentation",
-      "url": "https://pypi.org/project/fi-instrumentation/"
+      "summary": "Majra Python SDK & Ibis backend plugin for federated SQL, DataFrames, and Volumes",
+      "title": "majraos",
+      "url": "https://pypi.org/project/majraos/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:fi-evals",
+      "id": "pypi:majra",
       "metadata": {
-        "package_name": "fi-evals"
+        "package_name": "majra"
       },
-      "published_at": "Thu, 31 Dec 2026 05:19:23 GMT",
+      "published_at": "Thu, 31 Dec 2026 13:45:50 GMT",
       "raw": {
-        "author": "no-reply@futureagi.com",
-        "description": "Reserved by Future AGI. There is no package under this name; install agent-learning-kit instead.",
-        "guid": "https://pypi.org/project/fi-evals/",
-        "link": "https://pypi.org/project/fi-evals/",
-        "pubDate": "Thu, 31 Dec 2026 05:19:23 GMT",
-        "title": "fi-evals added to PyPI"
+        "description": "Majra Python SDK & Ibis backend plugin for federated SQL, DataFrames, and Volumes",
+        "guid": "https://pypi.org/project/majra/",
+        "link": "https://pypi.org/project/majra/",
+        "pubDate": "Thu, 31 Dec 2026 13:45:50 GMT",
+        "title": "majra added to PyPI"
       },
       "source": "pypi",
-      "summary": "Reserved by Future AGI. There is no package under this name; install agent-learning-kit instead.",
-      "title": "fi-evals",
-      "url": "https://pypi.org/project/fi-evals/"
+      "summary": "Majra Python SDK & Ibis backend plugin for federated SQL, DataFrames, and Volumes",
+      "title": "majra",
+      "url": "https://pypi.org/project/majra/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:torca-cli",
+      "id": "pypi:autoscout",
       "metadata": {
-        "package_name": "torca-cli"
+        "package_name": "autoscout"
       },
-      "published_at": "Thu, 31 Dec 2026 05:18:28 GMT",
+      "published_at": "Thu, 31 Dec 2026 13:43:44 GMT",
       "raw": {
-        "description": "Ticket orchestration for AI coding agents, built on Prefect.",
-        "guid": "https://pypi.org/project/torca-cli/",
-        "link": "https://pypi.org/project/torca-cli/",
-        "pubDate": "Thu, 31 Dec 2026 05:18:28 GMT",
-        "title": "torca-cli added to PyPI"
+        "description": "Football scouting and analytics platform using pannadata data",
+        "guid": "https://pypi.org/project/autoscout/",
+        "link": "https://pypi.org/project/autoscout/",
+        "pubDate": "Thu, 31 Dec 2026 13:43:44 GMT",
+        "title": "autoscout added to PyPI"
       },
       "source": "pypi",
-      "summary": "Ticket orchestration for AI coding agents, built on Prefect.",
-      "title": "torca-cli",
-      "url": "https://pypi.org/project/torca-cli/"
+      "summary": "Football scouting and analytics platform using pannadata data",
+      "title": "autoscout",
+      "url": "https://pypi.org/project/autoscout/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:atheon-sdk",
+      "id": "pypi:assistant-gateway",
       "metadata": {
-        "package_name": "atheon-sdk"
+        "package_name": "assistant-gateway"
       },
-      "published_at": "Thu, 31 Dec 2026 05:16:53 GMT",
+      "published_at": "Thu, 31 Dec 2026 13:41:59 GMT",
       "raw": {
-        "description": "Read-only Python client for Atheon ontology services",
-        "guid": "https://pypi.org/project/atheon-sdk/",
-        "link": "https://pypi.org/project/atheon-sdk/",
-        "pubDate": "Thu, 31 Dec 2026 05:16:53 GMT",
-        "title": "atheon-sdk added to PyPI"
+        "author": "mihirkkarandikar@gmail.com",
+        "description": "Assistant gateway for orchestrating AI agents with FastAPI and Celery",
+        "guid": "https://pypi.org/project/assistant-gateway/",
+        "link": "https://pypi.org/project/assistant-gateway/",
+        "pubDate": "Thu, 31 Dec 2026 13:41:59 GMT",
+        "title": "assistant-gateway added to PyPI"
       },
       "source": "pypi",
-      "summary": "Read-only Python client for Atheon ontology services",
-      "title": "atheon-sdk",
-      "url": "https://pypi.org/project/atheon-sdk/"
+      "summary": "Assistant gateway for orchestrating AI agents with FastAPI and Celery",
+      "title": "assistant-gateway",
+      "url": "https://pypi.org/project/assistant-gateway/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:tokxray",
+      "id": "pypi:django-maishapay",
       "metadata": {
-        "package_name": "tokxray"
+        "package_name": "django-maishapay"
       },
-      "published_at": "Thu, 31 Dec 2026 05:16:44 GMT",
+      "published_at": "Thu, 31 Dec 2026 13:39:50 GMT",
       "raw": {
-        "author": "100451453+haonan-ai@users.noreply.github.com",
-        "description": "Zero-dependency local-first Coding Agent token economics X-Ray: pinpoint O(N^2) context explosions, prompt-cache breaks, hidden reasoning-token inflation, and noisy tool-output amplification in JSONL session logs.",
-        "guid": "https://pypi.org/project/tokxray/",
-        "link": "https://pypi.org/project/tokxray/",
-        "pubDate": "Thu, 31 Dec 2026 05:16:44 GMT",
-        "title": "tokxray added to PyPI"
+        "author": "support@maishapay.online",
+        "description": "Package Django officiel pour la gateway MaishaPay : Mobile Money, carte bancaire, transferts B2C, statut et solde",
+        "guid": "https://pypi.org/project/django-maishapay/",
+        "link": "https://pypi.org/project/django-maishapay/",
+        "pubDate": "Thu, 31 Dec 2026 13:39:50 GMT",
+        "title": "django-maishapay added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency local-first Coding Agent token economics X-Ray: pinpoint O(N^2) context explosions, prompt-cache breaks, hidden reasoning-token inflation, and noisy tool-output amplification in JSONL session logs.",
-      "title": "tokxray",
-      "url": "https://pypi.org/project/tokxray/"
+      "summary": "Package Django officiel pour la gateway MaishaPay : Mobile Money, carte bancaire, transferts B2C, statut et solde",
+      "title": "django-maishapay",
+      "url": "https://pypi.org/project/django-maishapay/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:ai-content-studio",
+      "id": "pypi:mcp-registry-lite",
       "metadata": {
-        "package_name": "ai-content-studio"
+        "package_name": "mcp-registry-lite"
       },
-      "published_at": "Thu, 31 Dec 2026 05:14:35 GMT",
+      "published_at": "Thu, 31 Dec 2026 13:39:13 GMT",
       "raw": {
-        "author": "abrorkushshiyev@gmail.com",
-        "description": "From a topic to a finished film: AI script, images or video per scene, narration, FFmpeg montage and publishing to YouTube and Instagram.",
-        "guid": "https://pypi.org/project/ai-content-studio/",
-        "link": "https://pypi.org/project/ai-content-studio/",
-        "pubDate": "Thu, 31 Dec 2026 05:14:35 GMT",
-        "title": "ai-content-studio added to PyPI"
+        "description": "A lightweight MCP registry: one JSON file is the whole catalog, with a read-only discovery API on top.",
+        "guid": "https://pypi.org/project/mcp-registry-lite/",
+        "link": "https://pypi.org/project/mcp-registry-lite/",
+        "pubDate": "Thu, 31 Dec 2026 13:39:13 GMT",
+        "title": "mcp-registry-lite added to PyPI"
       },
       "source": "pypi",
-      "summary": "From a topic to a finished film: AI script, images or video per scene, narration, FFmpeg montage and publishing to YouTube and Instagram.",
-      "title": "ai-content-studio",
-      "url": "https://pypi.org/project/ai-content-studio/"
+      "summary": "A lightweight MCP registry: one JSON file is the whole catalog, with a read-only discovery API on top.",
+      "title": "mcp-registry-lite",
+      "url": "https://pypi.org/project/mcp-registry-lite/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:backsimlabs",
+      "id": "pypi:ctnerf",
       "metadata": {
-        "package_name": "backsimlabs"
+        "package_name": "ctnerf"
       },
-      "published_at": "Thu, 31 Dec 2026 05:12:02 GMT",
+      "published_at": "Thu, 31 Dec 2026 13:38:56 GMT",
       "raw": {
-        "description": "Technical indicators, market data cleaned into bars, and the client of the stops-only API.",
-        "guid": "https://pypi.org/project/backsimlabs/",
-        "link": "https://pypi.org/project/backsimlabs/",
-        "pubDate": "Thu, 31 Dec 2026 05:12:02 GMT",
-        "title": "backsimlabs added to PyPI"
+        "author": "qianhy23@mails.tsinghua.edu.cn",
+        "description": "A NeRF-based CT reconstruction package",
+        "guid": "https://pypi.org/project/ctnerf/",
+        "link": "https://pypi.org/project/ctnerf/",
+        "pubDate": "Thu, 31 Dec 2026 13:38:56 GMT",
+        "title": "ctnerf added to PyPI"
       },
       "source": "pypi",
-      "summary": "Technical indicators, market data cleaned into bars, and the client of the stops-only API.",
-      "title": "backsimlabs",
-      "url": "https://pypi.org/project/backsimlabs/"
+      "summary": "A NeRF-based CT reconstruction package",
+      "title": "ctnerf",
+      "url": "https://pypi.org/project/ctnerf/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51132438",
+      "metadata": {
+        "author": "inmortaliumpheo",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51132438",
+        "points": 2
+      },
+      "published_at": "2026-12-31T13:25:11Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "inmortaliumpheo"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Show HN: Mayon – <em>Python</em>-syntax compiled language in Rust using Cranelift"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/BALAVIGNESHDOSTRIX/mayon-lang"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_inmortaliumpheo",
+          "story_51132438",
+          "show_hn"
+        ],
+        "author": "inmortaliumpheo",
+        "children": [
+          51132446
+        ],
+        "created_at": "2026-12-31T13:25:11Z",
+        "created_at_i": 1798723511,
+        "num_comments": 0,
+        "objectID": "51132438",
+        "points": 2,
+        "story_id": 51132438,
+        "title": "Show HN: Mayon – Python-syntax compiled language in Rust using Cranelift",
+        "updated_at": "2026-12-31T13:35:37Z",
+        "url": "https://github.com/BALAVIGNESHDOSTRIX/mayon-lang"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Show HN: Mayon – Python-syntax compiled language in Rust using Cranelift",
+      "url": "https://github.com/BALAVIGNESHDOSTRIX/mayon-lang"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51131845",
+      "metadata": {
+        "author": "lumpa",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51131845",
+        "points": 2
+      },
+      "published_at": "2026-12-31T12:21:53Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "lumpa"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Michael's <em>Python</em> and Tech Predictions for 2027"
+          },
+          "url": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "https://mkennedy.codes/posts/michaels-<em>python</em>-and-tech-predictions-for-2027/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_lumpa",
+          "story_51131845"
+        ],
+        "author": "lumpa",
+        "created_at": "2026-12-31T12:21:53Z",
+        "created_at_i": 1798719713,
+        "num_comments": 0,
+        "objectID": "51131845",
+        "points": 2,
+        "story_id": 51131845,
+        "title": "Michael's Python and Tech Predictions for 2027",
+        "updated_at": "2026-12-31T13:14:52Z",
+        "url": "https://mkennedy.codes/posts/michaels-python-and-tech-predictions-for-2027/"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Michael's Python and Tech Predictions for 2027",
+      "url": "https://mkennedy.codes/posts/michaels-python-and-tech-predictions-for-2027/"
     },
     {
       "analysis": {
@@ -469,9 +580,9 @@
       "id": "hackernews:51126369",
       "metadata": {
         "author": "checkmatesoluti",
-        "comments": 0,
+        "comments": 1,
         "hn_url": "https://news.ycombinator.com/item?id=51126369",
-        "points": 6
+        "points": 7
       },
       "published_at": "2026-12-30T23:50:58Z",
       "raw": {
@@ -503,17 +614,18 @@
         ],
         "author": "checkmatesoluti",
         "children": [
+          51129440,
           51126370
         ],
         "created_at": "2026-12-30T23:50:58Z",
         "created_at_i": 1798674658,
-        "num_comments": 0,
+        "num_comments": 1,
         "objectID": "51126369",
-        "points": 6,
+        "points": 7,
         "story_id": 51126369,
         "story_text": "In October, Anthropic showed that the NIST elliptic-curve seeds were lrand48 output seeded from Unix timestamps, after noticing that every 32-bit word of some seeds had its top bit clear - the signature of a 31-bit generator stored in 32-bit slots. I applied the same observation to a different NSA artefact: the KEA key-exchange example in the SKIPJACK and KEA Algorithm Specifications (v2.0, 29 May 1998), page 19, which gives four 160-bit exponents ra, rb, xa, xb.<p>All twenty 32-bit words of the four values have bit 31 clear (p ≈ 2⁻¹⁶ for uniform values below q). Solving each value as its own LCG gave an odd generator (0x6E067F11, 0x56651C2C mod 2³¹) and three unexplained seeds - which turned out to be consecutive states of the plain BSD rand() LCG, x ← 1103515245·x + 12345 mod 2³¹, ending at 1. The &quot;generator&quot; was rand() composed four times. In full: the four values are rand() calls 1–20 from a fresh process, never seeded, dealt round-robin one word per call (call 1 → ra word 1, call 2 → rb word 1, call 3 → xa, call 4 → xb, call 5 → ra word 2, …). The first output, 0x41C67EA6 = 1103527590, is the number every C programmer has seen from an unseeded rand() on BSD-derived systems, and it is printed as the last word of ra. The variant is 4.3BSD&#x27;s rand.c (full state returned, randx = 1), which rules out glibc and the SVR4 family and places the program on a BSD-lineage machine.<p>python<p>M = 1 &lt;&lt; 31\nV = {&#x27;ra&#x27;: 0x6201dd56237c228a3f54bc7e794bdf3241c67ea6,\n     &#x27;rb&#x27;: 0x52bfa1d72f1cf0fb0ff6d5df15fb7483167eb0e7,\n     &#x27;xa&#x27;: 0x62319ac47de145180abd322c59e2b6002781e494,\n     &#x27;xb&#x27;: 0x63decdad4487eb7131dff4f51cfbae39446b9b3d}\nx, w = 1, {k: [] for k in V}\nfor call in range(20):\n    x = (1103515245 * x + 12345) % M\n    w[[&#x27;ra&#x27;, &#x27;rb&#x27;, &#x27;xa&#x27;, &#x27;xb&#x27;][call % 4]].append(x)\nfor k, v in V.items():\n    assert sum(w[k][i] &lt;&lt; (32 * i) for i in range(5)) == v, k\nprint(&quot;all four regenerated from rand() with default seed 1&quot;)\nWhat it does and doesn&#x27;t mean: no security impact - test-vector keys are public by construction and KEA is long withdrawn. It is a second NSA artefact from the 1990s shown to be plain C-library randomness, this time with the seed itself recovered, and the interleaving is a useful lesson for anyone sweeping generators against published constants. It does not explain the one NIST seed still open, B-163: rand() doesn&#x27;t produce it under any stride, packing or seed, and neither does anything else I&#x27;ve tried (ledger in a companion repo). The KEA spec&#x27;s own p and q are also not from this stream.<p>Prior-work check: the values have been copied around since 1998 (Cryptome, Curtin&#x27;s transcription, Plumb&#x27;s implementation notes, library test suites) but I found no analysis of their origin and no prior mention of the 1103527590 link. If anyone knows of one, I&#x27;d like to cite it. Independent reproduction welcome, it&#x27;s the script above.<p>https:&#x2F;&#x2F;github.com&#x2F;checkmate-automate&#x2F;certicom-seed-provenance&#x2F;tree&#x2F;main&#x2F;kea",
         "title": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys",
-        "updated_at": "2026-12-31T04:47:05Z"
+        "updated_at": "2026-12-31T07:15:50Z"
       },
       "source": "hackernews",
       "summary": "In October, Anthropic showed that the NIST elliptic-curve seeds were lrand48 output seeded from Unix timestamps, after noticing that every 32-bit word of some seeds had its top bit clear - the signature of a 31-bit generator stored in 32-bit slots. I applied the same observation to a different NSA artefact: the KEA key-exchange example in the SKIPJACK and KEA Algorithm Specifications (v2.0, 29 May 1998), page 19, which gives four 160-bit exponents ra, rb, xa, xb.<p>All twenty 32-bit words of the four values have bit 31 clear (p ≈ 2⁻¹⁶ for uniform values below q). Solving each value as its own LCG gave an odd generator (0x6E067F11, 0x56651C2C mod 2³¹) and three unexplained seeds - which turned out to be consecutive states of the plain BSD rand() LCG, x ← 1103515245·x + 12345 mod 2³¹, ending at 1. The &quot;generator&quot; was rand() composed four times. In full: the four values are rand() calls 1–20 from a fresh process, never seeded, dealt round-robin one word per call (call 1 → ra word 1, call 2 → rb word 1, call 3 → xa, call 4 → xb, call 5 → ra word 2, …). The first output, 0x41C67EA6 = 1103527590, is the number every C programmer has seen from an unseeded rand() on BSD-derived systems, and it is printed as the last word of ra. The variant is 4.3BSD&#x27;s rand.c (full state returned, randx = 1), which rules out glibc and the SVR4 family and places the program on a BSD-lineage machine.<p>python<p>M = 1 &lt;&lt; 31\nV = {&#x27;ra&#x27;: 0x6201dd56237c228a3f54bc7e794bdf3241c67ea6,\n     &#x27;rb&#x27;: 0x52bfa1d72f1cf0fb0ff6d5df15fb7483167eb0e7,\n     &#x27;xa&#x27;: 0x62319ac47de145180abd322c59e2b6002781e494,\n     &#x27;xb&#x27;: 0x63decdad4487eb7131dff4f51cfbae39446b9b3d}\nx, w = 1, {k: [] for k in V}\nfor call in range(20):\n    x = (1103515245 * x + 12345) % M\n    w[[&#x27;ra&#x27;, &#x27;rb&#x27;, &#x27;xa&#x27;, &#x27;xb&#x27;][call % 4]].append(x)\nfor k, v in V.items():\n    assert sum(w[k][i] &lt;&lt; (32 * i) for i in range(5)) == v, k\nprint(&quot;all four regenerated from rand() with default seed 1&quot;)\nWhat it does and doesn&#x27;t mean: no security impact - test-vector keys are public by construction and KEA is long withdrawn. It is a second NSA artefact from the 1990s shown to be plain C-library randomness, this time with the seed itself recovered, and the interleaving is a useful lesson for anyone sweeping generators against published constants. It does not explain the one NIST seed still open, B-163: rand() doesn&#x27;t produce it under any stride, packing or seed, and neither does anything else I&#x27;ve tried (ledger in a companion repo). The KEA spec&#x27;s own p and q are also not from this stream.<p>Prior-work check: the values have been copied around since 1998 (Cryptome, Curtin&#x27;s transcription, Plumb&#x27;s implementation notes, library test suites) but I found no analysis of their origin and no prior mention of the 1103527590 link. If anyone knows of one, I&#x27;d like to cite it. Independent reproduction welcome, it&#x27;s the script above.<p>https:&#x2F;&#x2F;github.com&#x2F;checkmate-automate&#x2F;certicom-seed-provenance&#x2F;tree&#x2F;main&#x2F;kea",
@@ -933,7 +1045,7 @@
         "author": "nanocoh",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=51118465",
-        "points": 2
+        "points": 4
       },
       "published_at": "2026-12-30T13:08:08Z",
       "raw": {
@@ -969,15 +1081,19 @@
           "show_hn"
         ],
         "author": "nanocoh",
+        "children": [
+          51132570,
+          51131694
+        ],
         "created_at": "2026-12-30T13:08:08Z",
         "created_at_i": 1798636088,
         "num_comments": 0,
         "objectID": "51118465",
-        "points": 2,
+        "points": 4,
         "story_id": 51118465,
         "story_text": "We are adding formal property checking support through SVA to kepler-formal, our Apache 2 open source formal verification tool for chip design.<p>Built for scaling to industrial grade designs and support advanced R&amp;D projects in addition to automatic flows such as CI&#x2F;CD regressions and agentic chip design, all without any license limitations.<p>It is early and we are looking for your feedback for what works, what breaks, what is missing and any other suggestions you might have, so feel free to post issues on our github repo. We would love to hear your opinion!<p>Also available in python through pip install kepler-formal<p>Docs: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;keplertech&#x2F;kepler-formal&#x2F;blob&#x2F;main&#x2F;docs&#x2F;property-checking.md\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;keplertech&#x2F;kepler-formal&#x2F;blob&#x2F;main&#x2F;docs&#x2F;p...</a>",
         "title": "Show HN: Open-source formal property verification(FPV) for chip design",
-        "updated_at": "2026-12-30T14:50:18Z",
+        "updated_at": "2026-12-31T13:42:22Z",
         "url": "https://github.com/keplertech/kepler-formal"
       },
       "source": "hackernews",
@@ -1470,7 +1586,7 @@
         "story_id": 51096102,
         "story_text": "I&#x27;ve never before gotten a refusal for anything, including network protocol reverse engineering and other things that would be considered taboo these days. Today I got three, all flagged for cybersecurity (with a helpful nudge to sign up for the trusted whatever program.)<p>- Investigate deadlock potential arising from manual lock calls through moderately sized pl&#x2F;pgsql program<p>- Investigate race condition resulting in duplicate records<p>- Investigate connection pool exhaustion condition with prisma client<p>Pretty much won&#x27;t do anything with a database beyond writing shockingly poor SQL. I haven&#x27;t done much in the database space with the models, but I&#x27;m doing an assessment of a large codebase and I figured it&#x27;d be helpful to cut through the noise.<p>This is either textbook or docs stuff. Look at resource acquisition and release order. Read the config and compare it to the reference. It&#x27;s truly horrible. Is there a new safety layer that just doesn&#x27;t understand database architecture stuff? Did my account get nerfed by the flags (because the damn thing is writing a custom numeric `round` function)? Or are OpenAI models just not capable of routine database work beyond using ORMs in javascript and python?<p>I care because it was helpful for a few days, and then poof, and I&#x27;m still on the hook for the bill. Some switch seems to have been flipped, but it&#x27;s all a big secret.",
         "title": "Ask HN: OpenAI Sol 6.2 (codex) refusal for mundane database tasks. Normal?",
-        "updated_at": "2026-12-30T12:37:47Z"
+        "updated_at": "2026-12-31T13:13:36Z"
       },
       "source": "hackernews",
       "summary": "I&#x27;ve never before gotten a refusal for anything, including network protocol reverse engineering and other things that would be considered taboo these days. Today I got three, all flagged for cybersecurity (with a helpful nudge to sign up for the trusted whatever program.)<p>- Investigate deadlock potential arising from manual lock calls through moderately sized pl&#x2F;pgsql program<p>- Investigate race condition resulting in duplicate records<p>- Investigate connection pool exhaustion condition with prisma client<p>Pretty much won&#x27;t do anything with a database beyond writing shockingly poor SQL. I haven&#x27;t done much in the database space with the models, but I&#x27;m doing an assessment of a large codebase and I figured it&#x27;d be helpful to cut through the noise.<p>This is either textbook or docs stuff. Look at resource acquisition and release order. Read the config and compare it to the reference. It&#x27;s truly horrible. Is there a new safety layer that just doesn&#x27;t understand database architecture stuff? Did my account get nerfed by the flags (because the damn thing is writing a custom numeric `round` function)? Or are OpenAI models just not capable of routine database work beyond using ORMs in javascript and python?<p>I care because it was helpful for a few days, and then poof, and I&#x27;m still on the hook for the bill. Some switch seems to have been flipped, but it&#x27;s all a big secret.",
@@ -1539,129 +1655,6 @@
       "summary": "I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network.<p>After Omegle shut down, many alternatives added accounts, subscriptions or ads. And even a perfect one would still depend on one person or company to keep it running.<p>So I decided to build one where even if I shut down my website tomorrow, people could continue using the network.<p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;domegle&#x2F;domegle\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;domegle&#x2F;domegle</a><p>You don&#x27;t need to register or log in to use Domegle.<p>Domegle features<p>1. Random video chat – Connect with random strangers, exchange text messages and skip to the next person, just like the original Omegle.<p>2. Decentralized matchmaking – Each client maintains its own directory of peers and independently searches for someone to connect with. There&#x27;s no central matchmaking server.<p>3. Peer-to-peer communication – I&#x27;m using Iroh for peer discovery, matchmaking and signaling, and WebRTC for audio, video and text communication.<p>4. Cross-platform support – Currently, there are three implementations.\n   - Web – Rust, WebAssembly and JavaScript\n   - Desktop – Python and PySide6\n   - Android – Kotlin and Jetpack Compose<p>5. Self-hosting – Anyone can host their own version of the website, run a bootstrap node, or host their own Iroh relays, DNS and STUN&#x2F;TURN servers.<p>Anybody can host the website, and still connect with someone using your Android application or another person&#x27;s desktop client. You could technically have a hundred different websites running Domegle, all sharing the same pool of strangers.<p>No accounts, no ads, no subscriptions, and no built-in usage analytics.<p>The project is licensed under AGPL-3.0.<p>Domegle is 18+ only. There&#x27;s currently no moderation, reporting or content filtering. I&#x27;d love to hear your thoughts on the implementation and the idea in general. Please share any problems you encounter or suggestions you have in the replies or on GitHub.<p>Happy to answer any questions.",
       "title": "Show HN: Domegle – A decentralized, open-source Omegle alternative",
       "url": "https://news.ycombinator.com/item?id=51095001"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51094846",
-      "metadata": {
-        "author": "freelaptops",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51094846",
-        "points": 3
-      },
-      "published_at": "2026-12-28T21:43:04Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "freelaptops"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Bare-metal GPS: From <em>Python</em> to FPGA [video]"
-          },
-          "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "https://media.ccc.de/v/40c3-3162-bare-metal-gps-hello-satellite-learning-signal-processing-in-<em>python</em>-all-the-way-down-to-the-fpga"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_freelaptops",
-          "story_51094846"
-        ],
-        "author": "freelaptops",
-        "created_at": "2026-12-28T21:43:04Z",
-        "created_at_i": 1798494184,
-        "num_comments": 0,
-        "objectID": "51094846",
-        "points": 3,
-        "story_id": 51094846,
-        "title": "Bare-metal GPS: From Python to FPGA [video]",
-        "updated_at": "2026-12-29T16:55:14Z",
-        "url": "https://media.ccc.de/v/40c3-3162-bare-metal-gps-hello-satellite-learning-signal-processing-in-python-all-the-way-down-to-the-fpga"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Bare-metal GPS: From Python to FPGA [video]",
-      "url": "https://media.ccc.de/v/40c3-3162-bare-metal-gps-hello-satellite-learning-signal-processing-in-python-all-the-way-down-to-the-fpga"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51089699",
-      "metadata": {
-        "author": "kuanyui",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51089699",
-        "points": 2
-      },
-      "published_at": "2026-12-28T16:10:01Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "kuanyui"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "KiSS (Kisekae Set System) is a format of digital paper dolls originated from Japanese anime/manga otaku subculture and personal computer (PC-98) enthusiasts community in the 1990s.<p>In 2024, when I felt like revisiting those KiSS files, I found that all the native KiSS viewers on Linux stopped working. After struggling with them, at last, I decided to write one for my self with Qt 6/C++ 20 from the scratch, as a real-world practice of C++. And I decided that this must be a handy and aesthetic one -- as a perfectionist, I basically craft this project like a work of art.<p>The development of QKiSS is more interesting than I've expected, includes but not limits to: write a parser for a palette-based image format older than me, implement a interpreter of a script language, learn the XDG specification that I've used for 20 years as a Linux user, research cBPF and Linux Kernel, draw lots of icons with Inkscape......At last writing C++ may cost me less than 40% time during developing this project, and the rest of time spend on drawing icon, writing <em>Python</em> to generate XDG icon theme, CI/CD, translations, website and so on.<p>Perfectionist make me spend much more unreasonably massive time than I've expected on this project. I developed since August 2024, now it's about 2027..., I don't want to extend the due date anymore because I have to update the year in copyright lines. After manually writing code over 2 years, before public release, I finally introduced LLM agent for writing website, laterly assisting debug and development of the application itself. I still manually review and refactor the source code of the application, because I cannot bear some code I cannot understand appears in a codebase which is totally written and understood by me. This would be my last project which source code are mostly manually written by myself...<p>So ladies and gentlemen, QKiSS is implemented with Qt 6 / C++, supports KISS/GS, FKiSS 1 &amp; 2, equipped with CNF source code viewer, doc viewer, object inspector, CRT simulation, sandbox on Linux. I've implemented everything, as possible I can, what I expect to see in an ideal KiSS viewer.<p>QKiSS adopts GPLv3, provides pre-built binaries for Linux, Windows, and macOS, via Github Actions and openSUSE OBS. Feel free to enjoy this overengineered, silky elegant porcelain (?) toy. Oh yeah oh yeah.<p>(If you have no KiSS doll file, there're some links of KiSS resources in the Q&amp;A of the official website of QKiSS [1]. <i>But be careful</i>, some KiSS dolls may contain NSFW and hentai materials, I cannot give any guarantee about this. If you are allergy against such contents, I don't recommended to continue, though.)<p>[1] <a href=\"https://kuanyui.github.io/qkiss/#faq-sets\" rel=\"nofollow\">https://kuanyui.github.io/qkiss/#faq-sets</a>"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: QKiSS – Relive the digital paper dolls of the 1990s on modern systems"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://kuanyui.github.io/qkiss/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_kuanyui",
-          "story_51089699",
-          "show_hn"
-        ],
-        "author": "kuanyui",
-        "children": [
-          51114844
-        ],
-        "created_at": "2026-12-28T16:10:01Z",
-        "created_at_i": 1798474201,
-        "num_comments": 0,
-        "objectID": "51089699",
-        "points": 2,
-        "story_id": 51089699,
-        "story_text": "KiSS (Kisekae Set System) is a format of digital paper dolls originated from Japanese anime&#x2F;manga otaku subculture and personal computer (PC-98) enthusiasts community in the 1990s.<p>In 2024, when I felt like revisiting those KiSS files, I found that all the native KiSS viewers on Linux stopped working. After struggling with them, at last, I decided to write one for my self with Qt 6&#x2F;C++ 20 from the scratch, as a real-world practice of C++. And I decided that this must be a handy and aesthetic one -- as a perfectionist, I basically craft this project like a work of art.<p>The development of QKiSS is more interesting than I&#x27;ve expected, includes but not limits to: write a parser for a palette-based image format older than me, implement a interpreter of a script language, learn the XDG specification that I&#x27;ve used for 20 years as a Linux user, research cBPF and Linux Kernel, draw lots of icons with Inkscape......At last writing C++ may cost me less than 40% time during developing this project, and the rest of time spend on drawing icon, writing Python to generate XDG icon theme, CI&#x2F;CD, translations, website and so on.<p>Perfectionist make me spend much more unreasonably massive time than I&#x27;ve expected on this project. I developed since August 2024, now it&#x27;s about 2027..., I don&#x27;t want to extend the due date anymore because I have to update the year in copyright lines. After manually writing code over 2 years, before public release, I finally introduced LLM agent for writing website, laterly assisting debug and development of the application itself. I still manually review and refactor the source code of the application, because I cannot bear some code I cannot understand appears in a codebase which is totally written and understood by me. This would be my last project which source code are mostly manually written by myself...<p>So ladies and gentlemen, QKiSS is implemented with Qt 6 &#x2F; C++, supports KISS&#x2F;GS, FKiSS 1 &amp; 2, equipped with CNF source code viewer, doc viewer, object inspector, CRT simulation, sandbox on Linux. I&#x27;ve implemented everything, as possible I can, what I expect to see in an ideal KiSS viewer.<p>QKiSS adopts GPLv3, provides pre-built binaries for Linux, Windows, and macOS, via Github Actions and openSUSE OBS. Feel free to enjoy this overengineered, silky elegant porcelain (?) toy. Oh yeah oh yeah.<p>(If you have no KiSS doll file, there&#x27;re some links of KiSS resources in the Q&amp;A of the official website of QKiSS [1]. <i>But be careful</i>, some KiSS dolls may contain NSFW and hentai materials, I cannot give any guarantee about this. If you are allergy against such contents, I don&#x27;t recommended to continue, though.)<p>[1] <a href=\"https:&#x2F;&#x2F;kuanyui.github.io&#x2F;qkiss&#x2F;#faq-sets\" rel=\"nofollow\">https:&#x2F;&#x2F;kuanyui.github.io&#x2F;qkiss&#x2F;#faq-sets</a>",
-        "title": "Show HN: QKiSS – Relive the digital paper dolls of the 1990s on modern systems",
-        "updated_at": "2026-12-30T05:33:31Z",
-        "url": "https://kuanyui.github.io/qkiss/"
-      },
-      "source": "hackernews",
-      "summary": "KiSS (Kisekae Set System) is a format of digital paper dolls originated from Japanese anime&#x2F;manga otaku subculture and personal computer (PC-98) enthusiasts community in the 1990s.<p>In 2024, when I felt like revisiting those KiSS files, I found that all the native KiSS viewers on Linux stopped working. After struggling with them, at last, I decided to write one for my self with Qt 6&#x2F;C++ 20 from the scratch, as a real-world practice of C++. And I decided that this must be a handy and aesthetic one -- as a perfectionist, I basically craft this project like a work of art.<p>The development of QKiSS is more interesting than I&#x27;ve expected, includes but not limits to: write a parser for a palette-based image format older than me, implement a interpreter of a script language, learn the XDG specification that I&#x27;ve used for 20 years as a Linux user, research cBPF and Linux Kernel, draw lots of icons with Inkscape......At last writing C++ may cost me less than 40% time during developing this project, and the rest of time spend on drawing icon, writing Python to generate XDG icon theme, CI&#x2F;CD, translations, website and so on.<p>Perfectionist make me spend much more unreasonably massive time than I&#x27;ve expected on this project. I developed since August 2024, now it&#x27;s about 2027..., I don&#x27;t want to extend the due date anymore because I have to update the year in copyright lines. After manually writing code over 2 years, before public release, I finally introduced LLM agent for writing website, laterly assisting debug and development of the application itself. I still manually review and refactor the source code of the application, because I cannot bear some code I cannot understand appears in a codebase which is totally written and understood by me. This would be my last project which source code are mostly manually written by myself...<p>So ladies and gentlemen, QKiSS is implemented with Qt 6 &#x2F; C++, supports KISS&#x2F;GS, FKiSS 1 &amp; 2, equipped with CNF source code viewer, doc viewer, object inspector, CRT simulation, sandbox on Linux. I&#x27;ve implemented everything, as possible I can, what I expect to see in an ideal KiSS viewer.<p>QKiSS adopts GPLv3, provides pre-built binaries for Linux, Windows, and macOS, via Github Actions and openSUSE OBS. Feel free to enjoy this overengineered, silky elegant porcelain (?) toy. Oh yeah oh yeah.<p>(If you have no KiSS doll file, there&#x27;re some links of KiSS resources in the Q&amp;A of the official website of QKiSS [1]. <i>But be careful</i>, some KiSS dolls may contain NSFW and hentai materials, I cannot give any guarantee about this. If you are allergy against such contents, I don&#x27;t recommended to continue, though.)<p>[1] <a href=\"https:&#x2F;&#x2F;kuanyui.github.io&#x2F;qkiss&#x2F;#faq-sets\" rel=\"nofollow\">https:&#x2F;&#x2F;kuanyui.github.io&#x2F;qkiss&#x2F;#faq-sets</a>",
-      "title": "Show HN: QKiSS – Relive the digital paper dolls of the 1990s on modern systems",
-      "url": "https://kuanyui.github.io/qkiss/"
     },
     {
       "analysis": {
@@ -2174,7 +2167,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-31T05:45:57.315188+00:00",
+  "generated_at": "2026-12-31T14:11:53.199487+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
