@@ -1,6 +1,6 @@
 {
   "analyzer": {
-    "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+    "error": "Ollama request failed: timed out",
     "model": "qwen2.5:0.5b",
     "provider": "ollama",
     "status": "error"
@@ -9,451 +9,510 @@
   "findings": [
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:mirapgl",
+      "id": "pypi:karakuri-bot",
       "metadata": {
-        "package_name": "mirapgl"
+        "package_name": "karakuri-bot"
       },
-      "published_at": "Thu, 31 Dec 2026 23:12:04 GMT",
+      "published_at": "Fri, 01 Jan 2027 05:56:28 GMT",
       "raw": {
-        "description": "MiraPGL — Safety-Critical Domain Engineering Language, Verifier, VM, AOT Rust Compiler, and IDE Workbench",
-        "guid": "https://pypi.org/project/mirapgl/",
-        "link": "https://pypi.org/project/mirapgl/",
-        "pubDate": "Thu, 31 Dec 2026 23:12:04 GMT",
-        "title": "mirapgl added to PyPI"
+        "description": "Write bots for karakuri, in Python",
+        "guid": "https://pypi.org/project/karakuri-bot/",
+        "link": "https://pypi.org/project/karakuri-bot/",
+        "pubDate": "Fri, 01 Jan 2027 05:56:28 GMT",
+        "title": "karakuri-bot added to PyPI"
       },
       "source": "pypi",
-      "summary": "MiraPGL — Safety-Critical Domain Engineering Language, Verifier, VM, AOT Rust Compiler, and IDE Workbench",
-      "title": "mirapgl",
-      "url": "https://pypi.org/project/mirapgl/"
+      "summary": "Write bots for karakuri, in Python",
+      "title": "karakuri-bot",
+      "url": "https://pypi.org/project/karakuri-bot/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pyavermedia",
+      "id": "pypi:nomos-mcp",
       "metadata": {
-        "package_name": "pyavermedia"
+        "package_name": "nomos-mcp"
       },
-      "published_at": "Thu, 31 Dec 2026 23:09:07 GMT",
+      "published_at": "Fri, 01 Jan 2027 05:54:39 GMT",
       "raw": {
-        "description": "Linux GC553G2 controls and frame-accounted V4L2 recording",
-        "guid": "https://pypi.org/project/pyavermedia/",
-        "link": "https://pypi.org/project/pyavermedia/",
-        "pubDate": "Thu, 31 Dec 2026 23:09:07 GMT",
-        "title": "pyavermedia added to PyPI"
+        "author": "zhaoxinghua07@126.com",
+        "description": "Name-reservation placeholder for the planned nomos-mcp stdio adapter (not yet functional).",
+        "guid": "https://pypi.org/project/nomos-mcp/",
+        "link": "https://pypi.org/project/nomos-mcp/",
+        "pubDate": "Fri, 01 Jan 2027 05:54:39 GMT",
+        "title": "nomos-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Linux GC553G2 controls and frame-accounted V4L2 recording",
-      "title": "pyavermedia",
-      "url": "https://pypi.org/project/pyavermedia/"
+      "summary": "Name-reservation placeholder for the planned nomos-mcp stdio adapter (not yet functional).",
+      "title": "nomos-mcp",
+      "url": "https://pypi.org/project/nomos-mcp/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:sphinxext-book",
+      "id": "pypi:contextvoyage",
       "metadata": {
-        "package_name": "sphinxext-book"
+        "package_name": "contextvoyage"
       },
-      "published_at": "Thu, 31 Dec 2026 23:07:45 GMT",
+      "published_at": "Fri, 01 Jan 2027 05:54:15 GMT",
       "raw": {
-        "author": "me@inqi.me",
-        "description": "Print your Sphinx docs as a PDF, as a report or a book, with Chrome, Chromium or Edge instead of LaTeX. No formulas yet.",
-        "guid": "https://pypi.org/project/sphinxext-book/",
-        "link": "https://pypi.org/project/sphinxext-book/",
-        "pubDate": "Thu, 31 Dec 2026 23:07:45 GMT",
-        "title": "sphinxext-book added to PyPI"
+        "description": "Local-first codebase context engine for developers and coding agents",
+        "guid": "https://pypi.org/project/contextvoyage/",
+        "link": "https://pypi.org/project/contextvoyage/",
+        "pubDate": "Fri, 01 Jan 2027 05:54:15 GMT",
+        "title": "contextvoyage added to PyPI"
       },
       "source": "pypi",
-      "summary": "Print your Sphinx docs as a PDF, as a report or a book, with Chrome, Chromium or Edge instead of LaTeX. No formulas yet.",
-      "title": "sphinxext-book",
-      "url": "https://pypi.org/project/sphinxext-book/"
+      "summary": "Local-first codebase context engine for developers and coding agents",
+      "title": "contextvoyage",
+      "url": "https://pypi.org/project/contextvoyage/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:antwire",
+      "id": "pypi:types-aiobotocore-opensearchmemory",
       "metadata": {
-        "package_name": "antwire"
+        "package_name": "types-aiobotocore-opensearchmemory"
       },
-      "published_at": "Thu, 31 Dec 2026 23:07:23 GMT",
+      "published_at": "Fri, 01 Jan 2027 05:52:42 GMT",
       "raw": {
-        "description": "AntWire: Epistemic Wire Protocol & Total Policy DSL — Root-CA attested Ed25519, E2E X25519/AES-256-GCM, cross-family & source independence, stagnation guard, and EU AI Act traceability for multi-model AI.",
-        "guid": "https://pypi.org/project/antwire/",
-        "link": "https://pypi.org/project/antwire/",
-        "pubDate": "Thu, 31 Dec 2026 23:07:23 GMT",
-        "title": "antwire added to PyPI"
+        "author": "vlad.emelianov.nz@gmail.com",
+        "description": "Type annotations for aiobotocore OpenSearchMemory 3.11.0 service generated with mypy-boto3-builder 8.12.0",
+        "guid": "https://pypi.org/project/types-aiobotocore-opensearchmemory/",
+        "link": "https://pypi.org/project/types-aiobotocore-opensearchmemory/",
+        "pubDate": "Fri, 01 Jan 2027 05:52:42 GMT",
+        "title": "types-aiobotocore-opensearchmemory added to PyPI"
       },
       "source": "pypi",
-      "summary": "AntWire: Epistemic Wire Protocol & Total Policy DSL — Root-CA attested Ed25519, E2E X25519/AES-256-GCM, cross-family & source independence, stagnation guard, and EU AI Act traceability for multi-model AI.",
-      "title": "antwire",
-      "url": "https://pypi.org/project/antwire/"
+      "summary": "Type annotations for aiobotocore OpenSearchMemory 3.11.0 service generated with mypy-boto3-builder 8.12.0",
+      "title": "types-aiobotocore-opensearchmemory",
+      "url": "https://pypi.org/project/types-aiobotocore-opensearchmemory/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:bearing-register",
+      "id": "pypi:engpilot-mcp-server",
       "metadata": {
-        "package_name": "bearing-register"
+        "package_name": "engpilot-mcp-server"
       },
-      "published_at": "Thu, 31 Dec 2026 23:06:11 GMT",
+      "published_at": "Fri, 01 Jan 2027 05:52:22 GMT",
       "raw": {
-        "description": "Open-source, GRC-as-code risk register",
-        "guid": "https://pypi.org/project/bearing-register/",
-        "link": "https://pypi.org/project/bearing-register/",
-        "pubDate": "Thu, 31 Dec 2026 23:06:11 GMT",
-        "title": "bearing-register added to PyPI"
+        "author": "sagarsamanta8261@gmail.com",
+        "description": "Universal Software Engineering Intelligence and Workflow Engine",
+        "guid": "https://pypi.org/project/engpilot-mcp-server/",
+        "link": "https://pypi.org/project/engpilot-mcp-server/",
+        "pubDate": "Fri, 01 Jan 2027 05:52:22 GMT",
+        "title": "engpilot-mcp-server added to PyPI"
       },
       "source": "pypi",
-      "summary": "Open-source, GRC-as-code risk register",
-      "title": "bearing-register",
-      "url": "https://pypi.org/project/bearing-register/"
+      "summary": "Universal Software Engineering Intelligence and Workflow Engine",
+      "title": "engpilot-mcp-server",
+      "url": "https://pypi.org/project/engpilot-mcp-server/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:openteam",
+      "id": "pypi:checkov-mcp",
       "metadata": {
-        "package_name": "openteam"
+        "package_name": "checkov-mcp"
       },
-      "published_at": "Thu, 31 Dec 2026 23:05:44 GMT",
+      "published_at": "Fri, 01 Jan 2027 05:51:13 GMT",
       "raw": {
-        "description": "Your human and AI team: Claude Code, Codex, Antigravity and other agents work together on your project, with the subscriptions you have.",
-        "guid": "https://pypi.org/project/openteam/",
-        "link": "https://pypi.org/project/openteam/",
-        "pubDate": "Thu, 31 Dec 2026 23:05:44 GMT",
-        "title": "openteam added to PyPI"
+        "description": "Zero-dependency MCP server for Checkov IaC security scanning (Terraform, K8s, Docker).",
+        "guid": "https://pypi.org/project/checkov-mcp/",
+        "link": "https://pypi.org/project/checkov-mcp/",
+        "pubDate": "Fri, 01 Jan 2027 05:51:13 GMT",
+        "title": "checkov-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Your human and AI team: Claude Code, Codex, Antigravity and other agents work together on your project, with the subscriptions you have.",
-      "title": "openteam",
-      "url": "https://pypi.org/project/openteam/"
+      "summary": "Zero-dependency MCP server for Checkov IaC security scanning (Terraform, K8s, Docker).",
+      "title": "checkov-mcp",
+      "url": "https://pypi.org/project/checkov-mcp/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:brestur",
+      "id": "pypi:types-aiobotocore-elb-proxy",
       "metadata": {
-        "package_name": "brestur"
+        "package_name": "types-aiobotocore-elb-proxy"
       },
-      "published_at": "Thu, 31 Dec 2026 22:53:22 GMT",
+      "published_at": "Fri, 01 Jan 2027 05:50:03 GMT",
       "raw": {
-        "description": "A Python-scriptable load testing tool (Go binary wrapper)",
-        "guid": "https://pypi.org/project/brestur/",
-        "link": "https://pypi.org/project/brestur/",
-        "pubDate": "Thu, 31 Dec 2026 22:53:22 GMT",
-        "title": "brestur added to PyPI"
+        "author": "vlad.emelianov.nz@gmail.com",
+        "description": "Type annotations for aiobotocore ELBProxy 3.11.0 service generated with mypy-boto3-builder 8.12.0",
+        "guid": "https://pypi.org/project/types-aiobotocore-elb-proxy/",
+        "link": "https://pypi.org/project/types-aiobotocore-elb-proxy/",
+        "pubDate": "Fri, 01 Jan 2027 05:50:03 GMT",
+        "title": "types-aiobotocore-elb-proxy added to PyPI"
       },
       "source": "pypi",
-      "summary": "A Python-scriptable load testing tool (Go binary wrapper)",
-      "title": "brestur",
-      "url": "https://pypi.org/project/brestur/"
+      "summary": "Type annotations for aiobotocore ELBProxy 3.11.0 service generated with mypy-boto3-builder 8.12.0",
+      "title": "types-aiobotocore-elb-proxy",
+      "url": "https://pypi.org/project/types-aiobotocore-elb-proxy/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:jax-llvm",
+      "id": "pypi:gitleaks-mcp",
       "metadata": {
-        "package_name": "jax-llvm"
+        "package_name": "gitleaks-mcp"
       },
-      "published_at": "Thu, 31 Dec 2026 22:53:00 GMT",
+      "published_at": "Fri, 01 Jan 2027 05:50:01 GMT",
       "raw": {
-        "description": "Compiles the programs of JAX for CPUs with LLVM and divides their loops among threads",
-        "guid": "https://pypi.org/project/jax-llvm/",
-        "link": "https://pypi.org/project/jax-llvm/",
-        "pubDate": "Thu, 31 Dec 2026 22:53:00 GMT",
-        "title": "jax-llvm added to PyPI"
+        "description": "Zero-dependency MCP server for Gitleaks secret and credential scanning in repos.",
+        "guid": "https://pypi.org/project/gitleaks-mcp/",
+        "link": "https://pypi.org/project/gitleaks-mcp/",
+        "pubDate": "Fri, 01 Jan 2027 05:50:01 GMT",
+        "title": "gitleaks-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Compiles the programs of JAX for CPUs with LLVM and divides their loops among threads",
-      "title": "jax-llvm",
-      "url": "https://pypi.org/project/jax-llvm/"
+      "summary": "Zero-dependency MCP server for Gitleaks secret and credential scanning in repos.",
+      "title": "gitleaks-mcp",
+      "url": "https://pypi.org/project/gitleaks-mcp/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:syllabundle",
+      "id": "pypi:katana-mcp",
       "metadata": {
-        "package_name": "syllabundle"
+        "package_name": "katana-mcp"
       },
-      "published_at": "Thu, 31 Dec 2026 22:50:29 GMT",
+      "published_at": "Fri, 01 Jan 2027 05:50:00 GMT",
       "raw": {
-        "description": "Your Columbia CourseWorks (Canvas) courses as tidy folders, with one list of what is due next",
-        "guid": "https://pypi.org/project/syllabundle/",
-        "link": "https://pypi.org/project/syllabundle/",
-        "pubDate": "Thu, 31 Dec 2026 22:50:29 GMT",
-        "title": "syllabundle added to PyPI"
+        "description": "Zero-dependency MCP server for ProjectDiscovery Katana web crawling and endpoints.",
+        "guid": "https://pypi.org/project/katana-mcp/",
+        "link": "https://pypi.org/project/katana-mcp/",
+        "pubDate": "Fri, 01 Jan 2027 05:50:00 GMT",
+        "title": "katana-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Your Columbia CourseWorks (Canvas) courses as tidy folders, with one list of what is due next",
-      "title": "syllabundle",
-      "url": "https://pypi.org/project/syllabundle/"
+      "summary": "Zero-dependency MCP server for ProjectDiscovery Katana web crawling and endpoints.",
+      "title": "katana-mcp",
+      "url": "https://pypi.org/project/katana-mcp/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:astrea-hx",
+      "id": "pypi:types-aiobotocore-credentialbroker-control",
       "metadata": {
-        "package_name": "astrea-hx"
+        "package_name": "types-aiobotocore-credentialbroker-control"
       },
-      "published_at": "Thu, 31 Dec 2026 22:49:46 GMT",
+      "published_at": "Fri, 01 Jan 2027 05:50:00 GMT",
       "raw": {
-        "description": "Astrea — strict and fast HTML templating engine for Python",
-        "guid": "https://pypi.org/project/astrea-hx/",
-        "link": "https://pypi.org/project/astrea-hx/",
-        "pubDate": "Thu, 31 Dec 2026 22:49:46 GMT",
-        "title": "astrea-hx added to PyPI"
+        "author": "vlad.emelianov.nz@gmail.com",
+        "description": "Type annotations for aiobotocore CredentialBrokerControl 3.11.0 service generated with mypy-boto3-builder 8.12.0",
+        "guid": "https://pypi.org/project/types-aiobotocore-credentialbroker-control/",
+        "link": "https://pypi.org/project/types-aiobotocore-credentialbroker-control/",
+        "pubDate": "Fri, 01 Jan 2027 05:50:00 GMT",
+        "title": "types-aiobotocore-credentialbroker-control added to PyPI"
       },
       "source": "pypi",
-      "summary": "Astrea — strict and fast HTML templating engine for Python",
-      "title": "astrea-hx",
-      "url": "https://pypi.org/project/astrea-hx/"
+      "summary": "Type annotations for aiobotocore CredentialBrokerControl 3.11.0 service generated with mypy-boto3-builder 8.12.0",
+      "title": "types-aiobotocore-credentialbroker-control",
+      "url": "https://pypi.org/project/types-aiobotocore-credentialbroker-control/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:jamie-swarm",
+      "id": "pypi:types-aiobotocore-credentialbroker",
       "metadata": {
-        "package_name": "jamie-swarm"
+        "package_name": "types-aiobotocore-credentialbroker"
       },
-      "published_at": "Thu, 31 Dec 2026 22:48:37 GMT",
+      "published_at": "Fri, 01 Jan 2027 05:50:00 GMT",
       "raw": {
-        "description": "Model-agnostic, closed-loop Active Defense & Hardening Swarm",
-        "guid": "https://pypi.org/project/jamie-swarm/",
-        "link": "https://pypi.org/project/jamie-swarm/",
-        "pubDate": "Thu, 31 Dec 2026 22:48:37 GMT",
-        "title": "jamie-swarm added to PyPI"
+        "author": "vlad.emelianov.nz@gmail.com",
+        "description": "Type annotations for aiobotocore CredentialBroker 3.11.0 service generated with mypy-boto3-builder 8.12.0",
+        "guid": "https://pypi.org/project/types-aiobotocore-credentialbroker/",
+        "link": "https://pypi.org/project/types-aiobotocore-credentialbroker/",
+        "pubDate": "Fri, 01 Jan 2027 05:50:00 GMT",
+        "title": "types-aiobotocore-credentialbroker added to PyPI"
       },
       "source": "pypi",
-      "summary": "Model-agnostic, closed-loop Active Defense & Hardening Swarm",
-      "title": "jamie-swarm",
-      "url": "https://pypi.org/project/jamie-swarm/"
+      "summary": "Type annotations for aiobotocore CredentialBroker 3.11.0 service generated with mypy-boto3-builder 8.12.0",
+      "title": "types-aiobotocore-credentialbroker",
+      "url": "https://pypi.org/project/types-aiobotocore-credentialbroker/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:gw-mf-engine",
+      "id": "pypi:subfinder-mcp",
       "metadata": {
-        "package_name": "gw-mf-engine"
+        "package_name": "subfinder-mcp"
       },
-      "published_at": "Thu, 31 Dec 2026 22:47:50 GMT",
+      "published_at": "Fri, 01 Jan 2027 05:49:58 GMT",
       "raw": {
-        "description": "Multi-detector matched filtering for GWOSC strain with FFTW, AMD HIP or NVIDIA CUDA",
-        "guid": "https://pypi.org/project/gw-mf-engine/",
-        "link": "https://pypi.org/project/gw-mf-engine/",
-        "pubDate": "Thu, 31 Dec 2026 22:47:50 GMT",
-        "title": "gw-mf-engine added to PyPI"
+        "description": "Zero-dependency MCP server for ProjectDiscovery Subfinder subdomain discovery.",
+        "guid": "https://pypi.org/project/subfinder-mcp/",
+        "link": "https://pypi.org/project/subfinder-mcp/",
+        "pubDate": "Fri, 01 Jan 2027 05:49:58 GMT",
+        "title": "subfinder-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Multi-detector matched filtering for GWOSC strain with FFTW, AMD HIP or NVIDIA CUDA",
-      "title": "gw-mf-engine",
-      "url": "https://pypi.org/project/gw-mf-engine/"
+      "summary": "Zero-dependency MCP server for ProjectDiscovery Subfinder subdomain discovery.",
+      "title": "subfinder-mcp",
+      "url": "https://pypi.org/project/subfinder-mcp/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:stagerail",
+      "id": "pypi:loglo-fno",
       "metadata": {
-        "package_name": "stagerail"
+        "package_name": "loglo-fno"
       },
-      "published_at": "Thu, 31 Dec 2026 22:46:44 GMT",
+      "published_at": "Fri, 01 Jan 2027 05:49:26 GMT",
       "raw": {
-        "description": "Stage every ticket. Guard every transition. A configuration-driven agentic software factory orchestrator.",
-        "guid": "https://pypi.org/project/stagerail/",
-        "link": "https://pypi.org/project/stagerail/",
-        "pubDate": "Thu, 31 Dec 2026 22:46:44 GMT",
-        "title": "stagerail added to PyPI"
+        "description": "LOGLO-FNO: Efficient Learning of Local and Global Features in Fourier Neural Operators (TMLR 2025)",
+        "guid": "https://pypi.org/project/loglo-fno/",
+        "link": "https://pypi.org/project/loglo-fno/",
+        "pubDate": "Fri, 01 Jan 2027 05:49:26 GMT",
+        "title": "loglo-fno added to PyPI"
       },
       "source": "pypi",
-      "summary": "Stage every ticket. Guard every transition. A configuration-driven agentic software factory orchestrator.",
-      "title": "stagerail",
-      "url": "https://pypi.org/project/stagerail/"
+      "summary": "LOGLO-FNO: Efficient Learning of Local and Global Features in Fourier Neural Operators (TMLR 2025)",
+      "title": "loglo-fno",
+      "url": "https://pypi.org/project/loglo-fno/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:smolagents-chronovm",
+      "id": "pypi:kicad-waymark",
       "metadata": {
-        "package_name": "smolagents-chronovm"
+        "package_name": "kicad-waymark"
       },
-      "published_at": "Thu, 31 Dec 2026 22:44:43 GMT",
+      "published_at": "Fri, 01 Jan 2027 05:48:53 GMT",
       "raw": {
-        "author": "akul@medexfinance.com",
-        "description": "ChronoVM bare-metal Linux 6.12 KVM microVM RemotePythonExecutor & Tool for Hugging Face smolagents",
-        "guid": "https://pypi.org/project/smolagents-chronovm/",
-        "link": "https://pypi.org/project/smolagents-chronovm/",
-        "pubDate": "Thu, 31 Dec 2026 22:44:43 GMT",
-        "title": "smolagents-chronovm added to PyPI"
+        "description": "Lets an AI agent route copper on the board you have open in KiCad 10, while you watch (MCP server)",
+        "guid": "https://pypi.org/project/kicad-waymark/",
+        "link": "https://pypi.org/project/kicad-waymark/",
+        "pubDate": "Fri, 01 Jan 2027 05:48:53 GMT",
+        "title": "kicad-waymark added to PyPI"
       },
       "source": "pypi",
-      "summary": "ChronoVM bare-metal Linux 6.12 KVM microVM RemotePythonExecutor & Tool for Hugging Face smolagents",
-      "title": "smolagents-chronovm",
-      "url": "https://pypi.org/project/smolagents-chronovm/"
+      "summary": "Lets an AI agent route copper on the board you have open in KiCad 10, while you watch (MCP server)",
+      "title": "kicad-waymark",
+      "url": "https://pypi.org/project/kicad-waymark/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:unbuned",
+      "id": "pypi:rife-superboost-model-4-25",
       "metadata": {
-        "package_name": "unbuned"
+        "package_name": "rife-superboost-model-4-25"
       },
-      "published_at": "Thu, 31 Dec 2026 22:40:58 GMT",
+      "published_at": "Fri, 01 Jan 2027 05:48:36 GMT",
       "raw": {
-        "description": "Reverse the JavaScript inside Bun executables, Bun AOT builds, Electron apps and obfuscated scripts. Zero dependencies.",
-        "guid": "https://pypi.org/project/unbuned/",
-        "link": "https://pypi.org/project/unbuned/",
-        "pubDate": "Thu, 31 Dec 2026 22:40:58 GMT",
-        "title": "unbuned added to PyPI"
+        "description": "RIFE 4.25 standard ONNX graphs for RIFE-SuperBoost",
+        "guid": "https://pypi.org/project/rife-superboost-model-4-25/",
+        "link": "https://pypi.org/project/rife-superboost-model-4-25/",
+        "pubDate": "Fri, 01 Jan 2027 05:48:36 GMT",
+        "title": "rife-superboost-model-4-25 added to PyPI"
       },
       "source": "pypi",
-      "summary": "Reverse the JavaScript inside Bun executables, Bun AOT builds, Electron apps and obfuscated scripts. Zero dependencies.",
-      "title": "unbuned",
-      "url": "https://pypi.org/project/unbuned/"
+      "summary": "RIFE 4.25 standard ONNX graphs for RIFE-SuperBoost",
+      "title": "rife-superboost-model-4-25",
+      "url": "https://pypi.org/project/rife-superboost-model-4-25/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:crawlora-reverb",
+      "id": "pypi:eikomatrix",
       "metadata": {
-        "package_name": "crawlora-reverb"
+        "package_name": "eikomatrix"
       },
-      "published_at": "Thu, 31 Dec 2026 22:40:42 GMT",
+      "published_at": "Fri, 01 Jan 2027 05:44:29 GMT",
       "raw": {
-        "description": "Python client for Crawlora's hosted Reverb API. Access musical instrument listings, categories, shops, and price guides.",
-        "guid": "https://pypi.org/project/crawlora-reverb/",
-        "link": "https://pypi.org/project/crawlora-reverb/",
-        "pubDate": "Thu, 31 Dec 2026 22:40:42 GMT",
-        "title": "crawlora-reverb added to PyPI"
+        "author": "open.source@ribose.com",
+        "description": "Python bindings for eikomatrix: the Eikomatrix Matrix Symbol super-model",
+        "guid": "https://pypi.org/project/eikomatrix/",
+        "link": "https://pypi.org/project/eikomatrix/",
+        "pubDate": "Fri, 01 Jan 2027 05:44:29 GMT",
+        "title": "eikomatrix added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python client for Crawlora's hosted Reverb API. Access musical instrument listings, categories, shops, and price guides.",
-      "title": "crawlora-reverb",
-      "url": "https://pypi.org/project/crawlora-reverb/"
+      "summary": "Python bindings for eikomatrix: the Eikomatrix Matrix Symbol super-model",
+      "title": "eikomatrix",
+      "url": "https://pypi.org/project/eikomatrix/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:purpleguard",
+      "id": "pypi:claricle",
       "metadata": {
-        "package_name": "purpleguard"
+        "package_name": "claricle"
       },
-      "published_at": "Thu, 31 Dec 2026 22:37:39 GMT",
+      "published_at": "Fri, 01 Jan 2027 05:44:15 GMT",
       "raw": {
-        "description": "Local-first deterministic AppSec (7 engines: SAST, Secrets, IaC, SCA, DAST, IAST, Pentest) + model-agnostic code review.",
-        "guid": "https://pypi.org/project/purpleguard/",
-        "link": "https://pypi.org/project/purpleguard/",
-        "pubDate": "Thu, 31 Dec 2026 22:37:39 GMT",
-        "title": "purpleguard added to PyPI"
+        "author": "open.source@ribose.com",
+        "description": "Python bindings for claricle: conversion and conformance over the 17-format vector, raster and matrix hub",
+        "guid": "https://pypi.org/project/claricle/",
+        "link": "https://pypi.org/project/claricle/",
+        "pubDate": "Fri, 01 Jan 2027 05:44:15 GMT",
+        "title": "claricle added to PyPI"
       },
       "source": "pypi",
-      "summary": "Local-first deterministic AppSec (7 engines: SAST, Secrets, IaC, SCA, DAST, IAST, Pentest) + model-agnostic code review.",
-      "title": "purpleguard",
-      "url": "https://pypi.org/project/purpleguard/"
+      "summary": "Python bindings for claricle: conversion and conformance over the 17-format vector, raster and matrix hub",
+      "title": "claricle",
+      "url": "https://pypi.org/project/claricle/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:crewai-chronovm",
+      "id": "pypi:tenable-mcp",
       "metadata": {
-        "package_name": "crewai-chronovm"
+        "package_name": "tenable-mcp"
       },
-      "published_at": "Thu, 31 Dec 2026 22:33:13 GMT",
+      "published_at": "Fri, 01 Jan 2027 05:43:34 GMT",
       "raw": {
-        "author": "akul@medexfinance.com",
-        "description": "ChronoVM bare-metal Linux 6.12 KVM microVM sandbox tools for CrewAI agents & swarms",
-        "guid": "https://pypi.org/project/crewai-chronovm/",
-        "link": "https://pypi.org/project/crewai-chronovm/",
-        "pubDate": "Thu, 31 Dec 2026 22:33:13 GMT",
-        "title": "crewai-chronovm added to PyPI"
+        "description": "Token-efficient, zero-dependency MCP server for Tenable.io / Tenable Vulnerability Management.",
+        "guid": "https://pypi.org/project/tenable-mcp/",
+        "link": "https://pypi.org/project/tenable-mcp/",
+        "pubDate": "Fri, 01 Jan 2027 05:43:34 GMT",
+        "title": "tenable-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "ChronoVM bare-metal Linux 6.12 KVM microVM sandbox tools for CrewAI agents & swarms",
-      "title": "crewai-chronovm",
-      "url": "https://pypi.org/project/crewai-chronovm/"
+      "summary": "Token-efficient, zero-dependency MCP server for Tenable.io / Tenable Vulnerability Management.",
+      "title": "tenable-mcp",
+      "url": "https://pypi.org/project/tenable-mcp/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:orderbook-engine",
+      "id": "pypi:tailscale-mcp",
       "metadata": {
-        "package_name": "orderbook-engine"
+        "package_name": "tailscale-mcp"
       },
-      "published_at": "Thu, 31 Dec 2026 22:31:07 GMT",
+      "published_at": "Fri, 01 Jan 2027 05:43:21 GMT",
       "raw": {
-        "author": "syashwanth87@gmail.com",
-        "description": "Python bindings for orderBookEngine — high-performance NASDAQ ITCH protocol parser",
-        "guid": "https://pypi.org/project/orderbook-engine/",
-        "link": "https://pypi.org/project/orderbook-engine/",
-        "pubDate": "Thu, 31 Dec 2026 22:31:07 GMT",
-        "title": "orderbook-engine added to PyPI"
+        "description": "Token-efficient, zero-dependency MCP server for Tailscale tailnet devices, DNS, and ACLs.",
+        "guid": "https://pypi.org/project/tailscale-mcp/",
+        "link": "https://pypi.org/project/tailscale-mcp/",
+        "pubDate": "Fri, 01 Jan 2027 05:43:21 GMT",
+        "title": "tailscale-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python bindings for orderBookEngine — high-performance NASDAQ ITCH protocol parser",
-      "title": "orderbook-engine",
-      "url": "https://pypi.org/project/orderbook-engine/"
+      "summary": "Token-efficient, zero-dependency MCP server for Tailscale tailnet devices, DNS, and ACLs.",
+      "title": "tailscale-mcp",
+      "url": "https://pypi.org/project/tailscale-mcp/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:tiny-fts",
+      "id": "pypi:wazuh-mcp",
       "metadata": {
-        "package_name": "tiny-fts"
+        "package_name": "wazuh-mcp"
       },
-      "published_at": "Thu, 31 Dec 2026 22:30:00 GMT",
+      "published_at": "Fri, 01 Jan 2027 05:43:18 GMT",
       "raw": {
-        "description": "Add full text search to your Python project in three lines, without a server",
-        "guid": "https://pypi.org/project/tiny-fts/",
-        "link": "https://pypi.org/project/tiny-fts/",
-        "pubDate": "Thu, 31 Dec 2026 22:30:00 GMT",
-        "title": "tiny-fts added to PyPI"
+        "description": "Token-efficient, zero-dependency MCP server for Wazuh SIEM/XDR agents, alerts, and syscheck.",
+        "guid": "https://pypi.org/project/wazuh-mcp/",
+        "link": "https://pypi.org/project/wazuh-mcp/",
+        "pubDate": "Fri, 01 Jan 2027 05:43:18 GMT",
+        "title": "wazuh-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Add full text search to your Python project in three lines, without a server",
-      "title": "tiny-fts",
-      "url": "https://pypi.org/project/tiny-fts/"
+      "summary": "Token-efficient, zero-dependency MCP server for Wazuh SIEM/XDR agents, alerts, and syscheck.",
+      "title": "wazuh-mcp",
+      "url": "https://pypi.org/project/wazuh-mcp/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51141572",
+      "metadata": {
+        "author": "teleforce",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51141572",
+        "points": 10
+      },
+      "published_at": "2027-01-01T01:45:34Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "teleforce"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Database-Backed Durable <em>Python</em> Workflows"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/dbos-inc/dbos-transact-py"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_teleforce",
+          "story_51141572"
+        ],
+        "author": "teleforce",
+        "created_at": "2027-01-01T01:45:34Z",
+        "created_at_i": 1798767934,
+        "num_comments": 0,
+        "objectID": "51141572",
+        "points": 10,
+        "story_id": 51141572,
+        "title": "Database-Backed Durable Python Workflows",
+        "updated_at": "2027-01-01T04:33:23Z",
+        "url": "https://github.com/dbos-inc/dbos-transact-py"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Database-Backed Durable Python Workflows",
+      "url": "https://github.com/dbos-inc/dbos-transact-py"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51139502",
@@ -461,7 +520,7 @@
         "author": "theanonymousone",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=51139502",
-        "points": 1
+        "points": 2
       },
       "published_at": "2026-12-31T22:14:57Z",
       "raw": {
@@ -495,10 +554,10 @@
         "created_at_i": 1798755297,
         "num_comments": 0,
         "objectID": "51139502",
-        "points": 1,
+        "points": 2,
         "story_id": 51139502,
         "title": "TD4, a complete 4-bit computer with 16 bytes of memory and a Python compiler",
-        "updated_at": "2026-12-31T22:15:38Z",
+        "updated_at": "2027-01-01T01:50:09Z",
         "url": "https://haqr.eu/strange/td4/"
       },
       "source": "hackernews",
@@ -508,7 +567,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51135683",
@@ -516,7 +575,7 @@
         "author": "peter_d_sherman",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=51135683",
-        "points": 2
+        "points": 3
       },
       "published_at": "2026-12-31T17:16:46Z",
       "raw": {
@@ -550,10 +609,10 @@
         "created_at_i": 1798737406,
         "num_comments": 0,
         "objectID": "51135683",
-        "points": 2,
+        "points": 3,
         "story_id": 51135683,
         "title": "Taichi Lang – High-performance parallel programming in Python",
-        "updated_at": "2026-12-31T17:24:37Z",
+        "updated_at": "2027-01-01T01:55:09Z",
         "url": "https://www.taichi-lang.org/"
       },
       "source": "hackernews",
@@ -563,7 +622,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51134705",
@@ -625,7 +684,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51132438",
@@ -684,7 +743,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51131845",
@@ -742,7 +801,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51126369",
@@ -802,7 +861,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51124840",
@@ -860,7 +919,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51123407",
@@ -915,7 +974,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51121330",
@@ -973,7 +1032,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51120386",
@@ -1028,7 +1087,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51120078",
@@ -1087,7 +1146,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51119965",
@@ -1149,7 +1208,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51119807",
@@ -1205,7 +1264,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51118465",
@@ -1271,7 +1330,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51113952",
@@ -1329,7 +1388,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51112256",
@@ -1384,7 +1443,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51108917",
@@ -1449,7 +1508,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51105902",
@@ -1515,7 +1574,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:51102639",
@@ -1577,66 +1636,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
-        "status": "error"
-      },
-      "id": "hackernews:51102507",
-      "metadata": {
-        "author": "halcyon-past",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51102507",
-        "points": 1
-      },
-      "published_at": "2026-12-29T12:13:03Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "halcyon-past"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Show HN: Tldextract-rs – Zero-dependency Rust drop-in for <em>Python</em>'s tldextract"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/halcyon-past/tldextract-rs"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_halcyon-past",
-          "story_51102507",
-          "show_hn"
-        ],
-        "author": "halcyon-past",
-        "children": [
-          51102509
-        ],
-        "created_at": "2026-12-29T12:13:03Z",
-        "created_at_i": 1798546383,
-        "num_comments": 0,
-        "objectID": "51102507",
-        "points": 1,
-        "story_id": 51102507,
-        "title": "Show HN: Tldextract-rs – Zero-dependency Rust drop-in for Python's tldextract",
-        "updated_at": "2026-12-29T12:17:14Z",
-        "url": "https://github.com/halcyon-past/tldextract-rs"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: Tldextract-rs – Zero-dependency Rust drop-in for Python's tldextract",
-      "url": "https://github.com/halcyon-past/tldextract-rs"
-    },
-    {
-      "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/datamodel-code-generator",
@@ -1661,7 +1661,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/wemake-python-styleguide",
@@ -1686,7 +1686,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/setup-python",
@@ -1711,7 +1711,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/pypi-publish",
@@ -1736,7 +1736,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/skylos-python-sast-dead-code-detection-pr-gate",
@@ -1761,7 +1761,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/python-semantic-release",
@@ -1786,7 +1786,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/publish-test-results",
@@ -1811,7 +1811,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/python-poetry-action",
@@ -1836,7 +1836,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/pycharm-python-security-scanner",
@@ -1861,7 +1861,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/actions/ruff-action",
@@ -1886,7 +1886,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/travis-ci",
@@ -1912,7 +1912,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/django-doctor",
@@ -1938,7 +1938,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/metabob-app",
@@ -1964,7 +1964,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/pep-8-speaks",
@@ -1990,7 +1990,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/pullapprove",
@@ -2016,7 +2016,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/helipod-app",
@@ -2042,7 +2042,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/myget",
@@ -2068,7 +2068,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/codeflash-ai",
@@ -2094,7 +2094,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/watchman-pypi",
@@ -2120,7 +2120,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 54 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "github-marketplace:/marketplace/apps/bemu-chat",
@@ -2145,7 +2145,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2026-12-31T23:22:03.132149+00:00",
+  "generated_at": "2027-01-01T06:04:39.806510+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
