@@ -12,448 +12,617 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:karakuri-bot",
+      "id": "pypi:mailslit",
       "metadata": {
-        "package_name": "karakuri-bot"
+        "package_name": "mailslit"
       },
-      "published_at": "Fri, 01 Jan 2027 05:56:28 GMT",
+      "published_at": "Fri, 01 Jan 2027 14:51:19 GMT",
       "raw": {
-        "description": "Write bots for karakuri, in Python",
-        "guid": "https://pypi.org/project/karakuri-bot/",
-        "link": "https://pypi.org/project/karakuri-bot/",
-        "pubDate": "Fri, 01 Jan 2027 05:56:28 GMT",
-        "title": "karakuri-bot added to PyPI"
+        "description": "Reads Outlook .msg files: the reading API of extract-msg on a core written in Rust, with no Python dependencies",
+        "guid": "https://pypi.org/project/mailslit/",
+        "link": "https://pypi.org/project/mailslit/",
+        "pubDate": "Fri, 01 Jan 2027 14:51:19 GMT",
+        "title": "mailslit added to PyPI"
       },
       "source": "pypi",
-      "summary": "Write bots for karakuri, in Python",
-      "title": "karakuri-bot",
-      "url": "https://pypi.org/project/karakuri-bot/"
+      "summary": "Reads Outlook .msg files: the reading API of extract-msg on a core written in Rust, with no Python dependencies",
+      "title": "mailslit",
+      "url": "https://pypi.org/project/mailslit/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:nomos-mcp",
+      "id": "pypi:tabulex-ai",
       "metadata": {
-        "package_name": "nomos-mcp"
+        "package_name": "tabulex-ai"
       },
-      "published_at": "Fri, 01 Jan 2027 05:54:39 GMT",
+      "published_at": "Fri, 01 Jan 2027 14:45:36 GMT",
       "raw": {
-        "author": "zhaoxinghua07@126.com",
-        "description": "Name-reservation placeholder for the planned nomos-mcp stdio adapter (not yet functional).",
-        "guid": "https://pypi.org/project/nomos-mcp/",
-        "link": "https://pypi.org/project/nomos-mcp/",
-        "pubDate": "Fri, 01 Jan 2027 05:54:39 GMT",
-        "title": "nomos-mcp added to PyPI"
+        "description": "Keep project decisions in Git and hand current rules and observed changes to AI agents.",
+        "guid": "https://pypi.org/project/tabulex-ai/",
+        "link": "https://pypi.org/project/tabulex-ai/",
+        "pubDate": "Fri, 01 Jan 2027 14:45:36 GMT",
+        "title": "tabulex-ai added to PyPI"
       },
       "source": "pypi",
-      "summary": "Name-reservation placeholder for the planned nomos-mcp stdio adapter (not yet functional).",
-      "title": "nomos-mcp",
-      "url": "https://pypi.org/project/nomos-mcp/"
+      "summary": "Keep project decisions in Git and hand current rules and observed changes to AI agents.",
+      "title": "tabulex-ai",
+      "url": "https://pypi.org/project/tabulex-ai/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:contextvoyage",
+      "id": "pypi:shuji-engine",
       "metadata": {
-        "package_name": "contextvoyage"
+        "package_name": "shuji-engine"
       },
-      "published_at": "Fri, 01 Jan 2027 05:54:15 GMT",
+      "published_at": "Fri, 01 Jan 2027 14:45:09 GMT",
       "raw": {
-        "description": "Local-first codebase context engine for developers and coding agents",
-        "guid": "https://pypi.org/project/contextvoyage/",
-        "link": "https://pypi.org/project/contextvoyage/",
-        "pubDate": "Fri, 01 Jan 2027 05:54:15 GMT",
-        "title": "contextvoyage added to PyPI"
+        "description": "枢机：外置推理引擎的最小总装件——统一契约、上下文信封、只认落盘证据的验收、带支撑追踪的失败回炉",
+        "guid": "https://pypi.org/project/shuji-engine/",
+        "link": "https://pypi.org/project/shuji-engine/",
+        "pubDate": "Fri, 01 Jan 2027 14:45:09 GMT",
+        "title": "shuji-engine added to PyPI"
       },
       "source": "pypi",
-      "summary": "Local-first codebase context engine for developers and coding agents",
-      "title": "contextvoyage",
-      "url": "https://pypi.org/project/contextvoyage/"
+      "summary": "枢机：外置推理引擎的最小总装件——统一契约、上下文信封、只认落盘证据的验收、带支撑追踪的失败回炉",
+      "title": "shuji-engine",
+      "url": "https://pypi.org/project/shuji-engine/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:types-aiobotocore-opensearchmemory",
+      "id": "pypi:lh-utilities",
       "metadata": {
-        "package_name": "types-aiobotocore-opensearchmemory"
+        "package_name": "lh-utilities"
       },
-      "published_at": "Fri, 01 Jan 2027 05:52:42 GMT",
+      "published_at": "Fri, 01 Jan 2027 14:44:09 GMT",
       "raw": {
-        "author": "vlad.emelianov.nz@gmail.com",
-        "description": "Type annotations for aiobotocore OpenSearchMemory 3.11.0 service generated with mypy-boto3-builder 8.12.0",
-        "guid": "https://pypi.org/project/types-aiobotocore-opensearchmemory/",
-        "link": "https://pypi.org/project/types-aiobotocore-opensearchmemory/",
-        "pubDate": "Fri, 01 Jan 2027 05:52:42 GMT",
-        "title": "types-aiobotocore-opensearchmemory added to PyPI"
+        "description": "None",
+        "guid": "https://pypi.org/project/lh-utilities/",
+        "link": "https://pypi.org/project/lh-utilities/",
+        "pubDate": "Fri, 01 Jan 2027 14:44:09 GMT",
+        "title": "LH-Utilities added to PyPI"
       },
       "source": "pypi",
-      "summary": "Type annotations for aiobotocore OpenSearchMemory 3.11.0 service generated with mypy-boto3-builder 8.12.0",
-      "title": "types-aiobotocore-opensearchmemory",
-      "url": "https://pypi.org/project/types-aiobotocore-opensearchmemory/"
+      "summary": "None",
+      "title": "lh-utilities",
+      "url": "https://pypi.org/project/lh-utilities/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:engpilot-mcp-server",
+      "id": "pypi:siltpm",
       "metadata": {
-        "package_name": "engpilot-mcp-server"
+        "package_name": "siltpm"
       },
-      "published_at": "Fri, 01 Jan 2027 05:52:22 GMT",
+      "published_at": "Fri, 01 Jan 2027 14:42:22 GMT",
       "raw": {
-        "author": "sagarsamanta8261@gmail.com",
-        "description": "Universal Software Engineering Intelligence and Workflow Engine",
-        "guid": "https://pypi.org/project/engpilot-mcp-server/",
-        "link": "https://pypi.org/project/engpilot-mcp-server/",
-        "pubDate": "Fri, 01 Jan 2027 05:52:22 GMT",
-        "title": "engpilot-mcp-server added to PyPI"
+        "description": "Silt (CLI: siltpm) — local-first terminal project manager with agent-native snapshot VCS, MCP, and optional team sync",
+        "guid": "https://pypi.org/project/siltpm/",
+        "link": "https://pypi.org/project/siltpm/",
+        "pubDate": "Fri, 01 Jan 2027 14:42:22 GMT",
+        "title": "siltpm added to PyPI"
       },
       "source": "pypi",
-      "summary": "Universal Software Engineering Intelligence and Workflow Engine",
-      "title": "engpilot-mcp-server",
-      "url": "https://pypi.org/project/engpilot-mcp-server/"
+      "summary": "Silt (CLI: siltpm) — local-first terminal project manager with agent-native snapshot VCS, MCP, and optional team sync",
+      "title": "siltpm",
+      "url": "https://pypi.org/project/siltpm/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:checkov-mcp",
+      "id": "pypi:otagent",
       "metadata": {
-        "package_name": "checkov-mcp"
+        "package_name": "otagent"
       },
-      "published_at": "Fri, 01 Jan 2027 05:51:13 GMT",
+      "published_at": "Fri, 01 Jan 2027 14:40:37 GMT",
       "raw": {
-        "description": "Zero-dependency MCP server for Checkov IaC security scanning (Terraform, K8s, Docker).",
-        "guid": "https://pypi.org/project/checkov-mcp/",
-        "link": "https://pypi.org/project/checkov-mcp/",
-        "pubDate": "Fri, 01 Jan 2027 05:51:13 GMT",
-        "title": "checkov-mcp added to PyPI"
+        "description": "Agent-friendly CLI for industrial protocols (Modbus, OPC UA, BACnet, S7). Stable JSON output, read-only by default, MCP-ready.",
+        "guid": "https://pypi.org/project/otagent/",
+        "link": "https://pypi.org/project/otagent/",
+        "pubDate": "Fri, 01 Jan 2027 14:40:37 GMT",
+        "title": "otagent added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency MCP server for Checkov IaC security scanning (Terraform, K8s, Docker).",
-      "title": "checkov-mcp",
-      "url": "https://pypi.org/project/checkov-mcp/"
+      "summary": "Agent-friendly CLI for industrial protocols (Modbus, OPC UA, BACnet, S7). Stable JSON output, read-only by default, MCP-ready.",
+      "title": "otagent",
+      "url": "https://pypi.org/project/otagent/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:types-aiobotocore-elb-proxy",
+      "id": "pypi:django-anymail-galantis-engine",
       "metadata": {
-        "package_name": "types-aiobotocore-elb-proxy"
+        "package_name": "django-anymail-galantis-engine"
       },
-      "published_at": "Fri, 01 Jan 2027 05:50:03 GMT",
+      "published_at": "Fri, 01 Jan 2027 14:39:17 GMT",
       "raw": {
-        "author": "vlad.emelianov.nz@gmail.com",
-        "description": "Type annotations for aiobotocore ELBProxy 3.11.0 service generated with mypy-boto3-builder 8.12.0",
-        "guid": "https://pypi.org/project/types-aiobotocore-elb-proxy/",
-        "link": "https://pypi.org/project/types-aiobotocore-elb-proxy/",
-        "pubDate": "Fri, 01 Jan 2027 05:50:03 GMT",
-        "title": "types-aiobotocore-elb-proxy added to PyPI"
+        "author": "support@galantis.com",
+        "description": "Send your Django email with Galantis Engine and keep Anymail: tags, metadata, templates, batch sending and signed webhooks.",
+        "guid": "https://pypi.org/project/django-anymail-galantis-engine/",
+        "link": "https://pypi.org/project/django-anymail-galantis-engine/",
+        "pubDate": "Fri, 01 Jan 2027 14:39:17 GMT",
+        "title": "django-anymail-galantis-engine added to PyPI"
       },
       "source": "pypi",
-      "summary": "Type annotations for aiobotocore ELBProxy 3.11.0 service generated with mypy-boto3-builder 8.12.0",
-      "title": "types-aiobotocore-elb-proxy",
-      "url": "https://pypi.org/project/types-aiobotocore-elb-proxy/"
+      "summary": "Send your Django email with Galantis Engine and keep Anymail: tags, metadata, templates, batch sending and signed webhooks.",
+      "title": "django-anymail-galantis-engine",
+      "url": "https://pypi.org/project/django-anymail-galantis-engine/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:gitleaks-mcp",
+      "id": "pypi:galantis",
       "metadata": {
-        "package_name": "gitleaks-mcp"
+        "package_name": "galantis"
       },
-      "published_at": "Fri, 01 Jan 2027 05:50:01 GMT",
+      "published_at": "Fri, 01 Jan 2027 14:39:16 GMT",
       "raw": {
-        "description": "Zero-dependency MCP server for Gitleaks secret and credential scanning in repos.",
-        "guid": "https://pypi.org/project/gitleaks-mcp/",
-        "link": "https://pypi.org/project/gitleaks-mcp/",
-        "pubDate": "Fri, 01 Jan 2027 05:50:01 GMT",
-        "title": "gitleaks-mcp added to PyPI"
+        "description": "Send email and WhatsApp messages with one API. The Python package of Galantis Engine.",
+        "guid": "https://pypi.org/project/galantis/",
+        "link": "https://pypi.org/project/galantis/",
+        "pubDate": "Fri, 01 Jan 2027 14:39:16 GMT",
+        "title": "galantis added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency MCP server for Gitleaks secret and credential scanning in repos.",
-      "title": "gitleaks-mcp",
-      "url": "https://pypi.org/project/gitleaks-mcp/"
+      "summary": "Send email and WhatsApp messages with one API. The Python package of Galantis Engine.",
+      "title": "galantis",
+      "url": "https://pypi.org/project/galantis/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:katana-mcp",
+      "id": "pypi:flaxsegment",
       "metadata": {
-        "package_name": "katana-mcp"
+        "package_name": "flaxsegment"
       },
-      "published_at": "Fri, 01 Jan 2027 05:50:00 GMT",
+      "published_at": "Fri, 01 Jan 2027 14:39:05 GMT",
       "raw": {
-        "description": "Zero-dependency MCP server for ProjectDiscovery Katana web crawling and endpoints.",
-        "guid": "https://pypi.org/project/katana-mcp/",
-        "link": "https://pypi.org/project/katana-mcp/",
-        "pubDate": "Fri, 01 Jan 2027 05:50:00 GMT",
-        "title": "katana-mcp added to PyPI"
+        "author": "quanw@google.com",
+        "description": "Apache-2.0 neural speaker segmentation, VAD, OSD, and speaker change detection (SCD) framework in JAX/Flax with zero-JAX ONNX and standalone PyTorch inference.",
+        "guid": "https://pypi.org/project/flaxsegment/",
+        "link": "https://pypi.org/project/flaxsegment/",
+        "pubDate": "Fri, 01 Jan 2027 14:39:05 GMT",
+        "title": "flaxsegment added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency MCP server for ProjectDiscovery Katana web crawling and endpoints.",
-      "title": "katana-mcp",
-      "url": "https://pypi.org/project/katana-mcp/"
+      "summary": "Apache-2.0 neural speaker segmentation, VAD, OSD, and speaker change detection (SCD) framework in JAX/Flax with zero-JAX ONNX and standalone PyTorch inference.",
+      "title": "flaxsegment",
+      "url": "https://pypi.org/project/flaxsegment/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:types-aiobotocore-credentialbroker-control",
+      "id": "pypi:discordpy-voice-command",
       "metadata": {
-        "package_name": "types-aiobotocore-credentialbroker-control"
+        "package_name": "discordpy-voice-command"
       },
-      "published_at": "Fri, 01 Jan 2027 05:50:00 GMT",
+      "published_at": "Fri, 01 Jan 2027 14:34:19 GMT",
       "raw": {
-        "author": "vlad.emelianov.nz@gmail.com",
-        "description": "Type annotations for aiobotocore CredentialBrokerControl 3.11.0 service generated with mypy-boto3-builder 8.12.0",
-        "guid": "https://pypi.org/project/types-aiobotocore-credentialbroker-control/",
-        "link": "https://pypi.org/project/types-aiobotocore-credentialbroker-control/",
-        "pubDate": "Fri, 01 Jan 2027 05:50:00 GMT",
-        "title": "types-aiobotocore-credentialbroker-control added to PyPI"
+        "author": "pawankumar@its2pawan.online",
+        "description": "Real-time Discord.py voice commands using Telegram TinyASR - Hindi Hinglish English",
+        "guid": "https://pypi.org/project/discordpy-voice-command/",
+        "link": "https://pypi.org/project/discordpy-voice-command/",
+        "pubDate": "Fri, 01 Jan 2027 14:34:19 GMT",
+        "title": "discordpy-voice-command added to PyPI"
       },
       "source": "pypi",
-      "summary": "Type annotations for aiobotocore CredentialBrokerControl 3.11.0 service generated with mypy-boto3-builder 8.12.0",
-      "title": "types-aiobotocore-credentialbroker-control",
-      "url": "https://pypi.org/project/types-aiobotocore-credentialbroker-control/"
+      "summary": "Real-time Discord.py voice commands using Telegram TinyASR - Hindi Hinglish English",
+      "title": "discordpy-voice-command",
+      "url": "https://pypi.org/project/discordpy-voice-command/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:types-aiobotocore-credentialbroker",
+      "id": "pypi:pytest-homeassistant-app",
       "metadata": {
-        "package_name": "types-aiobotocore-credentialbroker"
+        "package_name": "pytest-homeassistant-app"
       },
-      "published_at": "Fri, 01 Jan 2027 05:50:00 GMT",
+      "published_at": "Fri, 01 Jan 2027 14:34:10 GMT",
       "raw": {
-        "author": "vlad.emelianov.nz@gmail.com",
-        "description": "Type annotations for aiobotocore CredentialBroker 3.11.0 service generated with mypy-boto3-builder 8.12.0",
-        "guid": "https://pypi.org/project/types-aiobotocore-credentialbroker/",
-        "link": "https://pypi.org/project/types-aiobotocore-credentialbroker/",
-        "pubDate": "Fri, 01 Jan 2027 05:50:00 GMT",
-        "title": "types-aiobotocore-credentialbroker added to PyPI"
+        "author": "opensource@frenck.dev",
+        "description": "Test Home Assistant Apps with pytest",
+        "guid": "https://pypi.org/project/pytest-homeassistant-app/",
+        "link": "https://pypi.org/project/pytest-homeassistant-app/",
+        "pubDate": "Fri, 01 Jan 2027 14:34:10 GMT",
+        "title": "pytest-homeassistant-app added to PyPI"
       },
       "source": "pypi",
-      "summary": "Type annotations for aiobotocore CredentialBroker 3.11.0 service generated with mypy-boto3-builder 8.12.0",
-      "title": "types-aiobotocore-credentialbroker",
-      "url": "https://pypi.org/project/types-aiobotocore-credentialbroker/"
+      "summary": "Test Home Assistant Apps with pytest",
+      "title": "pytest-homeassistant-app",
+      "url": "https://pypi.org/project/pytest-homeassistant-app/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:subfinder-mcp",
+      "id": "pypi:cellstine",
       "metadata": {
-        "package_name": "subfinder-mcp"
+        "package_name": "cellstine"
       },
-      "published_at": "Fri, 01 Jan 2027 05:49:58 GMT",
+      "published_at": "Fri, 01 Jan 2027 14:33:42 GMT",
       "raw": {
-        "description": "Zero-dependency MCP server for ProjectDiscovery Subfinder subdomain discovery.",
-        "guid": "https://pypi.org/project/subfinder-mcp/",
-        "link": "https://pypi.org/project/subfinder-mcp/",
-        "pubDate": "Fri, 01 Jan 2027 05:49:58 GMT",
-        "title": "subfinder-mcp added to PyPI"
+        "description": "Commensurate moire cells, surfaces, interfaces, adsorbates and point defects for first-principles calculations",
+        "guid": "https://pypi.org/project/cellstine/",
+        "link": "https://pypi.org/project/cellstine/",
+        "pubDate": "Fri, 01 Jan 2027 14:33:42 GMT",
+        "title": "cellstine added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency MCP server for ProjectDiscovery Subfinder subdomain discovery.",
-      "title": "subfinder-mcp",
-      "url": "https://pypi.org/project/subfinder-mcp/"
+      "summary": "Commensurate moire cells, surfaces, interfaces, adsorbates and point defects for first-principles calculations",
+      "title": "cellstine",
+      "url": "https://pypi.org/project/cellstine/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:loglo-fno",
+      "id": "pypi:kodser-doc-parser",
       "metadata": {
-        "package_name": "loglo-fno"
+        "package_name": "kodser-doc-parser"
       },
-      "published_at": "Fri, 01 Jan 2027 05:49:26 GMT",
+      "published_at": "Fri, 01 Jan 2027 14:31:20 GMT",
       "raw": {
-        "description": "LOGLO-FNO: Efficient Learning of Local and Global Features in Fourier Neural Operators (TMLR 2025)",
-        "guid": "https://pypi.org/project/loglo-fno/",
-        "link": "https://pypi.org/project/loglo-fno/",
-        "pubDate": "Fri, 01 Jan 2027 05:49:26 GMT",
-        "title": "loglo-fno added to PyPI"
+        "description": "Deterministic tag-based document retrieval service",
+        "guid": "https://pypi.org/project/kodser-doc-parser/",
+        "link": "https://pypi.org/project/kodser-doc-parser/",
+        "pubDate": "Fri, 01 Jan 2027 14:31:20 GMT",
+        "title": "kodser-doc-parser added to PyPI"
       },
       "source": "pypi",
-      "summary": "LOGLO-FNO: Efficient Learning of Local and Global Features in Fourier Neural Operators (TMLR 2025)",
-      "title": "loglo-fno",
-      "url": "https://pypi.org/project/loglo-fno/"
+      "summary": "Deterministic tag-based document retrieval service",
+      "title": "kodser-doc-parser",
+      "url": "https://pypi.org/project/kodser-doc-parser/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:kicad-waymark",
+      "id": "pypi:tierdock",
       "metadata": {
-        "package_name": "kicad-waymark"
+        "package_name": "tierdock"
       },
-      "published_at": "Fri, 01 Jan 2027 05:48:53 GMT",
+      "published_at": "Fri, 01 Jan 2027 14:31:10 GMT",
       "raw": {
-        "description": "Lets an AI agent route copper on the board you have open in KiCad 10, while you watch (MCP server)",
-        "guid": "https://pypi.org/project/kicad-waymark/",
-        "link": "https://pypi.org/project/kicad-waymark/",
-        "pubDate": "Fri, 01 Jan 2027 05:48:53 GMT",
-        "title": "kicad-waymark added to PyPI"
+        "description": "Server-side Python SDK for TierDock checkout, subscriptions, entitlements and usage.",
+        "guid": "https://pypi.org/project/tierdock/",
+        "link": "https://pypi.org/project/tierdock/",
+        "pubDate": "Fri, 01 Jan 2027 14:31:10 GMT",
+        "title": "tierdock added to PyPI"
       },
       "source": "pypi",
-      "summary": "Lets an AI agent route copper on the board you have open in KiCad 10, while you watch (MCP server)",
-      "title": "kicad-waymark",
-      "url": "https://pypi.org/project/kicad-waymark/"
+      "summary": "Server-side Python SDK for TierDock checkout, subscriptions, entitlements and usage.",
+      "title": "tierdock",
+      "url": "https://pypi.org/project/tierdock/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:rife-superboost-model-4-25",
+      "id": "pypi:witt",
       "metadata": {
-        "package_name": "rife-superboost-model-4-25"
+        "package_name": "witt"
       },
-      "published_at": "Fri, 01 Jan 2027 05:48:36 GMT",
+      "published_at": "Fri, 01 Jan 2027 14:31:03 GMT",
       "raw": {
-        "description": "RIFE 4.25 standard ONNX graphs for RIFE-SuperBoost",
-        "guid": "https://pypi.org/project/rife-superboost-model-4-25/",
-        "link": "https://pypi.org/project/rife-superboost-model-4-25/",
-        "pubDate": "Fri, 01 Jan 2027 05:48:36 GMT",
-        "title": "rife-superboost-model-4-25 added to PyPI"
+        "description": "Wittgenstein: read, edit and differentiate the hidden states of language models, at engine speed",
+        "guid": "https://pypi.org/project/witt/",
+        "link": "https://pypi.org/project/witt/",
+        "pubDate": "Fri, 01 Jan 2027 14:31:03 GMT",
+        "title": "witt added to PyPI"
       },
       "source": "pypi",
-      "summary": "RIFE 4.25 standard ONNX graphs for RIFE-SuperBoost",
-      "title": "rife-superboost-model-4-25",
-      "url": "https://pypi.org/project/rife-superboost-model-4-25/"
+      "summary": "Wittgenstein: read, edit and differentiate the hidden states of language models, at engine speed",
+      "title": "witt",
+      "url": "https://pypi.org/project/witt/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:eikomatrix",
+      "id": "pypi:place-dr",
       "metadata": {
-        "package_name": "eikomatrix"
+        "package_name": "place-dr"
       },
-      "published_at": "Fri, 01 Jan 2027 05:44:29 GMT",
+      "published_at": "Fri, 01 Jan 2027 14:29:57 GMT",
       "raw": {
-        "author": "open.source@ribose.com",
-        "description": "Python bindings for eikomatrix: the Eikomatrix Matrix Symbol super-model",
-        "guid": "https://pypi.org/project/eikomatrix/",
-        "link": "https://pypi.org/project/eikomatrix/",
-        "pubDate": "Fri, 01 Jan 2027 05:44:29 GMT",
-        "title": "eikomatrix added to PyPI"
+        "author": "ddzhou@nus.edu.sg",
+        "description": "PLACE: a foundation model for dimension reduction",
+        "guid": "https://pypi.org/project/place-dr/",
+        "link": "https://pypi.org/project/place-dr/",
+        "pubDate": "Fri, 01 Jan 2027 14:29:57 GMT",
+        "title": "place-dr added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python bindings for eikomatrix: the Eikomatrix Matrix Symbol super-model",
-      "title": "eikomatrix",
-      "url": "https://pypi.org/project/eikomatrix/"
+      "summary": "PLACE: a foundation model for dimension reduction",
+      "title": "place-dr",
+      "url": "https://pypi.org/project/place-dr/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:claricle",
+      "id": "pypi:yarez",
       "metadata": {
-        "package_name": "claricle"
+        "package_name": "yarez"
       },
-      "published_at": "Fri, 01 Jan 2027 05:44:15 GMT",
+      "published_at": "Fri, 01 Jan 2027 14:29:25 GMT",
       "raw": {
-        "author": "open.source@ribose.com",
-        "description": "Python bindings for claricle: conversion and conformance over the 17-format vector, raster and matrix hub",
-        "guid": "https://pypi.org/project/claricle/",
-        "link": "https://pypi.org/project/claricle/",
-        "pubDate": "Fri, 01 Jan 2027 05:44:15 GMT",
-        "title": "claricle added to PyPI"
+        "description": "Probabilistic forecasting and failure risk for electrical machines (induction motor for now), in the spirit of foundation time-series models.",
+        "guid": "https://pypi.org/project/yarez/",
+        "link": "https://pypi.org/project/yarez/",
+        "pubDate": "Fri, 01 Jan 2027 14:29:25 GMT",
+        "title": "yarez added to PyPI"
       },
       "source": "pypi",
-      "summary": "Python bindings for claricle: conversion and conformance over the 17-format vector, raster and matrix hub",
-      "title": "claricle",
-      "url": "https://pypi.org/project/claricle/"
+      "summary": "Probabilistic forecasting and failure risk for electrical machines (induction motor for now), in the spirit of foundation time-series models.",
+      "title": "yarez",
+      "url": "https://pypi.org/project/yarez/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:tenable-mcp",
+      "id": "pypi:paperlens",
       "metadata": {
-        "package_name": "tenable-mcp"
+        "package_name": "paperlens"
       },
-      "published_at": "Fri, 01 Jan 2027 05:43:34 GMT",
+      "published_at": "Fri, 01 Jan 2027 14:27:15 GMT",
       "raw": {
-        "description": "Token-efficient, zero-dependency MCP server for Tenable.io / Tenable Vulnerability Management.",
-        "guid": "https://pypi.org/project/tenable-mcp/",
-        "link": "https://pypi.org/project/tenable-mcp/",
-        "pubDate": "Fri, 01 Jan 2027 05:43:34 GMT",
-        "title": "tenable-mcp added to PyPI"
+        "description": "Zero-dependency local academic paper analysis, multi-domain methodological distillation, hybrid FTS5+TF-IDF retrieval, and empirical journal benchmarking toolkit.",
+        "guid": "https://pypi.org/project/paperlens/",
+        "link": "https://pypi.org/project/paperlens/",
+        "pubDate": "Fri, 01 Jan 2027 14:27:15 GMT",
+        "title": "paperlens added to PyPI"
       },
       "source": "pypi",
-      "summary": "Token-efficient, zero-dependency MCP server for Tenable.io / Tenable Vulnerability Management.",
-      "title": "tenable-mcp",
-      "url": "https://pypi.org/project/tenable-mcp/"
+      "summary": "Zero-dependency local academic paper analysis, multi-domain methodological distillation, hybrid FTS5+TF-IDF retrieval, and empirical journal benchmarking toolkit.",
+      "title": "paperlens",
+      "url": "https://pypi.org/project/paperlens/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:tailscale-mcp",
+      "id": "pypi:session-bridge-hub",
       "metadata": {
-        "package_name": "tailscale-mcp"
+        "package_name": "session-bridge-hub"
       },
-      "published_at": "Fri, 01 Jan 2027 05:43:21 GMT",
+      "published_at": "Fri, 01 Jan 2027 14:22:56 GMT",
       "raw": {
-        "description": "Token-efficient, zero-dependency MCP server for Tailscale tailnet devices, DNS, and ACLs.",
-        "guid": "https://pypi.org/project/tailscale-mcp/",
-        "link": "https://pypi.org/project/tailscale-mcp/",
-        "pubDate": "Fri, 01 Jan 2027 05:43:21 GMT",
-        "title": "tailscale-mcp added to PyPI"
+        "description": "Cross-agent MCP server, shared SQLite task ledger, mailbox, and read-only session adapters for Claude Code, Antigravity, Codex CLI, and Gemini CLI.",
+        "guid": "https://pypi.org/project/session-bridge-hub/",
+        "link": "https://pypi.org/project/session-bridge-hub/",
+        "pubDate": "Fri, 01 Jan 2027 14:22:56 GMT",
+        "title": "session-bridge-hub added to PyPI"
       },
       "source": "pypi",
-      "summary": "Token-efficient, zero-dependency MCP server for Tailscale tailnet devices, DNS, and ACLs.",
-      "title": "tailscale-mcp",
-      "url": "https://pypi.org/project/tailscale-mcp/"
+      "summary": "Cross-agent MCP server, shared SQLite task ledger, mailbox, and read-only session adapters for Claude Code, Antigravity, Codex CLI, and Gemini CLI.",
+      "title": "session-bridge-hub",
+      "url": "https://pypi.org/project/session-bridge-hub/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:wazuh-mcp",
+      "id": "pypi:ontopunk",
       "metadata": {
-        "package_name": "wazuh-mcp"
+        "package_name": "ontopunk"
       },
-      "published_at": "Fri, 01 Jan 2027 05:43:18 GMT",
+      "published_at": "Fri, 01 Jan 2027 14:21:45 GMT",
       "raw": {
-        "description": "Token-efficient, zero-dependency MCP server for Wazuh SIEM/XDR agents, alerts, and syscheck.",
-        "guid": "https://pypi.org/project/wazuh-mcp/",
-        "link": "https://pypi.org/project/wazuh-mcp/",
-        "pubDate": "Fri, 01 Jan 2027 05:43:18 GMT",
-        "title": "wazuh-mcp added to PyPI"
+        "description": "A local knowledge graph for repositories worked on by coding agents: statements, proofs, signed human doubts and computed states.",
+        "guid": "https://pypi.org/project/ontopunk/",
+        "link": "https://pypi.org/project/ontopunk/",
+        "pubDate": "Fri, 01 Jan 2027 14:21:45 GMT",
+        "title": "ontopunk added to PyPI"
       },
       "source": "pypi",
-      "summary": "Token-efficient, zero-dependency MCP server for Wazuh SIEM/XDR agents, alerts, and syscheck.",
-      "title": "wazuh-mcp",
-      "url": "https://pypi.org/project/wazuh-mcp/"
+      "summary": "A local knowledge graph for repositories worked on by coding agents: statements, proofs, signed human doubts and computed states.",
+      "title": "ontopunk",
+      "url": "https://pypi.org/project/ontopunk/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51145001",
+      "metadata": {
+        "author": "signa11",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51145001",
+        "points": 2
+      },
+      "published_at": "2027-01-01T10:19:09Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "signa11"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "An optimizing <em>Python</em> compiler for a 4-bit computer with 16 bytes of memory"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://haqr.eu/strange/td4/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_signa11",
+          "story_51145001"
+        ],
+        "author": "signa11",
+        "created_at": "2027-01-01T10:19:09Z",
+        "created_at_i": 1798798749,
+        "num_comments": 0,
+        "objectID": "51145001",
+        "points": 2,
+        "story_id": 51145001,
+        "title": "An optimizing Python compiler for a 4-bit computer with 16 bytes of memory",
+        "updated_at": "2027-01-01T11:00:54Z",
+        "url": "https://haqr.eu/strange/td4/"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "An optimizing Python compiler for a 4-bit computer with 16 bytes of memory",
+      "url": "https://haqr.eu/strange/td4/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51144255",
+      "metadata": {
+        "author": "seanweng",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51144255",
+        "points": 1
+      },
+      "published_at": "2027-01-01T08:22:49Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "seanweng"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Robot dog learns stairs through <em>Python</em> rule revisions"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://noteai.com/s/g8IN7WixIEVbic"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_seanweng",
+          "story_51144255"
+        ],
+        "author": "seanweng",
+        "created_at": "2027-01-01T08:22:49Z",
+        "created_at_i": 1798791769,
+        "num_comments": 0,
+        "objectID": "51144255",
+        "points": 1,
+        "story_id": 51144255,
+        "title": "Robot dog learns stairs through Python rule revisions",
+        "updated_at": "2027-01-01T08:57:08Z",
+        "url": "https://noteai.com/s/g8IN7WixIEVbic"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Robot dog learns stairs through Python rule revisions",
+      "url": "https://noteai.com/s/g8IN7WixIEVbic"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51143765",
+      "metadata": {
+        "author": "Ducthinh2014123",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51143765",
+        "points": 1
+      },
+      "published_at": "2027-01-01T07:00:54Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Ducthinh2014123"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Hi HN,<p>I built apt-everywhere, a small Rust CLI that lets you type standard apt commands (update, upgrade, install, remove, search, show) on non-Debian systems and translates them into the host's native package manager (zypper, dnf, pacman, apk, xbps, brew, winget, pkg, etc.).<p>I originally made it because I kept typing apt install by muscle memory whenever switching to openSUSE, Arch, Fedora, or macOS.<p>How package name resolution works:<p>1. Embedded/cached table (~27,200 package entries synced weekly from Repology, with apt update / apt-everywhere sync pulling updates from GitHub).\n2. Distro-aware overrides when the same backend serves multiple distros with different package names (for example, tree maps to tree-pkg on Fedora, but stays tree on Amazon Linux 2023 and RHEL 9/10 via dnf@el9 / dnf@el10 keys).\n3. Simple suffix/prefix heuristics when no exact mapping exists (-dev -&gt; -devel on RPM/xbps or stripped on Arch, <em>python</em>3-* -&gt; <em>python</em>-* / py3-<i>).<p>Some implementation notes:<p>- Pure Rust (clap + serde_json), compiled as static musl binaries for Linux releases so it runs cleanly on older glibc hosts like Amazon Linux 2023 (glibc 2.34) without GLIBC_</i> warnings.\n- Also includes a --dry-run flag to inspect the translated command before running it, and a --sarcasm flag if you miss Debian-style commentary.\n- Packaged for crates.io, openSUSE OBS, Fedora Copr, Ubuntu PPA, Nix Flakes, and Termux.<p>Repo: <a href=\"https://github.com/Ducthinh2014123/apt-everywhere\" rel=\"nofollow\">https://github.com/Ducthinh2014123/apt-everywhere</a>\nWeb: <a href=\"https://apt-everywhere.cc.cd\" rel=\"nofollow\">https://apt-everywhere.cc.cd</a><p>I'd appreciate feedback on mapping edge cases you run into on your distro, or backends that still need better flags."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Apt-everywhere – Translate apt commands to 40 package managers in Rust"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/Ducthinh2014123/apt-everywhere"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_Ducthinh2014123",
+          "story_51143765",
+          "show_hn"
+        ],
+        "author": "Ducthinh2014123",
+        "created_at": "2027-01-01T07:00:54Z",
+        "created_at_i": 1798786854,
+        "num_comments": 0,
+        "objectID": "51143765",
+        "points": 1,
+        "story_id": 51143765,
+        "story_text": "Hi HN,<p>I built apt-everywhere, a small Rust CLI that lets you type standard apt commands (update, upgrade, install, remove, search, show) on non-Debian systems and translates them into the host&#x27;s native package manager (zypper, dnf, pacman, apk, xbps, brew, winget, pkg, etc.).<p>I originally made it because I kept typing apt install by muscle memory whenever switching to openSUSE, Arch, Fedora, or macOS.<p>How package name resolution works:<p>1. Embedded&#x2F;cached table (~27,200 package entries synced weekly from Repology, with apt update &#x2F; apt-everywhere sync pulling updates from GitHub).\n2. Distro-aware overrides when the same backend serves multiple distros with different package names (for example, tree maps to tree-pkg on Fedora, but stays tree on Amazon Linux 2023 and RHEL 9&#x2F;10 via dnf@el9 &#x2F; dnf@el10 keys).\n3. Simple suffix&#x2F;prefix heuristics when no exact mapping exists (-dev -&gt; -devel on RPM&#x2F;xbps or stripped on Arch, python3-* -&gt; python-* &#x2F; py3-<i>).<p>Some implementation notes:<p>- Pure Rust (clap + serde_json), compiled as static musl binaries for Linux releases so it runs cleanly on older glibc hosts like Amazon Linux 2023 (glibc 2.34) without GLIBC_</i> warnings.\n- Also includes a --dry-run flag to inspect the translated command before running it, and a --sarcasm flag if you miss Debian-style commentary.\n- Packaged for crates.io, openSUSE OBS, Fedora Copr, Ubuntu PPA, Nix Flakes, and Termux.<p>Repo: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;Ducthinh2014123&#x2F;apt-everywhere\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Ducthinh2014123&#x2F;apt-everywhere</a>\nWeb: <a href=\"https:&#x2F;&#x2F;apt-everywhere.cc.cd\" rel=\"nofollow\">https:&#x2F;&#x2F;apt-everywhere.cc.cd</a><p>I&#x27;d appreciate feedback on mapping edge cases you run into on your distro, or backends that still need better flags.",
+        "title": "Show HN: Apt-everywhere – Translate apt commands to 40 package managers in Rust",
+        "updated_at": "2027-01-01T07:04:11Z",
+        "url": "https://github.com/Ducthinh2014123/apt-everywhere"
+      },
+      "source": "hackernews",
+      "summary": "Hi HN,<p>I built apt-everywhere, a small Rust CLI that lets you type standard apt commands (update, upgrade, install, remove, search, show) on non-Debian systems and translates them into the host&#x27;s native package manager (zypper, dnf, pacman, apk, xbps, brew, winget, pkg, etc.).<p>I originally made it because I kept typing apt install by muscle memory whenever switching to openSUSE, Arch, Fedora, or macOS.<p>How package name resolution works:<p>1. Embedded&#x2F;cached table (~27,200 package entries synced weekly from Repology, with apt update &#x2F; apt-everywhere sync pulling updates from GitHub).\n2. Distro-aware overrides when the same backend serves multiple distros with different package names (for example, tree maps to tree-pkg on Fedora, but stays tree on Amazon Linux 2023 and RHEL 9&#x2F;10 via dnf@el9 &#x2F; dnf@el10 keys).\n3. Simple suffix&#x2F;prefix heuristics when no exact mapping exists (-dev -&gt; -devel on RPM&#x2F;xbps or stripped on Arch, python3-* -&gt; python-* &#x2F; py3-<i>).<p>Some implementation notes:<p>- Pure Rust (clap + serde_json), compiled as static musl binaries for Linux releases so it runs cleanly on older glibc hosts like Amazon Linux 2023 (glibc 2.34) without GLIBC_</i> warnings.\n- Also includes a --dry-run flag to inspect the translated command before running it, and a --sarcasm flag if you miss Debian-style commentary.\n- Packaged for crates.io, openSUSE OBS, Fedora Copr, Ubuntu PPA, Nix Flakes, and Termux.<p>Repo: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;Ducthinh2014123&#x2F;apt-everywhere\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Ducthinh2014123&#x2F;apt-everywhere</a>\nWeb: <a href=\"https:&#x2F;&#x2F;apt-everywhere.cc.cd\" rel=\"nofollow\">https:&#x2F;&#x2F;apt-everywhere.cc.cd</a><p>I&#x27;d appreciate feedback on mapping edge cases you run into on your distro, or backends that still need better flags.",
+      "title": "Show HN: Apt-everywhere – Translate apt commands to 40 package managers in Rust",
+      "url": "https://github.com/Ducthinh2014123/apt-everywhere"
     },
     {
       "analysis": {
@@ -1272,7 +1441,7 @@
         "author": "nanocoh",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=51118465",
-        "points": 4
+        "points": 6
       },
       "published_at": "2026-12-30T13:08:08Z",
       "raw": {
@@ -1309,6 +1478,8 @@
         ],
         "author": "nanocoh",
         "children": [
+          51147330,
+          51145650,
           51132570,
           51131694
         ],
@@ -1316,11 +1487,11 @@
         "created_at_i": 1798636088,
         "num_comments": 0,
         "objectID": "51118465",
-        "points": 4,
+        "points": 6,
         "story_id": 51118465,
         "story_text": "We are adding formal property checking support through SVA to kepler-formal, our Apache 2 open source formal verification tool for chip design.<p>Built for scaling to industrial grade designs and support advanced R&amp;D projects in addition to automatic flows such as CI&#x2F;CD regressions and agentic chip design, all without any license limitations.<p>It is early and we are looking for your feedback for what works, what breaks, what is missing and any other suggestions you might have, so feel free to post issues on our github repo. We would love to hear your opinion!<p>Also available in python through pip install kepler-formal<p>Docs: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;keplertech&#x2F;kepler-formal&#x2F;blob&#x2F;main&#x2F;docs&#x2F;property-checking.md\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;keplertech&#x2F;kepler-formal&#x2F;blob&#x2F;main&#x2F;docs&#x2F;p...</a>",
         "title": "Show HN: Open-source formal property verification(FPV) for chip design",
-        "updated_at": "2026-12-31T13:42:22Z",
+        "updated_at": "2027-01-01T14:40:28Z",
         "url": "https://github.com/keplertech/kepler-formal"
       },
       "source": "hackernews",
@@ -1440,199 +1611,6 @@
       "summary": "",
       "title": "F4 Algorithm for Grobner Basis Reduction in Python",
       "url": "https://leetarxiv.substack.com/p/f4-algorithm-for-grobner-basis-reduction"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51108917",
-      "metadata": {
-        "author": "GabeTurner06",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51108917",
-        "points": 1
-      },
-      "published_at": "2026-12-29T19:51:37Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "GabeTurner06"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "I loved how fast and easy it is to build in Desmos, but I kept running into a ceiling when I wanted to move those experiments to <em>Python</em> and learn how to build and show games machine learning projects.<p>So I built 3odesic (and the new library that powers it, threo), which brings a Desmos-style reactive canvas to <em>Python</em> running completely in the browser. Right out of the box you can:<p>- create beautiful, custom games and animations (check out &quot;Outliers&quot;)\n- build and train models with preinstalled ML primitives\n- import hundreds of libraries\n- save and share graphs with custom links\n- install threo locally and write in your own editor<p>Live app: <a href=\"https://3odesic.com\" rel=\"nofollow\">https://3odesic.com</a>\nGitHub repo: <a href=\"https://github.com/gabriel-turner2006-gif/3odesic\" rel=\"nofollow\">https://github.com/gabriel-turner2006-gif/3odesic</a><p>To run locally:<p>- pip install threo\n- threo my_script.py (use # %% to separate cells)"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Show HN: 3odesic – A Desmos-style, live <em>Python</em> playground in the browser"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://3odesic.com"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_GabeTurner06",
-          "story_51108917",
-          "show_hn"
-        ],
-        "author": "GabeTurner06",
-        "created_at": "2026-12-29T19:51:37Z",
-        "created_at_i": 1798573897,
-        "num_comments": 0,
-        "objectID": "51108917",
-        "points": 1,
-        "story_id": 51108917,
-        "story_text": "I loved how fast and easy it is to build in Desmos, but I kept running into a ceiling when I wanted to move those experiments to Python and learn how to build and show games machine learning projects.<p>So I built 3odesic (and the new library that powers it, threo), which brings a Desmos-style reactive canvas to Python running completely in the browser. Right out of the box you can:<p>- create beautiful, custom games and animations (check out &quot;Outliers&quot;)\n- build and train models with preinstalled ML primitives\n- import hundreds of libraries\n- save and share graphs with custom links\n- install threo locally and write in your own editor<p>Live app: <a href=\"https:&#x2F;&#x2F;3odesic.com\" rel=\"nofollow\">https:&#x2F;&#x2F;3odesic.com</a>\nGitHub repo: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;gabriel-turner2006-gif&#x2F;3odesic\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;gabriel-turner2006-gif&#x2F;3odesic</a><p>To run locally:<p>- pip install threo\n- threo my_script.py (use # %% to separate cells)",
-        "title": "Show HN: 3odesic – A Desmos-style, live Python playground in the browser",
-        "updated_at": "2026-12-29T19:57:01Z",
-        "url": "https://3odesic.com"
-      },
-      "source": "hackernews",
-      "summary": "I loved how fast and easy it is to build in Desmos, but I kept running into a ceiling when I wanted to move those experiments to Python and learn how to build and show games machine learning projects.<p>So I built 3odesic (and the new library that powers it, threo), which brings a Desmos-style reactive canvas to Python running completely in the browser. Right out of the box you can:<p>- create beautiful, custom games and animations (check out &quot;Outliers&quot;)\n- build and train models with preinstalled ML primitives\n- import hundreds of libraries\n- save and share graphs with custom links\n- install threo locally and write in your own editor<p>Live app: <a href=\"https:&#x2F;&#x2F;3odesic.com\" rel=\"nofollow\">https:&#x2F;&#x2F;3odesic.com</a>\nGitHub repo: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;gabriel-turner2006-gif&#x2F;3odesic\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;gabriel-turner2006-gif&#x2F;3odesic</a><p>To run locally:<p>- pip install threo\n- threo my_script.py (use # %% to separate cells)",
-      "title": "Show HN: 3odesic – A Desmos-style, live Python playground in the browser",
-      "url": "https://3odesic.com"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51105902",
-      "metadata": {
-        "author": "kimitonatsu",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=51105902",
-        "points": 3
-      },
-      "published_at": "2026-12-29T16:23:10Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "kimitonatsu"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Pronunciada is an open source, offline pronunciation scoring model that runs on CPU in 31 MB. We just pushed 2.0 and it's probably finally ready to share here!<p>You can try it in your browser at <a href=\"https://pronunciada.dev/\" rel=\"nofollow\">https://pronunciada.dev/</a> (runs locally in WebAssembly, no audio gets uploaded).<p>We originally started building this for Moglearn because we didn't want to pay Azure or Chivox per request or send user recordings to a cloud API just to grade a sentence. Existing open source models were either way too big or too slow on CPU, so we kept stripping things down to see how small we could get it without killing accuracy.<p>The core weights are 31 MB: our 10 MB forced aligner (Ciada), a 20 MB scoring model built from the later layers of ZIPA, and tiny adapters for each language. On an M3 Pro CPU it runs in about 34 ms per sentence (97x real time, or 327x batched), and an earlier build ran in 84 ms on an iPhone 17 Pro Max. No GPU needed. Total size on disk is 114 MB with all 35 languages and dictionaries bundled. Works in <em>Python</em> (pip install pronunciada), C/C++, WASM/Node, Docker, and Pipecat.<p>10 languages have their own dictionaries and models right now (EN, ZH, JA, ES, FR, DE, IT, PT-BR, RU, KO) with checks for things like Mandarin tones, word stress, and Japanese vowel length. The other 25 run off spelling rules.<p>In our tests against Azure, Chivox, OpenPronounce, TonePerfect, and Lingolix, it won 119 out of 163 paired comparisons with 0 losses (44 ties), and beat Azure on all 10 core languages when we swapped a single sound in the transcript. Worth mentioning that we trained on other splits of speechocean762 and OMPAL, so it has seen those raters before while the commercial APIs ran cold.<p>Code is Apache 2.0 (ZIPA base is CC BY 4.0, and the IT/PT/RU Wiktionary dictionaries are CC BY-SA).<p>If you give the demo a try and manage to break it or get a weird score on your accent, let us know. Happy to answer questions!"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Pronunciada, offline pronunciation scoring in 31 MB (35 languages)"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/moglearn/pronunciada"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_kimitonatsu",
-          "story_51105902",
-          "show_hn"
-        ],
-        "author": "kimitonatsu",
-        "children": [
-          51106520,
-          51107655
-        ],
-        "created_at": "2026-12-29T16:23:10Z",
-        "created_at_i": 1798561390,
-        "num_comments": 1,
-        "objectID": "51105902",
-        "points": 3,
-        "story_id": 51105902,
-        "story_text": "Pronunciada is an open source, offline pronunciation scoring model that runs on CPU in 31 MB. We just pushed 2.0 and it&#x27;s probably finally ready to share here!<p>You can try it in your browser at <a href=\"https:&#x2F;&#x2F;pronunciada.dev&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;pronunciada.dev&#x2F;</a> (runs locally in WebAssembly, no audio gets uploaded).<p>We originally started building this for Moglearn because we didn&#x27;t want to pay Azure or Chivox per request or send user recordings to a cloud API just to grade a sentence. Existing open source models were either way too big or too slow on CPU, so we kept stripping things down to see how small we could get it without killing accuracy.<p>The core weights are 31 MB: our 10 MB forced aligner (Ciada), a 20 MB scoring model built from the later layers of ZIPA, and tiny adapters for each language. On an M3 Pro CPU it runs in about 34 ms per sentence (97x real time, or 327x batched), and an earlier build ran in 84 ms on an iPhone 17 Pro Max. No GPU needed. Total size on disk is 114 MB with all 35 languages and dictionaries bundled. Works in Python (pip install pronunciada), C&#x2F;C++, WASM&#x2F;Node, Docker, and Pipecat.<p>10 languages have their own dictionaries and models right now (EN, ZH, JA, ES, FR, DE, IT, PT-BR, RU, KO) with checks for things like Mandarin tones, word stress, and Japanese vowel length. The other 25 run off spelling rules.<p>In our tests against Azure, Chivox, OpenPronounce, TonePerfect, and Lingolix, it won 119 out of 163 paired comparisons with 0 losses (44 ties), and beat Azure on all 10 core languages when we swapped a single sound in the transcript. Worth mentioning that we trained on other splits of speechocean762 and OMPAL, so it has seen those raters before while the commercial APIs ran cold.<p>Code is Apache 2.0 (ZIPA base is CC BY 4.0, and the IT&#x2F;PT&#x2F;RU Wiktionary dictionaries are CC BY-SA).<p>If you give the demo a try and manage to break it or get a weird score on your accent, let us know. Happy to answer questions!",
-        "title": "Show HN: Pronunciada, offline pronunciation scoring in 31 MB (35 languages)",
-        "updated_at": "2026-12-29T19:00:34Z",
-        "url": "https://github.com/moglearn/pronunciada"
-      },
-      "source": "hackernews",
-      "summary": "Pronunciada is an open source, offline pronunciation scoring model that runs on CPU in 31 MB. We just pushed 2.0 and it&#x27;s probably finally ready to share here!<p>You can try it in your browser at <a href=\"https:&#x2F;&#x2F;pronunciada.dev&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;pronunciada.dev&#x2F;</a> (runs locally in WebAssembly, no audio gets uploaded).<p>We originally started building this for Moglearn because we didn&#x27;t want to pay Azure or Chivox per request or send user recordings to a cloud API just to grade a sentence. Existing open source models were either way too big or too slow on CPU, so we kept stripping things down to see how small we could get it without killing accuracy.<p>The core weights are 31 MB: our 10 MB forced aligner (Ciada), a 20 MB scoring model built from the later layers of ZIPA, and tiny adapters for each language. On an M3 Pro CPU it runs in about 34 ms per sentence (97x real time, or 327x batched), and an earlier build ran in 84 ms on an iPhone 17 Pro Max. No GPU needed. Total size on disk is 114 MB with all 35 languages and dictionaries bundled. Works in Python (pip install pronunciada), C&#x2F;C++, WASM&#x2F;Node, Docker, and Pipecat.<p>10 languages have their own dictionaries and models right now (EN, ZH, JA, ES, FR, DE, IT, PT-BR, RU, KO) with checks for things like Mandarin tones, word stress, and Japanese vowel length. The other 25 run off spelling rules.<p>In our tests against Azure, Chivox, OpenPronounce, TonePerfect, and Lingolix, it won 119 out of 163 paired comparisons with 0 losses (44 ties), and beat Azure on all 10 core languages when we swapped a single sound in the transcript. Worth mentioning that we trained on other splits of speechocean762 and OMPAL, so it has seen those raters before while the commercial APIs ran cold.<p>Code is Apache 2.0 (ZIPA base is CC BY 4.0, and the IT&#x2F;PT&#x2F;RU Wiktionary dictionaries are CC BY-SA).<p>If you give the demo a try and manage to break it or get a weird score on your accent, let us know. Happy to answer questions!",
-      "title": "Show HN: Pronunciada, offline pronunciation scoring in 31 MB (35 languages)",
-      "url": "https://github.com/moglearn/pronunciada"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51102639",
-      "metadata": {
-        "author": "seedts",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51102639",
-        "points": 3
-      },
-      "published_at": "2026-12-29T12:27:09Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "seedts"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Hey HN, I'm building a new kind of graph-based coding environment inspired by smalltalk. It currently supports <em>Python</em> and Js/Ts and rust will be available in next release.<p>It indexes your codebase, gives each folder, file, class and function an ID, and makes them nodes, You can attach task and docs (markdown or HTML) to any of them.<p>It also builds a call tree with static analysis. I use ty/ruff for <em>python</em> and tsrs for Js/Ts, On top of that I built a context tracker for a call resolver, so it can be context-sensitive. When the same function calls different things in different places, the tree shows the call for the path you're looking at. This makes the call tree similar to how the code in production, Like in Smalltalk, you can read and navigate your codebase as if its's running.<p>All of this is saved as files in your repo, so you can share it with your team with git.<p>- Intro video: <a href=\"https://youtu.be/mfzPQroiAvY\" rel=\"nofollow\">https://youtu.be/mfzPQroiAvY</a><p>- How to use it (focus on one function, edit just its slice of code, and add docs to it): <a href=\"https://youtu.be/RbhJRPWlEdg\" rel=\"nofollow\">https://youtu.be/RbhJRPWlEdg</a><p>- step by step Walkthrough : <a href=\"https://youtu.be/oHffaoqggZM\" rel=\"nofollow\">https://youtu.be/oHffaoqggZM</a><p>- Html docs with animated diagram: <a href=\"https://www.youtube.com/watch?v=Pb_57L2aFGQ\" rel=\"nofollow\">https://www.youtube.com/watch?v=Pb_57L2aFGQ</a>"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: V-NOC, a graph-based coding environment inspired by Smalltalk"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://www.vnoc.dev/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_seedts",
-          "story_51102639",
-          "show_hn"
-        ],
-        "author": "seedts",
-        "created_at": "2026-12-29T12:27:09Z",
-        "created_at_i": 1798547229,
-        "num_comments": 0,
-        "objectID": "51102639",
-        "points": 3,
-        "story_id": 51102639,
-        "story_text": "Hey HN, I&#x27;m building a new kind of graph-based coding environment inspired by smalltalk. It currently supports Python and Js&#x2F;Ts and rust will be available in next release.<p>It indexes your codebase, gives each folder, file, class and function an ID, and makes them nodes, You can attach task and docs (markdown or HTML) to any of them.<p>It also builds a call tree with static analysis. I use ty&#x2F;ruff for python and tsrs for Js&#x2F;Ts, On top of that I built a context tracker for a call resolver, so it can be context-sensitive. When the same function calls different things in different places, the tree shows the call for the path you&#x27;re looking at. This makes the call tree similar to how the code in production, Like in Smalltalk, you can read and navigate your codebase as if its&#x27;s running.<p>All of this is saved as files in your repo, so you can share it with your team with git.<p>- Intro video: <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;mfzPQroiAvY\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;mfzPQroiAvY</a><p>- How to use it (focus on one function, edit just its slice of code, and add docs to it): <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;RbhJRPWlEdg\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;RbhJRPWlEdg</a><p>- step by step Walkthrough : <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;oHffaoqggZM\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;oHffaoqggZM</a><p>- Html docs with animated diagram: <a href=\"https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=Pb_57L2aFGQ\" rel=\"nofollow\">https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=Pb_57L2aFGQ</a>",
-        "title": "Show HN: V-NOC, a graph-based coding environment inspired by Smalltalk",
-        "updated_at": "2026-12-29T18:09:02Z",
-        "url": "https://www.vnoc.dev/"
-      },
-      "source": "hackernews",
-      "summary": "Hey HN, I&#x27;m building a new kind of graph-based coding environment inspired by smalltalk. It currently supports Python and Js&#x2F;Ts and rust will be available in next release.<p>It indexes your codebase, gives each folder, file, class and function an ID, and makes them nodes, You can attach task and docs (markdown or HTML) to any of them.<p>It also builds a call tree with static analysis. I use ty&#x2F;ruff for python and tsrs for Js&#x2F;Ts, On top of that I built a context tracker for a call resolver, so it can be context-sensitive. When the same function calls different things in different places, the tree shows the call for the path you&#x27;re looking at. This makes the call tree similar to how the code in production, Like in Smalltalk, you can read and navigate your codebase as if its&#x27;s running.<p>All of this is saved as files in your repo, so you can share it with your team with git.<p>- Intro video: <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;mfzPQroiAvY\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;mfzPQroiAvY</a><p>- How to use it (focus on one function, edit just its slice of code, and add docs to it): <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;RbhJRPWlEdg\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;RbhJRPWlEdg</a><p>- step by step Walkthrough : <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;oHffaoqggZM\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;oHffaoqggZM</a><p>- Html docs with animated diagram: <a href=\"https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=Pb_57L2aFGQ\" rel=\"nofollow\">https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=Pb_57L2aFGQ</a>",
-      "title": "Show HN: V-NOC, a graph-based coding environment inspired by Smalltalk",
-      "url": "https://www.vnoc.dev/"
     },
     {
       "analysis": {
@@ -2145,7 +2123,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2027-01-01T06:04:39.806510+00:00",
+  "generated_at": "2027-01-01T14:55:32.893329+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
