@@ -12,445 +12,684 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:mailslit",
+      "id": "pypi:zayed-shield",
       "metadata": {
-        "package_name": "mailslit"
+        "package_name": "zayed-shield"
       },
-      "published_at": "Fri, 01 Jan 2027 14:51:19 GMT",
+      "published_at": "Fri, 01 Jan 2027 23:22:21 GMT",
       "raw": {
-        "description": "Reads Outlook .msg files: the reading API of extract-msg on a core written in Rust, with no Python dependencies",
-        "guid": "https://pypi.org/project/mailslit/",
-        "link": "https://pypi.org/project/mailslit/",
-        "pubDate": "Fri, 01 Jan 2027 14:51:19 GMT",
-        "title": "mailslit added to PyPI"
+        "author": "asrarmared@gmail.com",
+        "description": "Zayed Shield - independent experimental cybersecurity research platform",
+        "guid": "https://pypi.org/project/zayed-shield/",
+        "link": "https://pypi.org/project/zayed-shield/",
+        "pubDate": "Fri, 01 Jan 2027 23:22:21 GMT",
+        "title": "zayed-shield added to PyPI"
       },
       "source": "pypi",
-      "summary": "Reads Outlook .msg files: the reading API of extract-msg on a core written in Rust, with no Python dependencies",
-      "title": "mailslit",
-      "url": "https://pypi.org/project/mailslit/"
+      "summary": "Zayed Shield - independent experimental cybersecurity research platform",
+      "title": "zayed-shield",
+      "url": "https://pypi.org/project/zayed-shield/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:tabulex-ai",
+      "id": "pypi:revly",
       "metadata": {
-        "package_name": "tabulex-ai"
+        "package_name": "revly"
       },
-      "published_at": "Fri, 01 Jan 2027 14:45:36 GMT",
+      "published_at": "Fri, 01 Jan 2027 23:18:22 GMT",
       "raw": {
-        "description": "Keep project decisions in Git and hand current rules and observed changes to AI agents.",
-        "guid": "https://pypi.org/project/tabulex-ai/",
-        "link": "https://pypi.org/project/tabulex-ai/",
-        "pubDate": "Fri, 01 Jan 2027 14:45:36 GMT",
-        "title": "tabulex-ai added to PyPI"
+        "description": "Revly: review easily. Offline review pages for YAML, Markdown, text and Word documents, with rounds, responses and edited text.",
+        "guid": "https://pypi.org/project/revly/",
+        "link": "https://pypi.org/project/revly/",
+        "pubDate": "Fri, 01 Jan 2027 23:18:22 GMT",
+        "title": "revly added to PyPI"
       },
       "source": "pypi",
-      "summary": "Keep project decisions in Git and hand current rules and observed changes to AI agents.",
-      "title": "tabulex-ai",
-      "url": "https://pypi.org/project/tabulex-ai/"
+      "summary": "Revly: review easily. Offline review pages for YAML, Markdown, text and Word documents, with rounds, responses and edited text.",
+      "title": "revly",
+      "url": "https://pypi.org/project/revly/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:shuji-engine",
+      "id": "pypi:rwml-py",
       "metadata": {
-        "package_name": "shuji-engine"
+        "package_name": "rwml-py"
       },
-      "published_at": "Fri, 01 Jan 2027 14:45:09 GMT",
+      "published_at": "Fri, 01 Jan 2027 23:18:01 GMT",
       "raw": {
-        "description": "枢机：外置推理引擎的最小总装件——统一契约、上下文信封、只认落盘证据的验收、带支撑追踪的失败回炉",
-        "guid": "https://pypi.org/project/shuji-engine/",
-        "link": "https://pypi.org/project/shuji-engine/",
-        "pubDate": "Fri, 01 Jan 2027 14:45:09 GMT",
-        "title": "shuji-engine added to PyPI"
+        "author": "mrjung0987@seoultech.ac.kr",
+        "description": "Native Python bindings for rwml — read, convert, edit, and preview Microsoft Word (.doc, .docx, .rtf) documents",
+        "guid": "https://pypi.org/project/rwml-py/",
+        "link": "https://pypi.org/project/rwml-py/",
+        "pubDate": "Fri, 01 Jan 2027 23:18:01 GMT",
+        "title": "rwml-py added to PyPI"
       },
       "source": "pypi",
-      "summary": "枢机：外置推理引擎的最小总装件——统一契约、上下文信封、只认落盘证据的验收、带支撑追踪的失败回炉",
-      "title": "shuji-engine",
-      "url": "https://pypi.org/project/shuji-engine/"
+      "summary": "Native Python bindings for rwml — read, convert, edit, and preview Microsoft Word (.doc, .docx, .rtf) documents",
+      "title": "rwml-py",
+      "url": "https://pypi.org/project/rwml-py/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:lh-utilities",
+      "id": "pypi:procbox",
       "metadata": {
-        "package_name": "lh-utilities"
+        "package_name": "procbox"
       },
-      "published_at": "Fri, 01 Jan 2027 14:44:09 GMT",
+      "published_at": "Fri, 01 Jan 2027 23:17:47 GMT",
       "raw": {
-        "description": "None",
-        "guid": "https://pypi.org/project/lh-utilities/",
-        "link": "https://pypi.org/project/lh-utilities/",
-        "pubDate": "Fri, 01 Jan 2027 14:44:09 GMT",
-        "title": "LH-Utilities added to PyPI"
+        "description": "Zero-Docker OS-native subprocess confinement SDK for Python & TypeScript agents (Linux Landlock/bwrap/rlimit + macOS Seatbelt + loopback domain-allowlist proxy) with zero host-workdir dotfile leaks on SIGKILL.",
+        "guid": "https://pypi.org/project/procbox/",
+        "link": "https://pypi.org/project/procbox/",
+        "pubDate": "Fri, 01 Jan 2027 23:17:47 GMT",
+        "title": "procbox added to PyPI"
       },
       "source": "pypi",
-      "summary": "None",
-      "title": "lh-utilities",
-      "url": "https://pypi.org/project/lh-utilities/"
+      "summary": "Zero-Docker OS-native subprocess confinement SDK for Python & TypeScript agents (Linux Landlock/bwrap/rlimit + macOS Seatbelt + loopback domain-allowlist proxy) with zero host-workdir dotfile leaks on SIGKILL.",
+      "title": "procbox",
+      "url": "https://pypi.org/project/procbox/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:siltpm",
+      "id": "pypi:genaitrace",
       "metadata": {
-        "package_name": "siltpm"
+        "package_name": "genaitrace"
       },
-      "published_at": "Fri, 01 Jan 2027 14:42:22 GMT",
+      "published_at": "Fri, 01 Jan 2027 23:17:46 GMT",
       "raw": {
-        "description": "Silt (CLI: siltpm) — local-first terminal project manager with agent-native snapshot VCS, MCP, and optional team sync",
-        "guid": "https://pypi.org/project/siltpm/",
-        "link": "https://pypi.org/project/siltpm/",
-        "pubDate": "Fri, 01 Jan 2027 14:42:22 GMT",
-        "title": "siltpm added to PyPI"
+        "description": "Zero-Docker local OpenTelemetry gen_ai.* & OpenInference SQLite WAL+FTS5 trace store, cost calculator, Python SDK, and CI regression diff engine.",
+        "guid": "https://pypi.org/project/genaitrace/",
+        "link": "https://pypi.org/project/genaitrace/",
+        "pubDate": "Fri, 01 Jan 2027 23:17:46 GMT",
+        "title": "genaitrace added to PyPI"
       },
       "source": "pypi",
-      "summary": "Silt (CLI: siltpm) — local-first terminal project manager with agent-native snapshot VCS, MCP, and optional team sync",
-      "title": "siltpm",
-      "url": "https://pypi.org/project/siltpm/"
+      "summary": "Zero-Docker local OpenTelemetry gen_ai.* & OpenInference SQLite WAL+FTS5 trace store, cost calculator, Python SDK, and CI regression diff engine.",
+      "title": "genaitrace",
+      "url": "https://pypi.org/project/genaitrace/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:otagent",
+      "id": "pypi:otel-scrub",
       "metadata": {
-        "package_name": "otagent"
+        "package_name": "otel-scrub"
       },
-      "published_at": "Fri, 01 Jan 2027 14:40:37 GMT",
+      "published_at": "Fri, 01 Jan 2027 23:17:36 GMT",
       "raw": {
-        "description": "Agent-friendly CLI for industrial protocols (Modbus, OPC UA, BACnet, S7). Stable JSON output, read-only by default, MCP-ready.",
-        "guid": "https://pypi.org/project/otagent/",
-        "link": "https://pypi.org/project/otagent/",
-        "pubDate": "Fri, 01 Jan 2027 14:40:37 GMT",
-        "title": "otagent added to PyPI"
+        "description": "Zero-dependency deterministic, reversible AES-256-GCM vault-backed PII and secret scrubber for LLM prompts, MCP payloads, and OpenTelemetry gen_ai.* traces.",
+        "guid": "https://pypi.org/project/otel-scrub/",
+        "link": "https://pypi.org/project/otel-scrub/",
+        "pubDate": "Fri, 01 Jan 2027 23:17:36 GMT",
+        "title": "otel-scrub added to PyPI"
       },
       "source": "pypi",
-      "summary": "Agent-friendly CLI for industrial protocols (Modbus, OPC UA, BACnet, S7). Stable JSON output, read-only by default, MCP-ready.",
-      "title": "otagent",
-      "url": "https://pypi.org/project/otagent/"
+      "summary": "Zero-dependency deterministic, reversible AES-256-GCM vault-backed PII and secret scrubber for LLM prompts, MCP payloads, and OpenTelemetry gen_ai.* traces.",
+      "title": "otel-scrub",
+      "url": "https://pypi.org/project/otel-scrub/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:django-anymail-galantis-engine",
+      "id": "pypi:stratadb-elt",
       "metadata": {
-        "package_name": "django-anymail-galantis-engine"
+        "package_name": "stratadb-elt"
       },
-      "published_at": "Fri, 01 Jan 2027 14:39:17 GMT",
+      "published_at": "Fri, 01 Jan 2027 23:16:36 GMT",
       "raw": {
-        "author": "support@galantis.com",
-        "description": "Send your Django email with Galantis Engine and keep Anymail: tags, metadata, templates, batch sending and signed webhooks.",
-        "guid": "https://pypi.org/project/django-anymail-galantis-engine/",
-        "link": "https://pypi.org/project/django-anymail-galantis-engine/",
-        "pubDate": "Fri, 01 Jan 2027 14:39:17 GMT",
-        "title": "django-anymail-galantis-engine added to PyPI"
+        "description": "StrataDB Python ELT connectors: dlt incremental source and Airbyte Protocol stdio source built on stratadb-client.",
+        "guid": "https://pypi.org/project/stratadb-elt/",
+        "link": "https://pypi.org/project/stratadb-elt/",
+        "pubDate": "Fri, 01 Jan 2027 23:16:36 GMT",
+        "title": "stratadb-elt added to PyPI"
       },
       "source": "pypi",
-      "summary": "Send your Django email with Galantis Engine and keep Anymail: tags, metadata, templates, batch sending and signed webhooks.",
-      "title": "django-anymail-galantis-engine",
-      "url": "https://pypi.org/project/django-anymail-galantis-engine/"
+      "summary": "StrataDB Python ELT connectors: dlt incremental source and Airbyte Protocol stdio source built on stratadb-client.",
+      "title": "stratadb-elt",
+      "url": "https://pypi.org/project/stratadb-elt/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:galantis",
+      "id": "pypi:swarmauri-measurement-constraint-interference",
       "metadata": {
-        "package_name": "galantis"
+        "package_name": "swarmauri-measurement-constraint-interference"
       },
-      "published_at": "Fri, 01 Jan 2027 14:39:16 GMT",
+      "published_at": "Fri, 01 Jan 2027 23:12:03 GMT",
       "raw": {
-        "description": "Send email and WhatsApp messages with one API. The Python package of Galantis Engine.",
-        "guid": "https://pypi.org/project/galantis/",
-        "link": "https://pypi.org/project/galantis/",
-        "pubDate": "Fri, 01 Jan 2027 14:39:16 GMT",
-        "title": "galantis added to PyPI"
+        "author": "jacob@swarmauri.com",
+        "description": "Measure matched losses between constraint policies.",
+        "guid": "https://pypi.org/project/swarmauri-measurement-constraint-interference/",
+        "link": "https://pypi.org/project/swarmauri-measurement-constraint-interference/",
+        "pubDate": "Fri, 01 Jan 2027 23:12:03 GMT",
+        "title": "swarmauri_measurement_constraint_interference added to PyPI"
       },
       "source": "pypi",
-      "summary": "Send email and WhatsApp messages with one API. The Python package of Galantis Engine.",
-      "title": "galantis",
-      "url": "https://pypi.org/project/galantis/"
+      "summary": "Measure matched losses between constraint policies.",
+      "title": "swarmauri-measurement-constraint-interference",
+      "url": "https://pypi.org/project/swarmauri-measurement-constraint-interference/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:flaxsegment",
+      "id": "pypi:swarmauri-measurement-convergence-acceleration",
       "metadata": {
-        "package_name": "flaxsegment"
+        "package_name": "swarmauri-measurement-convergence-acceleration"
       },
-      "published_at": "Fri, 01 Jan 2027 14:39:05 GMT",
+      "published_at": "Fri, 01 Jan 2027 23:11:52 GMT",
       "raw": {
-        "author": "quanw@google.com",
-        "description": "Apache-2.0 neural speaker segmentation, VAD, OSD, and speaker change detection (SCD) framework in JAX/Flax with zero-JAX ONNX and standalone PyTorch inference.",
-        "guid": "https://pypi.org/project/flaxsegment/",
-        "link": "https://pypi.org/project/flaxsegment/",
-        "pubDate": "Fri, 01 Jan 2027 14:39:05 GMT",
-        "title": "flaxsegment added to PyPI"
+        "author": "jacob@swarmauri.com",
+        "description": "Measure signed change in convergence velocity.",
+        "guid": "https://pypi.org/project/swarmauri-measurement-convergence-acceleration/",
+        "link": "https://pypi.org/project/swarmauri-measurement-convergence-acceleration/",
+        "pubDate": "Fri, 01 Jan 2027 23:11:52 GMT",
+        "title": "swarmauri_measurement_convergence_acceleration added to PyPI"
       },
       "source": "pypi",
-      "summary": "Apache-2.0 neural speaker segmentation, VAD, OSD, and speaker change detection (SCD) framework in JAX/Flax with zero-JAX ONNX and standalone PyTorch inference.",
-      "title": "flaxsegment",
-      "url": "https://pypi.org/project/flaxsegment/"
+      "summary": "Measure signed change in convergence velocity.",
+      "title": "swarmauri-measurement-convergence-acceleration",
+      "url": "https://pypi.org/project/swarmauri-measurement-convergence-acceleration/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:discordpy-voice-command",
+      "id": "pypi:swarmauri-measurement-convergence-velocity",
       "metadata": {
-        "package_name": "discordpy-voice-command"
+        "package_name": "swarmauri-measurement-convergence-velocity"
       },
-      "published_at": "Fri, 01 Jan 2027 14:34:19 GMT",
+      "published_at": "Fri, 01 Jan 2027 23:11:50 GMT",
       "raw": {
-        "author": "pawankumar@its2pawan.online",
-        "description": "Real-time Discord.py voice commands using Telegram TinyASR - Hindi Hinglish English",
-        "guid": "https://pypi.org/project/discordpy-voice-command/",
-        "link": "https://pypi.org/project/discordpy-voice-command/",
-        "pubDate": "Fri, 01 Jan 2027 14:34:19 GMT",
-        "title": "discordpy-voice-command added to PyPI"
+        "author": "jacob@swarmauri.com",
+        "description": "Measure signed distance reduction per time unit.",
+        "guid": "https://pypi.org/project/swarmauri-measurement-convergence-velocity/",
+        "link": "https://pypi.org/project/swarmauri-measurement-convergence-velocity/",
+        "pubDate": "Fri, 01 Jan 2027 23:11:50 GMT",
+        "title": "swarmauri_measurement_convergence_velocity added to PyPI"
       },
       "source": "pypi",
-      "summary": "Real-time Discord.py voice commands using Telegram TinyASR - Hindi Hinglish English",
-      "title": "discordpy-voice-command",
-      "url": "https://pypi.org/project/discordpy-voice-command/"
+      "summary": "Measure signed distance reduction per time unit.",
+      "title": "swarmauri-measurement-convergence-velocity",
+      "url": "https://pypi.org/project/swarmauri-measurement-convergence-velocity/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:pytest-homeassistant-app",
+      "id": "pypi:swarmauri-measurement-constraint-interaction",
       "metadata": {
-        "package_name": "pytest-homeassistant-app"
+        "package_name": "swarmauri-measurement-constraint-interaction"
       },
-      "published_at": "Fri, 01 Jan 2027 14:34:10 GMT",
+      "published_at": "Fri, 01 Jan 2027 23:09:29 GMT",
       "raw": {
-        "author": "opensource@frenck.dev",
-        "description": "Test Home Assistant Apps with pytest",
-        "guid": "https://pypi.org/project/pytest-homeassistant-app/",
-        "link": "https://pypi.org/project/pytest-homeassistant-app/",
-        "pubDate": "Fri, 01 Jan 2027 14:34:10 GMT",
-        "title": "pytest-homeassistant-app added to PyPI"
+        "author": "jacob@swarmauri.com",
+        "description": "Measure pairwise and higher order factorial contrasts.",
+        "guid": "https://pypi.org/project/swarmauri-measurement-constraint-interaction/",
+        "link": "https://pypi.org/project/swarmauri-measurement-constraint-interaction/",
+        "pubDate": "Fri, 01 Jan 2027 23:09:29 GMT",
+        "title": "swarmauri_measurement_constraint_interaction added to PyPI"
       },
       "source": "pypi",
-      "summary": "Test Home Assistant Apps with pytest",
-      "title": "pytest-homeassistant-app",
-      "url": "https://pypi.org/project/pytest-homeassistant-app/"
+      "summary": "Measure pairwise and higher order factorial contrasts.",
+      "title": "swarmauri-measurement-constraint-interaction",
+      "url": "https://pypi.org/project/swarmauri-measurement-constraint-interaction/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:cellstine",
+      "id": "pypi:swarmauri-measurement-compression-efficiency",
       "metadata": {
-        "package_name": "cellstine"
+        "package_name": "swarmauri-measurement-compression-efficiency"
       },
-      "published_at": "Fri, 01 Jan 2027 14:33:42 GMT",
+      "published_at": "Fri, 01 Jan 2027 23:09:10 GMT",
       "raw": {
-        "description": "Commensurate moire cells, surfaces, interfaces, adsorbates and point defects for first-principles calculations",
-        "guid": "https://pypi.org/project/cellstine/",
-        "link": "https://pypi.org/project/cellstine/",
-        "pubDate": "Fri, 01 Jan 2027 14:33:42 GMT",
-        "title": "cellstine added to PyPI"
+        "author": "jacob@swarmauri.com",
+        "description": "Divide semantic retention by compression ratio.",
+        "guid": "https://pypi.org/project/swarmauri-measurement-compression-efficiency/",
+        "link": "https://pypi.org/project/swarmauri-measurement-compression-efficiency/",
+        "pubDate": "Fri, 01 Jan 2027 23:09:10 GMT",
+        "title": "swarmauri_measurement_compression_efficiency added to PyPI"
       },
       "source": "pypi",
-      "summary": "Commensurate moire cells, surfaces, interfaces, adsorbates and point defects for first-principles calculations",
-      "title": "cellstine",
-      "url": "https://pypi.org/project/cellstine/"
+      "summary": "Divide semantic retention by compression ratio.",
+      "title": "swarmauri-measurement-compression-efficiency",
+      "url": "https://pypi.org/project/swarmauri-measurement-compression-efficiency/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:kodser-doc-parser",
+      "id": "pypi:swarmauri-evaluator-task-fulfillment",
       "metadata": {
-        "package_name": "kodser-doc-parser"
+        "package_name": "swarmauri-evaluator-task-fulfillment"
       },
-      "published_at": "Fri, 01 Jan 2027 14:31:20 GMT",
+      "published_at": "Fri, 01 Jan 2027 23:08:55 GMT",
       "raw": {
-        "description": "Deterministic tag-based document retrieval service",
-        "guid": "https://pypi.org/project/kodser-doc-parser/",
-        "link": "https://pypi.org/project/kodser-doc-parser/",
-        "pubDate": "Fri, 01 Jan 2027 14:31:20 GMT",
-        "title": "kodser-doc-parser added to PyPI"
+        "author": "jacob@swarmauri.com",
+        "description": "Check that all required task outcomes are demonstrated.",
+        "guid": "https://pypi.org/project/swarmauri-evaluator-task-fulfillment/",
+        "link": "https://pypi.org/project/swarmauri-evaluator-task-fulfillment/",
+        "pubDate": "Fri, 01 Jan 2027 23:08:55 GMT",
+        "title": "swarmauri_evaluator_task_fulfillment added to PyPI"
       },
       "source": "pypi",
-      "summary": "Deterministic tag-based document retrieval service",
-      "title": "kodser-doc-parser",
-      "url": "https://pypi.org/project/kodser-doc-parser/"
+      "summary": "Check that all required task outcomes are demonstrated.",
+      "title": "swarmauri-evaluator-task-fulfillment",
+      "url": "https://pypi.org/project/swarmauri-evaluator-task-fulfillment/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:tierdock",
+      "id": "pypi:drf-cloudflare-kumo",
       "metadata": {
-        "package_name": "tierdock"
+        "package_name": "drf-cloudflare-kumo"
       },
-      "published_at": "Fri, 01 Jan 2027 14:31:10 GMT",
+      "published_at": "Fri, 01 Jan 2027 23:08:18 GMT",
       "raw": {
-        "description": "Server-side Python SDK for TierDock checkout, subscriptions, entitlements and usage.",
-        "guid": "https://pypi.org/project/tierdock/",
-        "link": "https://pypi.org/project/tierdock/",
-        "pubDate": "Fri, 01 Jan 2027 14:31:10 GMT",
-        "title": "tierdock added to PyPI"
+        "description": "The browsable API of Django REST framework in the design of Kumo, the component library of Cloudflare, light and dark",
+        "guid": "https://pypi.org/project/drf-cloudflare-kumo/",
+        "link": "https://pypi.org/project/drf-cloudflare-kumo/",
+        "pubDate": "Fri, 01 Jan 2027 23:08:18 GMT",
+        "title": "drf-cloudflare-kumo added to PyPI"
       },
       "source": "pypi",
-      "summary": "Server-side Python SDK for TierDock checkout, subscriptions, entitlements and usage.",
-      "title": "tierdock",
-      "url": "https://pypi.org/project/tierdock/"
+      "summary": "The browsable API of Django REST framework in the design of Kumo, the component library of Cloudflare, light and dark",
+      "title": "drf-cloudflare-kumo",
+      "url": "https://pypi.org/project/drf-cloudflare-kumo/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:witt",
+      "id": "pypi:swarmauri-evaluator-pareto",
       "metadata": {
-        "package_name": "witt"
+        "package_name": "swarmauri-evaluator-pareto"
       },
-      "published_at": "Fri, 01 Jan 2027 14:31:03 GMT",
+      "published_at": "Fri, 01 Jan 2027 23:06:47 GMT",
       "raw": {
-        "description": "Wittgenstein: read, edit and differentiate the hidden states of language models, at engine speed",
-        "guid": "https://pypi.org/project/witt/",
-        "link": "https://pypi.org/project/witt/",
-        "pubDate": "Fri, 01 Jan 2027 14:31:03 GMT",
-        "title": "witt added to PyPI"
+        "author": "jacob@swarmauri.com",
+        "description": "Find all nondominated feasible candidates.",
+        "guid": "https://pypi.org/project/swarmauri-evaluator-pareto/",
+        "link": "https://pypi.org/project/swarmauri-evaluator-pareto/",
+        "pubDate": "Fri, 01 Jan 2027 23:06:47 GMT",
+        "title": "swarmauri_evaluator_pareto added to PyPI"
       },
       "source": "pypi",
-      "summary": "Wittgenstein: read, edit and differentiate the hidden states of language models, at engine speed",
-      "title": "witt",
-      "url": "https://pypi.org/project/witt/"
+      "summary": "Find all nondominated feasible candidates.",
+      "title": "swarmauri-evaluator-pareto",
+      "url": "https://pypi.org/project/swarmauri-evaluator-pareto/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:place-dr",
+      "id": "pypi:swarmauri-evaluator-argument-structure",
       "metadata": {
-        "package_name": "place-dr"
+        "package_name": "swarmauri-evaluator-argument-structure"
       },
-      "published_at": "Fri, 01 Jan 2027 14:29:57 GMT",
+      "published_at": "Fri, 01 Jan 2027 23:06:29 GMT",
       "raw": {
-        "author": "ddzhou@nus.edu.sg",
-        "description": "PLACE: a foundation model for dimension reduction",
-        "guid": "https://pypi.org/project/place-dr/",
-        "link": "https://pypi.org/project/place-dr/",
-        "pubDate": "Fri, 01 Jan 2027 14:29:57 GMT",
-        "title": "place-dr added to PyPI"
+        "author": "jacob@swarmauri.com",
+        "description": "Evaluate directed English transfer arguments.",
+        "guid": "https://pypi.org/project/swarmauri-evaluator-argument-structure/",
+        "link": "https://pypi.org/project/swarmauri-evaluator-argument-structure/",
+        "pubDate": "Fri, 01 Jan 2027 23:06:29 GMT",
+        "title": "swarmauri_evaluator_argument_structure added to PyPI"
       },
       "source": "pypi",
-      "summary": "PLACE: a foundation model for dimension reduction",
-      "title": "place-dr",
-      "url": "https://pypi.org/project/place-dr/"
+      "summary": "Evaluate directed English transfer arguments.",
+      "title": "swarmauri-evaluator-argument-structure",
+      "url": "https://pypi.org/project/swarmauri-evaluator-argument-structure/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:yarez",
+      "id": "pypi:swarmauri-selector-pareto-improvement",
       "metadata": {
-        "package_name": "yarez"
+        "package_name": "swarmauri-selector-pareto-improvement"
       },
-      "published_at": "Fri, 01 Jan 2027 14:29:25 GMT",
+      "published_at": "Fri, 01 Jan 2027 23:06:19 GMT",
       "raw": {
-        "description": "Probabilistic forecasting and failure risk for electrical machines (induction motor for now), in the spirit of foundation time-series models.",
-        "guid": "https://pypi.org/project/yarez/",
-        "link": "https://pypi.org/project/yarez/",
-        "pubDate": "Fri, 01 Jan 2027 14:29:25 GMT",
-        "title": "yarez added to PyPI"
+        "author": "jacob@swarmauri.com",
+        "description": "Keep the incumbent unless an eligible alternative dominates it.",
+        "guid": "https://pypi.org/project/swarmauri-selector-pareto-improvement/",
+        "link": "https://pypi.org/project/swarmauri-selector-pareto-improvement/",
+        "pubDate": "Fri, 01 Jan 2027 23:06:19 GMT",
+        "title": "swarmauri_selector_pareto_improvement added to PyPI"
       },
       "source": "pypi",
-      "summary": "Probabilistic forecasting and failure risk for electrical machines (induction motor for now), in the spirit of foundation time-series models.",
-      "title": "yarez",
-      "url": "https://pypi.org/project/yarez/"
+      "summary": "Keep the incumbent unless an eligible alternative dominates it.",
+      "title": "swarmauri-selector-pareto-improvement",
+      "url": "https://pypi.org/project/swarmauri-selector-pareto-improvement/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:paperlens",
+      "id": "pypi:sarifkit-py",
       "metadata": {
-        "package_name": "paperlens"
+        "package_name": "sarifkit-py"
       },
-      "published_at": "Fri, 01 Jan 2027 14:27:15 GMT",
+      "published_at": "Fri, 01 Jan 2027 23:05:33 GMT",
       "raw": {
-        "description": "Zero-dependency local academic paper analysis, multi-domain methodological distillation, hybrid FTS5+TF-IDF retrieval, and empirical journal benchmarking toolkit.",
-        "guid": "https://pypi.org/project/paperlens/",
-        "link": "https://pypi.org/project/paperlens/",
-        "pubDate": "Fri, 01 Jan 2027 14:27:15 GMT",
-        "title": "paperlens added to PyPI"
+        "description": "Zero-dependency typed Python 3.10+ OASIS SARIF 2.1.0 + Errata 01 object model, validator, fingerprinter, multi-shard merger, git-diff baseline gate, and JUnit XML converter.",
+        "guid": "https://pypi.org/project/sarifkit-py/",
+        "link": "https://pypi.org/project/sarifkit-py/",
+        "pubDate": "Fri, 01 Jan 2027 23:05:33 GMT",
+        "title": "sarifkit-py added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency local academic paper analysis, multi-domain methodological distillation, hybrid FTS5+TF-IDF retrieval, and empirical journal benchmarking toolkit.",
-      "title": "paperlens",
-      "url": "https://pypi.org/project/paperlens/"
+      "summary": "Zero-dependency typed Python 3.10+ OASIS SARIF 2.1.0 + Errata 01 object model, validator, fingerprinter, multi-shard merger, git-diff baseline gate, and JUnit XML converter.",
+      "title": "sarifkit-py",
+      "url": "https://pypi.org/project/sarifkit-py/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:session-bridge-hub",
+      "id": "pypi:swarmauri-measurement-pareto-dominance",
       "metadata": {
-        "package_name": "session-bridge-hub"
+        "package_name": "swarmauri-measurement-pareto-dominance"
       },
-      "published_at": "Fri, 01 Jan 2027 14:22:56 GMT",
+      "published_at": "Fri, 01 Jan 2027 23:04:00 GMT",
       "raw": {
-        "description": "Cross-agent MCP server, shared SQLite task ledger, mailbox, and read-only session adapters for Claude Code, Antigravity, Codex CLI, and Gemini CLI.",
-        "guid": "https://pypi.org/project/session-bridge-hub/",
-        "link": "https://pypi.org/project/session-bridge-hub/",
-        "pubDate": "Fri, 01 Jan 2027 14:22:56 GMT",
-        "title": "session-bridge-hub added to PyPI"
+        "author": "jacob@swarmauri.com",
+        "description": "Test strict Pareto dominance with mixed objectives.",
+        "guid": "https://pypi.org/project/swarmauri-measurement-pareto-dominance/",
+        "link": "https://pypi.org/project/swarmauri-measurement-pareto-dominance/",
+        "pubDate": "Fri, 01 Jan 2027 23:04:00 GMT",
+        "title": "swarmauri_measurement_pareto_dominance added to PyPI"
       },
       "source": "pypi",
-      "summary": "Cross-agent MCP server, shared SQLite task ledger, mailbox, and read-only session adapters for Claude Code, Antigravity, Codex CLI, and Gemini CLI.",
-      "title": "session-bridge-hub",
-      "url": "https://pypi.org/project/session-bridge-hub/"
+      "summary": "Test strict Pareto dominance with mixed objectives.",
+      "title": "swarmauri-measurement-pareto-dominance",
+      "url": "https://pypi.org/project/swarmauri-measurement-pareto-dominance/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:ontopunk",
+      "id": "pypi:swarmauri-evaluator-instruction-adherence",
       "metadata": {
-        "package_name": "ontopunk"
+        "package_name": "swarmauri-evaluator-instruction-adherence"
       },
-      "published_at": "Fri, 01 Jan 2027 14:21:45 GMT",
+      "published_at": "Fri, 01 Jan 2027 23:03:25 GMT",
       "raw": {
-        "description": "A local knowledge graph for repositories worked on by coding agents: statements, proofs, signed human doubts and computed states.",
-        "guid": "https://pypi.org/project/ontopunk/",
-        "link": "https://pypi.org/project/ontopunk/",
-        "pubDate": "Fri, 01 Jan 2027 14:21:45 GMT",
-        "title": "ontopunk added to PyPI"
+        "author": "jacob@swarmauri.com",
+        "description": "Require all explicit instruction checks to pass.",
+        "guid": "https://pypi.org/project/swarmauri-evaluator-instruction-adherence/",
+        "link": "https://pypi.org/project/swarmauri-evaluator-instruction-adherence/",
+        "pubDate": "Fri, 01 Jan 2027 23:03:25 GMT",
+        "title": "swarmauri_evaluator_instruction_adherence added to PyPI"
       },
       "source": "pypi",
-      "summary": "A local knowledge graph for repositories worked on by coding agents: statements, proofs, signed human doubts and computed states.",
-      "title": "ontopunk",
-      "url": "https://pypi.org/project/ontopunk/"
+      "summary": "Require all explicit instruction checks to pass.",
+      "title": "swarmauri-evaluator-instruction-adherence",
+      "url": "https://pypi.org/project/swarmauri-evaluator-instruction-adherence/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51153581",
+      "metadata": {
+        "author": "advenn",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51153581",
+        "points": 2
+      },
+      "published_at": "2027-01-01T23:12:33Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "advenn"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "I am <em>python</em> and golang dev, worked on backend and interested in systems programming and I consider myself middle to senior SE. It was right my time to practice coding and grow when AI coding got good traction, basically currently I stuck at the level. I sure know how to organize multiple platforms to function. But without coding it feels like I am not doing much and not growing. \nI have used AI and Claude Code in 2026 a lot, it gave good results and bad results too.<p>What will the work look like in 2027 and beyond? Is there a future, at all, for someone who likes coding? \nWhat do you recommend?"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Ask HN: How to grow as software engineer in 2027?"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_advenn",
+          "story_51153581",
+          "ask_hn"
+        ],
+        "author": "advenn",
+        "created_at": "2027-01-01T23:12:33Z",
+        "created_at_i": 1798845153,
+        "num_comments": 0,
+        "objectID": "51153581",
+        "points": 2,
+        "story_id": 51153581,
+        "story_text": "I am python and golang dev, worked on backend and interested in systems programming and I consider myself middle to senior SE. It was right my time to practice coding and grow when AI coding got good traction, basically currently I stuck at the level. I sure know how to organize multiple platforms to function. But without coding it feels like I am not doing much and not growing. \nI have used AI and Claude Code in 2026 a lot, it gave good results and bad results too.<p>What will the work look like in 2027 and beyond? Is there a future, at all, for someone who likes coding? \nWhat do you recommend?",
+        "title": "Ask HN: How to grow as software engineer in 2027?",
+        "updated_at": "2027-01-01T23:16:57Z"
+      },
+      "source": "hackernews",
+      "summary": "I am python and golang dev, worked on backend and interested in systems programming and I consider myself middle to senior SE. It was right my time to practice coding and grow when AI coding got good traction, basically currently I stuck at the level. I sure know how to organize multiple platforms to function. But without coding it feels like I am not doing much and not growing. \nI have used AI and Claude Code in 2026 a lot, it gave good results and bad results too.<p>What will the work look like in 2027 and beyond? Is there a future, at all, for someone who likes coding? \nWhat do you recommend?",
+      "title": "Ask HN: How to grow as software engineer in 2027?",
+      "url": "https://news.ycombinator.com/item?id=51153581"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51153183",
+      "metadata": {
+        "author": "tesch1",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51153183",
+        "points": 2
+      },
+      "published_at": "2027-01-01T22:38:50Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "tesch1"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "A few weeks ago someone asked me about porting some scientific library from matlab to <em>python</em>.<p>I ended up porting a matlab clone to the library instead.<p>Starting with EigenLab, a header-only C++ octave-ish/matlab-ish expression parser for libeigen -\n<a href=\"https://libeigen.gitlab.io/\" rel=\"nofollow\">https://libeigen.gitlab.io/</a>, I just started by getting test cases to pass.<p>It went well, so to increase language coverage, I also added support for a few (eleven) more popular\nOSS libraries.<p>It now passes like ~99% of all tests in these libraries.<p>The approach, in retrospect, was a combination of test driven development and spec driven\ndevelopment.  The OSS projects provided the tests and &quot;the&quot; literature provided the specs.<p>I insisted* on some sane engineering, and kept Claude focused on griding through the implementation.<p>It's departed pretty far from EigenLab, so it got a new name. Definition: A thing which has been\nwrapped with a CLI has been CLI-ed.  But Eigen is a german word, so we have to wrap it in a Klei-d,\nwrapping an eigen gives an Eigenkleid. The UI is written in Rust, so it needs to have an R in it,\nand what's a tool commonly used for drawing mathematical figures, has an R in it, and rhymes with\nKleid?<p>Kreide, obviously.  The Rust UI is Eigenkreide.<p>Here's some mroe details of the strategy and execution, but in respecting for the rules of the &quot;no\nLLM slop&quot; here, fully acknowledge some inhuman help: <a href=\"https://michaeltesch.com/blog/eigenkleid/index.html\" rel=\"nofollow\">https://michaeltesch.com/blog/eigenkleid/index.html</a><p>* - &quot;insist&quot; makes my contributions sound more forceful and substantive."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: I made an improved octave clone using OSS projects for TDD"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://michaeltesch.com/blog/eigenkleid/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_tesch1",
+          "story_51153183",
+          "show_hn"
+        ],
+        "author": "tesch1",
+        "created_at": "2027-01-01T22:38:50Z",
+        "created_at_i": 1798843130,
+        "num_comments": 0,
+        "objectID": "51153183",
+        "points": 2,
+        "story_id": 51153183,
+        "story_text": "A few weeks ago someone asked me about porting some scientific library from matlab to python.<p>I ended up porting a matlab clone to the library instead.<p>Starting with EigenLab, a header-only C++ octave-ish&#x2F;matlab-ish expression parser for libeigen -\n<a href=\"https:&#x2F;&#x2F;libeigen.gitlab.io&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;libeigen.gitlab.io&#x2F;</a>, I just started by getting test cases to pass.<p>It went well, so to increase language coverage, I also added support for a few (eleven) more popular\nOSS libraries.<p>It now passes like ~99% of all tests in these libraries.<p>The approach, in retrospect, was a combination of test driven development and spec driven\ndevelopment.  The OSS projects provided the tests and &quot;the&quot; literature provided the specs.<p>I insisted* on some sane engineering, and kept Claude focused on griding through the implementation.<p>It&#x27;s departed pretty far from EigenLab, so it got a new name. Definition: A thing which has been\nwrapped with a CLI has been CLI-ed.  But Eigen is a german word, so we have to wrap it in a Klei-d,\nwrapping an eigen gives an Eigenkleid. The UI is written in Rust, so it needs to have an R in it,\nand what&#x27;s a tool commonly used for drawing mathematical figures, has an R in it, and rhymes with\nKleid?<p>Kreide, obviously.  The Rust UI is Eigenkreide.<p>Here&#x27;s some mroe details of the strategy and execution, but in respecting for the rules of the &quot;no\nLLM slop&quot; here, fully acknowledge some inhuman help: <a href=\"https:&#x2F;&#x2F;michaeltesch.com&#x2F;blog&#x2F;eigenkleid&#x2F;index.html\" rel=\"nofollow\">https:&#x2F;&#x2F;michaeltesch.com&#x2F;blog&#x2F;eigenkleid&#x2F;index.html</a><p>* - &quot;insist&quot; makes my contributions sound more forceful and substantive.",
+        "title": "Show HN: I made an improved octave clone using OSS projects for TDD",
+        "updated_at": "2027-01-01T23:15:12Z",
+        "url": "https://michaeltesch.com/blog/eigenkleid/"
+      },
+      "source": "hackernews",
+      "summary": "A few weeks ago someone asked me about porting some scientific library from matlab to python.<p>I ended up porting a matlab clone to the library instead.<p>Starting with EigenLab, a header-only C++ octave-ish&#x2F;matlab-ish expression parser for libeigen -\n<a href=\"https:&#x2F;&#x2F;libeigen.gitlab.io&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;libeigen.gitlab.io&#x2F;</a>, I just started by getting test cases to pass.<p>It went well, so to increase language coverage, I also added support for a few (eleven) more popular\nOSS libraries.<p>It now passes like ~99% of all tests in these libraries.<p>The approach, in retrospect, was a combination of test driven development and spec driven\ndevelopment.  The OSS projects provided the tests and &quot;the&quot; literature provided the specs.<p>I insisted* on some sane engineering, and kept Claude focused on griding through the implementation.<p>It&#x27;s departed pretty far from EigenLab, so it got a new name. Definition: A thing which has been\nwrapped with a CLI has been CLI-ed.  But Eigen is a german word, so we have to wrap it in a Klei-d,\nwrapping an eigen gives an Eigenkleid. The UI is written in Rust, so it needs to have an R in it,\nand what&#x27;s a tool commonly used for drawing mathematical figures, has an R in it, and rhymes with\nKleid?<p>Kreide, obviously.  The Rust UI is Eigenkreide.<p>Here&#x27;s some mroe details of the strategy and execution, but in respecting for the rules of the &quot;no\nLLM slop&quot; here, fully acknowledge some inhuman help: <a href=\"https:&#x2F;&#x2F;michaeltesch.com&#x2F;blog&#x2F;eigenkleid&#x2F;index.html\" rel=\"nofollow\">https:&#x2F;&#x2F;michaeltesch.com&#x2F;blog&#x2F;eigenkleid&#x2F;index.html</a><p>* - &quot;insist&quot; makes my contributions sound more forceful and substantive.",
+      "title": "Show HN: I made an improved octave clone using OSS projects for TDD",
+      "url": "https://michaeltesch.com/blog/eigenkleid/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51149322",
+      "metadata": {
+        "author": "kierangill",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51149322",
+        "points": 1
+      },
+      "published_at": "2027-01-01T17:35:30Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "kierangill"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Capisce: Review Rust code as <em>Python</em> or TS"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://hub.capisce.software/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_kierangill",
+          "story_51149322"
+        ],
+        "author": "kierangill",
+        "created_at": "2027-01-01T17:35:30Z",
+        "created_at_i": 1798824930,
+        "num_comments": 0,
+        "objectID": "51149322",
+        "points": 1,
+        "story_id": 51149322,
+        "title": "Capisce: Review Rust code as Python or TS",
+        "updated_at": "2027-01-01T17:41:11Z",
+        "url": "https://hub.capisce.software/"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Capisce: Review Rust code as Python or TS",
+      "url": "https://hub.capisce.software/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51148090",
+      "metadata": {
+        "author": "germanrabbit",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51148090",
+        "points": 1
+      },
+      "published_at": "2027-01-01T15:59:28Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "germanrabbit"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Crimes with <em>Python</em>'s pattern matching (2022)"
+          },
+          "url": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "https://www.hillelwayne.com/post/<em>python</em>-abc/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_germanrabbit",
+          "story_51148090"
+        ],
+        "author": "germanrabbit",
+        "created_at": "2027-01-01T15:59:28Z",
+        "created_at_i": 1798819168,
+        "num_comments": 0,
+        "objectID": "51148090",
+        "points": 1,
+        "story_id": 51148090,
+        "title": "Crimes with Python's pattern matching (2022)",
+        "updated_at": "2027-01-01T16:14:28Z",
+        "url": "https://www.hillelwayne.com/post/python-abc/"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Crimes with Python's pattern matching (2022)",
+      "url": "https://www.hillelwayne.com/post/python-abc/"
     },
     {
       "analysis": {
@@ -623,6 +862,65 @@
       "summary": "Hi HN,<p>I built apt-everywhere, a small Rust CLI that lets you type standard apt commands (update, upgrade, install, remove, search, show) on non-Debian systems and translates them into the host&#x27;s native package manager (zypper, dnf, pacman, apk, xbps, brew, winget, pkg, etc.).<p>I originally made it because I kept typing apt install by muscle memory whenever switching to openSUSE, Arch, Fedora, or macOS.<p>How package name resolution works:<p>1. Embedded&#x2F;cached table (~27,200 package entries synced weekly from Repology, with apt update &#x2F; apt-everywhere sync pulling updates from GitHub).\n2. Distro-aware overrides when the same backend serves multiple distros with different package names (for example, tree maps to tree-pkg on Fedora, but stays tree on Amazon Linux 2023 and RHEL 9&#x2F;10 via dnf@el9 &#x2F; dnf@el10 keys).\n3. Simple suffix&#x2F;prefix heuristics when no exact mapping exists (-dev -&gt; -devel on RPM&#x2F;xbps or stripped on Arch, python3-* -&gt; python-* &#x2F; py3-<i>).<p>Some implementation notes:<p>- Pure Rust (clap + serde_json), compiled as static musl binaries for Linux releases so it runs cleanly on older glibc hosts like Amazon Linux 2023 (glibc 2.34) without GLIBC_</i> warnings.\n- Also includes a --dry-run flag to inspect the translated command before running it, and a --sarcasm flag if you miss Debian-style commentary.\n- Packaged for crates.io, openSUSE OBS, Fedora Copr, Ubuntu PPA, Nix Flakes, and Termux.<p>Repo: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;Ducthinh2014123&#x2F;apt-everywhere\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Ducthinh2014123&#x2F;apt-everywhere</a>\nWeb: <a href=\"https:&#x2F;&#x2F;apt-everywhere.cc.cd\" rel=\"nofollow\">https:&#x2F;&#x2F;apt-everywhere.cc.cd</a><p>I&#x27;d appreciate feedback on mapping edge cases you run into on your distro, or backends that still need better flags.",
       "title": "Show HN: Apt-everywhere – Translate apt commands to 40 package managers in Rust",
       "url": "https://github.com/Ducthinh2014123/apt-everywhere"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51143616",
+      "metadata": {
+        "author": "jonaustin",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51143616",
+        "points": 8
+      },
+      "published_at": "2027-01-01T06:32:03Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "jonaustin"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "<p><pre><code>    $ cd /Users/me/code/pinetime/wasp-os\n    D=$(mktemp -d /tmp/steps-review.XXXXXX); echo $D &gt; /tmp/steps-review-path\n    git worktree add -q --detach $D/src origin/main\n    cat &gt; $D/prompt.txt &lt;&lt;'EOF'\n    Independent code review, read only: change nothing, run no device commands. Review commit fc49938 (git show fc49938) in this wasp-os checkout (PineTime smartwatch, MicroPython on nRF52832). It was pushed without review.\n    Background: after firmware updates the Steps app and StepLogger were missing at boot; cause not proven. The commit retries the accelerometer set-up up to three times and keeps swallowed app load errors in Manager.failures.\n    Check: correctness on MicroPython (not only <em>CPython</em>); whether a retry really re-initialises the sensor (wasp/drivers/bma421.py; the C driver and Bosch code are under /Users/jon/code/pinetime/wasp-os/wasp/modules/bma42x-upy); step count kept in PNVRAM\n    across failed attempts; boot delay and watchdog/long-press recovery (wasp/modules/waspnrf/modwaspnrf.c); heap cost and behaviour under MemoryError; what happens if StepLogger(self) in register() fails just after a recovered sensor; whether tests would\n    catch a wrong result; whether the docs changes are true.\n    Report only real findings, most serious first, each with file:line, the concrete failure scenario and the smallest fix. Separate defects in this commit from defects that existed before. End with a verdict: OK, or NEEDS FIX.\n    EOF\n    cd $D/src &amp;&amp; timeout 560 pi -p --no-session --tools read,bash,grep,find --model openai-codex/gpt-6.3-astra:high &quot;$(cat $D/prompt.txt)&quot; &gt; $D/review.txt 2&gt;$D/err.txt &lt; /dev/null; echo &quot;exit=$?&quot;; cat $D/review.txt | head -150; tail -5 $D/err.txt (timeout\n    600s)\n\n\n    exit=1\n\n    Codex error: This content was flagged for possible cybersecurity risk. If this seems wrong, try rephrasing your request. If you’re doing authorized security work that requires more cyber permissive safeguards, apply for Daybreak access via\n    https://platform.openai.com/settings/organization/status-and-access before retrying.</code></pre>"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Open AI rejected a review of changes to my Pinetime (open source watch)"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_jonaustin",
+          "story_51143616",
+          "ask_hn"
+        ],
+        "author": "jonaustin",
+        "children": [
+          51145748
+        ],
+        "created_at": "2027-01-01T06:32:03Z",
+        "created_at_i": 1798785123,
+        "num_comments": 1,
+        "objectID": "51143616",
+        "points": 8,
+        "story_id": 51143616,
+        "story_text": "<p><pre><code>    $ cd &#x2F;Users&#x2F;me&#x2F;code&#x2F;pinetime&#x2F;wasp-os\n    D=$(mktemp -d &#x2F;tmp&#x2F;steps-review.XXXXXX); echo $D &gt; &#x2F;tmp&#x2F;steps-review-path\n    git worktree add -q --detach $D&#x2F;src origin&#x2F;main\n    cat &gt; $D&#x2F;prompt.txt &lt;&lt;&#x27;EOF&#x27;\n    Independent code review, read only: change nothing, run no device commands. Review commit fc49938 (git show fc49938) in this wasp-os checkout (PineTime smartwatch, MicroPython on nRF52832). It was pushed without review.\n    Background: after firmware updates the Steps app and StepLogger were missing at boot; cause not proven. The commit retries the accelerometer set-up up to three times and keeps swallowed app load errors in Manager.failures.\n    Check: correctness on MicroPython (not only CPython); whether a retry really re-initialises the sensor (wasp&#x2F;drivers&#x2F;bma421.py; the C driver and Bosch code are under &#x2F;Users&#x2F;jon&#x2F;code&#x2F;pinetime&#x2F;wasp-os&#x2F;wasp&#x2F;modules&#x2F;bma42x-upy); step count kept in PNVRAM\n    across failed attempts; boot delay and watchdog&#x2F;long-press recovery (wasp&#x2F;modules&#x2F;waspnrf&#x2F;modwaspnrf.c); heap cost and behaviour under MemoryError; what happens if StepLogger(self) in register() fails just after a recovered sensor; whether tests would\n    catch a wrong result; whether the docs changes are true.\n    Report only real findings, most serious first, each with file:line, the concrete failure scenario and the smallest fix. Separate defects in this commit from defects that existed before. End with a verdict: OK, or NEEDS FIX.\n    EOF\n    cd $D&#x2F;src &amp;&amp; timeout 560 pi -p --no-session --tools read,bash,grep,find --model openai-codex&#x2F;gpt-6.3-astra:high &quot;$(cat $D&#x2F;prompt.txt)&quot; &gt; $D&#x2F;review.txt 2&gt;$D&#x2F;err.txt &lt; &#x2F;dev&#x2F;null; echo &quot;exit=$?&quot;; cat $D&#x2F;review.txt | head -150; tail -5 $D&#x2F;err.txt (timeout\n    600s)\n\n\n    exit=1\n\n    Codex error: This content was flagged for possible cybersecurity risk. If this seems wrong, try rephrasing your request. If you’re doing authorized security work that requires more cyber permissive safeguards, apply for Daybreak access via\n    https:&#x2F;&#x2F;platform.openai.com&#x2F;settings&#x2F;organization&#x2F;status-and-access before retrying.</code></pre>",
+        "title": "Open AI rejected a review of changes to my Pinetime (open source watch)",
+        "updated_at": "2027-01-01T19:33:55Z"
+      },
+      "source": "hackernews",
+      "summary": "<p><pre><code>    $ cd &#x2F;Users&#x2F;me&#x2F;code&#x2F;pinetime&#x2F;wasp-os\n    D=$(mktemp -d &#x2F;tmp&#x2F;steps-review.XXXXXX); echo $D &gt; &#x2F;tmp&#x2F;steps-review-path\n    git worktree add -q --detach $D&#x2F;src origin&#x2F;main\n    cat &gt; $D&#x2F;prompt.txt &lt;&lt;&#x27;EOF&#x27;\n    Independent code review, read only: change nothing, run no device commands. Review commit fc49938 (git show fc49938) in this wasp-os checkout (PineTime smartwatch, MicroPython on nRF52832). It was pushed without review.\n    Background: after firmware updates the Steps app and StepLogger were missing at boot; cause not proven. The commit retries the accelerometer set-up up to three times and keeps swallowed app load errors in Manager.failures.\n    Check: correctness on MicroPython (not only CPython); whether a retry really re-initialises the sensor (wasp&#x2F;drivers&#x2F;bma421.py; the C driver and Bosch code are under &#x2F;Users&#x2F;jon&#x2F;code&#x2F;pinetime&#x2F;wasp-os&#x2F;wasp&#x2F;modules&#x2F;bma42x-upy); step count kept in PNVRAM\n    across failed attempts; boot delay and watchdog&#x2F;long-press recovery (wasp&#x2F;modules&#x2F;waspnrf&#x2F;modwaspnrf.c); heap cost and behaviour under MemoryError; what happens if StepLogger(self) in register() fails just after a recovered sensor; whether tests would\n    catch a wrong result; whether the docs changes are true.\n    Report only real findings, most serious first, each with file:line, the concrete failure scenario and the smallest fix. Separate defects in this commit from defects that existed before. End with a verdict: OK, or NEEDS FIX.\n    EOF\n    cd $D&#x2F;src &amp;&amp; timeout 560 pi -p --no-session --tools read,bash,grep,find --model openai-codex&#x2F;gpt-6.3-astra:high &quot;$(cat $D&#x2F;prompt.txt)&quot; &gt; $D&#x2F;review.txt 2&gt;$D&#x2F;err.txt &lt; &#x2F;dev&#x2F;null; echo &quot;exit=$?&quot;; cat $D&#x2F;review.txt | head -150; tail -5 $D&#x2F;err.txt (timeout\n    600s)\n\n\n    exit=1\n\n    Codex error: This content was flagged for possible cybersecurity risk. If this seems wrong, try rephrasing your request. If you’re doing authorized security work that requires more cyber permissive safeguards, apply for Daybreak access via\n    https:&#x2F;&#x2F;platform.openai.com&#x2F;settings&#x2F;organization&#x2F;status-and-access before retrying.</code></pre>",
+      "title": "Open AI rejected a review of changes to my Pinetime (open source watch)",
+      "url": "https://news.ycombinator.com/item?id=51143616"
     },
     {
       "analysis": {
@@ -1318,305 +1616,6 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "hackernews:51119965",
-      "metadata": {
-        "author": "tabs_and_coffee",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51119965",
-        "points": 1
-      },
-      "published_at": "2026-12-30T15:27:08Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "tabs_and_coffee"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "I wanted to share this in case anyone else would get use/value out of it. I put it together the other week after a scare with one of my wife's shared albums and concerns about how the albums would be handled going forward with the recent MacOS 27 updates. In MacOS 27 shared albums now support new features like full resolution uploads but at the cost of new albums counting against iCloud storage. Old albums are still exempt for now but I did not want to take a risk of that changing in the coming months.<p>The library itself is vanilla <em>Python</em>, HTML, CSS, and Javascript. It will download all media and create a db of your albums along with any likes, captions and comments. There's a built in viewer to locally host the library. It uses Apples own APIs exposed in icloud.com/photos. A few interesting finds about Apple's API when building this out:<p>- Every single call is a POST<p>- Albums live on numbered servers. Hit the wrong one and you get HTTP status 330, which isn't in any standard, with the right server's name in the reply (`X-Apple-MMe-Host`). Don't confuse it with Chrome's &quot;Error 330&quot;: that's an unrelated browser error that just happens to share the number.<p>- Dates count from 2001, Apple's own epoch, not 1970.<p>- Comments only carry a person ID. To get names you have to fetch the member list, which also hands back everyone's email and phone numbers. PartingClouds keeps the names and throws the rest away.<p>- ~1 minute tax on big albums: On a big album, every listing request costs about a minute no matter how many items you ask for. It works out to roughly 60 seconds up front, plus about 0.07 seconds per item regardless if you asked for 50 items or 500.<p>I hope someone gets use out of this, as far as I know there's not currently any official way to extract your albums along with all the comment and like info."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Partingclouds a tool for getting your data out of Apple Shared Albums"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/basecommit/partingclouds"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_tabs_and_coffee",
-          "story_51119965",
-          "show_hn"
-        ],
-        "author": "tabs_and_coffee",
-        "created_at": "2026-12-30T15:27:08Z",
-        "created_at_i": 1798644428,
-        "num_comments": 0,
-        "objectID": "51119965",
-        "points": 1,
-        "story_id": 51119965,
-        "story_text": "I wanted to share this in case anyone else would get use&#x2F;value out of it. I put it together the other week after a scare with one of my wife&#x27;s shared albums and concerns about how the albums would be handled going forward with the recent MacOS 27 updates. In MacOS 27 shared albums now support new features like full resolution uploads but at the cost of new albums counting against iCloud storage. Old albums are still exempt for now but I did not want to take a risk of that changing in the coming months.<p>The library itself is vanilla Python, HTML, CSS, and Javascript. It will download all media and create a db of your albums along with any likes, captions and comments. There&#x27;s a built in viewer to locally host the library. It uses Apples own APIs exposed in icloud.com&#x2F;photos. A few interesting finds about Apple&#x27;s API when building this out:<p>- Every single call is a POST<p>- Albums live on numbered servers. Hit the wrong one and you get HTTP status 330, which isn&#x27;t in any standard, with the right server&#x27;s name in the reply (`X-Apple-MMe-Host`). Don&#x27;t confuse it with Chrome&#x27;s &quot;Error 330&quot;: that&#x27;s an unrelated browser error that just happens to share the number.<p>- Dates count from 2001, Apple&#x27;s own epoch, not 1970.<p>- Comments only carry a person ID. To get names you have to fetch the member list, which also hands back everyone&#x27;s email and phone numbers. PartingClouds keeps the names and throws the rest away.<p>- ~1 minute tax on big albums: On a big album, every listing request costs about a minute no matter how many items you ask for. It works out to roughly 60 seconds up front, plus about 0.07 seconds per item regardless if you asked for 50 items or 500.<p>I hope someone gets use out of this, as far as I know there&#x27;s not currently any official way to extract your albums along with all the comment and like info.",
-        "title": "Show HN: Partingclouds a tool for getting your data out of Apple Shared Albums",
-        "updated_at": "2026-12-30T15:34:48Z",
-        "url": "https://github.com/basecommit/partingclouds"
-      },
-      "source": "hackernews",
-      "summary": "I wanted to share this in case anyone else would get use&#x2F;value out of it. I put it together the other week after a scare with one of my wife&#x27;s shared albums and concerns about how the albums would be handled going forward with the recent MacOS 27 updates. In MacOS 27 shared albums now support new features like full resolution uploads but at the cost of new albums counting against iCloud storage. Old albums are still exempt for now but I did not want to take a risk of that changing in the coming months.<p>The library itself is vanilla Python, HTML, CSS, and Javascript. It will download all media and create a db of your albums along with any likes, captions and comments. There&#x27;s a built in viewer to locally host the library. It uses Apples own APIs exposed in icloud.com&#x2F;photos. A few interesting finds about Apple&#x27;s API when building this out:<p>- Every single call is a POST<p>- Albums live on numbered servers. Hit the wrong one and you get HTTP status 330, which isn&#x27;t in any standard, with the right server&#x27;s name in the reply (`X-Apple-MMe-Host`). Don&#x27;t confuse it with Chrome&#x27;s &quot;Error 330&quot;: that&#x27;s an unrelated browser error that just happens to share the number.<p>- Dates count from 2001, Apple&#x27;s own epoch, not 1970.<p>- Comments only carry a person ID. To get names you have to fetch the member list, which also hands back everyone&#x27;s email and phone numbers. PartingClouds keeps the names and throws the rest away.<p>- ~1 minute tax on big albums: On a big album, every listing request costs about a minute no matter how many items you ask for. It works out to roughly 60 seconds up front, plus about 0.07 seconds per item regardless if you asked for 50 items or 500.<p>I hope someone gets use out of this, as far as I know there&#x27;s not currently any official way to extract your albums along with all the comment and like info.",
-      "title": "Show HN: Partingclouds a tool for getting your data out of Apple Shared Albums",
-      "url": "https://github.com/basecommit/partingclouds"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51119807",
-      "metadata": {
-        "author": "YashrajMiyatra",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51119807",
-        "points": 2
-      },
-      "published_at": "2026-12-30T15:12:59Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "YashrajMiyatra"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Show HN: MicroTorch – N-dimensional autograd, transformer primitives in <em>Python</em>"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/YashrajMiyatra/microtorch"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_YashrajMiyatra",
-          "story_51119807",
-          "show_hn"
-        ],
-        "author": "YashrajMiyatra",
-        "created_at": "2026-12-30T15:12:59Z",
-        "created_at_i": 1798643579,
-        "num_comments": 0,
-        "objectID": "51119807",
-        "points": 2,
-        "story_id": 51119807,
-        "title": "Show HN: MicroTorch – N-dimensional autograd, transformer primitives in Python",
-        "updated_at": "2026-12-30T15:43:48Z",
-        "url": "https://github.com/YashrajMiyatra/microtorch"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: MicroTorch – N-dimensional autograd, transformer primitives in Python",
-      "url": "https://github.com/YashrajMiyatra/microtorch"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51118465",
-      "metadata": {
-        "author": "nanocoh",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51118465",
-        "points": 6
-      },
-      "published_at": "2026-12-30T13:08:08Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "nanocoh"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "We are adding formal property checking support through SVA to kepler-formal, our Apache 2 open source formal verification tool for chip design.<p>Built for scaling to industrial grade designs and support advanced R&amp;D projects in addition to automatic flows such as CI/CD regressions and agentic chip design, all without any license limitations.<p>It is early and we are looking for your feedback for what works, what breaks, what is missing and any other suggestions you might have, so feel free to post issues on our github repo. We would love to hear your opinion!<p>Also available in <em>python</em> through pip install kepler-formal<p>Docs: <a href=\"https://github.com/keplertech/kepler-formal/blob/main/docs/property-checking.md\" rel=\"nofollow\">https://github.com/keplertech/kepler-formal/blob/main/docs/p...</a>"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Open-source formal property verification(FPV) for chip design"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/keplertech/kepler-formal"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_nanocoh",
-          "story_51118465",
-          "show_hn"
-        ],
-        "author": "nanocoh",
-        "children": [
-          51147330,
-          51145650,
-          51132570,
-          51131694
-        ],
-        "created_at": "2026-12-30T13:08:08Z",
-        "created_at_i": 1798636088,
-        "num_comments": 0,
-        "objectID": "51118465",
-        "points": 6,
-        "story_id": 51118465,
-        "story_text": "We are adding formal property checking support through SVA to kepler-formal, our Apache 2 open source formal verification tool for chip design.<p>Built for scaling to industrial grade designs and support advanced R&amp;D projects in addition to automatic flows such as CI&#x2F;CD regressions and agentic chip design, all without any license limitations.<p>It is early and we are looking for your feedback for what works, what breaks, what is missing and any other suggestions you might have, so feel free to post issues on our github repo. We would love to hear your opinion!<p>Also available in python through pip install kepler-formal<p>Docs: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;keplertech&#x2F;kepler-formal&#x2F;blob&#x2F;main&#x2F;docs&#x2F;property-checking.md\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;keplertech&#x2F;kepler-formal&#x2F;blob&#x2F;main&#x2F;docs&#x2F;p...</a>",
-        "title": "Show HN: Open-source formal property verification(FPV) for chip design",
-        "updated_at": "2027-01-01T14:40:28Z",
-        "url": "https://github.com/keplertech/kepler-formal"
-      },
-      "source": "hackernews",
-      "summary": "We are adding formal property checking support through SVA to kepler-formal, our Apache 2 open source formal verification tool for chip design.<p>Built for scaling to industrial grade designs and support advanced R&amp;D projects in addition to automatic flows such as CI&#x2F;CD regressions and agentic chip design, all without any license limitations.<p>It is early and we are looking for your feedback for what works, what breaks, what is missing and any other suggestions you might have, so feel free to post issues on our github repo. We would love to hear your opinion!<p>Also available in python through pip install kepler-formal<p>Docs: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;keplertech&#x2F;kepler-formal&#x2F;blob&#x2F;main&#x2F;docs&#x2F;property-checking.md\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;keplertech&#x2F;kepler-formal&#x2F;blob&#x2F;main&#x2F;docs&#x2F;p...</a>",
-      "title": "Show HN: Open-source formal property verification(FPV) for chip design",
-      "url": "https://github.com/keplertech/kepler-formal"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51113952",
-      "metadata": {
-        "author": "bugjoey",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51113952",
-        "points": 3
-      },
-      "published_at": "2026-12-30T03:28:02Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "bugjoey"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "A C++26 kernel with one job: run <em>Python</em> and quit"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://utilitar.io/blog/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_bugjoey",
-          "story_51113952"
-        ],
-        "author": "bugjoey",
-        "children": [
-          51113953
-        ],
-        "created_at": "2026-12-30T03:28:02Z",
-        "created_at_i": 1798601282,
-        "num_comments": 0,
-        "objectID": "51113952",
-        "points": 3,
-        "story_id": 51113952,
-        "title": "A C++26 kernel with one job: run Python and quit",
-        "updated_at": "2026-12-30T04:47:31Z",
-        "url": "https://utilitar.io/blog/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "A C++26 kernel with one job: run Python and quit",
-      "url": "https://utilitar.io/blog/"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51112256",
-      "metadata": {
-        "author": "muragekibicho",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51112256",
-        "points": 1
-      },
-      "published_at": "2026-12-30T00:03:45Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "muragekibicho"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "F4 Algorithm for Grobner Basis Reduction in <em>Python</em>"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://leetarxiv.substack.com/p/f4-algorithm-for-grobner-basis-reduction"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_muragekibicho",
-          "story_51112256"
-        ],
-        "author": "muragekibicho",
-        "created_at": "2026-12-30T00:03:45Z",
-        "created_at_i": 1798589025,
-        "num_comments": 0,
-        "objectID": "51112256",
-        "points": 1,
-        "story_id": 51112256,
-        "title": "F4 Algorithm for Grobner Basis Reduction in Python",
-        "updated_at": "2026-12-30T01:44:16Z",
-        "url": "https://leetarxiv.substack.com/p/f4-algorithm-for-grobner-basis-reduction"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "F4 Algorithm for Grobner Basis Reduction in Python",
-      "url": "https://leetarxiv.substack.com/p/f4-algorithm-for-grobner-basis-reduction"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
       "id": "github-marketplace:/marketplace/actions/datamodel-code-generator",
       "metadata": {
         "listing_type": "actions"
@@ -2123,7 +2122,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2027-01-01T14:55:32.893329+00:00",
+  "generated_at": "2027-01-01T23:29:39.462628+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
