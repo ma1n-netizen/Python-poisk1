@@ -12,453 +12,625 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:zayed-shield",
+      "id": "pypi:zeek-mcp",
       "metadata": {
-        "package_name": "zayed-shield"
+        "package_name": "zeek-mcp"
       },
-      "published_at": "Fri, 01 Jan 2027 23:22:21 GMT",
+      "published_at": "Sat, 02 Jan 2027 05:27:52 GMT",
       "raw": {
-        "author": "asrarmared@gmail.com",
-        "description": "Zayed Shield - independent experimental cybersecurity research platform",
-        "guid": "https://pypi.org/project/zayed-shield/",
-        "link": "https://pypi.org/project/zayed-shield/",
-        "pubDate": "Fri, 01 Jan 2027 23:22:21 GMT",
-        "title": "zayed-shield added to PyPI"
+        "description": "Zero-dependency MCP server for Zeek network security monitor PCAP parsing, script checks & logs.",
+        "guid": "https://pypi.org/project/zeek-mcp/",
+        "link": "https://pypi.org/project/zeek-mcp/",
+        "pubDate": "Sat, 02 Jan 2027 05:27:52 GMT",
+        "title": "zeek-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zayed Shield - independent experimental cybersecurity research platform",
-      "title": "zayed-shield",
-      "url": "https://pypi.org/project/zayed-shield/"
+      "summary": "Zero-dependency MCP server for Zeek network security monitor PCAP parsing, script checks & logs.",
+      "title": "zeek-mcp",
+      "url": "https://pypi.org/project/zeek-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:revly",
+      "id": "pypi:apify-web-intel",
       "metadata": {
-        "package_name": "revly"
+        "package_name": "apify-web-intel"
       },
-      "published_at": "Fri, 01 Jan 2027 23:18:22 GMT",
+      "published_at": "Sat, 02 Jan 2027 05:27:28 GMT",
       "raw": {
-        "description": "Revly: review easily. Offline review pages for YAML, Markdown, text and Word documents, with rounds, responses and edited text.",
-        "guid": "https://pypi.org/project/revly/",
-        "link": "https://pypi.org/project/revly/",
-        "pubDate": "Fri, 01 Jan 2027 23:18:22 GMT",
-        "title": "revly added to PyPI"
+        "author": "everlasting-data-labs@users.noreply.github.com",
+        "description": "Zero-dependency Python CLI, SDK & GitHub Action for Everlasting Data Labs' 4 pure-HTTP Apify web intelligence Actors (App Store/Google Play reviews, website contacts & JSON-LD, domain tech-stack/RDAP/SSL, and PDF-to-Markdown/RAG tables).",
+        "guid": "https://pypi.org/project/apify-web-intel/",
+        "link": "https://pypi.org/project/apify-web-intel/",
+        "pubDate": "Sat, 02 Jan 2027 05:27:28 GMT",
+        "title": "apify-web-intel added to PyPI"
       },
       "source": "pypi",
-      "summary": "Revly: review easily. Offline review pages for YAML, Markdown, text and Word documents, with rounds, responses and edited text.",
-      "title": "revly",
-      "url": "https://pypi.org/project/revly/"
+      "summary": "Zero-dependency Python CLI, SDK & GitHub Action for Everlasting Data Labs' 4 pure-HTTP Apify web intelligence Actors (App Store/Google Play reviews, website contacts & JSON-LD, domain tech-stack/RDAP/SSL, and PDF-to-Markdown/RAG tables).",
+      "title": "apify-web-intel",
+      "url": "https://pypi.org/project/apify-web-intel/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:rwml-py",
+      "id": "pypi:navig-signals",
       "metadata": {
-        "package_name": "rwml-py"
+        "package_name": "navig-signals"
       },
-      "published_at": "Fri, 01 Jan 2027 23:18:01 GMT",
+      "published_at": "Sat, 02 Jan 2027 05:25:20 GMT",
       "raw": {
-        "author": "mrjung0987@seoultech.ac.kr",
-        "description": "Native Python bindings for rwml — read, convert, edit, and preview Microsoft Word (.doc, .docx, .rtf) documents",
-        "guid": "https://pypi.org/project/rwml-py/",
-        "link": "https://pypi.org/project/rwml-py/",
-        "pubDate": "Fri, 01 Jan 2027 23:18:01 GMT",
-        "title": "rwml-py added to PyPI"
+        "description": "Send signed events from your website or app to your own NAVIG.",
+        "guid": "https://pypi.org/project/navig-signals/",
+        "link": "https://pypi.org/project/navig-signals/",
+        "pubDate": "Sat, 02 Jan 2027 05:25:20 GMT",
+        "title": "navig-signals added to PyPI"
       },
       "source": "pypi",
-      "summary": "Native Python bindings for rwml — read, convert, edit, and preview Microsoft Word (.doc, .docx, .rtf) documents",
-      "title": "rwml-py",
-      "url": "https://pypi.org/project/rwml-py/"
+      "summary": "Send signed events from your website or app to your own NAVIG.",
+      "title": "navig-signals",
+      "url": "https://pypi.org/project/navig-signals/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:procbox",
+      "id": "pypi:navig-deck",
       "metadata": {
-        "package_name": "procbox"
+        "package_name": "navig-deck"
       },
-      "published_at": "Fri, 01 Jan 2027 23:17:47 GMT",
+      "published_at": "Sat, 02 Jan 2027 05:25:12 GMT",
       "raw": {
-        "description": "Zero-Docker OS-native subprocess confinement SDK for Python & TypeScript agents (Linux Landlock/bwrap/rlimit + macOS Seatbelt + loopback domain-allowlist proxy) with zero host-workdir dotfile leaks on SIGKILL.",
-        "guid": "https://pypi.org/project/procbox/",
-        "link": "https://pypi.org/project/procbox/",
-        "pubDate": "Fri, 01 Jan 2027 23:17:47 GMT",
-        "title": "procbox added to PyPI"
+        "author": "hello@navig.run",
+        "description": "NAVIG Deck: the phone and browser screen of NAVIG.",
+        "guid": "https://pypi.org/project/navig-deck/",
+        "link": "https://pypi.org/project/navig-deck/",
+        "pubDate": "Sat, 02 Jan 2027 05:25:12 GMT",
+        "title": "navig-deck added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-Docker OS-native subprocess confinement SDK for Python & TypeScript agents (Linux Landlock/bwrap/rlimit + macOS Seatbelt + loopback domain-allowlist proxy) with zero host-workdir dotfile leaks on SIGKILL.",
-      "title": "procbox",
-      "url": "https://pypi.org/project/procbox/"
+      "summary": "NAVIG Deck: the phone and browser screen of NAVIG.",
+      "title": "navig-deck",
+      "url": "https://pypi.org/project/navig-deck/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:genaitrace",
+      "id": "pypi:suricata-mcp",
       "metadata": {
-        "package_name": "genaitrace"
+        "package_name": "suricata-mcp"
       },
-      "published_at": "Fri, 01 Jan 2027 23:17:46 GMT",
+      "published_at": "Sat, 02 Jan 2027 05:20:45 GMT",
       "raw": {
-        "description": "Zero-Docker local OpenTelemetry gen_ai.* & OpenInference SQLite WAL+FTS5 trace store, cost calculator, Python SDK, and CI regression diff engine.",
-        "guid": "https://pypi.org/project/genaitrace/",
-        "link": "https://pypi.org/project/genaitrace/",
-        "pubDate": "Fri, 01 Jan 2027 23:17:46 GMT",
-        "title": "genaitrace added to PyPI"
+        "description": "Zero-dependency MCP server for Suricata IDS/IPS config validation, PCAP replay & rule inspection.",
+        "guid": "https://pypi.org/project/suricata-mcp/",
+        "link": "https://pypi.org/project/suricata-mcp/",
+        "pubDate": "Sat, 02 Jan 2027 05:20:45 GMT",
+        "title": "suricata-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-Docker local OpenTelemetry gen_ai.* & OpenInference SQLite WAL+FTS5 trace store, cost calculator, Python SDK, and CI regression diff engine.",
-      "title": "genaitrace",
-      "url": "https://pypi.org/project/genaitrace/"
+      "summary": "Zero-dependency MCP server for Suricata IDS/IPS config validation, PCAP replay & rule inspection.",
+      "title": "suricata-mcp",
+      "url": "https://pypi.org/project/suricata-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:otel-scrub",
+      "id": "pypi:polisd",
       "metadata": {
-        "package_name": "otel-scrub"
+        "package_name": "polisd"
       },
-      "published_at": "Fri, 01 Jan 2027 23:17:36 GMT",
+      "published_at": "Sat, 02 Jan 2027 05:20:40 GMT",
       "raw": {
-        "description": "Zero-dependency deterministic, reversible AES-256-GCM vault-backed PII and secret scrubber for LLM prompts, MCP payloads, and OpenTelemetry gen_ai.* traces.",
-        "guid": "https://pypi.org/project/otel-scrub/",
-        "link": "https://pypi.org/project/otel-scrub/",
-        "pubDate": "Fri, 01 Jan 2027 23:17:36 GMT",
-        "title": "otel-scrub added to PyPI"
+        "author": "will@lupum.io",
+        "description": "Python SDK for polisd, LUPUM's local-first coordination wire protocol and private Unix-socket client",
+        "guid": "https://pypi.org/project/polisd/",
+        "link": "https://pypi.org/project/polisd/",
+        "pubDate": "Sat, 02 Jan 2027 05:20:40 GMT",
+        "title": "polisd added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency deterministic, reversible AES-256-GCM vault-backed PII and secret scrubber for LLM prompts, MCP payloads, and OpenTelemetry gen_ai.* traces.",
-      "title": "otel-scrub",
-      "url": "https://pypi.org/project/otel-scrub/"
+      "summary": "Python SDK for polisd, LUPUM's local-first coordination wire protocol and private Unix-socket client",
+      "title": "polisd",
+      "url": "https://pypi.org/project/polisd/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:stratadb-elt",
+      "id": "pypi:asrcard",
       "metadata": {
-        "package_name": "stratadb-elt"
+        "package_name": "asrcard"
       },
-      "published_at": "Fri, 01 Jan 2027 23:16:36 GMT",
+      "published_at": "Sat, 02 Jan 2027 05:20:20 GMT",
       "raw": {
-        "description": "StrataDB Python ELT connectors: dlt incremental source and Airbyte Protocol stdio source built on stratadb-client.",
-        "guid": "https://pypi.org/project/stratadb-elt/",
-        "link": "https://pypi.org/project/stratadb-elt/",
-        "pubDate": "Fri, 01 Jan 2027 23:16:36 GMT",
-        "title": "stratadb-elt added to PyPI"
+        "description": "Audit LLM attack success rate (ASR) eval logs for accounting consistency and emit an ASR Reporting Card and SARIF",
+        "guid": "https://pypi.org/project/asrcard/",
+        "link": "https://pypi.org/project/asrcard/",
+        "pubDate": "Sat, 02 Jan 2027 05:20:20 GMT",
+        "title": "asrcard added to PyPI"
       },
       "source": "pypi",
-      "summary": "StrataDB Python ELT connectors: dlt incremental source and Airbyte Protocol stdio source built on stratadb-client.",
-      "title": "stratadb-elt",
-      "url": "https://pypi.org/project/stratadb-elt/"
+      "summary": "Audit LLM attack success rate (ASR) eval logs for accounting consistency and emit an ASR Reporting Card and SARIF",
+      "title": "asrcard",
+      "url": "https://pypi.org/project/asrcard/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-measurement-constraint-interference",
+      "id": "pypi:pretix-getting-there",
       "metadata": {
-        "package_name": "swarmauri-measurement-constraint-interference"
+        "package_name": "pretix-getting-there"
       },
-      "published_at": "Fri, 01 Jan 2027 23:12:03 GMT",
+      "published_at": "Sat, 02 Jan 2027 05:20:02 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Measure matched losses between constraint policies.",
-        "guid": "https://pypi.org/project/swarmauri-measurement-constraint-interference/",
-        "link": "https://pypi.org/project/swarmauri-measurement-constraint-interference/",
-        "pubDate": "Fri, 01 Jan 2027 23:12:03 GMT",
-        "title": "swarmauri_measurement_constraint_interference added to PyPI"
+        "author": "support@automatio.ai",
+        "description": "Writes the travel directions to your event venue, from the venue's own website, for your pretix ticket shop",
+        "guid": "https://pypi.org/project/pretix-getting-there/",
+        "link": "https://pypi.org/project/pretix-getting-there/",
+        "pubDate": "Sat, 02 Jan 2027 05:20:02 GMT",
+        "title": "pretix-getting-there added to PyPI"
       },
       "source": "pypi",
-      "summary": "Measure matched losses between constraint policies.",
-      "title": "swarmauri-measurement-constraint-interference",
-      "url": "https://pypi.org/project/swarmauri-measurement-constraint-interference/"
+      "summary": "Writes the travel directions to your event venue, from the venue's own website, for your pretix ticket shop",
+      "title": "pretix-getting-there",
+      "url": "https://pypi.org/project/pretix-getting-there/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-measurement-convergence-acceleration",
+      "id": "pypi:dockle-mcp",
       "metadata": {
-        "package_name": "swarmauri-measurement-convergence-acceleration"
+        "package_name": "dockle-mcp"
       },
-      "published_at": "Fri, 01 Jan 2027 23:11:52 GMT",
+      "published_at": "Sat, 02 Jan 2027 05:19:35 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Measure signed change in convergence velocity.",
-        "guid": "https://pypi.org/project/swarmauri-measurement-convergence-acceleration/",
-        "link": "https://pypi.org/project/swarmauri-measurement-convergence-acceleration/",
-        "pubDate": "Fri, 01 Jan 2027 23:11:52 GMT",
-        "title": "swarmauri_measurement_convergence_acceleration added to PyPI"
+        "description": "Zero-dependency MCP server for Dockle container image CIS benchmark linting & security checks.",
+        "guid": "https://pypi.org/project/dockle-mcp/",
+        "link": "https://pypi.org/project/dockle-mcp/",
+        "pubDate": "Sat, 02 Jan 2027 05:19:35 GMT",
+        "title": "dockle-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Measure signed change in convergence velocity.",
-      "title": "swarmauri-measurement-convergence-acceleration",
-      "url": "https://pypi.org/project/swarmauri-measurement-convergence-acceleration/"
+      "summary": "Zero-dependency MCP server for Dockle container image CIS benchmark linting & security checks.",
+      "title": "dockle-mcp",
+      "url": "https://pypi.org/project/dockle-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-measurement-convergence-velocity",
+      "id": "pypi:clamav-mcp",
       "metadata": {
-        "package_name": "swarmauri-measurement-convergence-velocity"
+        "package_name": "clamav-mcp"
       },
-      "published_at": "Fri, 01 Jan 2027 23:11:50 GMT",
+      "published_at": "Sat, 02 Jan 2027 05:19:33 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Measure signed distance reduction per time unit.",
-        "guid": "https://pypi.org/project/swarmauri-measurement-convergence-velocity/",
-        "link": "https://pypi.org/project/swarmauri-measurement-convergence-velocity/",
-        "pubDate": "Fri, 01 Jan 2027 23:11:50 GMT",
-        "title": "swarmauri_measurement_convergence_velocity added to PyPI"
+        "description": "Zero-dependency MCP server for ClamAV malware scanning, YARA/signature checks & daemon status.",
+        "guid": "https://pypi.org/project/clamav-mcp/",
+        "link": "https://pypi.org/project/clamav-mcp/",
+        "pubDate": "Sat, 02 Jan 2027 05:19:33 GMT",
+        "title": "clamav-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Measure signed distance reduction per time unit.",
-      "title": "swarmauri-measurement-convergence-velocity",
-      "url": "https://pypi.org/project/swarmauri-measurement-convergence-velocity/"
+      "summary": "Zero-dependency MCP server for ClamAV malware scanning, YARA/signature checks & daemon status.",
+      "title": "clamav-mcp",
+      "url": "https://pypi.org/project/clamav-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-measurement-constraint-interaction",
+      "id": "pypi:lynis-mcp",
       "metadata": {
-        "package_name": "swarmauri-measurement-constraint-interaction"
+        "package_name": "lynis-mcp"
       },
-      "published_at": "Fri, 01 Jan 2027 23:09:29 GMT",
+      "published_at": "Sat, 02 Jan 2027 05:19:33 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Measure pairwise and higher order factorial contrasts.",
-        "guid": "https://pypi.org/project/swarmauri-measurement-constraint-interaction/",
-        "link": "https://pypi.org/project/swarmauri-measurement-constraint-interaction/",
-        "pubDate": "Fri, 01 Jan 2027 23:09:29 GMT",
-        "title": "swarmauri_measurement_constraint_interaction added to PyPI"
+        "description": "Zero-dependency MCP server for Lynis Linux/macOS security auditing, hardening index & compliance.",
+        "guid": "https://pypi.org/project/lynis-mcp/",
+        "link": "https://pypi.org/project/lynis-mcp/",
+        "pubDate": "Sat, 02 Jan 2027 05:19:33 GMT",
+        "title": "lynis-mcp added to PyPI"
       },
       "source": "pypi",
-      "summary": "Measure pairwise and higher order factorial contrasts.",
-      "title": "swarmauri-measurement-constraint-interaction",
-      "url": "https://pypi.org/project/swarmauri-measurement-constraint-interaction/"
+      "summary": "Zero-dependency MCP server for Lynis Linux/macOS security auditing, hardening index & compliance.",
+      "title": "lynis-mcp",
+      "url": "https://pypi.org/project/lynis-mcp/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-measurement-compression-efficiency",
+      "id": "pypi:pr-guard-ai",
       "metadata": {
-        "package_name": "swarmauri-measurement-compression-efficiency"
+        "package_name": "pr-guard-ai"
       },
-      "published_at": "Fri, 01 Jan 2027 23:09:10 GMT",
+      "published_at": "Sat, 02 Jan 2027 05:19:16 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Divide semantic retention by compression ratio.",
-        "guid": "https://pypi.org/project/swarmauri-measurement-compression-efficiency/",
-        "link": "https://pypi.org/project/swarmauri-measurement-compression-efficiency/",
-        "pubDate": "Fri, 01 Jan 2027 23:09:10 GMT",
-        "title": "swarmauri_measurement_compression_efficiency added to PyPI"
+        "author": "support@arunkhatua.me",
+        "description": "Zero-key deterministic AST, secret-gate, supply-chain & AI PR review GitHub App and CLI",
+        "guid": "https://pypi.org/project/pr-guard-ai/",
+        "link": "https://pypi.org/project/pr-guard-ai/",
+        "pubDate": "Sat, 02 Jan 2027 05:19:16 GMT",
+        "title": "pr-guard-ai added to PyPI"
       },
       "source": "pypi",
-      "summary": "Divide semantic retention by compression ratio.",
-      "title": "swarmauri-measurement-compression-efficiency",
-      "url": "https://pypi.org/project/swarmauri-measurement-compression-efficiency/"
+      "summary": "Zero-key deterministic AST, secret-gate, supply-chain & AI PR review GitHub App and CLI",
+      "title": "pr-guard-ai",
+      "url": "https://pypi.org/project/pr-guard-ai/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-evaluator-task-fulfillment",
+      "id": "pypi:ignition-interlock-cost",
       "metadata": {
-        "package_name": "swarmauri-evaluator-task-fulfillment"
+        "package_name": "ignition-interlock-cost"
       },
-      "published_at": "Fri, 01 Jan 2027 23:08:55 GMT",
+      "published_at": "Sat, 02 Jan 2027 05:17:46 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Check that all required task outcomes are demonstrated.",
-        "guid": "https://pypi.org/project/swarmauri-evaluator-task-fulfillment/",
-        "link": "https://pypi.org/project/swarmauri-evaluator-task-fulfillment/",
-        "pubDate": "Fri, 01 Jan 2027 23:08:55 GMT",
-        "title": "swarmauri_evaluator_task_fulfillment added to PyPI"
+        "author": "hello@interlockcost.com",
+        "description": "Zero-dependency 50-state + DC ignition interlock device (IID) total cost calculator and 5-provider dataset.",
+        "guid": "https://pypi.org/project/ignition-interlock-cost/",
+        "link": "https://pypi.org/project/ignition-interlock-cost/",
+        "pubDate": "Sat, 02 Jan 2027 05:17:46 GMT",
+        "title": "ignition-interlock-cost added to PyPI"
       },
       "source": "pypi",
-      "summary": "Check that all required task outcomes are demonstrated.",
-      "title": "swarmauri-evaluator-task-fulfillment",
-      "url": "https://pypi.org/project/swarmauri-evaluator-task-fulfillment/"
+      "summary": "Zero-dependency 50-state + DC ignition interlock device (IID) total cost calculator and 5-provider dataset.",
+      "title": "ignition-interlock-cost",
+      "url": "https://pypi.org/project/ignition-interlock-cost/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:drf-cloudflare-kumo",
+      "id": "pypi:bsa-goaml-xml",
       "metadata": {
-        "package_name": "drf-cloudflare-kumo"
+        "package_name": "bsa-goaml-xml"
       },
-      "published_at": "Fri, 01 Jan 2027 23:08:18 GMT",
+      "published_at": "Sat, 02 Jan 2027 05:16:49 GMT",
       "raw": {
-        "description": "The browsable API of Django REST framework in the design of Kumo, the component library of Cloudflare, light and dark",
-        "guid": "https://pypi.org/project/drf-cloudflare-kumo/",
-        "link": "https://pypi.org/project/drf-cloudflare-kumo/",
-        "pubDate": "Fri, 01 Jan 2027 23:08:18 GMT",
-        "title": "drf-cloudflare-kumo added to PyPI"
+        "author": "everlasting-data-labs@users.noreply.github.com",
+        "description": "Zero-dependency US FinCEN BSA E-Filing (Form 111 SAR / Form 112 CTR Batch XML v1.2) & UNODC goAML v5.0 XML validator, CSV/JSON converter, and GitHub Action.",
+        "guid": "https://pypi.org/project/bsa-goaml-xml/",
+        "link": "https://pypi.org/project/bsa-goaml-xml/",
+        "pubDate": "Sat, 02 Jan 2027 05:16:49 GMT",
+        "title": "bsa-goaml-xml added to PyPI"
       },
       "source": "pypi",
-      "summary": "The browsable API of Django REST framework in the design of Kumo, the component library of Cloudflare, light and dark",
-      "title": "drf-cloudflare-kumo",
-      "url": "https://pypi.org/project/drf-cloudflare-kumo/"
+      "summary": "Zero-dependency US FinCEN BSA E-Filing (Form 111 SAR / Form 112 CTR Batch XML v1.2) & UNODC goAML v5.0 XML validator, CSV/JSON converter, and GitHub Action.",
+      "title": "bsa-goaml-xml",
+      "url": "https://pypi.org/project/bsa-goaml-xml/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-evaluator-pareto",
+      "id": "pypi:odatax",
       "metadata": {
-        "package_name": "swarmauri-evaluator-pareto"
+        "package_name": "odatax"
       },
-      "published_at": "Fri, 01 Jan 2027 23:06:47 GMT",
+      "published_at": "Sat, 02 Jan 2027 05:13:35 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Find all nondominated feasible candidates.",
-        "guid": "https://pypi.org/project/swarmauri-evaluator-pareto/",
-        "link": "https://pypi.org/project/swarmauri-evaluator-pareto/",
-        "pubDate": "Fri, 01 Jan 2027 23:06:47 GMT",
-        "title": "swarmauri_evaluator_pareto added to PyPI"
+        "description": "Async OData v2/v4 client for Python, with SAP Gateway and Dynamics 365 support",
+        "guid": "https://pypi.org/project/odatax/",
+        "link": "https://pypi.org/project/odatax/",
+        "pubDate": "Sat, 02 Jan 2027 05:13:35 GMT",
+        "title": "odatax added to PyPI"
       },
       "source": "pypi",
-      "summary": "Find all nondominated feasible candidates.",
-      "title": "swarmauri-evaluator-pareto",
-      "url": "https://pypi.org/project/swarmauri-evaluator-pareto/"
+      "summary": "Async OData v2/v4 client for Python, with SAP Gateway and Dynamics 365 support",
+      "title": "odatax",
+      "url": "https://pypi.org/project/odatax/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-evaluator-argument-structure",
+      "id": "pypi:us-visa-attorney-fees",
       "metadata": {
-        "package_name": "swarmauri-evaluator-argument-structure"
+        "package_name": "us-visa-attorney-fees"
       },
-      "published_at": "Fri, 01 Jan 2027 23:06:29 GMT",
+      "published_at": "Sat, 02 Jan 2027 05:12:44 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Evaluate directed English transfer arguments.",
-        "guid": "https://pypi.org/project/swarmauri-evaluator-argument-structure/",
-        "link": "https://pypi.org/project/swarmauri-evaluator-argument-structure/",
-        "pubDate": "Fri, 01 Jan 2027 23:06:29 GMT",
-        "title": "swarmauri_evaluator_argument_structure added to PyPI"
+        "author": "hello@visatally.com",
+        "description": "Zero-dependency 2026-2027 U.S. immigration attorney fee dataset and USCIS filing fee calculator (EB-2 NIW, EB-1A, O-1A).",
+        "guid": "https://pypi.org/project/us-visa-attorney-fees/",
+        "link": "https://pypi.org/project/us-visa-attorney-fees/",
+        "pubDate": "Sat, 02 Jan 2027 05:12:44 GMT",
+        "title": "us-visa-attorney-fees added to PyPI"
       },
       "source": "pypi",
-      "summary": "Evaluate directed English transfer arguments.",
-      "title": "swarmauri-evaluator-argument-structure",
-      "url": "https://pypi.org/project/swarmauri-evaluator-argument-structure/"
+      "summary": "Zero-dependency 2026-2027 U.S. immigration attorney fee dataset and USCIS filing fee calculator (EB-2 NIW, EB-1A, O-1A).",
+      "title": "us-visa-attorney-fees",
+      "url": "https://pypi.org/project/us-visa-attorney-fees/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-selector-pareto-improvement",
+      "id": "pypi:repro-passport",
       "metadata": {
-        "package_name": "swarmauri-selector-pareto-improvement"
+        "package_name": "repro-passport"
       },
-      "published_at": "Fri, 01 Jan 2027 23:06:19 GMT",
+      "published_at": "Sat, 02 Jan 2027 05:12:10 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Keep the incumbent unless an eligible alternative dominates it.",
-        "guid": "https://pypi.org/project/swarmauri-selector-pareto-improvement/",
-        "link": "https://pypi.org/project/swarmauri-selector-pareto-improvement/",
-        "pubDate": "Fri, 01 Jan 2027 23:06:19 GMT",
-        "title": "swarmauri_selector_pareto_improvement added to PyPI"
+        "description": "Capture research artifacts in a reproducibility passport, verify their hashes, and audit an experiment replay.",
+        "guid": "https://pypi.org/project/repro-passport/",
+        "link": "https://pypi.org/project/repro-passport/",
+        "pubDate": "Sat, 02 Jan 2027 05:12:10 GMT",
+        "title": "repro-passport added to PyPI"
       },
       "source": "pypi",
-      "summary": "Keep the incumbent unless an eligible alternative dominates it.",
-      "title": "swarmauri-selector-pareto-improvement",
-      "url": "https://pypi.org/project/swarmauri-selector-pareto-improvement/"
+      "summary": "Capture research artifacts in a reproducibility passport, verify their hashes, and audit an experiment replay.",
+      "title": "repro-passport",
+      "url": "https://pypi.org/project/repro-passport/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:sarifkit-py",
+      "id": "pypi:tracky",
       "metadata": {
-        "package_name": "sarifkit-py"
+        "package_name": "tracky"
       },
-      "published_at": "Fri, 01 Jan 2027 23:05:33 GMT",
+      "published_at": "Sat, 02 Jan 2027 05:07:13 GMT",
       "raw": {
-        "description": "Zero-dependency typed Python 3.10+ OASIS SARIF 2.1.0 + Errata 01 object model, validator, fingerprinter, multi-shard merger, git-diff baseline gate, and JUnit XML converter.",
-        "guid": "https://pypi.org/project/sarifkit-py/",
-        "link": "https://pypi.org/project/sarifkit-py/",
-        "pubDate": "Fri, 01 Jan 2027 23:05:33 GMT",
-        "title": "sarifkit-py added to PyPI"
+        "description": "Multi-object tracking in Rust, with a Python API",
+        "guid": "https://pypi.org/project/tracky/",
+        "link": "https://pypi.org/project/tracky/",
+        "pubDate": "Sat, 02 Jan 2027 05:07:13 GMT",
+        "title": "tracky added to PyPI"
       },
       "source": "pypi",
-      "summary": "Zero-dependency typed Python 3.10+ OASIS SARIF 2.1.0 + Errata 01 object model, validator, fingerprinter, multi-shard merger, git-diff baseline gate, and JUnit XML converter.",
-      "title": "sarifkit-py",
-      "url": "https://pypi.org/project/sarifkit-py/"
+      "summary": "Multi-object tracking in Rust, with a Python API",
+      "title": "tracky",
+      "url": "https://pypi.org/project/tracky/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-measurement-pareto-dominance",
+      "id": "pypi:relup",
       "metadata": {
-        "package_name": "swarmauri-measurement-pareto-dominance"
+        "package_name": "relup"
       },
-      "published_at": "Fri, 01 Jan 2027 23:04:00 GMT",
+      "published_at": "Sat, 02 Jan 2027 05:06:04 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Test strict Pareto dominance with mixed objectives.",
-        "guid": "https://pypi.org/project/swarmauri-measurement-pareto-dominance/",
-        "link": "https://pypi.org/project/swarmauri-measurement-pareto-dominance/",
-        "pubDate": "Fri, 01 Jan 2027 23:04:00 GMT",
-        "title": "swarmauri_measurement_pareto_dominance added to PyPI"
+        "author": "3269230-DrTexx@users.noreply.gitlab.com",
+        "description": "Get notifications when new source releases are available for installed applications",
+        "guid": "https://pypi.org/project/relup/",
+        "link": "https://pypi.org/project/relup/",
+        "pubDate": "Sat, 02 Jan 2027 05:06:04 GMT",
+        "title": "relup added to PyPI"
       },
       "source": "pypi",
-      "summary": "Test strict Pareto dominance with mixed objectives.",
-      "title": "swarmauri-measurement-pareto-dominance",
-      "url": "https://pypi.org/project/swarmauri-measurement-pareto-dominance/"
+      "summary": "Get notifications when new source releases are available for installed applications",
+      "title": "relup",
+      "url": "https://pypi.org/project/relup/"
     },
     {
       "analysis": {
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "pypi:swarmauri-evaluator-instruction-adherence",
+      "id": "pypi:topalias-esperanto",
       "metadata": {
-        "package_name": "swarmauri-evaluator-instruction-adherence"
+        "package_name": "topalias-esperanto"
       },
-      "published_at": "Fri, 01 Jan 2027 23:03:25 GMT",
+      "published_at": "Sat, 02 Jan 2027 05:04:14 GMT",
       "raw": {
-        "author": "jacob@swarmauri.com",
-        "description": "Require all explicit instruction checks to pass.",
-        "guid": "https://pypi.org/project/swarmauri-evaluator-instruction-adherence/",
-        "link": "https://pypi.org/project/swarmauri-evaluator-instruction-adherence/",
-        "pubDate": "Fri, 01 Jan 2027 23:03:25 GMT",
-        "title": "swarmauri_evaluator_instruction_adherence added to PyPI"
+        "author": "chudakovsergey4@gmail.com",
+        "description": "Linux bash aliases generator Garkalschik",
+        "guid": "https://pypi.org/project/topalias-esperanto/",
+        "link": "https://pypi.org/project/topalias-esperanto/",
+        "pubDate": "Sat, 02 Jan 2027 05:04:14 GMT",
+        "title": "topalias-esperanto added to PyPI"
       },
       "source": "pypi",
-      "summary": "Require all explicit instruction checks to pass.",
-      "title": "swarmauri-evaluator-instruction-adherence",
-      "url": "https://pypi.org/project/swarmauri-evaluator-instruction-adherence/"
+      "summary": "Linux bash aliases generator Garkalschik",
+      "title": "topalias-esperanto",
+      "url": "https://pypi.org/project/topalias-esperanto/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51155822",
+      "metadata": {
+        "author": "23102A040576",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51155822",
+        "points": 2
+      },
+      "published_at": "2027-01-02T03:17:21Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "23102A040576"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Show HN: UniqToken – <em>Python</em> and Rust Tokenizer Toolkit (Unigram, BPE, SuperBPE)"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/umran666/UniqToken"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_23102A040576",
+          "story_51155822",
+          "show_hn"
+        ],
+        "author": "23102A040576",
+        "children": [
+          51155827
+        ],
+        "created_at": "2027-01-02T03:17:21Z",
+        "created_at_i": 1798859841,
+        "num_comments": 0,
+        "objectID": "51155822",
+        "points": 2,
+        "story_id": 51155822,
+        "title": "Show HN: UniqToken – Python and Rust Tokenizer Toolkit (Unigram, BPE, SuperBPE)",
+        "updated_at": "2027-01-02T04:36:41Z",
+        "url": "https://github.com/umran666/UniqToken"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Show HN: UniqToken – Python and Rust Tokenizer Toolkit (Unigram, BPE, SuperBPE)",
+      "url": "https://github.com/umran666/UniqToken"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51155536",
+      "metadata": {
+        "author": "caotic123",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51155536",
+        "points": 1
+      },
+      "published_at": "2027-01-02T02:43:01Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "caotic123"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "A lightweight language model specialized in Lean and <em>Python</em> semantics"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://twitter.com/VlausX/status/2138899048299913675"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_caotic123",
+          "story_51155536"
+        ],
+        "author": "caotic123",
+        "children": [
+          51155537
+        ],
+        "created_at": "2027-01-02T02:43:01Z",
+        "created_at_i": 1798857781,
+        "num_comments": 1,
+        "objectID": "51155536",
+        "points": 1,
+        "story_id": 51155536,
+        "title": "A lightweight language model specialized in Lean and Python semantics",
+        "updated_at": "2027-01-02T02:47:41Z",
+        "url": "https://twitter.com/VlausX/status/2138899048299913675"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "A lightweight language model specialized in Lean and Python semantics",
+      "url": "https://twitter.com/VlausX/status/2138899048299913675"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
+      "id": "hackernews:51155332",
+      "metadata": {
+        "author": "caotic123",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51155332",
+        "points": 1
+      },
+      "published_at": "2027-01-02T02:16:46Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "caotic123"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "python"
+            ],
+            "value": "Tiny 2B model trained in Lean and <em>Python</em> semantics"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://huggingface.co/Vlaus/MiniCPM-VL"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_caotic123",
+          "story_51155332"
+        ],
+        "author": "caotic123",
+        "children": [
+          51155333
+        ],
+        "created_at": "2027-01-02T02:16:46Z",
+        "created_at_i": 1798856206,
+        "num_comments": 1,
+        "objectID": "51155332",
+        "points": 1,
+        "story_id": 51155332,
+        "title": "Tiny 2B model trained in Lean and Python semantics",
+        "updated_at": "2027-01-02T02:21:26Z",
+        "url": "https://huggingface.co/Vlaus/MiniCPM-VL"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Tiny 2B model trained in Lean and Python semantics",
+      "url": "https://huggingface.co/Vlaus/MiniCPM-VL"
     },
     {
       "analysis": {
@@ -470,7 +642,7 @@
         "author": "advenn",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=51153581",
-        "points": 2
+        "points": 4
       },
       "published_at": "2027-01-01T23:12:33Z",
       "raw": {
@@ -501,15 +673,19 @@
           "ask_hn"
         ],
         "author": "advenn",
+        "children": [
+          51155142,
+          51155147
+        ],
         "created_at": "2027-01-01T23:12:33Z",
         "created_at_i": 1798845153,
         "num_comments": 0,
         "objectID": "51153581",
-        "points": 2,
+        "points": 4,
         "story_id": 51153581,
         "story_text": "I am python and golang dev, worked on backend and interested in systems programming and I consider myself middle to senior SE. It was right my time to practice coding and grow when AI coding got good traction, basically currently I stuck at the level. I sure know how to organize multiple platforms to function. But without coding it feels like I am not doing much and not growing. \nI have used AI and Claude Code in 2026 a lot, it gave good results and bad results too.<p>What will the work look like in 2027 and beyond? Is there a future, at all, for someone who likes coding? \nWhat do you recommend?",
         "title": "Ask HN: How to grow as software engineer in 2027?",
-        "updated_at": "2027-01-01T23:16:57Z"
+        "updated_at": "2027-01-02T01:55:56Z"
       },
       "source": "hackernews",
       "summary": "I am python and golang dev, worked on backend and interested in systems programming and I consider myself middle to senior SE. It was right my time to practice coding and grow when AI coding got good traction, basically currently I stuck at the level. I sure know how to organize multiple platforms to function. But without coding it feels like I am not doing much and not growing. \nI have used AI and Claude Code in 2026 a lot, it gave good results and bad results too.<p>What will the work look like in 2027 and beyond? Is there a future, at all, for someone who likes coding? \nWhat do you recommend?",
@@ -586,7 +762,7 @@
       "id": "hackernews:51149322",
       "metadata": {
         "author": "kierangill",
-        "comments": 0,
+        "comments": 1,
         "hn_url": "https://news.ycombinator.com/item?id=51149322",
         "points": 1
       },
@@ -618,14 +794,17 @@
           "story_51149322"
         ],
         "author": "kierangill",
+        "children": [
+          51156184
+        ],
         "created_at": "2027-01-01T17:35:30Z",
         "created_at_i": 1798824930,
-        "num_comments": 0,
+        "num_comments": 1,
         "objectID": "51149322",
         "points": 1,
         "story_id": 51149322,
         "title": "Capisce: Review Rust code as Python or TS",
-        "updated_at": "2027-01-01T17:41:11Z",
+        "updated_at": "2027-01-02T04:15:41Z",
         "url": "https://hub.capisce.software/"
       },
       "source": "hackernews",
@@ -1444,178 +1623,6 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "hackernews:51121330",
-      "metadata": {
-        "author": "prompt_compress",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51121330",
-        "points": 1
-      },
-      "published_at": "2026-12-30T17:18:21Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "prompt_compress"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "St-skills: 83 offline agent skills, <em>Python</em> stdlib only, no API keys"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/Stason1985/st-skills"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_prompt_compress",
-          "story_51121330"
-        ],
-        "author": "prompt_compress",
-        "children": [
-          51121331
-        ],
-        "created_at": "2026-12-30T17:18:21Z",
-        "created_at_i": 1798651101,
-        "num_comments": 0,
-        "objectID": "51121330",
-        "points": 1,
-        "story_id": 51121330,
-        "title": "St-skills: 83 offline agent skills, Python stdlib only, no API keys",
-        "updated_at": "2026-12-30T17:20:49Z",
-        "url": "https://github.com/Stason1985/st-skills"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "St-skills: 83 offline agent skills, Python stdlib only, no API keys",
-      "url": "https://github.com/Stason1985/st-skills"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51120386",
-      "metadata": {
-        "author": "ercharvat",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51120386",
-        "points": 1
-      },
-      "published_at": "2026-12-30T15:59:26Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "ercharvat"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "An optimizing <em>Python</em> compiler for a 4-bit computer with 16 bytes of memory"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://haqr.eu/strange/td4/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_ercharvat",
-          "story_51120386"
-        ],
-        "author": "ercharvat",
-        "created_at": "2026-12-30T15:59:26Z",
-        "created_at_i": 1798646366,
-        "num_comments": 0,
-        "objectID": "51120386",
-        "points": 1,
-        "story_id": 51120386,
-        "title": "An optimizing Python compiler for a 4-bit computer with 16 bytes of memory",
-        "updated_at": "2026-12-30T16:02:19Z",
-        "url": "https://haqr.eu/strange/td4/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "An optimizing Python compiler for a 4-bit computer with 16 bytes of memory",
-      "url": "https://haqr.eu/strange/td4/"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
-      "id": "hackernews:51120078",
-      "metadata": {
-        "author": "xabarquti",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51120078",
-        "points": 4
-      },
-      "published_at": "2026-12-30T15:36:53Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "xabarquti"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "python"
-            ],
-            "value": "Show HN: Mpl-rs – Static 2D plotting in Rust (PNG/SVG/PDF) with <em>Python</em> bindings"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/MuhammadSadiyev/mpl-rs"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_xabarquti",
-          "story_51120078",
-          "show_hn"
-        ],
-        "author": "xabarquti",
-        "children": [
-          51120084
-        ],
-        "created_at": "2026-12-30T15:36:53Z",
-        "created_at_i": 1798645013,
-        "num_comments": 0,
-        "objectID": "51120078",
-        "points": 4,
-        "story_id": 51120078,
-        "title": "Show HN: Mpl-rs – Static 2D plotting in Rust (PNG/SVG/PDF) with Python bindings",
-        "updated_at": "2026-12-30T23:00:35Z",
-        "url": "https://github.com/MuhammadSadiyev/mpl-rs"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: Mpl-rs – Static 2D plotting in Rust (PNG/SVG/PDF) with Python bindings",
-      "url": "https://github.com/MuhammadSadiyev/mpl-rs"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
       "id": "github-marketplace:/marketplace/actions/datamodel-code-generator",
       "metadata": {
         "listing_type": "actions"
@@ -2122,7 +2129,7 @@
       "url": "https://github.com/marketplace/apps/bemu-chat"
     }
   ],
-  "generated_at": "2027-01-01T23:29:39.462628+00:00",
+  "generated_at": "2027-01-02T05:34:34.139149+00:00",
   "schema_version": 1,
   "sources": {
     "github_marketplace": {
